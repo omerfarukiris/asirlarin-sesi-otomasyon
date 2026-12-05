@@ -880,7 +880,10 @@ def selftest():
     if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
         r = subprocess.run(["claude", "-p", "--output-format", "json", "2+2 kaç? Sadece sayı."],
                            capture_output=True, text=True, timeout=300)
-        print("claude ham:", r.returncode, redact(r.stdout)[:400], redact(r.stderr)[:400])
+        try:
+            j = json.loads(r.stdout); print("claude sonuç:", r.returncode, j.get("is_error"), redact(str(j.get("result")))[:300], j.get("subtype"))
+        except Exception:
+            print("claude ham:", r.returncode, redact(r.stdout)[-300:], redact(r.stderr)[:300])
         from agents.llm import run_role
         try:
             print("claude rol testi:", run_role("_test", '{"soru": "2+2"}', timeout=300))
