@@ -752,6 +752,13 @@ def tick():
     if late and gap_ok and "10:00" <= t.strftime("%H:%M") <= "22:30":
         publish_slot(late[0]["slot"], dt.date.fromisoformat(late[0]["date"]))
 
+    if CLOUD and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):  # writing needs Claude: wait for the key
+        if st.get("noclaude") != today:
+            st["noclaude"] = today
+            save_json(STATE, st)
+            notify("⚠️ Bulutta Claude anahtarı eksik: yayın ve onaylar çalışıyor, yeni video üretimi bekliyor.")
+        return
+
     # 2) weekly plan: keep at least 3 days ahead
     plan = load_json(PLAN, {"slots": []})
     last = max((s["date"] for s in plan["slots"]), default="")
