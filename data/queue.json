@@ -146,7 +146,7 @@
    "style": "geleneksel",
    "fav": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 56.2,
@@ -184,6 +184,13 @@
    "34621598510771830"
   ],
   "video_asset": "2026-12-06-2.mp4",
-  "approved_by": "owner (sohbet)"
+  "approved_by": "owner (sohbet)",
+  "pending_container": {
+   "id": "18088573124557701",
+   "at": "2026-12-06T01:32:37.865982+03:00"
+  },
+  "media_id": "18341926846302295",
+  "permalink": "https://www.instagram.com/reel/DglXADUhbiS/",
+  "published_at": "2026-12-06T01:33:19.907188+03:00"
  }
 ]
