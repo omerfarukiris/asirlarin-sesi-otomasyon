@@ -399,7 +399,28 @@ def _publish_slot(slot: str, date: dt.date | None = None):
     if not due:
         log(f"publish slot{slot}: nothing approved")
         return
-    item = due[0]  # oldest approved video first; the rest waits for the next slot
+    _publish_item(q, due[0])  # oldest approved video first; the rest waits for the next slot
+
+
+def publish_item(item_id):
+    """Publish one specific approved video now (owner's request), with the same safety as a slot."""
+    fh = _lock(DATA / ".publish.lock")
+    if not fh:
+        log("publish already running")
+        return
+    try:
+        q = load_json(QUEUE, [])
+        item = next(i for i in q if i["id"] == item_id)
+        if item["state"] != "approved":
+            raise RuntimeError(f"{item_id} onaylı değil ({item['state']})")
+        item.pop("retry_after", None)
+        _publish_item(q, item)
+    finally:
+        fh.close()
+
+
+def _publish_item(q, item):
+    from publish import instagram
     try:
         pend = item.get("pending_container")  # uploaded earlier, Instagram may still be processing it
         if pend and pend.get("at", "") < (now() - dt.timedelta(hours=23)).isoformat():
@@ -942,6 +963,7 @@ def main():
         "plan-week": lambda: plan_week(date),
         "produce": lambda: produce(date, (a.slot,) if a.slot else ("1", "2"), test=a.test),
         "publish": lambda: publish_slot(a.arg),
+        "publish-item": lambda: publish_item(a.arg),
         "bot": run_bot,
         "analytics": analytics,
         "redo": lambda: redo(a.arg),

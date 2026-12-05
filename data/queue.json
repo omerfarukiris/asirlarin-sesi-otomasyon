@@ -11,13 +11,15 @@
   "video": "runs/2026-12-05/slot1/reel.mp4",
   "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
   "music": {
-   "audio_id": "948449740176870",
-   "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
-   "mood": "destan",
-   "style": "sinematik",
-   "approved": null,
+   "n": 20,
+   "title": "Nihavend Ud Taksimi",
+   "audio_id": "25697274053293821",
+   "mood": "huzun",
+   "licensed": false,
+   "approved": true,
    "uses": 0,
-   "note": "Ney, ud, bendir/kudüm perküsyonu ve arka plan yaylı dronları"
+   "style": "geleneksel",
+   "fav": true
   },
   "state": "approved",
   "test": false,
@@ -52,11 +54,11 @@
   },
   "publish_tries": 0,
   "slow_notified": true,
-  "pending_container": {
-   "id": "18088568945557701",
-   "at": "2026-12-06T01:00:33.384730+03:00"
-  },
-  "video_asset": "2026-12-05-1.mp4"
+  "video_asset": "2026-12-05-1.mp4",
+  "music_tried": [
+   "948449740176870",
+   "25697274053293821"
+  ]
  },
  {
   "id": "2026-12-06-1",
@@ -144,7 +146,7 @@
    "style": "geleneksel",
    "fav": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 56.2,
@@ -181,6 +183,7 @@
    "682087063881321",
    "34621598510771830"
   ],
-  "video_asset": "2026-12-06-2.mp4"
+  "video_asset": "2026-12-06-2.mp4",
+  "approved_by": "owner (sohbet)"
  }
 ]

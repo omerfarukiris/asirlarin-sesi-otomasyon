@@ -9,6 +9,9 @@ on:
       komut:
         description: "Komut (cloud, selftest, health…)"
         default: cloud
+      arg:
+        description: "Komut argümanı (ör. video kimliği)"
+        default: ""
 
 concurrency:
   group: huzur
@@ -54,7 +57,7 @@ jobs:
           npm install -g @anthropic-ai/claude-code > /dev/null
 
       - name: Çalıştır
-        run: python huzur.py ${{ github.event.inputs.komut || 'cloud' }}
+        run: python huzur.py ${{ github.event.inputs.komut || 'cloud' }} ${{ github.event.inputs.arg }}
 
       - name: Durumu kaydet
         if: always()
