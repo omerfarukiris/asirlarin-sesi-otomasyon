@@ -160,5 +160,71 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
+  "title": "ONBEŞLİLER DİZİ MÜZİKLERİ - ARTOVALI",
+  "mood": "destan",
+  "heard": "Orta Doğu epik fon müziği - Ud, Ney, Kanun, Ritim ve Etnik Vokal (Mevval)",
+  "starts": [
+   0,
+   26,
+   60,
+   95
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 8,
+    "tur": "giriş",
+    "not": "Epik ritmik davul girişi"
+   },
+   {
+    "bas": 8,
+    "bit": 26,
+    "tur": "mırıltı/koro",
+    "not": "Ney ve Ud eşliğinde etkileyici doğu vokali"
+   },
+   {
+    "bas": 26,
+    "bit": 60,
+    "tur": "enstrümantal",
+    "not": "Ud ve Kanun melodi teması, orta tempo dramatik ritim"
+   },
+   {
+    "bas": 60,
+    "bit": 95,
+    "tur": "enstrümantal",
+    "not": "Coşkulu yaylılar ve ney melodisi, yükselen epik hava"
+   },
+   {
+    "bas": 95,
+    "bit": 117,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve dingin solo Ud ve Ney bölümü"
+   },
+   {
+    "bas": 117,
+    "bit": 135,
+    "tur": "mırıltı/koro",
+    "not": "Yüksek duygu yüküyle etnik vokal zirvesi"
+   },
+   {
+    "bas": 135,
+    "bit": 153,
+    "tur": "enstrümantal",
+    "not": "Coşkulu ana temanın tekrarı"
+   },
+   {
+    "bas": 153,
+    "bit": 157,
+    "tur": "çıkış",
+    "not": "Vuruş ile sonlanış"
+   }
+  ],
+  "length": 157,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
