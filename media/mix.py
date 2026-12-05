@@ -35,10 +35,21 @@ def track_file(m) -> Path:
 
 
 def pick(mood="huzun", exclude=(), recent=()):
-    lib = [m for m in library() if m["audio_id"] not in set(exclude) | set(recent)] or \
-          [m for m in library() if m["audio_id"] not in set(exclude)] or library()
-    same = [m for m in lib if m.get("mood") == mood] or lib
-    return random.choice(same) if same else None
+    """The owner's own songs come first (4 times out of 5 when there are any); catalog tracks fill in.
+    Each pick also chooses one of the song's marked start points, so the same song sounds different."""
+    def pool(tracks):
+        p = [m for m in tracks if m["audio_id"] not in set(exclude) | set(recent)] or \
+            [m for m in tracks if m["audio_id"] not in set(exclude)]
+        return [m for m in p if m.get("mood") == mood] or p
+    lib = library()
+    own, cat = pool([m for m in lib if m.get("priority")]), pool([m for m in lib if not m.get("priority")])
+    choice = own if own and (random.random() < 0.8 or not cat) else (cat or own)
+    if not choice:
+        return None
+    m = dict(random.choice(choice))
+    if m.get("starts"):
+        m["start"] = float(random.choice(m["starts"]))
+    return m
 
 
 def duration(path) -> float:
@@ -53,10 +64,12 @@ def mix(voice_video: Path, music: dict, out: Path):
     src = track_file(music)
     vid_len = duration(voice_video)
     trk_len = duration(src)
-    start = min(music.get("start", 12.0), max(0.0, trk_len - vid_len - 1)) if trk_len > vid_len + 5 else 0.0
+    start = music.get("start", 12.0)
+    start = min(start, max(0.0, trk_len - vid_len - 1)) if trk_len > vid_len + 5 else 0.0
     fade_out = max(0.0, vid_len - 2.5)
+    bed = BED_LUFS - (2 if music.get("priority") else 0)  # songs with vocals sit a little lower
     fc = (f"[1:a]atrim=0:{vid_len:.2f},asetpts=PTS-STARTPTS,"
-          f"loudnorm=I={BED_LUFS}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5[bed];"
+          f"loudnorm=I={bed}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5[bed];"
           f"[0:a][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(voice_video),
                     "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(src), "-filter_complex", fc,

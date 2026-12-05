@@ -18,3 +18,4 @@ launchd/
 tools/redo_dec6_7.sh
 data/.*.lock
 data/music/cache/
+data/music/ekle/
