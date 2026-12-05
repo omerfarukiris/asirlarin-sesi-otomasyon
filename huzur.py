@@ -961,6 +961,14 @@ def selftest():
     item = next((i for i in load_json(QUEUE, []) if i.get("video_asset")), None)
     if item:
         print("video deposu:", local_video(item))
+    try:  # music: download a track from storage and mix it under a stored narration
+        from media import mix
+        it = next(i for i in load_json(QUEUE, []) if i["id"] == "2026-12-06-1")
+        v = voice_video(it)
+        out = mix.mix(v, mix.library()[0], v.with_name("selftest_mix.mp4"))
+        print("müzik karıştırma:", out.name, round(mix.duration(out), 1), "sn")
+    except Exception as e:
+        print("müzik karıştırma HATA:", str(e)[:200])
     problems, info = health_report(send=False)
     print("sorunlar:", problems)
     print("\n".join(info))
