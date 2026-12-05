@@ -10,6 +10,7 @@ Komutlar:
 import argparse
 import datetime as dt
 import json
+import os
 import random
 import re
 import subprocess
@@ -862,6 +863,29 @@ def run_bot():
     telegram.poll_forever(*_bot_handlers())
 
 
+def selftest():
+    """Check the cloud runner without touching Telegram or Instagram posts."""
+    import shutil
+    from media import render
+    print("ffmpeg:", bool(shutil.which("ffmpeg")), "| font:", render.FONT_PATH, Path(render.FONT_PATH).exists())
+    r = subprocess.run(["claude", "--version"], capture_output=True, text=True)
+    print("claude:", r.stdout.strip() or r.stderr.strip()[:100])
+    if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        from agents.llm import run_role
+        try:
+            print("claude rol testi:", run_role("_test", '{"soru": "2+2"}', timeout=300))
+        except Exception as e:
+            print("claude rol testi HATA:", str(e)[:200])
+    else:
+        print("claude anahtarı: YOK")
+    item = next((i for i in load_json(QUEUE, []) if i.get("video_asset")), None)
+    if item:
+        print("video deposu:", local_video(item))
+    problems, info = health_report(send=False)
+    print("sorunlar:", problems)
+    print("\n".join(info))
+
+
 def cloud_run():
     """One GitHub Actions run: answer Telegram, do what is due, run queued heavy work."""
     from publish import telegram
@@ -910,6 +934,7 @@ def main():
         "redo": lambda: redo(a.arg),
         "tick": tick,
         "cloud": cloud_run,
+        "selftest": selftest,
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),

@@ -5,6 +5,10 @@ on:
     - cron: "0 9,17 * * *"     # 12:00 ve 20:00 (TR) yayın
     - cron: "20 5-20 * * *"    # 08:20–23:20 (TR) saatte bir: Telegram, üretim, plan
   workflow_dispatch:
+    inputs:
+      komut:
+        description: "Komut (cloud, selftest, health…)"
+        default: cloud
 
 concurrency:
   group: huzur
@@ -50,7 +54,7 @@ jobs:
           npm install -g @anthropic-ai/claude-code > /dev/null
 
       - name: Çalıştır
-        run: python huzur.py cloud
+        run: python huzur.py ${{ github.event.inputs.komut || 'cloud' }}
 
       - name: Durumu kaydet
         if: always()
