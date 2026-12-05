@@ -324,11 +324,20 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     save_json(run / "script.json", script)
     build_storyboard(script, run)
     video = run / "reel.mp4"
-    render(run / "storyboard.json", video)
+    voice_only = run / "reel_voice.mp4"
+    render(run / "storyboard.json", voice_only)
+    from media import mix
+    recent = [h.get("music_id") for h in load_json(HISTORY, [])[-8:]]
+    music = mix.pick(script.get("mood", "huzun"), recent=recent)
+    if music:
+        mix.mix(voice_only, music, video)
+        music = dict(music, embedded=True)
+    else:
+        import shutil
+        shutil.copy(voice_only, video)
     chk = auto_checks(video)
     if chk["problems"]:
         log(f"auto-check problems: {chk['problems']}")
-    music = pick_music(script.get("mood", "huzun"), era=sp.get("era", ""))
     caption = script["caption"]
     if "yapay zek" not in caption.lower():
         caption += "\n\nYapay zekâ ile görselleştirilmiştir."
@@ -344,10 +353,11 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
             "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp,
             "script_meta": {k: script.get(k) for k in ("hook_type", "structure", "palette", "mood", "title", "summary")}}
     item["video"] = str(video.relative_to(ROOT))
-    if CLOUD:  # the runner is thrown away: keep the upload copy for the publish run
+    if CLOUD:  # the runner is thrown away: keep the upload copy (and the narration-only copy) for later runs
         from publish import instagram
         item["video_asset"] = f"{item['id']}.mp4"
         asset_put(instagram._ig_copy(video, 0), item["video_asset"])
+        asset_put(instagram._ig_copy(voice_only, 0), f"{item['id']}_voice.mp4")
     q = [i for i in load_json(QUEUE, []) if i["id"] != item["id"]]
     q.append(item)
     save_json(QUEUE, q)
@@ -432,8 +442,9 @@ def _publish_item(q, item):
                 log(f"container {pend['id']} {'stuck 3h+' if stuck else code}; uploading again")
                 pend = None
         if not pend:
+            m = item.get("music") or {}
             cid = instagram.start_container(local_video(item), item["caption"],
-                                            audio_id=(item.get("music") or {}).get("audio_id"))
+                                            audio_id=None if m.get("embedded") else m.get("audio_id"))
             pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
             save_json(QUEUE, q)
             code = None
@@ -628,19 +639,47 @@ def _gh(*args, check=True):
     return subprocess.run(["gh", "release", *args], cwd=ROOT, capture_output=True, text=True, check=check)
 
 
-def asset_put(path, name):
-    """Keep the Instagram copy of a video between cloud runs (private repo release asset)."""
-    if _gh("view", ASSET_TAG, check=False).returncode != 0:
-        _gh("create", ASSET_TAG, "--title", "Videolar (otomatik)", "--notes", "Yayın bekleyen videolar")
+def asset_put(path, name, tag=ASSET_TAG):
+    """Keep a file between cloud runs (private repo release asset)."""
+    if _gh("view", tag, check=False).returncode != 0:
+        _gh("create", tag, "--title", f"{tag} (otomatik)", "--notes", "Otomasyonun sakladığı dosyalar")
     tmp = Path(path).with_name(name)
     if tmp != Path(path):
         import shutil
         shutil.copy(path, tmp)
-    _gh("upload", ASSET_TAG, str(tmp), "--clobber")
+    _gh("upload", tag, str(tmp), "--clobber")
 
 
-def asset_del(name):
-    _gh("delete-asset", ASSET_TAG, name, "-y", check=False)
+def asset_del(name, tag=ASSET_TAG):
+    _gh("delete-asset", tag, name, "-y", check=False)
+
+
+def voice_video(item):
+    """The narrated video without music (for re-mixing when the owner changes the music)."""
+    run = RUNS / item["date"] / f"slot{item['slot']}"
+    for p in (run / "reel_voice.mp4", run / "reel_voice_ig0.mp4"):
+        if p.exists():
+            return p
+    name = f"{item['id']}_voice.mp4"
+    run.mkdir(parents=True, exist_ok=True)
+    _gh("download", ASSET_TAG, "-p", name, "-D", str(run), "--clobber")
+    (run / name).rename(run / "reel_voice_ig0.mp4")
+    return run / "reel_voice_ig0.mp4"
+
+
+def apply_music(item, music):
+    """Mix `music` under the narration and store the result where publishing will look for it."""
+    from media import mix
+    from publish import instagram
+    voice = voice_video(item)
+    run = voice.parent
+    out = run / ("reel.mp4" if voice.name == "reel_voice.mp4" else "reel_ig0.mp4")
+    mix.mix(voice, music, out)
+    item["music"] = dict(music, embedded=True)
+    item.pop("pending_container", None)  # an earlier upload has the old music
+    if CLOUD:
+        asset_put(instagram._ig_copy(out, 0), item["video_asset"])
+    return out
 
 
 def local_video(item):
@@ -830,15 +869,22 @@ def _bot_handlers():
     from publish import telegram
 
     def on_music(item):
+        """Remix the video with another track and send the new version (the owner hears it before approving)."""
+        from media import mix
         tried = item.setdefault("music_tried", [])
         cur = (item.get("music") or {}).get("audio_id")
         if cur and cur not in tried:
             tried.append(cur)
-        new = pick_music(item.get("script_meta", {}).get("mood", "huzun"), exclude=tried,
-                         era=(item.get("plan") or {}).get("era", ""))
-        if new:
-            tried.append(new["audio_id"])
-        return new or item.get("music")
+        new = mix.pick(item.get("script_meta", {}).get("mood", "huzun"), exclude=tried)
+        if not new:
+            return item.get("music")
+        tried.append(new["audio_id"])
+        out = apply_music(item, new)
+        try:
+            telegram.send_remixed(item, out)
+        except Exception as e:
+            log(f"remix preview failed: {e}")
+        return item["music"]
 
     def spawn(*args):
         if CLOUD:

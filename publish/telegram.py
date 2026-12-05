@@ -65,6 +65,20 @@ def _preview(path):
     return prev
 
 
+def send_remixed(item, video):
+    """New preview after a music change; the buttons move to this message."""
+    with open(_preview(video), "rb") as f:
+        msg = _api("sendVideo", chat_id=owner_chat(), caption=("🎵 Yeni müzikle: " + caption_for(item))[:1024],
+                   parse_mode="HTML", supports_streaming="true",
+                   reply_markup=json.dumps({"inline_keyboard": approval_buttons(item["id"])}), files={"video": f})
+    try:  # old message loses its buttons
+        _api("editMessageReplyMarkup", chat_id=owner_chat(), message_id=item["tg_message_id"],
+             reply_markup=json.dumps({"inline_keyboard": []}))
+    except Exception:  # noqa: BLE001
+        pass
+    item["tg_message_id"] = msg["message_id"]
+
+
 def send_for_approval(item):
     with open(_preview(item["video"]), "rb") as f:
         msg = _api("sendVideo", chat_id=owner_chat(), caption=caption_for(item)[:1024], parse_mode="HTML",
@@ -72,7 +86,6 @@ def send_for_approval(item):
                    files={"video": f})
     item["tg_message_id"] = msg["message_id"]
     item["state"] = "sent"
-    send_music_sample(item.get("music"), reply_to=msg["message_id"])
     return item
 
 
@@ -100,7 +113,6 @@ def handle_callback(cb, on_music, on_redo):
         elif action == "music":
             item["music"] = on_music(item)
             note = f"🎵 Yeni müzik: {item['music']['title']}"
-            send_music_sample(item["music"], reply_to=item.get("tg_message_id"))
         elif action == "redo":
             item["state"], note = "redo", "🔁 Yeniden yapılıyor, hazır olunca tekrar gelecek"
         save_json(QUEUE, q)

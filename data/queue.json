@@ -11,15 +11,13 @@
   "video": "runs/2026-12-05/slot1/reel.mp4",
   "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
   "music": {
-   "n": 20,
-   "title": "Nihavend Ud Taksimi",
-   "audio_id": "25697274053293821",
-   "mood": "huzun",
-   "licensed": false,
-   "approved": true,
-   "uses": 0,
-   "style": "geleneksel",
-   "fav": true
+   "audio_id": "216311493805813",
+   "title": "Ritual – Sam Marshall",
+   "mood": "destan",
+   "heard": "Girişte koro mırıltısı / vokalleri, devamında senfonik yaylı çalgılar (keman, çello)",
+   "source": "ig_audio katalog",
+   "approved": null,
+   "embedded": true
   },
   "state": "approved",
   "test": false,
@@ -42,7 +40,10 @@
   },
   "checks": {
    "duration": 88.5,
-   "problems": []
+   "lufs": -14.5,
+   "problems": [
+    "süre 88.5s"
+   ]
   },
   "script_meta": {
    "hook_type": "oyle_bir_ki",
@@ -56,9 +57,9 @@
   "slow_notified": true,
   "video_asset": "2026-12-05-1.mp4",
   "music_tried": [
-   "948449740176870",
-   "25697274053293821"
-  ]
+   "216311493805813"
+  ],
+  "tg_message_id": 61
  },
  {
   "id": "2026-12-06-1",
@@ -72,21 +73,19 @@
   "video": "runs/2026-12-06/slot1/reel.mp4",
   "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
   "music": {
-   "n": 32,
-   "title": "Hijaz Taqsim – Jim Santi Owen",
-   "audio_id": "658899457775904",
+   "audio_id": "2331915213559269",
+   "title": "Taqsim Nahawand (feat. Yair Dalal) – Jim Santi Owen (Producer)",
    "mood": "huzun",
-   "licensed": true,
-   "approved": true,
-   "uses": 0,
-   "style": "geleneksel",
-   "fav": true
+   "heard": "keman, yaylı çalgı, fon keman dronu",
+   "source": "ig_audio katalog",
+   "approved": null,
+   "embedded": true
   },
   "state": "sent",
   "test": false,
   "checks": {
-   "duration": 66.2,
-   "lufs": -15.4,
+   "duration": 66.1,
+   "lufs": -14.4,
    "problems": []
   },
   "plan": {
@@ -115,12 +114,9 @@
    "title": "ZAFER ALAYI GELMEDİ",
    "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
   },
-  "tg_message_id": 35,
+  "tg_message_id": 62,
   "music_tried": [
-   "5633166360128029",
-   "1348389066012437",
-   "1348389066012437",
-   "658899457775904"
+   "2331915213559269"
   ],
   "video_asset": "2026-12-06-1.mp4"
  },

@@ -26,10 +26,12 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Komutlar: `plan-week|produce|produce-due DATE…|bank [N]|publish SLOT|analytics|health|redo ID|cloud|selftest`.
 - Telegram komutları: /durum /plan /saglik /uret /log /yardim (cevaplar en geç ~1 saat içinde gelir).
 
-## Müzik (data/music/library.json)
-- 6 Ara 2026: Kullanıcı mehter ağırlığını ve sinematik parçaları beğenmedi; **ilk müzik listesini (ney, ud taksim, ilahi) beğendi ve hüzünlü müzik istedi**. Rakiplerin hepsi kendi "Orijinal ses"lerini kullanıyor; altında hüzünlü ney/ud/yaylı ya da sözsüz ilahi var.
-- O listedeki 22 parça `fav: true`. `pick_music` önce favorilerden hüzünlü (huzur moodunda huzur) seçer; savaş hikâyelerinde %20 sinematik; marşlar yalnızca Osmanlı/Selçuklu.
-- Telegram'da müzik seçilince/değişince 30 sn örnek gider; parça API kataloğunda yoksa Instagram dinleme bağlantısı gider.
+## Müzik — videonun İÇİNE gömülür (6 Ara 2026)
+- Instagram `audio_configuration`'ı API kataloğunda olmayan parçalar için sessizce yok sayıyor; Ebu Eyyub (ilk bulut yayını) bu yüzden müziksiz çıktı. Rakiplerin hepsi müziği dosyanın içine koyuyor ("Orijinal ses").
+- Rakip analizi (milyon izlenenler): **sözsüz ilahi/koro mırıltısı + ney + yaylılar**, bazen ud/kanun; yavaş, konuşmanın ~15 dB altında. Kullanıcı ilk listedeki ney/ud/ilahi tarzını beğendi, sinematik/mehteri beğenmedi.
+- Kütüphane: `data/music/embed.json` (IG lisanslı katalogdan 12 parça, Gemini ile elendi). Dosyalar release `muzik` varlığı, önbellek `data/music/cache/`.
+- `media/mix.py`: `reel_voice.mp4` (sadece anlatım) + parça → `reel.mp4` (müzik -30 LUFS, fade). `produce_one` otomatik yapar; bulutta `{id}_voice.mp4` de saklanır.
+- Telegram "Müziği değiştir": `apply_music` yeniden karıştırır, yeni önizleme gönderir (düğmeler yeni mesaja geçer). Yayında `audio_id` gönderilmez (`music.embedded`).
 
 ## Instagram yükleme (publish/instagram.py) — 6 Ara 2026'da çözüldü
 - **Asıl sebep:** Meta'nın yükleme sunucusu (rupload) dosyayı ~30 sn içinde işleyemezse düşürüyor. 400 ProcessingFailedError dönüyor, `video_status.uploading_phase` = error / 0 bayt / FILE_NOT_FOUND, container sonsuza kadar IN_PROGRESS kalıyor. 1080p 10 MB bile düştü; **720p ~1,2 Mbps** (88 sn → 9,6 MB) 22–28 sn'de geçti.
