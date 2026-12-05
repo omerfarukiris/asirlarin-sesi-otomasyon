@@ -226,5 +226,65 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-feat-sufism-home",
+  "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+  "mood": "destan",
+  "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+  "starts": [
+   0,
+   79,
+   150,
+   293
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+   },
+   {
+    "bas": 15,
+    "bit": 79,
+    "tur": "sözlü kıta",
+    "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+   },
+   {
+    "bas": 79,
+    "bit": 150,
+    "tur": "nakarat",
+    "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+   },
+   {
+    "bas": 150,
+    "bit": 232,
+    "tur": "sözlü kıta",
+    "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+   },
+   {
+    "bas": 232,
+    "bit": 293,
+    "tur": "nakarat",
+    "not": "Vokal ve koro etkileşimli tempolu bölüm"
+   },
+   {
+    "bas": 293,
+    "bit": 345,
+    "tur": "mırıltı/koro",
+    "not": "Yoğun ritim ve koro zikir nakaratı"
+   },
+   {
+    "bas": 345,
+    "bit": 367,
+    "tur": "çıkış",
+    "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+   }
+  ],
+  "length": 368,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
