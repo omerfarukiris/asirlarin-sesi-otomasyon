@@ -19,12 +19,16 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-XF = 0.45  # crossfade seconds
+XF = 0.14  # half-length of a scene transition (rivals cut fast: flash / punch-in / whip)
 FONT_PATH = next((f for f in ("/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
                                  "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
                                  "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf")
                   if Path(f).exists()), "DejaVuSerif-Bold.ttf")
+HEAD_FONT_PATH = next((f for f in ("/System/Library/Fonts/Supplemental/Arial Black.ttf",
+                                      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+                       if Path(f).exists()), FONT_PATH)
 GOLD, WHITE, INK = (242, 193, 78), (255, 255, 255), (15, 10, 5)
+RED = (228, 52, 44)
 SUB_Y = 1180          # subtitle band top (safe area above IG UI)
 rng = np.random.default_rng(11)
 
@@ -225,6 +229,40 @@ def text_card(title, badge):
     return np.asarray(im, np.float32)
 
 
+FONT_H = ImageFont.truetype(HEAD_FONT_PATH, 74)
+FONT_TAG = ImageFont.truetype(HEAD_FONT_PATH, 26)
+
+
+def _fit(text, font, maxw):
+    f = font
+    size = font.size
+    while f.getlength(text) > maxw and size > 40:
+        size -= 4
+        f = ImageFont.truetype(HEAD_FONT_PATH, size)
+    return f
+
+
+def headline_img(top, bottom, accent):
+    """Two-line kinetic headline like the rivals' ('UHUD'DA' / 'ARKADAN VURDU')."""
+    im = Image.new("RGBA", (W, 260), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    y = 10
+    for txt, col in ((top, WHITE), (bottom, accent)):
+        if not txt:
+            continue
+        f = _fit(txt, FONT_H, 960)
+        d.text(((W - f.getlength(txt)) / 2, y), txt, font=f, fill=col, stroke_width=7, stroke_fill=INK)
+        y += f.size + 22
+    return np.asarray(im, np.float32)
+
+
+def tag_img(text):
+    im = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.text((48, 14), text, font=FONT_TAG, fill=GOLD, stroke_width=3, stroke_fill=INK)
+    return np.asarray(im, np.float32)
+
+
 def end_card():
     im = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -240,6 +278,47 @@ def over(base, rgba, y, alpha=1.0):
     a = rgba[..., 3:4] / 255 * alpha
     base[y:y + h] = base[y:y + h] * (1 - a) + rgba[..., :3] * a
     return base
+
+
+# ---------------- transitions ----------------
+TRANS = ("flash", "punch", "whip_l", "punch", "whip_r", "flash")
+SHOT = 2.6                     # target length of one shot inside a long scene
+SHOT_CYCLE = ("close_in", "pan_left", "close_rise", "push_in", "close_right", "pan_right")
+
+
+def _zoom(fr, z):
+    """Center zoom of a frame (punch-in)."""
+    if z <= 1.001:
+        return fr
+    im = Image.fromarray(np.clip(fr, 0, 255).astype(np.uint8))
+    cw, ch = W / z, H / z
+    x0, y0 = (W - cw) / 2, (H - ch) / 2
+    return np.asarray(im.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR), np.float32)
+
+
+def _whip(fr, shift, blur=6):
+    out = np.zeros_like(fr)
+    for k in range(blur):  # motion blur: average of shifted copies
+        out += np.roll(fr, int(shift + k * shift / (blur * 2)), axis=1)
+    return out / blur
+
+
+def transition(kind, a, b, k):
+    """k: 0 -> 1 across the cut (0.5 = the cut)."""
+    if kind == "flash":
+        base = a if k < 0.5 else b
+        w = max(0.0, 1 - abs(k - 0.5) * 2) ** 1.5
+        return screen(base, np.full_like(base, 255.0), 0.85 * w)
+    if kind == "punch":
+        if k < 0.5:
+            return _zoom(a, 1 + 0.10 * (k * 2) ** 2)
+        return _zoom(b, 1 + 0.14 * (1 - (k - 0.5) * 2) ** 2)
+    if kind in ("whip_l", "whip_r"):
+        sgn = -1 if kind == "whip_l" else 1
+        if k < 0.5:
+            return _whip(a, sgn * W * 0.5 * (k * 2) ** 2)
+        return _whip(b, -sgn * W * 0.5 * (1 - (k - 0.5) * 2) ** 2)
+    return a * (1 - k) + b * k
 
 
 # ---------------- sources ----------------
@@ -266,6 +345,7 @@ class Scene:
         if sc.get("veo") and (base / sc["veo"]).exists():
             self.veo, self.speed = read_veo(base / sc["veo"])
         self.fx = SceneFX(sc.get("fx"), sc.get("lights"))
+        self.seed = sum(map(ord, sc["image"])) % 4
 
     def frame(self, t):
         if self.veo:
@@ -274,8 +354,19 @@ class Scene:
             if i < len(self.veo):
                 return self.veo[i].astype(np.float32)
             # clip ran out: hold on still with gentle motion
-        lt = (t - self.start + XF) / (self.end - self.start + 2 * XF)
-        return self.fx.apply(camera(self.img, lt, self.motion, self.focus), t)
+        # long scenes are cut into ~2.5 s shots of the same painting (wide -> close -> pan ...),
+        # like the rivals whose picture changes every 1-3 s
+        dur = self.end - self.start
+        n = max(1, int(round(dur / SHOT)))
+        i = min(n - 1, max(0, int((t - self.start) / (dur / n))))
+        s0 = self.start + i * dur / n
+        motion = self.motion if i == 0 else SHOT_CYCLE[(i - 1 + self.seed) % len(SHOT_CYCLE)]
+        lt = (t - s0 + XF) / (dur / n + 2 * XF)
+        fr = self.fx.apply(camera(self.img, lt, motion, self.focus), t)
+        kick = t - s0
+        if 0 <= kick < 0.3:  # small punch-in as each shot lands
+            fr = _zoom(fr, 1 + 0.06 * (1 - kick / 0.3) ** 2)
+        return fr
 
 
 def render(sb_path, out_path):
@@ -296,6 +387,23 @@ def render(sb_path, out_path):
         subs.append((ph[0]["s"] + off, ph[-1]["e"] + off, starts, imgs))
     card = text_card(sb.get("title", ""), sb.get("badge", ""))
     endc = end_card()
+    tag = tag_img(("ASIRLARIN SESİ" + (f" · {sb['badge']}" if sb.get("badge") else "")).upper())
+    heads = []  # (start, end, time line 2 appears, img line1 only, img both lines)
+    for i, sc in enumerate(sb["scenes"]):
+        hl = sc.get("headline") or ""
+        if not hl:
+            continue
+        top, _, bottom = hl.partition("|")
+        top, bottom = top.strip().upper(), bottom.strip().upper()
+        st, en = (sc["start"] + 0.05 if i else 0.25), scenes[i].end - 0.05
+        t2 = st + 0.6
+        key = bottom.split()[0].lower().strip(".,!?'\"") if bottom else ""
+        for w in words:  # line 2 pops when the narration reaches its first word
+            if st <= w["s"] + off < en and key and w["w"].lower().strip(".,!?'\"").startswith(key[:5]):
+                t2 = w["s"] + off
+                break
+        accent = RED if sc.get("accent") == "red" else GOLD
+        heads.append((st, en, t2, headline_img(top, "", accent), headline_img(top, bottom, accent)))
 
     enc = subprocess.Popen(
         ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -312,13 +420,31 @@ def render(sb_path, out_path):
         t = n / FPS
         idx = next((i for i, s in enumerate(scenes) if t < s.end), len(scenes) - 1)
         fr = scenes[idx].frame(t)
-        if idx + 1 < len(scenes) and t > scenes[idx].end - XF:
-            k = ease((t - (scenes[idx].end - XF)) / XF)
-            fr = fr * (1 - k) + scenes[idx + 1].frame(t) * k
+        cut_prev = idx > 0 and t < scenes[idx].start + XF
+        if idx + 1 < len(scenes) and t > scenes[idx].end - XF:  # first half of the transition
+            kind = sb["scenes"][idx + 1].get("trans") or TRANS[idx % len(TRANS)]
+            k = 0.5 * (t - (scenes[idx].end - XF)) / XF
+            fr = transition(kind, fr, scenes[idx + 1].frame(t), k)
+        elif cut_prev:  # second half
+            kind = sb["scenes"][idx].get("trans") or TRANS[(idx - 1) % len(TRANS)]
+            k = 0.5 + 0.5 * (t - scenes[idx].start) / XF
+            fr = transition(kind, scenes[idx - 1].frame(t), fr, k)
         fr = fr * VIG + GRAIN[n % 6]
         fr *= min(1.0, t / 0.5) * min(1.0, (total - t) / 0.8)
-        if t < 3.2:
+        if not heads and t < 3.2:
             fr = over(fr, card, 230, min(1, t / 0.4) * min(1, (3.2 - t) / 0.4))
+        if tag is not None and t < total - 2.0:
+            fr = over(fr, tag, 70, min(1, t / 0.4))
+        for hs, he, t2, img1, img2 in heads:
+            if hs <= t < he:
+                img = img2 if t >= t2 else img1
+                a = min(1, (t - hs) / 0.12) * min(1, (he - t) / 0.12)
+                pop = t2 if t >= t2 else hs
+                if t - pop < 0.14:  # pop-in: drop from slightly above
+                    y = 200 - int(30 * (1 - (t - pop) / 0.14))
+                else:
+                    y = 200
+                fr = over(fr, img, y, a)
         if t > total - 2.0:
             fr = over(fr, endc, 520, min(1, (t - (total - 2.0)) / 0.4))
         for s, e, starts, imgs in subs:

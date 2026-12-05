@@ -73,3 +73,60 @@ def subscription():
     reset = r.get("next_character_count_reset_unix")
     return (r.get("character_limit", 0) - r.get("character_count", 0),
             dt.datetime.fromtimestamp(reset).date() if reset else None)
+
+
+def tighten(mp3: Path, words, gap=0.30, long_gap=0.50, floor_db=-38):
+    """Shorten the dead air ElevenLabs leaves between sentences (0.6-1.4 s) so the story flows like the
+    rivals' narration. Sentence ends keep ~0.3 s, dramatic stops ('...', ':', '?', '!') ~0.5 s.
+    Rewrites the mp3 in place and returns the word timings shifted to match."""
+    import subprocess
+    import numpy as np
+    sr = 44100
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, dtype=np.float32).copy()
+    det = subprocess.run(["ffmpeg", "-v", "info", "-i", str(mp3), "-af",
+                          f"silencedetect=noise={floor_db}dB:d=0.25", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", det)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", det)]
+    cuts = []  # (start, end) of audio to remove
+    for s, e in zip(starts, ends):
+        if s < 0.05:  # leading silence: keep a tiny bit
+            cuts.append((0.0, max(0.0, e - 0.05)))
+            continue
+        before = [w for w in words if w["e"] <= s + 0.05]
+        keep = long_gap if before and re.search(r"(\.\.\.|…|[:?!])\W*$", before[-1]["w"]) else gap
+        if e - s > keep + 0.05:
+            mid = (s + e) / 2
+            cuts.append((mid - (e - s - keep) / 2, mid + (e - s - keep) / 2))
+    if not cuts:
+        return words
+    fade = int(0.012 * sr)
+    pieces, last = [], 0
+    for s, e in cuts:
+        i, j = int(s * sr), int(e * sr)
+        seg = a[last:i].copy()
+        if len(seg) > 2 * fade:
+            seg[-fade:] *= np.linspace(1, 0, fade)
+            if last:
+                seg[:fade] *= np.linspace(0, 1, fade)
+        pieces.append(seg)
+        last = j
+    tail = a[last:].copy()
+    if len(tail) > fade:
+        tail[:fade] *= np.linspace(0, 1, fade)
+    pieces.append(tail)
+    out = np.concatenate(pieces).astype(np.float32)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                    "-b:a", "160k", str(mp3)], input=out.tobytes(), check=True)
+
+    def shift(t):
+        removed = 0.0
+        for s, e in cuts:
+            if t >= e:
+                removed += e - s
+            elif t > s:
+                return round(s - removed, 3)
+        return round(t - removed, 3)
+    return [dict(w, s=shift(w["s"]), e=shift(w["e"])) for w in words]

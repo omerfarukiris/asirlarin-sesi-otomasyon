@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from config import DATA, ROOT, load_json, save_json, secrets  # noqa: E402
 
 INBOX = DATA / "music" / "ekle"
+INBOXES = (INBOX, ROOT.parent / "music")   # the owner drops songs into shorts/music
 EMBED = DATA / "music" / "embed.json"
 CACHE = DATA / "music" / "cache"
 DONE = CACHE / "_asil"
@@ -75,16 +76,48 @@ def upload(path: Path):
                    capture_output=True)
 
 
+def _stable(p: Path):
+    """Wait until a file that is still being copied stops growing."""
+    import time
+    last = -1
+    for _ in range(30):
+        size = p.stat().st_size
+        if size == last and size > 0:
+            return True
+        last = size
+        time.sleep(2)
+    return False
+
+
+def _publish_library(titles):
+    """Save the new library to the cloud repo and tell the owner on Telegram."""
+    run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)  # noqa: E731
+    run("add", "data/music/embed.json")
+    run("-c", "user.name=otomasyon", "-c", "user.email=otomasyon@users.noreply.github.com",
+        "commit", "-m", "Müzik eklendi: " + ", ".join(titles))
+    for _ in range(3):
+        if run("pull", "--rebase", "-q").returncode == 0 and run("push", "-q").returncode == 0:
+            break
+    try:
+        from publish import telegram
+        telegram.send_text("🎵 Müzik kütüphanesine eklendi: " + ", ".join(titles) +
+                           "\nBundan sonraki videolarda kullanılacak.")
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def main():
-    files = sorted(p for p in INBOX.iterdir() if p.suffix.lower() in EXT)
+    files = sorted(p for d in INBOXES if d.exists() for p in d.iterdir()
+                   if p.suffix.lower() in EXT and not p.name.startswith("."))
+    files = [p for p in files if _stable(p)]
     if not files:
-        print("Klasörde şarkı yok:", INBOX)
+        print("Klasörde şarkı yok:", ", ".join(str(d) for d in INBOXES))
         return
     CACHE.mkdir(parents=True, exist_ok=True)
     DONE.mkdir(parents=True, exist_ok=True)
     lib = load_json(EMBED, [])
     for src in files:
-        title = src.stem.strip()
+        title = re.sub(r"\s*\[[^\]]+\]$", "", src.stem).strip()
         sid = slug(title)
         mp3 = CACHE / f"{sid}.mp3"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vn", "-ac", "2", "-ar", "48000",
@@ -103,6 +136,7 @@ def main():
         shutil.move(str(src), DONE / src.name)
         print(f"✓ {title}: {round(length)} sn, {a['mood']}, başlangıçlar {a['baslangiclar']} | {a.get('tarz', '')[:60]}")
     save_json(EMBED, lib)
+    _publish_library([re.sub(r"\s*\[[^\]]+\]$", "", f.stem).strip() for f in files])
     print(f"Kütüphane: {sum(1 for m in lib if m.get('priority'))} senin şarkın, "
           f"{sum(1 for m in lib if not m.get('priority'))} katalog parçası")
 

@@ -122,65 +122,6 @@
   "tg_message_id": 61
  },
  {
-  "id": "2026-12-06-1",
-  "date": "2026-12-06",
-  "slot": "1",
-  "publish_at": "2026-12-06 12:00",
-  "slot_label": "06.12 12:00",
-  "title": "Ayn Calut'un Kahramanları 2/2",
-  "series_id": "ayn-calut",
-  "part": 2,
-  "video": "runs/2026-12-06/slot1/reel.mp4",
-  "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
-  "music": {
-   "audio_id": "2331915213559269",
-   "title": "Taqsim Nahawand (feat. Yair Dalal) – Jim Santi Owen (Producer)",
-   "mood": "huzun",
-   "heard": "keman, yaylı çalgı, fon keman dronu",
-   "source": "ig_audio katalog",
-   "approved": null,
-   "embedded": true
-  },
-  "state": "sent",
-  "test": false,
-  "checks": {
-   "duration": 66.1,
-   "lufs": -14.4,
-   "problems": []
-  },
-  "plan": {
-   "date": "2026-12-06",
-   "slot": "1",
-   "series_id": "ayn-calut",
-   "series_title": "Ayn Calut'un Kahramanları",
-   "part": 2,
-   "parts": 2,
-   "topic": "Ekim 1260, Kahire yolu: Moğolları yenen Kutuz zaferden yaklaşık 50 gün sonra kendi emirlerinin eliyle öldürülüyor.",
-   "beats": "Video sondan başlıyor: Kahire zafer için süslenmiş ama sultan gelmiyor. Dönüş yolunda, av sırasında Baybars ve emirler Kutuz'u öldürüyor. Kahire'yi süsleyen zafer, tahta Baybars'ın çıkmasıyla sonuçlanıyor. Kutuz'un kabri uzun süre bilinmiyor. Ders: tarihi değiştiren adam zaferinin tadını çıkaramadı.",
-   "quote": "Süslenmiş Kahire'ye sultanın yerine katilinin girmesi; tahta Baybars'ın oturması (Makrizî, İbn Tağriberdî).",
-   "question": "Moğol'u durduran sultan neden kendi zafer alayını göremedi?",
-   "category": "fetih",
-   "era": "Memlük",
-   "hook_type": "celiski",
-   "structure": "sondan_basla",
-   "palette": "col_oglesi",
-   "mood": "huzun"
-  },
-  "script_meta": {
-   "hook_type": "celiski",
-   "structure": "sondan_basla",
-   "palette": "col_oglesi",
-   "mood": "huzun",
-   "title": "ZAFER ALAYI GELMEDİ",
-   "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
-  },
-  "tg_message_id": 62,
-  "music_tried": [
-   "2331915213559269"
-  ],
-  "video_asset": "2026-12-06-1.mp4"
- },
- {
   "id": "2026-12-06-2",
   "date": "2026-12-06",
   "slot": "2",
@@ -248,5 +189,120 @@
   "media_id": "18341926846302295",
   "permalink": "https://www.instagram.com/reel/DglXADUhbiS/",
   "published_at": "2026-12-06T01:33:19.907188+03:00"
+ },
+ {
+  "id": "2026-12-06-1",
+  "date": "2026-12-06",
+  "slot": "1",
+  "publish_at": "2026-12-06 12:00",
+  "slot_label": "06.12 12:00",
+  "title": "Ayn Calut'un Kahramanları 2/2",
+  "series_id": "ayn-calut",
+  "part": 2,
+  "video": "runs/2026-12-06/slot1/reel.mp4",
+  "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
+  "music": {
+   "audio_id": "u-saad-bagdade",
+   "title": "Saad Bagdade",
+   "mood": "destan",
+   "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
+   "starts": [
+    0,
+    18,
+    37,
+    75
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 18,
+     "tur": "giriş",
+     "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
+    },
+    {
+     "bas": 18,
+     "bit": 37,
+     "tur": "nakarat",
+     "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
+    },
+    {
+     "bas": 37,
+     "bit": 57,
+     "tur": "sözlü kıta",
+     "not": "Erkek solo vokal kıta okuması"
+    },
+    {
+     "bas": 57,
+     "bit": 115,
+     "tur": "nakarat",
+     "not": "Koro zikir ve nakarat tekrarı"
+    },
+    {
+     "bas": 115,
+     "bit": 133,
+     "tur": "mırıltı/koro",
+     "not": "İkinci döngü coşkulu koro girişi"
+    },
+    {
+     "bas": 133,
+     "bit": 152,
+     "tur": "nakarat",
+     "not": "Ritmik ana nakarat tekrarı"
+    },
+    {
+     "bas": 152,
+     "bit": 171,
+     "tur": "sözlü kıta",
+     "not": "Solo vokal ikinci kıta"
+    },
+    {
+     "bas": 171,
+     "bit": 148,
+     "tur": "çıkış",
+     "not": "Genel koro ve bitiş zikri"
+    }
+   ],
+   "length": 149,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 106.5,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 69.1,
+   "lufs": -14.5,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-06",
+   "slot": "1",
+   "series_id": "ayn-calut",
+   "series_title": "Ayn Calut'un Kahramanları",
+   "part": 2,
+   "parts": 2,
+   "topic": "Ekim 1260, Kahire yolu: Moğolları yenen Kutuz zaferden yaklaşık 50 gün sonra kendi emirlerinin eliyle öldürülüyor.",
+   "beats": "Video sondan başlıyor: Kahire zafer için süslenmiş ama sultan gelmiyor. Dönüş yolunda, av sırasında Baybars ve emirler Kutuz'u öldürüyor. Kahire'yi süsleyen zafer, tahta Baybars'ın çıkmasıyla sonuçlanıyor. Kutuz'un kabri uzun süre bilinmiyor. Ders: tarihi değiştiren adam zaferinin tadını çıkaramadı.",
+   "quote": "Süslenmiş Kahire'ye sultanın yerine katilinin girmesi; tahta Baybars'ın oturması (Makrizî, İbn Tağriberdî).",
+   "question": "Moğol'u durduran sultan neden kendi zafer alayını göremedi?",
+   "category": "fetih",
+   "era": "Memlük",
+   "hook_type": "celiski",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun"
+  },
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun",
+   "title": "ZAFER ALAYI GELMEDİ",
+   "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince komutanlar 'Onun yerine sen otur' diyor. Sultan için süslenen Kahire'ye sultanın katili yeni sultan olarak giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
+  },
+  "tg_message_id": 66,
+  "video_asset": "2026-12-06-1.mp4"
  }
 ]

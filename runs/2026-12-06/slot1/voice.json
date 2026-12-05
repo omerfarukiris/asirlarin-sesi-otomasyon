@@ -1,586 +1,697 @@
 {
- "text": "[calm] Kahire baştan sona süslenmiş. Pencerelerden ipek kumaşlar sarkıyor, sokaklarda kandiller yanıyor. Herkes, Moğol'u durduran sultanı bekliyor. Ama o kapıdan giren adam, Kutuz değil. Birkaç gün önce, Kahire yolu. Sultan, komutanlarıyla ava çıkıyor. Komutanlarından Baybars yanına geliyor, bir esiri hediye istiyor. Kutuz hemen veriyor. Baybars teşekkür için eğiliyor, sultanın elini tutuyor. Ama bırakmıyor. [whispers] Bu bir işaret. Kılıçlar iniyor. Ayn Calut'un kahramanı, kendi adamlarının arasında yere düşüyor. Çadırda komutanlar soruyor: \"Onu kim öldürdü?\" Baybars \"Ben\" deyince... [pause] Cevap geliyor: \"O hâlde onun yerine sen otur.\" Zaferin üzerinden iki ay bile geçmemiş. Süslü Kahire'ye sultanın yerine, katili giriyor. [sad] Rivayete göre mezarı bile gizleniyor. O zafer alayı, sahibini hiç göremiyor. Dünya zaferi işte bu kadar kısa. Kalıcı olan, Allah için yapılan.",
+ "text": "[calm] Geçen bölümde Kutuz'un Moğolları durdurduğunu, ama sarayına dönemediğini söylemiştik. Şimdi o yolda ne olduğuna bakalım. Kahire, sultanı için baştan sona süslenmiş. Pencerelerden ipek kumaşlar sarkıyor, sokaklarda kandiller yanıyor. Herkes, Moğol'u durduran adamı bekliyor. Ama o kapıdan giren adam, Kutuz değil. Peki yolda ne oldu? Birkaç gün önce sultan, komutanlarıyla ava çıkıyor. Komutanlarından Baybars yanına geliyor, bir esiri hediye istiyor. Kutuz hemen veriyor. Baybars teşekkür için eğiliyor, sultanın elini tutuyor. Ama bırakmıyor. [whispers] Bu bir işaret. Kılıçlar iniyor. Ayn Calut'un kahramanı, kendi adamlarının arasında yere düşüyor. Çadırda komutanlar soruyor: \"Onu kim öldürdü?\" Baybars \"Ben\" deyince... [pause] Komutanlardan cevap geliyor: \"O hâlde onun yerine sen otur.\" Ve sultan için süslenen Kahire'ye, sultanın katili giriyor. Hem de yeni sultan olarak. [sad] Rivayete göre Kutuz'un mezarı bile gizleniyor. O zafer alayı, sahibini hiç göremiyor. Dünya zaferi işte bu kadar kısa. Kalıcı olan, Allah için yapılan.",
  "words": [
   {
-   "w": "Kahire",
-   "s": 0.275,
-   "e": 0.56
+   "w": "Geçen",
+   "s": 0.136,
+   "e": 0.32
   },
   {
-   "w": "baştan",
-   "s": 0.66,
-   "e": 1.12
+   "w": "bölümde",
+   "s": 0.373,
+   "e": 0.88
   },
   {
-   "w": "sona",
-   "s": 1.184,
-   "e": 1.44
+   "w": "Kutuz'un",
+   "s": 1.02,
+   "e": 1.68
   },
   {
-   "w": "süslenmiş.",
-   "s": 1.493,
-   "e": 2.56
+   "w": "Moğolları",
+   "s": 1.76,
+   "e": 2.4
   },
   {
-   "w": "Pencerelerden",
-   "s": 2.72,
-   "e": 3.6
+   "w": "durdurduğunu,",
+   "s": 2.44,
+   "e": 3.28
   },
   {
-   "w": "ipek",
-   "s": 3.64,
-   "e": 3.84
+   "w": "ama",
+   "s": 3.34,
+   "e": 3.52
   },
   {
-   "w": "kumaşlar",
-   "s": 3.88,
-   "e": 4.4
+   "w": "sarayına",
+   "s": 3.58,
+   "e": 4.0
   },
   {
-   "w": "sarkıyor,",
-   "s": 4.44,
-   "e": 5.32
+   "w": "dönemediğini",
+   "s": 4.06,
+   "e": 4.64
   },
   {
-   "w": "sokaklarda",
-   "s": 5.38,
-   "e": 6.0
+   "w": "söylemiştik.",
+   "s": 4.693,
+   "e": 5.587
   },
   {
-   "w": "kandiller",
-   "s": 6.04,
-   "e": 6.56
-  },
-  {
-   "w": "yanıyor.",
-   "s": 6.6,
-   "e": 7.36
-  },
-  {
-   "w": "Herkes,",
-   "s": 7.48,
-   "e": 8.08
-  },
-  {
-   "w": "Moğol'u",
-   "s": 8.16,
-   "e": 8.52
-  },
-  {
-   "w": "durduran",
-   "s": 8.55,
-   "e": 8.88
-  },
-  {
-   "w": "sultanı",
-   "s": 8.92,
-   "e": 9.48
-  },
-  {
-   "w": "bekliyor.",
-   "s": 9.51,
-   "e": 10.12
-  },
-  {
-   "w": "Ama",
-   "s": 10.19,
-   "e": 10.4
+   "w": "Şimdi",
+   "s": 5.601,
+   "e": 6.001
   },
   {
    "w": "o",
-   "s": 10.48,
-   "e": 10.56
+   "s": 6.081,
+   "e": 6.161
   },
   {
-   "w": "kapıdan",
-   "s": 10.624,
-   "e": 11.04
+   "w": "yolda",
+   "s": 6.201,
+   "e": 6.561
   },
   {
-   "w": "giren",
-   "s": 11.08,
-   "e": 11.36
+   "w": "ne",
+   "s": 6.588,
+   "e": 6.641
   },
   {
-   "w": "adam,",
-   "s": 11.424,
-   "e": 11.96
+   "w": "olduğuna",
+   "s": 6.685,
+   "e": 7.041
   },
   {
-   "w": "Kutuz",
-   "s": 12.03,
-   "e": 12.32
+   "w": "bakalım.",
+   "s": 7.081,
+   "e": 7.642
   },
   {
-   "w": "değil.",
-   "s": 12.387,
-   "e": 13.16
+   "w": "Kahire,",
+   "s": 7.642,
+   "e": 8.449
   },
   {
-   "w": "Birkaç",
-   "s": 13.27,
-   "e": 13.84
-  },
-  {
-   "w": "gün",
-   "s": 13.88,
-   "e": 14.0
-  },
-  {
-   "w": "önce,",
-   "s": 14.048,
-   "e": 14.4
-  },
-  {
-   "w": "Kahire",
-   "s": 14.44,
-   "e": 14.72
-  },
-  {
-   "w": "yolu.",
-   "s": 14.768,
-   "e": 14.961
-  },
-  {
-   "w": "Sultan,",
-   "s": 15.074,
-   "e": 15.84
-  },
-  {
-   "w": "komutanlarıyla",
-   "s": 15.86,
-   "e": 16.56
-  },
-  {
-   "w": "ava",
-   "s": 16.62,
-   "e": 16.8
-  },
-  {
-   "w": "çıkıyor.",
-   "s": 16.84,
-   "e": 17.44
-  },
-  {
-   "w": "Komutanlarından",
-   "s": 17.52,
-   "e": 18.4
-  },
-  {
-   "w": "Baybars",
-   "s": 18.46,
-   "e": 18.88
-  },
-  {
-   "w": "yanına",
-   "s": 18.92,
-   "e": 19.2
-  },
-  {
-   "w": "geliyor,",
-   "s": 19.24,
-   "e": 19.76
-  },
-  {
-   "w": "bir",
-   "s": 19.82,
-   "e": 20.0
-  },
-  {
-   "w": "esiri",
-   "s": 20.08,
-   "e": 20.4
-  },
-  {
-   "w": "hediye",
-   "s": 20.44,
-   "e": 20.72
-  },
-  {
-   "w": "istiyor.",
-   "s": 20.78,
-   "e": 21.48
-  },
-  {
-   "w": "Kutuz",
-   "s": 21.55,
-   "e": 21.92
-  },
-  {
-   "w": "hemen",
-   "s": 21.973,
-   "e": 22.24
-  },
-  {
-   "w": "veriyor.",
-   "s": 22.29,
-   "e": 23.04
-  },
-  {
-   "w": "Baybars",
-   "s": 23.14,
-   "e": 23.68
-  },
-  {
-   "w": "teşekkür",
-   "s": 23.733,
-   "e": 24.16
+   "w": "sultanı",
+   "s": 8.549,
+   "e": 9.129
   },
   {
    "w": "için",
-   "s": 24.208,
-   "e": 24.4
+   "s": 9.193,
+   "e": 9.449
   },
   {
-   "w": "eğiliyor,",
-   "s": 24.453,
-   "e": 25.08
+   "w": "baştan",
+   "s": 9.549,
+   "e": 10.089
   },
   {
-   "w": "sultanın",
-   "s": 25.18,
-   "e": 25.68
+   "w": "sona",
+   "s": 10.137,
+   "e": 10.329
   },
   {
-   "w": "elini",
-   "s": 25.733,
-   "e": 26.0
+   "w": "süslenmiş.",
+   "s": 10.382,
+   "e": 11.256
   },
   {
-   "w": "tutuyor.",
-   "s": 26.06,
-   "e": 26.64
+   "w": "Pencerelerden",
+   "s": 11.256,
+   "e": 12.086
+  },
+  {
+   "w": "ipek",
+   "s": 12.166,
+   "e": 12.406
+  },
+  {
+   "w": "kumaşlar",
+   "s": 12.446,
+   "e": 12.966
+  },
+  {
+   "w": "sarkıyor,",
+   "s": 13.046,
+   "e": 13.846
+  },
+  {
+   "w": "sokaklarda",
+   "s": 13.899,
+   "e": 14.486
+  },
+  {
+   "w": "kandiller",
+   "s": 14.526,
+   "e": 15.126
+  },
+  {
+   "w": "yanıyor.",
+   "s": 15.166,
+   "e": 15.693
+  },
+  {
+   "w": "Herkes,",
+   "s": 15.693,
+   "e": 16.401
+  },
+  {
+   "w": "Moğol'u",
+   "s": 16.441,
+   "e": 16.761
+  },
+  {
+   "w": "durduran",
+   "s": 16.821,
+   "e": 17.161
+  },
+  {
+   "w": "adamı",
+   "s": 17.225,
+   "e": 17.601
+  },
+  {
+   "w": "bekliyor.",
+   "s": 17.631,
+   "e": 18.041
   },
   {
    "w": "Ama",
-   "s": 26.78,
-   "e": 27.2
+   "s": 18.166,
+   "e": 18.453
   },
   {
-   "w": "bırakmıyor.",
-   "s": 27.267,
-   "e": 28.32
+   "w": "o",
+   "s": 18.493,
+   "e": 18.533
   },
   {
-   "w": "Bu",
-   "s": 28.933,
-   "e": 28.96
+   "w": "kapıdan",
+   "s": 18.613,
+   "e": 19.093
   },
   {
-   "w": "bir",
-   "s": 28.98,
-   "e": 29.04
+   "w": "giren",
+   "s": 19.133,
+   "e": 19.333
   },
   {
-   "w": "işaret.",
-   "s": 29.143,
-   "e": 29.761
+   "w": "adam,",
+   "s": 19.397,
+   "e": 19.933
   },
   {
-   "w": "Kılıçlar",
-   "s": 30.16,
-   "e": 30.96
+   "w": "Kutuz",
+   "s": 20.003,
+   "e": 20.293
   },
   {
-   "w": "iniyor.",
-   "s": 31.013,
-   "e": 31.68
+   "w": "değil.",
+   "s": 20.36,
+   "e": 20.842
   },
   {
-   "w": "Ayn",
-   "s": 31.84,
-   "e": 32.08
+   "w": "Peki",
+   "s": 20.842,
+   "e": 21.189
   },
   {
-   "w": "Calut'un",
-   "s": 32.14,
-   "e": 32.56
+   "w": "yolda",
+   "s": 21.229,
+   "e": 21.509
   },
   {
-   "w": "kahramanı,",
-   "s": 32.62,
-   "e": 33.72
+   "w": "ne",
+   "s": 21.562,
+   "e": 21.669
   },
   {
-   "w": "kendi",
-   "s": 33.753,
-   "e": 33.92
+   "w": "oldu?",
+   "s": 21.717,
+   "e": 22.218
   },
   {
-   "w": "adamlarının",
-   "s": 33.973,
-   "e": 34.56
+   "w": "Birkaç",
+   "s": 22.218,
+   "e": 22.656
   },
   {
-   "w": "arasında",
-   "s": 34.622,
-   "e": 35.12
+   "w": "gün",
+   "s": 22.696,
+   "e": 22.816
   },
   {
-   "w": "yere",
-   "s": 35.168,
-   "e": 35.36
+   "w": "önce",
+   "s": 22.864,
+   "e": 23.056
   },
   {
-   "w": "düşüyor.",
-   "s": 35.42,
-   "e": 36.12
+   "w": "sultan,",
+   "s": 23.136,
+   "e": 23.736
   },
   {
-   "w": "Çadırda",
-   "s": 36.26,
-   "e": 36.64
+   "w": "komutanlarıyla",
+   "s": 23.786,
+   "e": 24.576
   },
   {
-   "w": "komutanlar",
-   "s": 36.7,
-   "e": 37.28
+   "w": "ava",
+   "s": 24.636,
+   "e": 24.816
   },
   {
-   "w": "soruyor:",
-   "s": 37.34,
-   "e": 37.88
+   "w": "çıkıyor.",
+   "s": 24.876,
+   "e": 25.452
   },
   {
-   "w": "\"Onu",
-   "s": 37.98,
-   "e": 38.36
-  },
-  {
-   "w": "kim",
-   "s": 38.39,
-   "e": 38.48
-  },
-  {
-   "w": "öldürdü?\"",
-   "s": 38.547,
-   "e": 39.6
+   "w": "Komutanlarından",
+   "s": 25.474,
+   "e": 26.374
   },
   {
    "w": "Baybars",
-   "s": 39.72,
-   "e": 40.4
+   "s": 26.434,
+   "e": 26.854
   },
   {
-   "w": "\"Ben\"",
-   "s": 40.44,
-   "e": 40.8
+   "w": "yanına",
+   "s": 26.894,
+   "e": 27.174
   },
   {
-   "w": "deyince...",
-   "s": 40.827,
-   "e": 41.92
+   "w": "geliyor,",
+   "s": 27.224,
+   "e": 27.814
   },
   {
-   "w": "Cevap",
-   "s": 42.467,
-   "e": 42.64
+   "w": "bir",
+   "s": 27.874,
+   "e": 28.054
   },
   {
-   "w": "geliyor:",
-   "s": 42.8,
-   "e": 43.947
+   "w": "esiri",
+   "s": 28.134,
+   "e": 28.454
   },
   {
-   "w": "\"O",
-   "s": 43.96,
-   "e": 44.0
+   "w": "hediye",
+   "s": 28.494,
+   "e": 28.774
   },
   {
-   "w": "hâlde",
-   "s": 44.06,
-   "e": 44.4
+   "w": "istiyor.",
+   "s": 28.834,
+   "e": 29.404
   },
   {
-   "w": "onun",
-   "s": 44.448,
-   "e": 44.64
+   "w": "Kutuz",
+   "s": 29.42,
+   "e": 29.85
   },
   {
-   "w": "yerine",
-   "s": 44.697,
-   "e": 45.04
+   "w": "hemen",
+   "s": 29.917,
+   "e": 30.25
   },
   {
-   "w": "sen",
-   "s": 45.08,
-   "e": 45.2
+   "w": "veriyor.",
+   "s": 30.31,
+   "e": 30.853
   },
   {
-   "w": "otur.\"",
-   "s": 45.296,
-   "e": 46.12
+   "w": "Baybars",
+   "s": 30.853,
+   "e": 31.304
   },
   {
-   "w": "Zaferin",
-   "s": 46.267,
-   "e": 46.8
-  },
-  {
-   "w": "üzerinden",
-   "s": 46.864,
-   "e": 47.44
-  },
-  {
-   "w": "iki",
-   "s": 47.52,
-   "e": 47.76
-  },
-  {
-   "w": "ay",
-   "s": 47.813,
-   "e": 47.92
-  },
-  {
-   "w": "bile",
-   "s": 47.968,
-   "e": 48.16
-  },
-  {
-   "w": "geçmemiş.",
-   "s": 48.24,
-   "e": 49.24
-  },
-  {
-   "w": "Süslü",
-   "s": 49.36,
-   "e": 49.92
-  },
-  {
-   "w": "Kahire'ye",
-   "s": 49.96,
-   "e": 50.32
-  },
-  {
-   "w": "sultanın",
-   "s": 50.4,
-   "e": 50.96
-  },
-  {
-   "w": "yerine,",
-   "s": 51.029,
-   "e": 51.76
-  },
-  {
-   "w": "katili",
-   "s": 51.84,
-   "e": 52.24
-  },
-  {
-   "w": "giriyor.",
-   "s": 52.28,
-   "e": 53.04
-  },
-  {
-   "w": "Rivayete",
-   "s": 53.502,
-   "e": 54.002
-  },
-  {
-   "w": "göre",
-   "s": 54.066,
-   "e": 54.322
-  },
-  {
-   "w": "mezarı",
-   "s": 54.375,
-   "e": 54.762
-  },
-  {
-   "w": "bile",
-   "s": 54.786,
-   "e": 54.882
-  },
-  {
-   "w": "gizleniyor.",
-   "s": 54.942,
-   "e": 55.842
-  },
-  {
-   "w": "O",
-   "s": 56.002,
-   "e": 56.162
-  },
-  {
-   "w": "zafer",
-   "s": 56.215,
-   "e": 56.562
-  },
-  {
-   "w": "alayı,",
-   "s": 56.615,
-   "e": 57.282
-  },
-  {
-   "w": "sahibini",
-   "s": 57.335,
-   "e": 57.922
-  },
-  {
-   "w": "hiç",
-   "s": 57.982,
-   "e": 58.162
-  },
-  {
-   "w": "göremiyor.",
-   "s": 58.215,
-   "e": 59.282
-  },
-  {
-   "w": "Dünya",
-   "s": 59.362,
-   "e": 59.762
-  },
-  {
-   "w": "zaferi",
-   "s": 59.815,
-   "e": 60.162
-  },
-  {
-   "w": "işte",
-   "s": 60.226,
-   "e": 60.482
-  },
-  {
-   "w": "bu",
-   "s": 60.535,
-   "e": 60.642
-  },
-  {
-   "w": "kadar",
-   "s": 60.709,
-   "e": 61.042
-  },
-  {
-   "w": "kısa.",
-   "s": 61.122,
-   "e": 61.842
-  },
-  {
-   "w": "Kalıcı",
-   "s": 61.942,
-   "e": 62.402
-  },
-  {
-   "w": "olan,",
-   "s": 62.546,
-   "e": 63.322
-  },
-  {
-   "w": "Allah",
-   "s": 63.355,
-   "e": 63.522
+   "w": "teşekkür",
+   "s": 31.357,
+   "e": 31.784
   },
   {
    "w": "için",
-   "s": 63.57,
-   "e": 63.762
+   "s": 31.832,
+   "e": 32.024
+  },
+  {
+   "w": "eğiliyor,",
+   "s": 32.077,
+   "e": 32.744
+  },
+  {
+   "w": "sultanın",
+   "s": 32.864,
+   "e": 33.384
+  },
+  {
+   "w": "elini",
+   "s": 33.437,
+   "e": 33.704
+  },
+  {
+   "w": "tutuyor.",
+   "s": 33.764,
+   "e": 34.312
+  },
+  {
+   "w": "Ama",
+   "s": 34.32,
+   "e": 34.59
+  },
+  {
+   "w": "bırakmıyor.",
+   "s": 34.657,
+   "e": 35.404
+  },
+  {
+   "w": "Bu",
+   "s": 35.527,
+   "e": 35.54
+  },
+  {
+   "w": "bir",
+   "s": 35.58,
+   "e": 35.7
+  },
+  {
+   "w": "işaret.",
+   "s": 35.803,
+   "e": 36.649
+  },
+  {
+   "w": "Kılıçlar",
+   "s": 36.649,
+   "e": 37.259
+  },
+  {
+   "w": "iniyor.",
+   "s": 37.312,
+   "e": 37.873
+  },
+  {
+   "w": "Ayn",
+   "s": 37.922,
+   "e": 38.262
+  },
+  {
+   "w": "Calut'un",
+   "s": 38.322,
+   "e": 38.742
+  },
+  {
+   "w": "kahramanı,",
+   "s": 38.802,
+   "e": 39.942
+  },
+  {
+   "w": "kendi",
+   "s": 39.969,
+   "e": 40.102
+  },
+  {
+   "w": "adamlarının",
+   "s": 40.182,
+   "e": 40.742
+  },
+  {
+   "w": "arasında",
+   "s": 40.804,
+   "e": 41.302
+  },
+  {
+   "w": "yere",
+   "s": 41.35,
+   "e": 41.542
+  },
+  {
+   "w": "düşüyor.",
+   "s": 41.602,
+   "e": 41.943
+  },
+  {
+   "w": "Çadırda",
+   "s": 42.148,
+   "e": 42.611
+  },
+  {
+   "w": "komutanlar",
+   "s": 42.671,
+   "e": 43.251
+  },
+  {
+   "w": "soruyor:",
+   "s": 43.311,
+   "e": 43.891
+  },
+  {
+   "w": "\"Onu",
+   "s": 43.92,
+   "e": 44.2
+  },
+  {
+   "w": "kim",
+   "s": 44.24,
+   "e": 44.36
+  },
+  {
+   "w": "öldürdü?\"",
+   "s": 44.427,
+   "e": 45.096
+  },
+  {
+   "w": "Baybars",
+   "s": 45.096,
+   "e": 46.247
+  },
+  {
+   "w": "\"Ben\"",
+   "s": 46.307,
+   "e": 46.607
+  },
+  {
+   "w": "deyince...",
+   "s": 46.647,
+   "e": 47.358
+  },
+  {
+   "w": "Komutanlardan",
+   "s": 47.529,
+   "e": 48.209
+  },
+  {
+   "w": "cevap",
+   "s": 48.262,
+   "e": 48.529
+  },
+  {
+   "w": "geliyor:",
+   "s": 48.629,
+   "e": 49.169
+  },
+  {
+   "w": "\"O",
+   "s": 49.209,
+   "e": 49.329
+  },
+  {
+   "w": "hâlde",
+   "s": 49.389,
+   "e": 49.649
+  },
+  {
+   "w": "onun",
+   "s": 49.713,
+   "e": 49.969
+  },
+  {
+   "w": "yerine",
+   "s": 50.015,
+   "e": 50.289
+  },
+  {
+   "w": "sen",
+   "s": 50.349,
+   "e": 50.529
+  },
+  {
+   "w": "otur.\"",
+   "s": 50.609,
+   "e": 51.099
+  },
+  {
+   "w": "Ve",
+   "s": 51.099,
+   "e": 51.302
+  },
+  {
+   "w": "sultan",
+   "s": 51.382,
+   "e": 51.702
+  },
+  {
+   "w": "için",
+   "s": 51.766,
+   "e": 52.022
+  },
+  {
+   "w": "süslenen",
+   "s": 52.075,
+   "e": 52.582
+  },
+  {
+   "w": "Kahire'ye,",
+   "s": 52.662,
+   "e": 53.662
+  },
+  {
+   "w": "sultanın",
+   "s": 53.722,
+   "e": 54.262
+  },
+  {
+   "w": "katili",
+   "s": 54.342,
+   "e": 54.742
+  },
+  {
+   "w": "giriyor.",
+   "s": 54.782,
+   "e": 55.303
+  },
+  {
+   "w": "Hem",
+   "s": 55.303,
+   "e": 55.575
+  },
+  {
+   "w": "de",
+   "s": 55.655,
+   "e": 55.815
+  },
+  {
+   "w": "yeni",
+   "s": 55.879,
+   "e": 56.135
+  },
+  {
+   "w": "sultan",
+   "s": 56.175,
+   "e": 56.535
+  },
+  {
+   "w": "olarak.",
+   "s": 56.604,
+   "e": 57.123
+  },
+  {
+   "w": "Rivayete",
+   "s": 57.35,
+   "e": 57.73
+  },
+  {
+   "w": "göre",
+   "s": 57.778,
+   "e": 57.97
+  },
+  {
+   "w": "Kutuz'un",
+   "s": 58.05,
+   "e": 58.45
+  },
+  {
+   "w": "mezarı",
+   "s": 58.503,
+   "e": 58.85
+  },
+  {
+   "w": "bile",
+   "s": 58.882,
+   "e": 59.01
+  },
+  {
+   "w": "gizleniyor.",
+   "s": 59.07,
+   "e": 59.853
+  },
+  {
+   "w": "O",
+   "s": 59.853,
+   "e": 60.013
+  },
+  {
+   "w": "zafer",
+   "s": 60.093,
+   "e": 60.413
+  },
+  {
+   "w": "alayı,",
+   "s": 60.466,
+   "e": 61.213
+  },
+  {
+   "w": "sahibini",
+   "s": 61.266,
+   "e": 61.853
+  },
+  {
+   "w": "hiç",
+   "s": 61.913,
+   "e": 62.093
+  },
+  {
+   "w": "göremiyor.",
+   "s": 62.146,
+   "e": 62.864
+  },
+  {
+   "w": "Dünya",
+   "s": 62.864,
+   "e": 63.277
+  },
+  {
+   "w": "zaferi",
+   "s": 63.33,
+   "e": 63.677
+  },
+  {
+   "w": "işte",
+   "s": 63.725,
+   "e": 63.917
+  },
+  {
+   "w": "bu",
+   "s": 63.97,
+   "e": 64.077
+  },
+  {
+   "w": "kadar",
+   "s": 64.13,
+   "e": 64.397
+  },
+  {
+   "w": "kısa.",
+   "s": 64.477,
+   "e": 64.983
+  },
+  {
+   "w": "Kalıcı",
+   "s": 64.983,
+   "e": 65.426
+  },
+  {
+   "w": "olan,",
+   "s": 65.586,
+   "e": 66.267
+  },
+  {
+   "w": "Allah",
+   "s": 66.294,
+   "e": 66.427
+  },
+  {
+   "w": "için",
+   "s": 66.475,
+   "e": 66.667
   },
   {
    "w": "yapılan.",
-   "s": 63.812,
-   "e": 64.162
+   "s": 66.727,
+   "e": 67.147
   }
  ],
- "made": "2026-12-06T00:11:39.504359+03:00"
+ "made": "2026-12-06T02:18:21.859050+03:00",
+ "tight": true
 }

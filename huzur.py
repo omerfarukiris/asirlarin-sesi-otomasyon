@@ -135,6 +135,7 @@ def edit_flow(script, sp, prev_summary):
     from agents.llm import run_role
     try:
         out = run_role("akis_editoru", json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
+                                                   "onceki_bolum_son_cumleler": prev_part_tail(sp),
                                                    "senaryo": script}, ensure_ascii=False), timeout=900)
         new = out.get("script") or {}
         same = len(new.get("scenes", [])) == len(script["scenes"]) and all(
@@ -154,11 +155,43 @@ def edit_flow(script, sp, prev_summary):
         return script
 
 
+def prev_part_tail(sp, n=3):
+    """Last sentences of the previous part of the same series, so part n+1 can open with a bridge."""
+    if int(sp.get("part", 1)) <= 1:
+        return ""
+    for i in load_json(QUEUE, []) + load_json(DATA / "queue_arsiv.json", []):
+        if i.get("series_id") == sp["series_id"] and int(i.get("part", 0)) == int(sp["part"]) - 1:
+            sc = load_json(RUNS / i["date"] / f"slot{i['slot']}" / "script.json", {})
+            lines = [x.get("narration", "") for x in sc.get("scenes", [])]
+            return " ".join(lines[-n:])
+    return ""
+
+
+def series_music(sp):
+    """Parts of one series share their music: part n+1 continues the song where part n stopped."""
+    from media import mix
+    if int(sp.get("part", 1)) <= 1:
+        return None
+    prev = next((i for i in load_json(QUEUE, []) if i.get("series_id") == sp["series_id"]
+                 and int(i.get("part", 0)) == int(sp["part"]) - 1 and (i.get("music") or {}).get("embedded")), None)
+    if not prev:
+        return None
+    m = dict(prev["music"])
+    lib = {x["audio_id"]: x for x in mix.library()}
+    length = lib.get(m["audio_id"], {}).get("length") or 0
+    nxt = float(m.get("start", 0)) + float((prev.get("checks") or {}).get("duration", 60))
+    if length and nxt > length - 40:  # song would run out: go back to its best marked start
+        nxt = float((lib.get(m["audio_id"], {}).get("starts") or [0])[0])
+    m["start"] = nxt
+    return m
+
+
 def write_script(sp, prev_summary):
     from agents.llm import run_role
     hist = load_json(HISTORY, [])[-14:]
     when = "bu akşam" if str(sp["slot"]) == "1" else "yarın"
-    task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary, "sonraki_bolum_zamani": when,
+    task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
+                       "onceki_bolum_son_cumleler": prev_part_tail(sp), "sonraki_bolum_zamani": when,
                        "history": [{k: h.get(k) for k in ("hook_type", "structure", "palette", "title")} for h in hist]},
                       ensure_ascii=False)
     script = edit_flow(run_role("senarist", task, timeout=900), sp, prev_summary)
@@ -238,14 +271,36 @@ def record_voice(script, run: Path):
     text = " ".join(sc["narration"].strip() for sc in script["scenes"])
     vj = load_json(run / "voice.json", None)
     if vj and vj.get("text") == text and (run / "voice.mp3").exists():
+        if not vj.get("tight"):  # recorded before gap tightening (voice bank): tighten once
+            vj["words"] = voice.tighten(run / "voice.mp3", vj["words"])
+            vj["tight"] = True
+            save_json(run / "voice.json", vj)
         return vj["words"]
     words = voice.tts(text, run / "voice.mp3")
-    save_json(run / "voice.json", {"text": text, "words": words, "made": now().isoformat()})
+    words = voice.tighten(run / "voice.mp3", words)
+    save_json(run / "voice.json", {"text": text, "words": words, "made": now().isoformat(), "tight": True})
     return words
+
+
+def add_headlines(script, run: Path):
+    """Older scripts have no kinetic headlines: let the headline writer fill them in once."""
+    if all(sc.get("headline") for sc in script["scenes"]):
+        return
+    from agents.llm import run_role
+    try:
+        out = run_role("manset", json.dumps({"scenes": [{"narration": sc["narration"]} for sc in script["scenes"]]},
+                                            ensure_ascii=False), timeout=600)
+        for sc, h in zip(script["scenes"], out.get("headlines", [])):
+            sc.setdefault("headline", h.get("headline", ""))
+            sc.setdefault("accent", h.get("accent", "gold"))
+        save_json(run / "script.json", script)
+    except Exception as e:  # a missing headline must never stop a video
+        log(f"headlines failed: {e}")
 
 
 def build_storyboard(script, run: Path):
     from media import voice
+    add_headlines(script, run)
     texts = [sc["narration"].strip() for sc in script["scenes"]]
     words = record_voice(script, run)
     counts = [len([w for w in re.sub(r"\[[^\]]*\]", " ", t).split() if re.search(r"\w", w)]) for t in texts]
@@ -255,7 +310,9 @@ def build_storyboard(script, run: Path):
         idx += n
         scenes.append({"image": sc["image"], "veo": sc.get("veo_file"), "start": round(start, 2),
                        "motion": sc.get("motion", "drift"), "focus": sc.get("focus", [0.5, 0.5]),
-                       "fx": sc.get("fx", []), "lights": sc.get("lights", [])})
+                       "fx": sc.get("fx", []), "lights": sc.get("lights", []),
+                       "headline": sc.get("headline", ""), "accent": sc.get("accent", "gold"),
+                       "trans": sc.get("trans")})
     for a, b in zip(scenes, scenes[1:]):
         a["end"] = b["start"]
     scenes[-1]["end"] = off + words[-1]["e"] + 1.6
@@ -328,7 +385,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     render(run / "storyboard.json", voice_only)
     from media import mix
     recent = [h.get("music_id") for h in load_json(HISTORY, [])[-8:]]
-    music = mix.pick(script.get("mood", "huzun"), recent=recent)
+    music = series_music(sp) or mix.pick(script.get("mood", "huzun"), recent=recent)
     if music:
         mix.mix(voice_only, music, video)
         music = dict(music, embedded=True)
@@ -1024,6 +1081,7 @@ def main():
         "tick": tick,
         "cloud": cloud_run,
         "selftest": selftest,
+        "muzik-ekle": lambda: __import__("tools.muzik_ekle", fromlist=["main"]).main(),
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),

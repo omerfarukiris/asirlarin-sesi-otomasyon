@@ -7,7 +7,7 @@
  "mood": "huzun",
  "scenes": [
   {
-   "narration": "[calm] Kahire baştan sona süslenmiş. Pencerelerden ipek kumaşlar sarkıyor, sokaklarda kandiller yanıyor.",
+   "narration": "[calm] Geçen bölümde Kutuz'un Moğolları durdurduğunu, ama sarayına dönemediğini söylemiştik. Şimdi o yolda ne olduğuna bakalım. Kahire, sultanı için baştan sona süslenmiş. Pencerelerden ipek kumaşlar sarkıyor, sokaklarda kandiller yanıyor.",
    "image_prompt": "Medieval Mamluk Cairo street at bright desert noon, warm hand-painted 2D storybook style, sand gold, ochre and pale turquoise sky palette, colorful silk cloths hanging from wooden mashrabiya windows, rows of brass oil lamps strung across the street, minarets and domes in the hazy background, a crowd of fully covered women and men in turbans seen from behind, faces not visible, all looking toward a distant city gate, soft dust in sunbeams, eye-level wide shot, no text, no letters",
    "motion": "push_in",
    "focus": [
@@ -20,10 +20,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png"
+   "image": "s1.png",
+   "headline": "KAHİRE | SÜSLENDİ",
+   "accent": "gold"
   },
   {
-   "narration": "Herkes, Moğol'u durduran sultanı bekliyor.",
+   "narration": "Herkes, Moğol'u durduran adamı bekliyor.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
@@ -37,7 +39,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png"
+   "image": "s1.png",
+   "headline": "HERKES | BEKLİYOR",
+   "accent": "gold"
   },
   {
    "narration": "Ama o kapıdan giren adam, Kutuz değil.",
@@ -53,10 +57,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s3.png"
+   "image": "s3.png",
+   "headline": "GİREN ADAM | KUTUZ DEĞİL",
+   "accent": "red"
   },
   {
-   "narration": "Birkaç gün önce, Kahire yolu. Sultan, komutanlarıyla ava çıkıyor.",
+   "narration": "Peki yolda ne oldu? Birkaç gün önce sultan, komutanlarıyla ava çıkıyor.",
    "image_prompt": "Open Egyptian desert edge near the Nile delta at noon, warm hand-painted 2D storybook style, sand gold, ochre and faded green palm palette, a Mamluk hunting party of horsemen seen from far away, a falcon flying above them, a few white campaign tents and palm trees in the background, heat haze on the horizon, high wide shot, riders seen from behind, faces not visible, no text, no letters",
    "motion": "drift",
    "focus": [
@@ -69,7 +75,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s4.png"
+   "image": "s4.png",
+   "headline": "BİRKAÇ GÜN ÖNCE | AVA ÇIKIYOR",
+   "accent": "gold"
   },
   {
    "narration": "Komutanlarından Baybars yanına geliyor, bir esiri hediye istiyor. Kutuz hemen veriyor.",
@@ -86,7 +94,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s4.png"
+   "image": "s4.png",
+   "headline": "BAYBARS | ESİR İSTİYOR",
+   "accent": "gold"
   },
   {
    "narration": "Baybars teşekkür için eğiliyor, sultanın elini tutuyor. Ama bırakmıyor.",
@@ -100,7 +110,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png"
+   "image": "s6.png",
+   "headline": "ELİNİ TUTUYOR | BIRAKMIYOR",
+   "accent": "red"
   },
   {
    "narration": "[whispers] Bu bir işaret.",
@@ -115,7 +127,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png"
+   "image": "s6.png",
+   "headline": "BU BİR | İŞARET",
+   "accent": "red"
   },
   {
    "narration": "Kılıçlar iniyor. Ayn Calut'un kahramanı, kendi adamlarının arasında yere düşüyor.",
@@ -131,7 +145,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png"
+   "image": "s8.png",
+   "headline": "KILIÇLAR | İNİYOR",
+   "accent": "red"
   },
   {
    "narration": "Çadırda komutanlar soruyor: \"Onu kim öldürdü?\" Baybars \"Ben\" deyince...",
@@ -152,10 +168,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s9.png"
+   "image": "s9.png",
+   "headline": "KİM ÖLDÜRDÜ? | BEN",
+   "accent": "red"
   },
   {
-   "narration": "[pause] Cevap geliyor: \"O hâlde onun yerine sen otur.\"",
+   "narration": "[pause] Komutanlardan cevap geliyor: \"O hâlde onun yerine sen otur.\"",
    "reuse": 9,
    "image_prompt": "",
    "motion": "close_right",
@@ -174,10 +192,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s9.png"
+   "image": "s9.png",
+   "headline": "YERİNE | SEN OTUR",
+   "accent": "red"
   },
   {
-   "narration": "Zaferin üzerinden iki ay bile geçmemiş. Süslü Kahire'ye sultanın yerine, katili giriyor.",
+   "narration": "Ve sultan için süslenen Kahire'ye, sultanın katili giriyor. Hem de yeni sultan olarak.",
    "reuse": 3,
    "image_prompt": "",
    "motion": "close_rise",
@@ -191,10 +211,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s3.png"
+   "image": "s3.png",
+   "headline": "SULTANIN KATİLİ | YENİ SULTAN",
+   "accent": "red"
   },
   {
-   "narration": "[sad] Rivayete göre mezarı bile gizleniyor. O zafer alayı, sahibini hiç göremiyor.",
+   "narration": "[sad] Rivayete göre Kutuz'un mezarı bile gizleniyor. O zafer alayı, sahibini hiç göremiyor.",
    "image_prompt": "A lonely unmarked low mound of sand in a vast empty desert at late afternoon, warm hand-painted 2D storybook style, fading sand gold and ochre palette, long soft shadows, wind blowing thin sand across the mound, a single dry thorn bush nearby, faint silhouette of Cairo minarets very far on the horizon, wide melancholic shot, no people, no text, no letters",
    "motion": "pull_out",
    "focus": [
@@ -207,7 +229,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png"
+   "image": "s12.png",
+   "headline": "MEZARI BİLE | GİZLENİYOR",
+   "accent": "red"
   },
   {
    "narration": "Dünya zaferi işte bu kadar kısa. Kalıcı olan, Allah için yapılan.",
@@ -224,7 +248,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png"
+   "image": "s12.png",
+   "headline": "KALICI OLAN | ALLAH İÇİN",
+   "accent": "gold"
   }
  ],
  "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
@@ -234,7 +260,7 @@
   "TDV İslâm Ansiklopedisi, \"Kutuz\" maddesi",
   "TDV İslâm Ansiklopedisi, \"Baybars I\" maddesi"
  ],
- "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor.",
+ "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince komutanlar 'Onun yerine sen otur' diyor. Sultan için süslenen Kahire'ye sultanın katili yeni sultan olarak giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor.",
  "_factcheck": {
   "changes": [
    "Sahne 5'te yeni resim isteniyordu. Bu sahne artık sahne 4'teki av resmini (`reuse: 4`) close_in yakın çekimle kullanıyor. Böylece yeni resim sayısı 8'den 7'ye indi (üst sınır 7).",

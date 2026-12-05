@@ -43,7 +43,12 @@ Instagram'da İslam tarihi Reels'lerini karşılaştırdık (data/rakip_analizi.
 - **Dinleyici testi:** Hiç bilmeyen biri izleyince şunları söyleyebilmeli: Nerede? Kim ne dedi? Neden etkileyici?
 
 ### Konu ve bölüm
-- Video **tek bir anı** anlatır ve kendi içinde tamamlanır. Planda bölüm (n/N) varsa her bölüm ayrı bir an olur. Son cümleden sonra köprü, sıradaki anı açıkça söyler: "Sıradaki bölüm: Kutuz'u kim, neden öldürdü?"
+- Video **tek bir anı** anlatır ve kendi içinde tamamlanır. Planda bölüm (n/N) varsa her bölüm ayrı bir an olur.
+- **Bölümler birbirine bağlanır; seri tek bir hikâye gibi akmalı** (kullanıcı geri bildirimi: "1. parça ile 2. parça arasında çok kopukluk var").
+  - **2. ve sonraki bölümün ilk cümlesi köprüdür.** Sana `onceki_bolum_son_cumleler` ve `onceki_bolum_ozeti` verilir. İlk cümle, önceki bölümün bittiği yeri tek cümlede hatırlatır ve hemen yeni sahneye atlar: "Geçen bölümde Kutuz'un Moğolları durdurduğunu ama sarayına dönemediğini söylemiştik. Şimdi o yolda ne olduğuna bakalım." Ardından doğrudan sahneye dal.
+  - Önceki bölümde zaten söylenmiş sonucu yeniden **haber verir gibi tekrar etme**. O sonucun **nasıl** olduğunu, yeni ayrıntılarla göster.
+  - **Son bölüm değilse son cümle köprüdür.** Sıradaki bölümün ilk sahnesine bağlanır ve onu merak ettirir: "Peki onu kim öldürdü? Sıradaki bölümde." Sonucu bu bölümde açık etme; sıradaki bölümün cevabını burada verme.
+  - Aynı kişiler aynı adla ve aynı tanıtımla geçer (bir bölümde "Kutuz", ötekinde "sultan" diye değişmez).
 - Bütün bir hayatı ya da savaşı anlatmaya çalışma; savaşın tek bir anını seç.
 
 ### Süre ve teknik
@@ -77,6 +82,8 @@ Instagram'da İslam tarihi Reels'lerini karşılaştırdık (data/rakip_analizi.
   - Doğal hareket: rüzgâr, sis, su, alev.
 - Yüz dönmez, yeni kişi eklenmez.
 - Yazı, diyalog ve müzik olmaz.
+
+**`headline` ve `accent`** (her sahnede): ekranın üstündeki kinetik manşet, biçim `"ÜST | ALT"`, toplam 2–5 kelime, anlatımdan alınır (ör. "UHUD'DA | ARKADAN VURDU"). ALT vurucu kısımdır ve anlatıcı o kelimeyi söylerken çıkar. `accent`: ölüm/savaş/ihanet anında `"red"`, yoksa `"gold"`.
 
 **`motion` ve `fx`:**
 - Ardışık iki sahnede aynı `motion` kullanılmaz.

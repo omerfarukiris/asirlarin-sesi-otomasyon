@@ -222,3 +222,14 @@ RuntimeError: senarist failed:
 2026-12-06 01:32:10 ig: container 18088573124557701: uploading 6 MB (720p tier 0)
 2026-12-06 01:32:37 ig: upload complete, Instagram is processing
 2026-12-06 01:33:20 published 2026-12-06-2 -> https://www.instagram.com/reel/DglXADUhbiS/
+2026-12-06 02:17:51 flow edit: Seri testi: Açılış önceki bölüme yeterince bağlanmıyor. Önceki bölüm Kutuz'un yolda öldürüldüğünü söyleyip bitmişti; ilk cümle şimdi 'Kahire, sultanı Kutuz için süslenmiş' diye doğrudan o sultana bağlanıyor.; Seri testi: 'Zaferin üzerinden iki ay bile geçmemiş' cümlesi önceki bölümün son cümlesinin 
+2026-12-06 02:18:05 produce 2026-12-06 slot1: Ayn Calut'un Kahramanları 2/2
+2026-12-06 02:18:05 reusing existing script
+2026-12-06 02:18:05 canlı sahne atlandı: sadece 1. bölümde var
+2026-12-06 02:22:02 produce 2026-12-06 slot1: Ayn Calut'un Kahramanları 2/2
+2026-12-06 02:22:02 reusing existing script
+2026-12-06 02:22:02 canlı sahne atlandı: sadece 1. bölümde var
+2026-12-06 02:32:06 produce 2026-12-06 slot1: Ayn Calut'un Kahramanları 2/2
+2026-12-06 02:32:06 reusing existing script
+2026-12-06 02:32:06 canlı sahne atlandı: sadece 1. bölümde var
+2026-12-06 02:35:51 sent for approval: 2026-12-06-1
