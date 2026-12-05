@@ -94,5 +94,71 @@
   "heard": "Ney, ritim sazlar (bendir), vokal mırıltı/melizma, yaylı/pad altyapı",
   "source": "ig_audio katalog",
   "approved": null
+ },
+ {
+  "audio_id": "u-saad-bagdade",
+  "title": "Saad Bagdade",
+  "mood": "destan",
+  "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
+  "starts": [
+   0,
+   18,
+   37,
+   75
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 18,
+    "tur": "giriş",
+    "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
+   },
+   {
+    "bas": 18,
+    "bit": 37,
+    "tur": "nakarat",
+    "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
+   },
+   {
+    "bas": 37,
+    "bit": 57,
+    "tur": "sözlü kıta",
+    "not": "Erkek solo vokal kıta okuması"
+   },
+   {
+    "bas": 57,
+    "bit": 115,
+    "tur": "nakarat",
+    "not": "Koro zikir ve nakarat tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 133,
+    "tur": "mırıltı/koro",
+    "not": "İkinci döngü coşkulu koro girişi"
+   },
+   {
+    "bas": 133,
+    "bit": 152,
+    "tur": "nakarat",
+    "not": "Ritmik ana nakarat tekrarı"
+   },
+   {
+    "bas": 152,
+    "bit": 171,
+    "tur": "sözlü kıta",
+    "not": "Solo vokal ikinci kıta"
+   },
+   {
+    "bas": 171,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Genel koro ve bitiş zikri"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]

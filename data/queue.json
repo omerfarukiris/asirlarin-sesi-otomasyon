@@ -11,12 +11,71 @@
   "video": "runs/2026-12-05/slot1/reel.mp4",
   "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
   "music": {
-   "audio_id": "216311493805813",
-   "title": "Ritual – Sam Marshall",
+   "audio_id": "u-saad-bagdade",
+   "title": "Saad Bagdade",
    "mood": "destan",
-   "heard": "Girişte koro mırıltısı / vokalleri, devamında senfonik yaylı çalgılar (keman, çello)",
-   "source": "ig_audio katalog",
-   "approved": null,
+   "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
+   "starts": [
+    0,
+    18,
+    37,
+    75
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 18,
+     "tur": "giriş",
+     "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
+    },
+    {
+     "bas": 18,
+     "bit": 37,
+     "tur": "nakarat",
+     "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
+    },
+    {
+     "bas": 37,
+     "bit": 57,
+     "tur": "sözlü kıta",
+     "not": "Erkek solo vokal kıta okuması"
+    },
+    {
+     "bas": 57,
+     "bit": 115,
+     "tur": "nakarat",
+     "not": "Koro zikir ve nakarat tekrarı"
+    },
+    {
+     "bas": 115,
+     "bit": 133,
+     "tur": "mırıltı/koro",
+     "not": "İkinci döngü coşkulu koro girişi"
+    },
+    {
+     "bas": 133,
+     "bit": 152,
+     "tur": "nakarat",
+     "not": "Ritmik ana nakarat tekrarı"
+    },
+    {
+     "bas": 152,
+     "bit": 171,
+     "tur": "sözlü kıta",
+     "not": "Solo vokal ikinci kıta"
+    },
+    {
+     "bas": 171,
+     "bit": 148,
+     "tur": "çıkış",
+     "not": "Genel koro ve bitiş zikri"
+    }
+   ],
+   "length": 149,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 18.0,
    "embedded": true
   },
   "state": "approved",
@@ -57,7 +116,8 @@
   "slow_notified": true,
   "video_asset": "2026-12-05-1.mp4",
   "music_tried": [
-   "216311493805813"
+   "216311493805813",
+   "u-saad-bagdade"
   ],
   "tg_message_id": 61
  },
