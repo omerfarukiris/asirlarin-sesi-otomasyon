@@ -16,13 +16,15 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Anlatım (6 Ara 2026, rakip analizi `data/rakip_analizi.md`): **her video tek bir AN**: sahneye dal → gerilim → kaynakta geçen söz → vurucu son → izleyiciye tek cümle. Sohbet dili (şimdiki zaman, "diyor", "deyince"), kitap kelimesi yok, tarih en fazla 1, 35–65 sn (60–120 kelime). Uydurma söz/iç düşünce yok. Kullanıcı eski videoları "akademik ve sıkıcı" buldu.
 - Maliyet: ~5–7 yeni resim + yarısı yakın çekim (`reuse`); canlı Omni sahnesi **sadece serinin 1. bölümünde**. Ortalama ~19 TL/video Google.
 
-## Otomasyon
-- launchd: `com.huzurnotlar.bot` (Telegram botu, sürekli) ve `com.huzurnotlar.tick` (açılışta + 10 dk'da bir `huzur.py tick`).
-- Mac her gün 11:55'te uyanır (`pmset repeat wakeorpoweron`).
-- tick: yayın → plan uzatma → yarının üretimi (`produce-due`, ayrı süreç) → yoksa **ses bankası** (`bank`, günde 5 bölüm önden senaryo+ses; ElevenLabs kredileri 5 Ocak 2027 sıfırlanmadan kullanılır) → analiz → sağlık kontrolü.
-- Komutlar: `./run.sh plan-week|produce|produce-due DATE…|bank [N]|publish SLOT|analytics|health|redo ID`.
-- Kayıtlar: `runs/huzur.log`, `runs/launchd.log`. Durum: `data/queue.json`, `data/plan.json`, `data/series.json`, `data/budget.json`.
-- Telegram komutları: /durum /plan /saglik /uret /log /yardim.
+## Otomasyon — BULUTTA (6 Ara 2026'dan beri)
+- Sistem **GitHub Actions**'ta çalışır: gizli depo `omerfarukiris/asirlarin-sesi-otomasyon`, iş akışı `.github/workflows/otomasyon.yml`. Mac kapalı olabilir; Mac'teki launchd işleri kapatıldı (`~/Library/LaunchAgents/*.bulut-oncesi`).
+- Zamanlama (UTC): `0 9,17` (12:00/20:00 TR yayın) ve `20 5-20` (08:20–23:20 TR saatte bir). Her çalıştırma `python huzur.py cloud`: Telegram güncellemelerini işler (`poll_once`), işleri (üretim/redo/banka) aynı süreçte yapar, `tick`, sonra `data/` ve `runs/**/script.json|voice.*` depoya commit edilir. Çalıştırmalar sırayla (`concurrency: huzur`).
+- Videolar gitte değil: Instagram kopyası (720p, `*_ig0.mp4`) **release `videolar`** varlığı olarak saklanır (`item.video_asset`), yayından sonra silinir. `local_video(item)` gerekirse indirir.
+- Anahtarlar GitHub Secrets'ta (değerler hiç yazdırılmaz). `CLAUDE_CODE_OAUTH_TOKEN` kullanıcının `claude setup-token` çıktısı; yoksa bulut yalnızca yayın + Telegram yapar.
+- Elle çalıştırma: `gh workflow run otomasyon.yml -f komut=cloud|selftest|health`. Bir çalıştırma ~1 dk; ayda ~2000 ücretsiz dakika sınırı var (ses bankası bulutta günde 2).
+- **Kod değişikliği yapınca depoya push et**; bulut depodaki kodu çalıştırır. Önce `git pull` (bulut her çalıştırmada durum commit eder).
+- Komutlar: `plan-week|produce|produce-due DATE…|bank [N]|publish SLOT|analytics|health|redo ID|cloud|selftest`.
+- Telegram komutları: /durum /plan /saglik /uret /log /yardim (cevaplar en geç ~1 saat içinde gelir).
 
 ## Müzik (data/music/library.json)
 - 6 Ara 2026: Kullanıcı mehter ağırlığını ve sinematik parçaları beğenmedi; **ilk müzik listesini (ney, ud taksim, ilahi) beğendi ve hüzünlü müzik istedi**. Rakiplerin hepsi kendi "Orijinal ses"lerini kullanıyor; altında hüzünlü ney/ud/yaylı ya da sözsüz ilahi var.
