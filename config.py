@@ -1,0 +1,74 @@
+"""Shared paths, secrets loading and constants. Secrets are never printed."""
+import json
+import os
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+RUNS = ROOT / "runs"
+PROMPTS = ROOT / "prompts"
+ASSETS = ROOT / "assets"
+SECRETS_DIR = Path.home() / ".config" / "huzur-notlar"
+
+TZ = "Europe/Istanbul"
+SLOTS = {"1": "12:00", "2": "20:00"}          # publish times (TR)
+VIDEO_W, VIDEO_H, FPS = 1080, 1920, 30
+TARGET_SECONDS = (35, 50)
+
+# monthly cost caps (USD) – Veo falls back to motion stills when exceeded
+VEO_MONTHLY_CAP_USD = 20.0
+VEO_PRICE_PER_SEC = 0.07            # Gemini Omni 1.2 Flash 720p ($12/1M video tokens)
+IMAGE_PRICE_USD = 0.035           # gemini-3.1-flash-lite-image (~half of flash-image)
+
+GEMINI_IMAGE_MODEL = "gemini-3.1-flash-lite-image"
+VEO_MODEL = "gemini-omni-1.2-flash"   # via Interactions API (Veo 3.1 preview shut down)
+VEO_SECONDS = 6
+ELEVEN_VOICE_NAME = "Seyfullah Kartal"
+ELEVEN_MODEL = "eleven_v3"
+
+STYLE_PREFIX = (
+    "Warm hand-painted 2D storybook illustration, rich painterly brushwork, soft cinematic lighting, "
+    "historical Islamic world setting, vertical 9:16 composition, no text, no letters, no watermark. "
+)
+SACRED_RULES = (
+    "Never depict any prophet, angel, or the Prophet Muhammad in any form; represent a prophet only as a "
+    "column of soft white-gold light. Great companions (sahabe), ehl-i beyt, Hz. Meryem and the Prophet's wives "
+    "appear only as a smaller warm amber light, never as a body or face. Crowds are distant or seen from behind "
+    "with no faces; women are fully covered. Named Muslim heroes who are not sahabe may be shown stylized."
+)
+
+
+SECRET_KEYS = ("ELEVENLABS_API_KEY", "GEMINI_API_KEY", "META_APP_ID", "META_APP_SECRET", "FB_PAGE_ID",
+               "IG_USER_ID", "META_PAGE_TOKEN", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID")
+CLOUD = os.environ.get("HUZUR_CLOUD") == "1"   # running on GitHub Actions
+
+
+def secrets() -> dict:
+    env = {k: os.environ[k] for k in SECRET_KEYS if os.environ.get(k)}
+    for f in SECRETS_DIR.glob("*.env"):
+        for line in f.read_text().splitlines():
+            if "=" in line and not line.startswith("#"):
+                k, v = line.split("=", 1)
+                env[k.strip()] = v.strip()
+    return env
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save_json(path: Path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    os.replace(tmp, path)
+
+
+def redact(text: str) -> str:
+    for v in secrets().values():
+        if v and len(v) > 8:
+            text = text.replace(v, "***")
+    return text

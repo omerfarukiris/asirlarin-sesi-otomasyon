@@ -1,0 +1,165 @@
+[
+ {
+  "id": "2026-12-06-2",
+  "date": "2026-12-05",
+  "slot": "2",
+  "publish_at": "2026-12-05 20:00",
+  "slot_label": "05.12 20:00",
+  "title": "Ayn Calut: Moğol'un Durduğu Gün 2/3",
+  "series_id": "ayn-calut",
+  "part": 2,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-05/slot2/reel.mp4",
+  "caption": "Yenilmez sanılan Moğol ordusu, bir vadiye nasıl çekildi?\n\nBüyük Han Möngke'nin ölümü üzerine Hülagü ordusunun büyük kısmıyla doğuya döndü ve komutayı Kitbuga'ya bıraktı. Üç Eylül bin iki yüz altmışta Ayn Calut'ta Baybars öncü birlikle Moğolları vadiye çekti. Rivayete göre saflar sarsılınca Kutuz miğferini çıkarıp askerlerine seslendi.\n\nSeri: Ayn Calut: Moğol'un Durduğu Gün — Bölüm 2/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#AynCalut #Kutuz #Baybars #Memlükler #Moğollar #İslamTarihi #HuzurNotları",
+  "music": {
+   "n": 2,
+   "title": "Ceddin Deden (Epic Version)",
+   "audio_id": "1418310622739837",
+   "mood": "destan",
+   "licensed": false,
+   "approved": null,
+   "uses": 0
+  },
+  "state": "obsolete_old_style",
+  "test": false,
+  "checks": {
+   "duration": 82.7,
+   "lufs": -15.4,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-06",
+   "slot": "2",
+   "series_id": "ayn-calut",
+   "series_title": "Ayn Calut: Moğol'un Durduğu Gün",
+   "part": 2,
+   "parts": 3,
+   "topic": "3 Eylül 1260, Ayn Calut'ta Kutuz ve Baybars'ın savaş planı",
+   "beats": "Möngke Han'ın ölümü üzerine Hülagü'nün ordunun büyük kısmıyla geri dönmesi ve komutayı Kitbuga'ya bırakması. Baybars'ın öncü birlikle Moğolları vadiye çekmesi. Kutuz'un sarsılan saflara atılması (rivayete göre miğferini çıkarıp askerlerine seslenmesi). Kapanış: Savaş döndü. Peki Kitbuga ne oldu? Devamı yarın.",
+   "category": "fetih",
+   "era": "Memlük",
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "AYN CALUT'TA PUSU",
+   "summary": "Moğolların Büyük Hanı ölünce Hülagü ordunun büyük kısmını alıp doğuya döndü ve geride kalan birliklerin başına Moğol komutanı Kitbuga'yı bıraktı. Üç Eylül bin iki yüz altmışta Memlük Sultanı Kutuz, Ayn Calut vadisinde ordusunu tepelerin ardına gizledi. Memlük komutanı Baybars da sahte bir geri çekilmeyle Moğolları vadiye çekti. Moğol saldırısı Memlük kanadını sarstı. Rivayete göre Kutuz miğferini çıkarıp askerlerine haykırdı ve toparlanan Memlükler savaşı lehlerine çevirdi."
+  },
+  "tg_message_id": 16
+ },
+ {
+  "id": "2026-12-07-1",
+  "date": "2026-12-06",
+  "slot": "1",
+  "publish_at": "2026-12-06 12:00",
+  "slot_label": "06.12 12:00",
+  "title": "Ayn Calut: Moğol'un Durduğu Gün 3/3",
+  "series_id": "ayn-calut",
+  "part": 3,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-06/slot1/reel.mp4",
+  "caption": "Moğol'u durduran sultan, zaferinden yalnızca elli gün sonra neden öldürüldü?\nÜç Eylül 1260'ta Ayn Calut'ta kazanılan zaferin ardından Moğol komutanı Kitbuga öldürüldü ve Moğollar Suriye'den çekildi. Kahire'ye dönen Sultan Kutuz, 23 Ekim 1260'ta Salihiye yakınında bir grup emirin suikastına uğradı. Kaynaklara göre aralarında Baybars da bulunuyordu ve aynı gün sultan ilan edildi.\nSeri: Ayn Calut: Moğol'un Durduğu Gün — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#aynCalut #kutuz #baybars #memlükler #moğollar #islamtarihi #huzurnotlari",
+  "music": {
+   "n": 16,
+   "title": "Ney – Plevne Marşı",
+   "audio_id": "34621598510771830",
+   "mood": "huzun",
+   "licensed": false,
+   "approved": null,
+   "uses": 0
+  },
+  "state": "obsolete_old_style",
+  "test": false,
+  "checks": {
+   "duration": 100.5,
+   "lufs": -15.3,
+   "problems": [
+    "süre 100.5s"
+   ]
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "1",
+   "series_id": "ayn-calut",
+   "series_title": "Ayn Calut: Moğol'un Durduğu Gün",
+   "part": 3,
+   "parts": 3,
+   "topic": "Zaferden sonra: Kutuz'un ölümü ve Baybars'ın sultanlığı",
+   "beats": "Sondan başla: Zaferden kısa süre sonra, Ekim 1260'ta, Kutuz Kahire yolunda bir grup emirin suikastıyla öldürülür. Geri dön: Kitbuga'nın yakalanıp öldürülmesi, Moğolların Suriye'den çekilmesi, Moğolların bu kadar büyük bir meydan savaşını ilk kez kaybetmesi. Baybars'ın sultan oluşu. Kapanış: Bir zafer ve hemen ardından bir ihanet.",
+   "category": "fetih",
+   "era": "Memlük",
+   "hook_type": "sondan_basla",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun"
+  },
+  "script_meta": {
+   "hook_type": "sondan_basla",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun",
+   "title": "ZAFERDEN SONRA İHANET",
+   "summary": "Memlük Sultanı Kutuz, Ayn Calut zaferinden elli gün sonra, yirmi üç Ekim bin iki yüz altmışta Kahire yolunda bir grup emir tarafından öldürüldü. Savaşın ardından Moğol komutanı Kitbuga öldürülmüş, Moğollar Suriye'den çekilmiş ve batıya ilerleyişleri durmuştu. Rivayete göre Halep valiliği isteği karşılanmayan Baybars da kaynaklara göre suikastçılar arasındaydı. Aynı gün otağda sultan ilan edildi ve kısa süre sonra Kahire'de tahta çıktı."
+  },
+  "tg_message_id": 18
+ },
+ {
+  "id": "2026-12-07-2",
+  "date": "2026-12-06",
+  "slot": "2",
+  "publish_at": "2026-12-06 20:00",
+  "slot_label": "06.12 20:00",
+  "title": "Sinan'ın Kalfalık Eseri: Süleymaniye 1/2",
+  "series_id": "sinan-suleymaniye",
+  "part": 1,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-06/slot2/reel.mp4",
+  "caption": "Tek bir cami için neden yedi yıl ve binlerce işçi gerekti? Kanuni Sultan Süleyman'ın emriyle bin beş yüz elli yılında başlayan Süleymaniye, bin beş yüz elli yedide ibadete açıldı. Mimar Sinan caminin etrafına medreseler, darüşşifa ve imaretle koca bir külliye kurdu. Rivayete göre Sinan bu eseri 'kalfalığım' diye anlatmıştı.\n\nSeri: Sinan'ın Kalfalık Eseri: Süleymaniye — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#MimarSinan #Süleymaniye #KanuniSultanSüleyman #OsmanlıTarihi #İstanbul #Külliye #İslamTarihi #AsırlarınSesi",
+  "music": {
+   "n": 24,
+   "title": "Hasbi Rabbi (flüt)",
+   "audio_id": "306039285206407",
+   "mood": "huzur",
+   "licensed": false,
+   "approved": null,
+   "uses": 0
+  },
+  "state": "obsolete_old_style",
+  "test": false,
+  "checks": {
+   "duration": 111.1,
+   "lufs": -15.3,
+   "problems": [
+    "süre 111.1s"
+   ]
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "2",
+   "series_id": "sinan-suleymaniye",
+   "series_title": "Sinan'ın Kalfalık Eseri: Süleymaniye",
+   "part": 1,
+   "parts": 2,
+   "topic": "Süleymaniye Camii'nin inşası (1550–1557)",
+   "beats": "Kanuni'nin emri; inşaatın 1550'de başlayıp 1557'de bitmesi. Sinan'ın kendi eserlerini sıralayışı: Şehzade çıraklık, Süleymaniye kalfalık, Selimiye ustalık. Külliye anlayışı: medrese, darüşşifa, imaret. Kapanış: Bu caminin içinde gizli bir oda var. Ne işe yarıyordu? Devamı yarın.",
+   "category": "mimar",
+   "era": "Osmanlı",
+   "hook_type": "sasirtici_rakam",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "huzur"
+  },
+  "script_meta": {
+   "hook_type": "sasirtici_rakam",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "huzur",
+   "title": "YEDİ YILLIK CAMİ",
+   "summary": "Kanuni Sultan Süleyman, bin beş yüz elli yılında İstanbul'da kendi adını taşıyacak Süleymaniye Camii'nin yapımını baş mimar Sinan'a verdi. İnşaat yıllarca sürdü. Bunun sebebi, Sinan'ın caminin etrafına medrese, darüşşifa ve imaretten oluşan koca bir külliye kurmasıydı. Rivayete göre Sinan, Şehzade Camii'ni 'çıraklığım', Süleymaniye'yi ise 'kalfalığım' diye anmıştı. Ustalık eseri dediği Selimiye'yi daha sonra Edirne'de yapacaktı. Süleymaniye bin beş yüz elli yedide ibadete açıldı. Bölüm, caminin içindeki çoğu kişinin bilmediği odanın ne işe yaradığı sorusuyla bitti."
+  },
+  "tg_message_id": 19
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "2026-12-05-1",
+  "date": "2026-12-05",
+  "slot": "1",
+  "publish_at": "2026-12-05 12:00",
+  "slot_label": "05.12 12:00",
+  "title": "Ayn Calut'un Kahramanları 1/2",
+  "series_id": "ayn-calut",
+  "part": 1,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-05/slot1/reel.mp4",
+  "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
+  "music": {
+   "audio_id": "948449740176870",
+   "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+   "mood": "destan",
+   "style": "sinematik",
+   "approved": null,
+   "uses": 0,
+   "note": "Ney, ud, bendir/kudüm perküsyonu ve arka plan yaylı dronları"
+  },
+  "state": "approved",
+  "test": false,
+  "plan": {
+   "date": "2026-12-05",
+   "slot": "1",
+   "series_id": "ayn-calut",
+   "series_title": "Ayn Calut'un Kahramanları",
+   "part": 1,
+   "parts": 2,
+   "topic": "Kutuz portresi: köle pazarından Moğolları durduran sultana",
+   "beats": "Açılış: Kutuz öyle bir sultandı ki çocukken köle olarak satılmıştı (rivayete göre Harezm hanedanından bir şehzadeydi, Moğol istilasında esir düştü). Mısır'da Memlük askeri olarak yetişip sultan oluşu. Moğolların Bağdat'ı yıkması ve Kahire'ye gelen 'teslim olun' mektubu; Kutuz'un elçileri idam ettirmesi. Ayn Calut (1260): saflar sarsılırken miğferini atıp 'Vâ İslâmâh!' diye haykırması, Moğolların ilk büyük yenilgisi. Dönüş: Ama hikâyenin sonu zafer değildi; Kahire'ye dönerken kendi emirleri onu öldürdü, zaferin üzerinden elli gün bile geçmemişti. Kapanış: karşıtlık + lakap + isim.",
+   "category": "fetih",
+   "era": "Memlük",
+   "hook_type": "oyle_bir_ki",
+   "structure": "kahraman_portresi",
+   "palette": "teal_gece",
+   "mood": "destan",
+   "question": "Moğolları durduran sultanın sonu ne oldu?"
+  },
+  "checks": {
+   "duration": 88.5,
+   "problems": []
+  },
+  "script_meta": {
+   "hook_type": "oyle_bir_ki",
+   "structure": "kahraman_portresi",
+   "palette": "teal_gece",
+   "mood": "destan",
+   "title": "KÖLE SULTAN KUTUZ",
+   "summary": "Rivayete göre bir şehzade olan Kutuz, Moğol istilasında esir düşüp köle olarak satıldı. Kahire'de Memlük askeri olarak yetişti ve Mısır sultanı oldu. Bağdat'ı yıkan Hülagü'nün 'teslim olun' mektubuna boyun eğmedi, elçileri idam ettirdi. Ayn Calut'ta saflar sarsılınca miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları ağır bir yenilgiye uğrattı. Ama Kahire'ye dönerken, bir av molasında, zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü."
+  },
+  "publish_tries": 0,
+  "slow_notified": true,
+  "pending_container": {
+   "id": "18088568945557701",
+   "at": "2026-12-06T01:00:33.384730+03:00"
+  }
+ },
+ {
+  "id": "2026-12-06-1",
+  "date": "2026-12-06",
+  "slot": "1",
+  "publish_at": "2026-12-06 12:00",
+  "slot_label": "06.12 12:00",
+  "title": "Ayn Calut'un Kahramanları 2/2",
+  "series_id": "ayn-calut",
+  "part": 2,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-06/slot1/reel.mp4",
+  "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
+  "music": {
+   "n": 32,
+   "title": "Hijaz Taqsim – Jim Santi Owen",
+   "audio_id": "658899457775904",
+   "mood": "huzun",
+   "licensed": true,
+   "approved": true,
+   "uses": 0,
+   "style": "geleneksel",
+   "fav": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 66.2,
+   "lufs": -15.4,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-06",
+   "slot": "1",
+   "series_id": "ayn-calut",
+   "series_title": "Ayn Calut'un Kahramanları",
+   "part": 2,
+   "parts": 2,
+   "topic": "Ekim 1260, Kahire yolu: Moğolları yenen Kutuz zaferden yaklaşık 50 gün sonra kendi emirlerinin eliyle öldürülüyor.",
+   "beats": "Video sondan başlıyor: Kahire zafer için süslenmiş ama sultan gelmiyor. Dönüş yolunda, av sırasında Baybars ve emirler Kutuz'u öldürüyor. Kahire'yi süsleyen zafer, tahta Baybars'ın çıkmasıyla sonuçlanıyor. Kutuz'un kabri uzun süre bilinmiyor. Ders: tarihi değiştiren adam zaferinin tadını çıkaramadı.",
+   "quote": "Süslenmiş Kahire'ye sultanın yerine katilinin girmesi; tahta Baybars'ın oturması (Makrizî, İbn Tağriberdî).",
+   "question": "Moğol'u durduran sultan neden kendi zafer alayını göremedi?",
+   "category": "fetih",
+   "era": "Memlük",
+   "hook_type": "celiski",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun"
+  },
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "sondan_basla",
+   "palette": "col_oglesi",
+   "mood": "huzun",
+   "title": "ZAFER ALAYI GELMEDİ",
+   "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
+  },
+  "tg_message_id": 35,
+  "music_tried": [
+   "5633166360128029",
+   "1348389066012437",
+   "1348389066012437",
+   "658899457775904"
+  ]
+ },
+ {
+  "id": "2026-12-06-2",
+  "date": "2026-12-06",
+  "slot": "2",
+  "publish_at": "2026-12-06 20:00",
+  "slot_label": "06.12 20:00",
+  "title": "Ebu Eyyub el-Ensari'nin Vasiyeti 1/1",
+  "series_id": "ebu-eyyub-an",
+  "part": 1,
+  "video": "/Users/omerfarukiris/Claude/shorts/huzur/runs/2026-12-06/slot2/reel.mp4",
+  "caption": "Seksenini aşmış bir sahabe, surların önünde ölürken tek bir şey istedi.\n\nEbu Eyyub el-Ensari (r.a.), Peygamber Efendimiz (s.a.v.) Medine'ye hicret ettiğinde onu evinde misafir eden sahabedir. İlerlemiş yaşına rağmen Emevilerin Kostantiniyye kuşatmasına katıldı ve orada hastalanıp vefat etti. Vasiyeti üzerine ordu onu surların dibine defnetti; kabri bugün İstanbul'un Eyüp semtindedir.\n\nSeri: Ebu Eyyub el-Ensari — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuEyyubelEnsari #sahabe #İstanbul #İslamtarihi #Eyüpsultan #asırlarınsesi #tarih",
+  "music": {
+   "n": 16,
+   "title": "Ney – Plevne Marşı",
+   "audio_id": "34621598510771830",
+   "mood": "huzun",
+   "licensed": false,
+   "approved": true,
+   "uses": 0,
+   "style": "geleneksel",
+   "fav": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 56.2,
+   "lufs": -15.5,
+   "problems": []
+  },
+  "plan": {
+   "series_id": "ebu-eyyub-an",
+   "series_title": "Ebu Eyyub el-Ensari'nin Vasiyeti",
+   "part": 1,
+   "parts": 1,
+   "topic": "Seksen yaşını geçmiş Ebu Eyyub el-Ensari'nin İstanbul surları önündeki son vasiyeti",
+   "beats": "Hazır senaryo var (test).",
+   "quote": "Ben ölünce beni düşman topraklarına götürün, gidebildiğiniz en uzak yerde beni gömün.",
+   "category": "sahabe",
+   "era": "Emevi",
+   "hook_type": "sahne_ortasi",
+   "structure": "tek_an",
+   "palette": "altin_safak",
+   "mood": "huzun",
+   "date": "2026-12-06",
+   "slot": "2"
+  },
+  "script_meta": {
+   "hook_type": "sahne_ortasi",
+   "structure": "tek_an",
+   "palette": "altin_safak",
+   "mood": "huzun",
+   "title": "SURLARIN DİBİNE GÖMÜN",
+   "summary": "Kostantiniyye kuşatmasında, seksenini aşmış ve hastalanmış sahabe Ebu Eyyub el-Ensari çadırında yatarken ordunun komutanı Yezid ona bir isteği olup olmadığını sorar. Ebu Eyyub, öldüğünde düşman topraklarında gidilebilen en uzak yere gömülmek ister. Çok geçmeden vefat eder; ordu naaşını taşıyıp surların dibine defneder. Peygamber'i evinde ağırlayan adam İstanbul'un misafiri olur."
+  },
+  "tg_message_id": 38,
+  "music_tried": [
+   "682087063881321",
+   "34621598510771830"
+  ]
+ }
+]

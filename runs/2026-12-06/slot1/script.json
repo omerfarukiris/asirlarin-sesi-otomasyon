@@ -1,0 +1,253 @@
+{
+ "title": "ZAFER ALAYI GELMEDİ",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "celiski",
+ "structure": "sondan_basla",
+ "palette": "col_oglesi",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] Kahire baştan sona süslenmiş. Pencerelerden ipek kumaşlar sarkıyor, sokaklarda kandiller yanıyor.",
+   "image_prompt": "Medieval Mamluk Cairo street at bright desert noon, warm hand-painted 2D storybook style, sand gold, ochre and pale turquoise sky palette, colorful silk cloths hanging from wooden mashrabiya windows, rows of brass oil lamps strung across the street, minarets and domes in the hazy background, a crowd of fully covered women and men in turbans seen from behind, faces not visible, all looking toward a distant city gate, soft dust in sunbeams, eye-level wide shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Herkes, Moğol'u durduran sultanı bekliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.25
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Ama o kapıdan giren adam, Kutuz değil.",
+   "image_prompt": "Massive stone gate of medieval Cairo at midday, warm hand-painted 2D storybook style, ochre and sand gold palette with pale blue sky, silk banners without any writing hanging from the gate towers, a distant column of horsemen approaching on the road raising a golden dust cloud, small waiting crowd seen from behind in the foreground, faces not visible, low angle wide shot, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png"
+  },
+  {
+   "narration": "Birkaç gün önce, Kahire yolu. Sultan, komutanlarıyla ava çıkıyor.",
+   "image_prompt": "Open Egyptian desert edge near the Nile delta at noon, warm hand-painted 2D storybook style, sand gold, ochre and faded green palm palette, a Mamluk hunting party of horsemen seen from far away, a falcon flying above them, a few white campaign tents and palm trees in the background, heat haze on the horizon, high wide shot, riders seen from behind, faces not visible, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Komutanlarından Baybars yanına geliyor, bir esiri hediye istiyor. Kutuz hemen veriyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Baybars teşekkür için eğiliyor, sultanın elini tutuyor. Ama bırakmıyor.",
+   "image_prompt": "Close-up of two hands in the desert sunlight, a gloved armored hand firmly gripping a hand wearing a large jeweled ring and embroidered golden sleeve, horse reins and saddle decoration in the background, a hilt of a sword half visible at the edge, warm hand-painted 2D storybook style, ochre and sand gold palette, tense dramatic noon light, no faces, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png"
+  },
+  {
+   "narration": "[whispers] Bu bir işaret.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Kılıçlar iniyor. Ayn Calut'un kahramanı, kendi adamlarının arasında yere düşüyor.",
+   "image_prompt": "Desert ground at noon, a jeweled white turban lying fallen in the sand, a riderless horse with an ornate golden saddle stepping away, several drawn swords glinting in the harsh sunlight held by horsemen seen from behind, faces not visible, swirling dust, no blood, warm hand-painted 2D storybook style, ochre, sand gold and deep shadow palette, dramatic low angle, no text, no letters",
+   "motion": "handheld",
+   "focus": [
+    0.4,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png"
+  },
+  {
+   "narration": "Çadırda komutanlar soruyor: \"Onu kim öldürdü?\" Baybars \"Ben\" deyince...",
+   "image_prompt": "Inside a large Mamluk campaign tent, warm hand-painted 2D storybook style, ochre canvas walls glowing with outside noon light, several commanders in turbans and armor standing in a half circle seen from behind, faces not visible, an empty raised cushioned seat with a golden embroidered cover at the center, a brass oil lamp burning beside it, carpets on the floor, tense atmosphere, medium wide shot, no text, no letters",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.42
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png"
+  },
+  {
+   "narration": "[pause] Cevap geliyor: \"O hâlde onun yerine sen otur.\"",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.42
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png"
+  },
+  {
+   "narration": "Zaferin üzerinden iki ay bile geçmemiş. Süslü Kahire'ye sultanın yerine, katili giriyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png"
+  },
+  {
+   "narration": "[sad] Rivayete göre mezarı bile gizleniyor. O zafer alayı, sahibini hiç göremiyor.",
+   "image_prompt": "A lonely unmarked low mound of sand in a vast empty desert at late afternoon, warm hand-painted 2D storybook style, fading sand gold and ochre palette, long soft shadows, wind blowing thin sand across the mound, a single dry thorn bush nearby, faint silhouette of Cairo minarets very far on the horizon, wide melancholic shot, no people, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png"
+  },
+  {
+   "narration": "Dünya zaferi işte bu kadar kısa. Kalıcı olan, Allah için yapılan.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png"
+  }
+ ],
+ "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
+ "sources": [
+  "Makrizî, es-Sülûk li-ma'rifeti düveli'l-mülûk (658 H. olayları)",
+  "İbn Tağriberdî, en-Nücûmü'z-zâhire",
+  "TDV İslâm Ansiklopedisi, \"Kutuz\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Baybars I\" maddesi"
+ ],
+ "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 5'te yeni resim isteniyordu. Bu sahne artık sahne 4'teki av resmini (`reuse: 4`) close_in yakın çekimle kullanıyor. Böylece yeni resim sayısı 8'den 7'ye indi (üst sınır 7).",
+   "Anlatımda değişiklik yapılmadı. Kahire'ye dönüş yolundaki av, Baybars'ın esir istemesi, el tutma işareti, çadırdaki 'Onu kim öldürdü?' sorusu, 'Ben' cevabı ve 'yerine otur' sözü Makrizî'nin anlatımıyla ve TDV maddeleriyle uyumlu. Olay Ayn Calut'tan yaklaşık elli gün sonra, Ekim 1260'ta geçiyor; 'iki ay bile geçmemiş' ifadesi doğru.",
+   "Mezarın gizlenmesi rivayet olduğu için 'rivayete göre' ifadesi yerinde. Bölümde bu ifade yalnızca bir kez geçiyor.",
+   "Teknik kontroller tamam: anlatım 117 kelime, bölüm 2 olduğu için veo yok, reuse sahneleri hep önceki sahneleri gösteriyor, başlık 19 karakter, rakamlar yazıyla yazılmış, kalabalıkta yüzler görünmüyor, kadınlar örtülü."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kutuz",
+   "https://islamansiklopedisi.org.tr/baybars-i",
+   "https://acikders.ankara.edu.tr/mod/resource/view.php?id=70998",
+   "https://www.gzt.com/tarih/sultani-olduren-sultan-olur-kahireyi-sarsan-suikast-ve-islam-dunyasini-kurtaran-turk-kole-biyografi-haberleri-3469404"
+  ]
+ },
+ "_plan_key": "ayn-calut-2"
+}

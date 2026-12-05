@@ -1,0 +1,101 @@
+{
+ "ayn-calut": {
+  "id": "ayn-calut",
+  "title": "Ayn Calut'un Kahramanları",
+  "parts": 2,
+  "done": 1,
+  "summaries": {
+   "1": "Kutuz, çocukken köle olarak satılmış, sonra Mısır sultanı olmuştu. Moğol elçilerini idam ettirdi; Ayn Calut'ta miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları durdurdu. Ama Kahire'ye dönerken kendi emirleri onu öldürdü."
+  },
+  "drafts": {
+   "1": "Rivayete göre bir şehzade olan Kutuz, Moğol istilasında esir düşüp köle olarak satıldı. Kahire'de Memlük askeri olarak yetişti ve Mısır sultanı oldu. Bağdat'ı yıkan Hülagü'nün 'teslim olun' mektubuna boyun eğmedi, elçileri idam ettirdi. Ayn Calut'ta saflar sarsılınca miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları ağır bir yenilgiye uğrattı. Ama Kahire'ye dönerken, bir av molasında, zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.",
+   "2": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars, sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince 'Onun yerine sen otur' deniyor. Zaferden iki ay geçmeden süslü Kahire'ye sultanın katili giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
+  },
+  "note": "Bölüm 1 (Kutuz, eski portre tarzı) yayın sırasında. Bölüm 2 tek an olmalı: zaferden elli gün sonra Kutuz'un av molasında kendi emirlerince öldürülmesi; Baybars aralarındaydı. Kutuz videosu 'Devamı bu akşam' diye bitiyor, bu yüzden 2. bölüm planın ilk slotlarından birinde olmalı."
+ },
+ "sinan-suleymaniye": {
+  "id": "sinan-suleymaniye",
+  "title": "Sinan'ın Kalfalık Eseri: Süleymaniye",
+  "parts": 2,
+  "done": 2,
+  "summaries": {},
+  "drafts": {
+   "1": "Kanuni Sultan Süleyman, bin beş yüz elli yılında İstanbul'da kendi adını taşıyacak Süleymaniye Camii'nin yapımını baş mimar Sinan'a verdi. İnşaat yıllarca sürdü. Bunun sebebi, Sinan'ın caminin etrafına medrese, darüşşifa ve imaretten oluşan koca bir külliye kurmasıydı. Rivayete göre Sinan, Şehzade Camii'ni 'çıraklığım', Süleymaniye'yi ise 'kalfalığım' diye anmıştı. Ustalık eseri dediği Selimiye'yi daha sonra Edirne'de yapacaktı. Süleymaniye bin beş yüz elli yedide ibadete açıldı. Bölüm, caminin içindeki çoğu kişinin bilmediği odanın ne işe yaradığı sorusuyla bitti."
+  },
+  "closed": "eski tarz, 6 Ara yeniden planlandı"
+ },
+ "ebu-eyyub": {
+  "id": "ebu-eyyub",
+  "title": "Ebu Eyyub el-Ensari (r.a.): Medine'den İstanbul'a",
+  "parts": 2,
+  "done": 2,
+  "summaries": {},
+  "closed": "eski tarz, 6 Ara yeniden planlandı"
+ },
+ "nizamulmulk": {
+  "id": "nizamulmulk",
+  "title": "Nizamülmülk: Medreseleri Kuran Vezir",
+  "parts": 2,
+  "done": 2,
+  "summaries": {},
+  "closed": "eski tarz, 6 Ara yeniden planlandı"
+ },
+ "preveze-1538": {
+  "id": "preveze-1538",
+  "title": "Preveze: Akdeniz'in Kaderi",
+  "parts": 3,
+  "done": 3,
+  "summaries": {},
+  "closed": "eski tarz, 6 Ara yeniden planlandı"
+ },
+ "tarik-bin-ziyad": {
+  "id": "tarik-bin-ziyad",
+  "title": "Tarık bin Ziyad: Endülüs'ün İlk Günü",
+  "parts": 2,
+  "done": 2,
+  "summaries": {},
+  "closed": "eski tarz, 6 Ara yeniden planlandı"
+ },
+ "omer-kudus": {
+  "id": "omer-kudus",
+  "title": "Hz. Ömer Kudüs'te",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "yavuz-hadim": {
+  "id": "yavuz-hadim",
+  "title": "Yavuz Sultan Selim'in İki Anı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "tarik-endulus": {
+  "id": "tarik-endulus",
+  "title": "Tarık bin Ziyad: Endülüs'ün Kapısı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "ebu-hanife-kadilik": {
+  "id": "ebu-hanife-kadilik",
+  "title": "İmam Ebu Hanife'nin Hayır'ı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "alparslan-malazgirt": {
+  "id": "alparslan-malazgirt",
+  "title": "Alparslan ve Malazgirt",
+  "parts": 3,
+  "done": 0,
+  "summaries": {}
+ },
+ "ebu-eyyub-an": {
+  "id": "ebu-eyyub-an",
+  "title": "Ebu Eyyub el-Ensari'nin Vasiyeti",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
+ }
+}

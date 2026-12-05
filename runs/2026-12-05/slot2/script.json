@@ -1,0 +1,229 @@
+{
+ "title": "UCUZ KÖLEDEN SULTANA",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "oyle_bir_ki",
+ "structure": "kahraman_portresi",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[excited] Baybars öyle bir köleydi ki, gözündeki bir kusur yüzünden ucuza satılmıştı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a crowded medieval Anatolian slave market at dusk, a tall young Turkic captive with broad shoulders standing on a wooden platform, seen from behind, face not visible, iron chain on his wrists, merchants in turbans seen from behind, crimson and burnt orange sky, deep red awnings, dust in golden light, vertical 9:16, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kıpçak Türklerinin bozkırında doğdu. Bir Moğol akınında esir düştü.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vast Kipchak steppe at sunset, burning felt tents in the distance, a line of mounted Mongol raiders silhouetted far away on a ridge, a boy led on foot by a rope, seen from behind, face not visible, red and amber sky, smoke drifting, tall grass bending in wind, vertical 9:16, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre bir alıcı, gözündeki beyazlığı görünce onu geri çevirdi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonunda bir Memlük emiri onu satın aldı. Kahire'de köle asker olarak kılıç ve ok öğrendi.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, training yard of a Cairo citadel by the Nile, young Mamluk soldiers in red tunics practicing archery and sword drills, all seen from behind or far away, faces not visible, a recurved bow and a quiver of arrows in the foreground on a stone ledge, sandstone walls, crimson banners without writing, warm late afternoon light, vertical 9:16, no text",
+   "motion": "rise",
+   "focus": [
+    0.35,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ayn Calut'ta öncü birliğin başındaydı. Moğollarla ilk o karşılaştı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide valley of Ayn Jalut with green hills, a small Mamluk cavalry vanguard galloping toward the viewer's left, their commander on a dark horse in front seen from behind, face not visible, a huge Mongol army charging after them in the distance, red dust clouds, crimson sky, spears and plain red banners, vertical 9:16, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kaçıyormuş gibi yaptı, onları vadiye çekti. Ve tuzak kapandı.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama zaferin ardından Sultan Kutuz bir av molasında öldürüldü. Kaynaklara göre kılıç çekenlerden biri Baybars'tı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a lonely hunting camp in the Egyptian desert at dusk, a royal tent with its flap open, a fallen hunting falcon perch and a dropped bow on the sand, a drawn sword lying in the foreground catching red light, distant riders seen from behind, faces not visible, deep crimson and violet sky, vertical 9:16, no text",
+   "motion": "drift",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ve o ucuz köle, Mısır'ın sultanı oldu.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Ama onu asıl büyük yapan taht değildi. Kahire'den Şam'a atlı bir posta kurdu: berid.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a stone relay station on a desert road at sunrise, a courier on a galloping horse arriving, seen from behind, face not visible, a fresh saddled horse waiting held by a groom seen from behind, carrier pigeons flying from a dovecote tower, leather message pouch, red and gold sky, long road stretching to distant hills, vertical 9:16, no text",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Her istasyonda taze bir at bekliyordu. Şam'daki haber, dört günde Kahire'deydi.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sınırdaki kaleleri onardı, kapılarına aslan armasını kazıttı. Bir zamanlar kusurlu denen o göz, artık iki cepheyi birden gözlüyordu.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a mighty restored Syrian frontier fortress on a cliff at dusk, a carved stone lion emblem above the main gate, a lone sultan in a red cloak standing on the battlements seen from behind, face not visible, looking toward distant hills where smoke rises on two horizons, torches on the walls, crimson and deep teal sky, vertical 9:16, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.45
+    ],
+    [
+     0.7,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Ucuz diye satılan bir köleydi. Moğolu da Haçlıyı da durduran sultan oldu. Aslan armalı sultan: Baybars.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Gözündeki kusur yüzünden geri çevrilen bir köle, nasıl Mısır'ın sultanı oldu?\n\nKıpçak bozkırından esir düşen Baybars, Kahire'de Memlük askeri olarak yetişti. Ayn Calut'ta öncü birliğin başındaydı; kaçıyormuş gibi yapıp Moğolları vadideki tuzağa çekti. Sultan olunca Kahire ile Şam arasına atlı posta (berid) kurdu, sınır kalelerini onardı ve Moğollara da Haçlılara da karşı durdu.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Baybars #AynCalut #Memlükler #İslamTarihi #Moğollar #Haçlılar #TarihHikayeleri #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Baybars I\" maddesi — https://islamansiklopedisi.org.tr/baybars-i",
+  "TDV İslâm Ansiklopedisi, \"Aynicâlût Savaşı\" maddesi — https://islamansiklopedisi.org.tr/aynicalut-savasi",
+  "TDV İslâm Ansiklopedisi, \"Berîd\" maddesi — https://islamansiklopedisi.org.tr/berid",
+  "Encyclopaedia Britannica, \"Baybars I\" — https://www.britannica.com/biography/Baybars-I",
+  "P. Thorau, The Lion of Egypt: Sultan Baybars I and the Near East in the Thirteenth Century (1992)"
+ ],
+ "summary": "Kıpçak bozkırında bir Moğol akınında esir düşen Baybars, gözündeki kusur yüzünden ucuza satıldı ve Kahire'de Memlük askeri olarak yetişti. Ayn Calut'ta öncü birliği yönetti; kaçıyormuş gibi yapıp Moğolları vadideki tuzağa çekti. Kutuz'un öldürülmesinden sonra (kaynaklara göre onda payı vardı) sultan oldu. Kahire–Şam arasında haberi dört günde taşıyan berid postasını kurdu, sınır kalelerini onardı ve Moğollara da Haçlılara da karşı durdu.",
+ "_factcheck": {
+  "changes": [],
+  "sources": [
+   "https://www.britannica.com/biography/Baybars-I",
+   "https://en.wikipedia.org/wiki/Baybars",
+   "https://www.gzt.com/mecra/kole-pazarindan-misir-sultanligina-3469404",
+   "https://en.wikipedia.org/wiki/Barid",
+   "https://archive.aramcoworld.com/issue/197604/the.appointed.rounds.htm",
+   "https://www.ancient-history-sites.com/?p=138723",
+   "https://dergipark.org.tr/tr/download/article-file/3806151"
+  ]
+ },
+ "_plan_key": "ayn-calut-2"
+}

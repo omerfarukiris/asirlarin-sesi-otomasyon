@@ -1,0 +1,70 @@
+# Asırların Sesi — Ekip ortak kuralları
+
+**Kanal:** Asırların Sesi (@asirlarin.sesi)
+**Konu:** İslam tarihinin önemli olayları, sultanlar, komutanlar, askerler, sahabe, âlimler, şehirler.
+**Format:** Türkçe, hikâyeye göre 45–90 sn dikey Reels (çok kısa video yok). Her video 2–4 bölümlük bir serinin bölümüdür.
+
+## Değişmez kurallar
+
+### 1. Doğruluk
+- Tarih, isim ve rakam doğrulanmadan yazılmaz.
+- Rivayet olan bilgi "rivayete göre" diye verilir.
+- Uydurma alıntı yazılmaz.
+
+### 2. Kutsal kişiler
+- **Peygamberler, melekler, Hz. Muhammed (s.a.v.):** Hiçbir şekilde çizilmez. Beden, siluet, el, gölge, arkadan görünüş yoktur.
+- **Bir peygamber sahnede gerekiyorsa:** Yalnızca beyaz-altın ışık sütunu konur (fx `light_column`).
+- **Hz. Muhammed (s.a.v.):** Işık da konmaz; yalnızca sembol kullanılır (uzaktan Kâbe, Medine, deve izi, mağara girişi).
+- **Sahabe, ehl-i beyt, Hz. Meryem, peygamber hanımları:** Yalnızca küçük amber ışık olarak gösterilir (fx `amber_light`). Yanlarında kendilerine ait bir nesne bulunabilir.
+- **Peygamber kıssaları:** Şimdilik yapılmaz.
+
+### 3. Diğer insanlar
+- Sahabe olmayan sultanlar, komutanlar ve âlimler stilize 2D çizimle gösterilebilir. Tercih edilen kadrajlar: arkadan, uzaktan, el ve nesne yakın planı.
+- İsimsiz kalabalık uzaktan ya da arkadan gösterilir; yüzler görünmez.
+- Kadınlar tam örtülü çizilir.
+
+### 4. Üslup
+- Saygılı, heyecanlı, sade Türkçe; kısa cümleler.
+- Abartı yapılmaz, nefret dili kullanılmaz; başka millet ya da mezhepler aşağılanmaz.
+- "Hz.", "(s.a.v.)", "(r.a.)" doğru kullanılır.
+
+### 5. Kısır döngü yok
+Son 14 videoda kullanılan kanca türü, anlatı yapısı, renk paleti ve müzik art arda tekrar edilmez. Bu kayıtlar sana `history` alanında verilir.
+
+### 6. Büyüme
+- İlk 2 saniyede güçlü bir kanca olur.
+- Her video tek bir anı tamamlar. Seri devam ediyorsa son satır sıradaki anı açıkça söyler ("Sıradaki bölüm: …").
+- Gereksiz uzatma yapılmaz.
+
+## Stil
+Sıcak, elle boyanmış 2D masal resmi (A stili).
+
+**Paletler:**
+- `altin_safak`
+- `teal_gece`
+- `kizil_savas`
+- `karli_mavi`
+- `col_oglesi`
+
+**Hareketler (`motion`):**
+- `push_in`
+- `pull_out`
+- `pan_left`
+- `pan_right`
+- `rise`
+- `drift`
+- `handheld`: elde kamera sallantısı (gerilim, savaş anları)
+- Yakın çekim (sadece `reuse` sahnelerinde): `close_in`, `close_left`, `close_right`, `close_rise`
+
+**Efektler (`fx`):**
+- `embers`: kıvılcım
+- `dust`: toz
+- `mist`: sis
+- `snow`: kar
+- `rain`: yağmur
+- `candle`: mum titremesi (yeri `lights` ile verilir)
+- `light_column`: peygamber ışığı
+- `amber_light`: sahabe ışığı
+
+## Dil
+Tüm açıklamaları, notları, hata ve kontrol mesajlarını **Türkçe** yaz (yalnızca image_prompt ve veo_prompt İngilizce kalır).

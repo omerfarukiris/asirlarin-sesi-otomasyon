@@ -1,0 +1,646 @@
+[
+ {
+  "n": 1,
+  "title": "Ceddin Deden",
+  "audio_id": "1155050359805115",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 2,
+  "title": "Ceddin Deden (Epic Version)",
+  "audio_id": "1418310622739837",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 3,
+  "title": "Kardan Aydınlık (Ceddin Deden)",
+  "audio_id": "900896804795506",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 4,
+  "title": "Osmanlı Mehter Marşı",
+  "audio_id": "641703009007853",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 5,
+  "title": "Yeniçeri Yemini",
+  "audio_id": "576052381176547",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 6,
+  "title": "Osmanlı Savaş Müziği",
+  "audio_id": "599464719704071",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 7,
+  "title": "Diriliş Ertuğrul – Yeniden Diriliş Müziği",
+  "audio_id": "1401009654030897",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 8,
+  "title": "Diriliş Ertuğrul – Kahraman",
+  "audio_id": "1512368253017055",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 9,
+  "title": "Kuruluş Osman – Han & Destan",
+  "audio_id": "1311282333756754",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 10,
+  "title": "Kuruluş Osman – Yemin",
+  "audio_id": "743125391458134",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 11,
+  "title": "Payitaht Abdülhamid (dizi)",
+  "audio_id": "498375763274999",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 12,
+  "title": "Payitaht Abdülhamid Jenerik (Instagram kütüphanesi, lisanslı)",
+  "audio_id": "3376996772399099",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 13,
+  "title": "Muhteşem Yüzyıl Dizi Müzikleri",
+  "audio_id": "428483850161922",
+  "mood": "destan",
+  "licensed": false,
+  "approved": null,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş"
+ },
+ {
+  "n": 14,
+  "title": "Kuruluş Osman – Miras (Bala Hatun)",
+  "audio_id": "1226706008776618",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "era": [
+   "Osmanlı",
+   "Selçuklu"
+  ],
+  "style": "marş",
+  "fav": true
+ },
+ {
+  "n": 15,
+  "title": "Ney – Kara Kışlar",
+  "audio_id": "33019302544380481",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 16,
+  "title": "Ney – Plevne Marşı",
+  "audio_id": "34621598510771830",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 17,
+  "title": "Ney ile Çanakkale Türküsü",
+  "audio_id": "242693201949127",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 18,
+  "title": "Ney – Zahit Bizi Tan Eyleme",
+  "audio_id": "597710115472504",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 19,
+  "title": "Hicaz Ud Taksimi",
+  "audio_id": "26154998247431075",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 20,
+  "title": "Nihavend Ud Taksimi",
+  "audio_id": "25697274053293821",
+  "mood": "huzun",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 21,
+  "title": "Rast Ud Taksimi",
+  "audio_id": "25956813330637965",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 22,
+  "title": "Huzur Veren Ney Sesi",
+  "audio_id": "28012887171739929",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 23,
+  "title": "Sami Yusuf – Nasimi",
+  "audio_id": "621836996678443",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 24,
+  "title": "Hasbi Rabbi (flüt)",
+  "audio_id": "306039285206407",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 25,
+  "title": "Tala'al Badru – Mesut Kurtis",
+  "audio_id": "682759237140878",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 26,
+  "title": "Esmaü'l Hüsna (Anatolians)",
+  "audio_id": "26905289482473945",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 27,
+  "title": "Yunus Emre Aşkın Yolculuğu Jenerik",
+  "audio_id": "1393233958698359",
+  "mood": "huzur",
+  "licensed": false,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 28,
+  "title": "Sol Cennetin Irmakları – Mike Block (ilahi ezgisi)",
+  "audio_id": "673290693096088",
+  "mood": "huzur",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 29,
+  "title": "Hicaz Sirto – Mike Block",
+  "audio_id": "325284018277910",
+  "mood": "huzur",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 30,
+  "title": "Rast Peşrevi – Mike Block",
+  "audio_id": "375564026466183",
+  "mood": "huzur",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 31,
+  "title": "Segah Peşrevi – Mike Block",
+  "audio_id": "2327166300652782",
+  "mood": "huzun",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 32,
+  "title": "Hijaz Taqsim – Jim Santi Owen",
+  "audio_id": "658899457775904",
+  "mood": "huzun",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 33,
+  "title": "Taqsim Nahawand – Jim Santi Owen",
+  "audio_id": "2331915213559269",
+  "mood": "huzun",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 34,
+  "title": "Lamma Bada Yatathanna",
+  "audio_id": "1754113254892971",
+  "mood": "huzur",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "n": 35,
+  "title": "Istanbul Sunset – Loga Ramin Torkian",
+  "audio_id": "2536578916631704",
+  "mood": "huzur",
+  "licensed": true,
+  "approved": true,
+  "uses": 0,
+  "style": "geleneksel",
+  "fav": true
+ },
+ {
+  "audio_id": "466362854890404",
+  "title": "Ancient History – Symphonic Planet",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ud, orkestral yaylılar, synth pedler, hafif perküsyon"
+ },
+ {
+  "audio_id": "803868469816632",
+  "title": "Pendulum – Apesaw",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar, epik sinematik perküsyon, bakır nefesliler"
+ },
+ {
+  "audio_id": "623011091439058",
+  "title": "Dawn At The Bazaar – Paul Fowler",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ud, ritmik vurmalı çalgılar (bendir/def)"
+ },
+ {
+  "audio_id": "382714362656666",
+  "title": "Sari Gelin – Mike Block",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ney, Ud, Akustik Gitar"
+ },
+ {
+  "audio_id": "543013104976449",
+  "title": "Patriotic Pride – Global Genius",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Keman solosu, orkestral yaylılar, piyano"
+ },
+ {
+  "audio_id": "933329764668111",
+  "title": "Deep Dark Secrets – Daria Novo",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar (kemanlar, çellolar, kontrbas)"
+ },
+ {
+  "audio_id": "1163911315798426",
+  "title": "Black Hole – Sam Marshall",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar, senfonik vurmalılar ve üflemeliler"
+ },
+ {
+  "audio_id": "223517409680274",
+  "title": "Waves of Infinity – Azam Ali",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Kadın vokal (vocalise), etnik ritmik vurmalılar (def/davul), epik yaylı/pad alty"
+ },
+ {
+  "audio_id": "2424209777799997",
+  "title": "Moon Night – Mike Block (Producer)",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Erhu / Yaylı Çalgı Solo"
+ },
+ {
+  "audio_id": "1441334259959349",
+  "title": "Aggressor – Sam Marshall",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar, sinematik savaş davulları, korno/pirinç çalgılar"
+ },
+ {
+  "audio_id": "948449740176870",
+  "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ney, ud, bendir/kudüm perküsyonu ve arka plan yaylı dronları"
+ },
+ {
+  "audio_id": "1583516402326404",
+  "title": "It's In The Air – TRC Orchestral, Vestevent",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar, ud tınıları, epik dramatik perküsyon"
+ },
+ {
+  "audio_id": "718752731950127",
+  "title": "Warrior – Loga Ramin Torkian",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Atmosferik sentetik padler, etnik telli çalgı tınıları, derin bas ve ağırdan gid"
+ },
+ {
+  "audio_id": "273270366672823",
+  "title": "A Prayer (feat. Yair Dalal & Faisal Zedan) – Jim Santi Owen",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ud / Mızraplı Telli Çalgı"
+ },
+ {
+  "audio_id": "348589539223330",
+  "title": "Muwashshah (feat. Yair Dalal) – Jim Santi Owen",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ud, Riq (Tef) / Geleneksel Perküsyon"
+ },
+ {
+  "audio_id": "1348389066012437",
+  "title": "My Dark Ritual – Daria Novo",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Akustik gitar, ney"
+ },
+ {
+  "audio_id": "519501373578252",
+  "title": "Kumite – Symphonic Planet",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Doğu makamlı keman solo, akustik gitar ritmi, sinematik yaylılar"
+ },
+ {
+  "audio_id": "1918782858501947",
+  "title": "Conquest – Symphonic Planet",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Sinematik perküsyon ve savaş davulları, senfonik orkestra yaylıları, bakır nefes"
+ },
+ {
+  "audio_id": "175150229737881",
+  "title": "Lareh (feat. Farzin Dehghan) – Mike Block (Producer)",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Keman solosu"
+ },
+ {
+  "audio_id": "2250028295262669",
+  "title": "Fisherman's Night Song – Mike Block (Producer)",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Akustik gitar, keman ve yaylılar"
+ },
+ {
+  "audio_id": "1421983721945227",
+  "title": "Fantastic Cello – Daria Novo",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Solo çello, orkestra yaylıları"
+ },
+ {
+  "audio_id": "5633166360128029",
+  "title": "Camera In The Attic – Apesaw",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Piyano, akustik gitar, orkestral yaylılar (keman, çello), ambiyans synth"
+ },
+ {
+  "audio_id": "4489870934582584",
+  "title": "Epic Adventure – Bloom",
+  "mood": "destan",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Orkestral yaylılar, epik davullar/vurmalılar, piyano, sinematik pirinç nefeslile"
+ },
+ {
+  "audio_id": "682087063881321",
+  "title": "Prayers – Dhruv Goel",
+  "mood": "huzun",
+  "style": "sinematik",
+  "approved": null,
+  "uses": 0,
+  "note": "Ney, sözsüz vokal mırıldanma, akustik gitar"
+ }
+]

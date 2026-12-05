@@ -1,0 +1,930 @@
+"""Huzur Notları otomasyonu — yönetici.
+
+Komutlar:
+  plan-week                 gelecek 7 günün 14 yayın yerini planla (stratejist)
+  produce [--date D] [--slot N] [--test]   günün videolarını üret ve Telegram'a onaya gönder
+  publish SLOT              onaylı videoyu yayınla (1=12:00, 2=20:00)
+  bot                       Telegram onay botu (sürekli çalışır)
+  analytics                 yayınlanan videoların performansını topla
+"""
+import argparse
+import datetime as dt
+import json
+import random
+import re
+import subprocess
+import sys
+import time
+import traceback
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from config import (CLOUD, DATA, ROOT, RUNS, SACRED_RULES, SLOTS, STYLE_PREFIX, TZ, load_json, redact, save_json)
+
+TZI = ZoneInfo(TZ)
+QUEUE = DATA / "queue.json"
+PLAN = DATA / "plan.json"
+HISTORY = DATA / "history.json"
+SERIES = DATA / "series.json"
+INSIGHTS = DATA / "insights.json"
+LIBRARY = DATA / "music" / "library.json"
+LOG = ROOT / "runs" / "huzur.log"
+
+
+def now():
+    return dt.datetime.now(TZI)
+
+
+def log(msg):
+    line = f"{now():%Y-%m-%d %H:%M:%S} {redact(str(msg))}"
+    print(line, flush=True)
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    with LOG.open("a") as f:
+        f.write(line + "\n")
+
+
+def notify(text):
+    try:
+        from publish import telegram
+        telegram.send_text(text)
+    except Exception as e:  # never crash on notification
+        log(f"notify failed: {e}")
+
+
+# ------------------------------------------------------------------ strategy
+def plan_week(start: dt.date | None = None, quiet=False):
+    from agents.llm import run_role
+    start = start or now().date()
+    hist = load_json(HISTORY, [])[-40:]
+    series = load_json(SERIES, {})
+    existing = [s for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] < start.isoformat()]
+    planned_part = {}
+    for s in existing:
+        planned_part[s["series_id"]] = max(planned_part.get(s["series_id"], 0), s["part"])
+    open_series = [dict(s, next_part=planned_part.get(s["id"], s["done"]) + 1) for s in series.values()
+                   if planned_part.get(s["id"], s["done"]) < s["parts"]]
+    upcoming = sorted({s["series_title"] for s in existing if s["date"] >= now().date().isoformat()})
+    task = json.dumps({
+        "start_date": start.isoformat(),
+        "dates": [(start + dt.timedelta(d)).isoformat() for d in range(7)],
+        "insights": load_json(INSIGHTS, {}).get("summary", []),
+        "history": hist, "open_series": open_series,
+        "already_planned_not_published": upcoming,
+        "topic_pool": (DATA / "konu_havuzu.md").read_text()[:12000],
+        "calendar": "2 Ocak 1492 Gırnata; 18 Mart 1915 Çanakkale; 29 Nisan 1916 Kut; 29 Mayıs 1453 İstanbul; "
+                    "26 Ağustos 1071 Malazgirt / 1922 Büyük Taarruz; 16 Eylül 1890 Ertuğrul Fırkateyni",
+    }, ensure_ascii=False)
+    plan = run_role("stratejist", task, tools=("WebSearch",), timeout=1200)
+    old = load_json(PLAN, {"slots": []})
+    keep = [s for s in old["slots"] if s["date"] < start.isoformat()]
+    plan["slots"] = keep + plan["slots"]
+    save_json(PLAN, plan)
+    for s in plan["slots"]:
+        series.setdefault(s["series_id"], {"id": s["series_id"], "title": s["series_title"],
+                                           "parts": s["parts"], "done": 0, "summaries": {}})
+    save_json(SERIES, series)
+    lines = [f"🗓 <b>Haftalık plan</b>\n{plan.get('week_note', '')}\n"]
+    for s in plan["slots"]:
+        if s["date"] >= start.isoformat():
+            lines.append(f"{s['date'][5:]} {SLOTS[str(s['slot'])]} · {s['series_title']} {s['part']}/{s['parts']}")
+    if not quiet:
+        notify("\n".join(lines))
+    log(f"planned {len(plan['slots'])} slots from {start}")
+    return plan
+
+
+def slot_plan(date: dt.date, slot: str):
+    plan = load_json(PLAN, {"slots": []})
+    hit = [s for s in plan["slots"] if s["date"] == date.isoformat() and str(s["slot"]) == slot]
+    if not hit:
+        plan_week(date)
+        return slot_plan(date, slot)
+    return hit[0]
+
+
+# ------------------------------------------------------------------ music
+def pick_music(mood, exclude=(), era=""):
+    """Rivals' most-watched Reels sit on soft, sad ney/ud/strings or a wordless ilahi under the voice,
+    and the owner liked our first list (ney, ud taksim, ilahi): those favourites come first, sad by
+    default. Cinematic tracks only now and then for battle stories; marches only for Ottoman/Seljuk.
+    Never one used in the last 10 posts or already offered for this video."""
+    lib = load_json(LIBRARY, [])
+    recent = {h.get("music_id") for h in load_json(HISTORY, [])[-10:]}
+    blocked = set(exclude) | recent
+    ok = [m for m in lib if m.get("approved") is not False and m["audio_id"] not in blocked
+          and (not m.get("era") or any(e.lower() in (era or "").lower() for e in m["era"]))]
+    if not ok:
+        ok = [m for m in lib if m.get("approved") is not False and m["audio_id"] not in set(exclude) - recent]
+    favs = [m for m in ok if m.get("fav")]
+    want = ["huzur", "huzun"] if mood == "huzur" else ["huzun", "huzur"]
+    if mood in ("destan", "gerilim") and random.random() < 0.2:  # sometimes a cinematic score for battles
+        pool = [m for m in ok if m.get("style") == "sinematik" and m["mood"] in ("destan", "huzun")]
+        if pool:
+            return random.choice(pool)
+    for moods in (want[:1], want, None):
+        pool = [m for m in (favs or ok) if moods is None or m["mood"] in moods]
+        if pool:
+            return random.choice(pool)
+    return random.choice(ok) if ok else None
+
+
+# ------------------------------------------------------------------ production
+def edit_flow(script, sp, prev_summary):
+    """Story editor pass: make the narration flow for a listener who knows nothing (no new facts)."""
+    from agents.llm import run_role
+    try:
+        out = run_role("akis_editoru", json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
+                                                   "senaryo": script}, ensure_ascii=False), timeout=900)
+        new = out.get("script") or {}
+        same = len(new.get("scenes", [])) == len(script["scenes"]) and all(
+            a.get("image_prompt") == b.get("image_prompt") and a.get("reuse") == b.get("reuse")
+            for a, b in zip(new["scenes"], script["scenes"]))
+        if not same:
+            log("flow edit changed the scene layout; keeping the visuals, taking only narration")
+            if len(new.get("scenes", [])) != len(script["scenes"]):
+                return script
+            for a, b in zip(script["scenes"], new["scenes"]):
+                a["narration"] = b["narration"]
+            new = dict(script, summary=new.get("summary", script.get("summary")))
+        log(f"flow edit: {'; '.join(out.get('diagnosis', []))[:300]}")
+        return new
+    except Exception as e:
+        log(f"flow edit skipped: {e}")
+        return script
+
+
+def write_script(sp, prev_summary):
+    from agents.llm import run_role
+    hist = load_json(HISTORY, [])[-14:]
+    when = "bu akşam" if str(sp["slot"]) == "1" else "yarın"
+    task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary, "sonraki_bolum_zamani": when,
+                       "history": [{k: h.get(k) for k in ("hook_type", "structure", "palette", "title")} for h in hist]},
+                      ensure_ascii=False)
+    script = edit_flow(run_role("senarist", task, timeout=900), sp, prev_summary)
+    for attempt in range(2):
+        chk = run_role("dogrulayici", json.dumps(script, ensure_ascii=False),
+                       tools=("WebSearch", "WebFetch"), timeout=1500)
+        if chk.get("ok"):
+            script = chk["script"]
+            script["_factcheck"] = {"changes": chk.get("changes", []), "sources": chk.get("sources_checked", [])}
+            return script
+        log(f"factcheck rejected: {chk.get('reason')}")
+        script = edit_flow(run_role("senarist", task + f"\n\nÖnceki taslak reddedildi: {chk.get('reason')}",
+                                    timeout=900), sp, prev_summary)
+    raise RuntimeError("script failed fact-check twice")
+
+
+def make_images(script, run: Path):
+    from agents.llm import run_role
+    from media import gemini
+    palette = script.get("palette", "")
+    scenes = script["scenes"]
+    for i, sc in enumerate(scenes):
+        reuse = sc.get("reuse")
+        if reuse and 1 <= int(reuse) <= i and scenes[int(reuse) - 1].get("image"):
+            sc["image"] = scenes[int(reuse) - 1]["image"]  # close-up from an earlier painting, no cost
+            continue
+        out = run / f"s{i + 1}.png"
+        if sc.get("image") == out.name and out.exists():
+            continue
+        if not sc.get("image_prompt"):
+            raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
+        prompt = f"{STYLE_PREFIX}Palette: {palette}. {SACRED_RULES}\nScene: {sc['image_prompt']}"
+        refs = [run / "s1.png"] if i > 0 and (run / "s1.png").exists() else []
+        for attempt in range(3):
+            try:
+                gemini.image(prompt + ("\nKeep the same painting style as the reference image." if refs else ""),
+                             out, refs=refs)
+            except RuntimeError as e:
+                log(f"image {i + 1} error: {e}")
+                prompt += "\nSafe, respectful, no people's faces."
+                continue
+            qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
+                          tools=("Read",), timeout=300)
+            if qa.get("ok"):
+                break
+            log(f"image {i + 1} QA fail: {qa.get('problems')}")
+            prompt += "\n" + qa.get("fix_hint", "")
+        else:
+            if not out.exists():
+                raise RuntimeError(f"image {i + 1} failed")
+        sc["image"] = out.name
+
+
+def make_veo(script, run: Path, part=1):
+    from media import budget, gemini
+    if not budget.omni_allowed(part):
+        log("canlı sahne atlandı: " + ("sadece 1. bölümde var" if part > 1 else "bütçe resimlere ayrıldı"))
+        return
+    for i, sc in enumerate(script["scenes"]):
+        if sc.get("veo_file") and (run / sc["veo_file"]).exists():
+            return
+        if sc.get("veo"):
+            try:
+                gemini.video_from_image(run / sc["image"],
+                                        sc.get("veo_prompt", "") + " Keep the exact hand-painted style. "
+                                        "No text, no dialogue, no music. Faces never visible.",
+                                        run / f"s{i + 1}_veo.mp4")
+                sc["veo_file"] = f"s{i + 1}_veo.mp4"
+            except Exception as e:
+                log(f"veo skipped: {e}")
+            return
+
+
+def record_voice(script, run: Path):
+    """Voice for a script; reuses voice.mp3 recorded earlier (voice bank) when the text is unchanged."""
+    from media import voice
+    text = " ".join(sc["narration"].strip() for sc in script["scenes"])
+    vj = load_json(run / "voice.json", None)
+    if vj and vj.get("text") == text and (run / "voice.mp3").exists():
+        return vj["words"]
+    words = voice.tts(text, run / "voice.mp3")
+    save_json(run / "voice.json", {"text": text, "words": words, "made": now().isoformat()})
+    return words
+
+
+def build_storyboard(script, run: Path):
+    from media import voice
+    texts = [sc["narration"].strip() for sc in script["scenes"]]
+    words = record_voice(script, run)
+    counts = [len([w for w in re.sub(r"\[[^\]]*\]", " ", t).split() if re.search(r"\w", w)]) for t in texts]
+    off, scenes, idx = 0.4, [], 0
+    for i, (sc, n) in enumerate(zip(script["scenes"], counts)):
+        start = 0.0 if i == 0 else off + words[min(idx, len(words) - 1)]["s"] - 0.15
+        idx += n
+        scenes.append({"image": sc["image"], "veo": sc.get("veo_file"), "start": round(start, 2),
+                       "motion": sc.get("motion", "drift"), "focus": sc.get("focus", [0.5, 0.5]),
+                       "fx": sc.get("fx", []), "lights": sc.get("lights", [])})
+    for a, b in zip(scenes, scenes[1:]):
+        a["end"] = b["start"]
+    scenes[-1]["end"] = off + words[-1]["e"] + 1.6
+    sb = {"title": script["title"][:24], "badge": script.get("badge", ""), "audio": "voice.mp3",
+          "offset": off, "tail": 1.6, "words": words, "scenes": scenes}
+    save_json(run / "storyboard.json", sb)
+    return sb
+
+
+def auto_checks(video: Path):
+    probe = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=width,height",
+                                       "-of", "json", str(video)], capture_output=True, text=True).stdout)
+    dur = float(probe["format"]["duration"])
+    w, h = probe["streams"][0]["width"], probe["streams"][0]["height"]
+    ebu = subprocess.run(["ffmpeg", "-i", str(video), "-af", "ebur128", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", ebu)
+    lufs = float(m[-1]) if m else -99
+    problems = []
+    if not 25 <= dur <= 80:
+        problems.append(f"süre {dur:.1f}s")
+    if (w, h) != (1080, 1920):
+        problems.append(f"boyut {w}x{h}")
+    if not -18 <= lufs <= -12:
+        problems.append(f"ses {lufs} LUFS")
+    return {"duration": round(dur, 1), "lufs": lufs, "problems": problems}
+
+
+def get_script(sp, run: Path, force=False):
+    """Existing script for this plan slot, or a new one (then old images/clips/voice are dropped)."""
+    key = f"{sp['series_id']}-{sp['part']}"
+    old = load_json(run / "script.json", None)
+    if old and not force and old.get("_plan_key") == key:
+        log("reusing existing script")
+        return old
+    series = load_json(SERIES, {})
+    s = series.get(sp["series_id"], {})
+    prev = (s.get("summaries", {}).get(str(sp["part"] - 1))
+            or s.get("drafts", {}).get(str(sp["part"] - 1), ""))
+    script = write_script(sp, prev)
+    script["_plan_key"] = key
+    for pat in ("s*.png", "s*_veo.mp4", "voice.mp3", "voice.json"):
+        for f in run.glob(pat):
+            f.unlink()
+    save_json(run / "script.json", script)
+    series = load_json(SERIES, {})
+    if sp["series_id"] in series:  # draft summary so later parts can be written before this one airs
+        series[sp["series_id"]].setdefault("drafts", {})[str(sp["part"])] = script.get("summary", "")
+        save_json(SERIES, series)
+    return script
+
+
+def produce_one(date: dt.date, slot: str, test=False, item_id=None):
+    from media.render import render
+    sp = slot_plan(date, slot)
+    run = RUNS / date.isoformat() / f"slot{slot}"
+    run.mkdir(parents=True, exist_ok=True)
+    series = load_json(SERIES, {})
+    log(f"produce {date} slot{slot}: {sp['series_title']} {sp['part']}/{sp['parts']}")
+    script = get_script(sp, run, force=bool(item_id))
+    script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
+    save_json(run / "script.json", script)
+    if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
+        make_images(script, run)
+    make_veo(script, run, part=sp["part"])
+    save_json(run / "script.json", script)
+    build_storyboard(script, run)
+    video = run / "reel.mp4"
+    render(run / "storyboard.json", video)
+    chk = auto_checks(video)
+    if chk["problems"]:
+        log(f"auto-check problems: {chk['problems']}")
+    music = pick_music(script.get("mood", "huzun"), era=sp.get("era", ""))
+    caption = script["caption"]
+    if "yapay zek" not in caption.lower():
+        caption += "\n\nYapay zekâ ile görselleştirilmiştir."
+    if not item_id:  # ids are date-slot; never take over another video's record (dates were shifted once)
+        item_id = f"{date.isoformat()}-{slot}"
+        while any(i["id"] == item_id and (i["date"], i["slot"]) != (date.isoformat(), slot)
+                  for i in load_json(QUEUE, [])):
+            item_id += "b"
+    item = {"id": item_id, "date": date.isoformat(), "slot": slot,
+            "publish_at": f"{date.isoformat()} {SLOTS[slot]}", "slot_label": ("🧪 TEST · " if test else "") +
+            f"{date:%d.%m} {SLOTS[slot]}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
+            "series_id": sp["series_id"], "part": sp["part"], "video": str(video), "caption": caption,
+            "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp,
+            "script_meta": {k: script.get(k) for k in ("hook_type", "structure", "palette", "mood", "title", "summary")}}
+    item["video"] = str(video.relative_to(ROOT))
+    if CLOUD:  # the runner is thrown away: keep the upload copy for the publish run
+        from publish import instagram
+        item["video_asset"] = f"{item['id']}.mp4"
+        asset_put(instagram._ig_copy(video, 0), item["video_asset"])
+    q = [i for i in load_json(QUEUE, []) if i["id"] != item["id"]]
+    q.append(item)
+    save_json(QUEUE, q)
+    return item
+
+
+def produce(date: dt.date, slots=("1", "2"), test=False):
+    from publish import telegram
+    for slot in slots:
+        try:
+            item = produce_one(date, slot, test=test)
+            item = telegram.send_for_approval(item)
+            q = load_json(QUEUE, [])
+            for i, x in enumerate(q):
+                if x["id"] == item["id"]:
+                    q[i] = item
+            save_json(QUEUE, q)
+            log(f"sent for approval: {item['id']}")
+        except Exception as e:
+            log(f"produce slot{slot} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
+            notify(f"⚠️ {date:%d.%m} {SLOTS[slot]} videosu üretilemedi: {redact(str(e))[:300]}\n"
+                   "Bir sonraki denemede tekrar denenecek.")
+
+
+# ------------------------------------------------------------------ publishing
+def publish_slot(slot: str, date: dt.date | None = None):
+    fh = _lock(DATA / ".publish.lock")  # never two uploads of the same video at once (tick + manual)
+    if not fh:
+        log("publish already running")
+        return
+    try:
+        _publish_slot(slot, date)
+    finally:
+        fh.close()
+
+
+def _publish_slot(slot: str, date: dt.date | None = None):
+    from publish import instagram
+    date = date or now().date()
+    q = load_json(QUEUE, [])
+    key = lambda i: (i["date"], i["slot"])  # noqa: E731
+    due = sorted((i for i in q if not i.get("test") and i["state"] == "approved"
+                  and key(i) <= (date.isoformat(), slot)
+                  and i.get("retry_after", "") <= now().isoformat()), key=key)
+    own = next((i for i in q if i["date"] == date.isoformat() and i["slot"] == slot and not i.get("test")), None)
+    if own and own["state"] in ("sent", "produced"):
+        notify(f"⏳ <b>{own['title']}</b> henüz onaylanmadı, yayınlanmadı. "
+               "Onaylarsan bir sonraki yayın saatinde gider.")
+    if not due:
+        log(f"publish slot{slot}: nothing approved")
+        return
+    item = due[0]  # oldest approved video first; the rest waits for the next slot
+    try:
+        pend = item.get("pending_container")  # uploaded earlier, Instagram may still be processing it
+        if pend and pend.get("at", "") < (now() - dt.timedelta(hours=23)).isoformat():
+            pend = None  # containers expire after 24 h
+        if pend:
+            code, _ = instagram.status(pend["id"])
+            stuck = code == "IN_PROGRESS" and pend.get("at", "") < (now() - dt.timedelta(hours=3)).isoformat()
+            if code in ("ERROR", "EXPIRED") or stuck:
+                log(f"container {pend['id']} {'stuck 3h+' if stuck else code}; uploading again")
+                pend = None
+        if not pend:
+            cid = instagram.start_container(local_video(item), item["caption"],
+                                            audio_id=(item.get("music") or {}).get("audio_id"))
+            pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
+            save_json(QUEUE, q)
+            code = None
+            for _ in range(10):  # usually ready in under a minute
+                time.sleep(30)
+                code, _ = instagram.status(cid)
+                if code != "IN_PROGRESS":
+                    break
+        if code == "IN_PROGRESS":  # Instagram is slow today: check again in 10 min, never upload twice
+            item["retry_after"] = (now() + dt.timedelta(minutes=10)).isoformat()
+            if not item.get("slow_notified"):
+                item["slow_notified"] = True
+                notify(f"⏳ {item['title']}: Instagram videoyu yavaş işliyor. Hazır olunca kendiliğinden yayınlanacak.")
+            save_json(QUEUE, q)
+            log(f"publish: container {pend['id']} still processing, will check again")
+            return
+        if code != "FINISHED":
+            item.pop("pending_container", None)
+            raise RuntimeError(f"container {code}")
+        res = instagram.publish(pend["id"])
+    except Exception as e:
+        tries = item.get("publish_tries", 0) + 1
+        item["publish_tries"] = tries
+        if tries < 8:  # Meta side hiccups: stay approved, retry in 30 min (tick), tell the user once
+            item["retry_after"] = (now() + dt.timedelta(minutes=30)).isoformat()
+            if tries == 1:
+                notify(f"⚠️ Instagram yüklemeyi şimdilik kabul etmedi ({item['title']}). "
+                       "30 dakikada bir tekrar deneyeceğim.")
+        else:
+            item["state"] = "failed"
+            notify(f"🚨 Yayın 8 denemede de olmadı ({item['title']}): {redact(str(e))[:300]}")
+        save_json(QUEUE, q)
+        log(f"publish failed (try {tries}): {e}")
+        return
+    if item.get("video_asset"):
+        asset_del(item["video_asset"])
+    item.update(state="published", media_id=res["media_id"], permalink=res["permalink"],
+                published_at=now().isoformat())
+    save_json(QUEUE, q)
+    record_history(item)
+    notify(f"✅ Yayında: <b>{item['title']}</b>\n{res['permalink']}")
+    log(f"published {item['id']} -> {res['permalink']}")
+
+
+def record_history(item):
+    hist = load_json(HISTORY, [])
+    meta = item.get("script_meta", {})
+    hist.append({"date": item["date"], "slot": item["slot"], "series_id": item["series_id"], "part": item["part"],
+                 "title": meta.get("title"), "category": item["plan"].get("category"), "era": item["plan"].get("era"),
+                 "hook_type": meta.get("hook_type"), "structure": meta.get("structure"),
+                 "palette": meta.get("palette"), "mood": meta.get("mood"),
+                 "music_id": (item.get("music") or {}).get("audio_id"), "media_id": item.get("media_id")})
+    save_json(HISTORY, hist)
+    series = load_json(SERIES, {})
+    s = series.get(item["series_id"])
+    if s:
+        s["done"] = max(s["done"], item["part"])
+        s["summaries"][str(item["part"])] = meta.get("summary", "")
+        save_json(SERIES, series)
+    lib = load_json(LIBRARY, [])
+    for m in lib:
+        if item.get("music") and m["audio_id"] == item["music"]["audio_id"]:
+            m["uses"] += 1
+    save_json(LIBRARY, lib)
+
+
+# ------------------------------------------------------------------ analytics
+def analytics():
+    from publish import instagram
+    q = load_json(QUEUE, [])
+    data = load_json(INSIGHTS, {"videos": {}, "summary": []})
+    for item in q:
+        if item.get("state") != "published":
+            continue
+        age_h = (now() - dt.datetime.fromisoformat(item["published_at"])).total_seconds() / 3600
+        rec = data["videos"].setdefault(item["media_id"], {"title": item["title"], "plan": item["plan"],
+                                                            "meta": item.get("script_meta")})
+        for mark in (24, 72):
+            if age_h >= mark and str(mark) not in rec:
+                try:
+                    rec[str(mark)] = instagram.insights(item["media_id"])
+                except Exception as e:
+                    log(f"insights failed {item['media_id']}: {e}")
+    rows = []
+    for mid, rec in data["videos"].items():
+        m = rec.get("72") or rec.get("24")
+        if m:
+            reach = max(m.get("reach") or 1, 1)
+            rows.append({"title": rec["title"], "category": rec["plan"].get("category"),
+                         "hook": (rec.get("meta") or {}).get("hook_type"), "views": m.get("views"),
+                         "avg_watch_s": round((m.get("ig_reels_avg_watch_time") or 0) / 1000, 1),
+                         "shares_per_reach": round((m.get("shares") or 0) / reach, 4),
+                         "saves_per_reach": round((m.get("saved") or 0) / reach, 4)})
+    data["summary"] = rows[-30:]
+    save_json(INSIGHTS, data)
+    log(f"analytics: {len(rows)} videos")
+    if now().weekday() == 6 and rows:
+        best = sorted(rows, key=lambda r: r["views"] or 0, reverse=True)[:3]
+        notify("📊 <b>Haftalık özet</b>\n" + "\n".join(
+            f"• {r['title']}: {r['views']} izlenme, ort. {r['avg_watch_s']} sn" for r in best))
+
+
+# ------------------------------------------------------------------ health & watchdog
+STATE = DATA / "state.json"
+LOCK = DATA / ".produce.lock"
+
+
+def health_report(send=True):
+    """Check every external dependency; return list of problems (and notify)."""
+    problems, info = [], []
+    try:
+        from publish import instagram
+        qd = instagram.quota()
+        info.append(f"Instagram: bağlı, bugünkü kota {qd.get('quota_usage', 0)}/100")
+    except Exception as e:
+        problems.append(f"Instagram bağlantısı: {redact(str(e))[:120]}")
+    try:
+        from media import voice
+        left, reset = voice.subscription()
+        info.append(f"ElevenLabs: {left:,} kredi kaldı (yenilenme {reset:%d.%m})" if reset else f"ElevenLabs: {left:,} kredi")
+        info.append(bank_status())
+        nxt = [(now().date() + dt.timedelta(k)).isoformat() for k in range(3)]
+        need = sum(1 for d in nxt for sl in ("1", "2") if not (RUNS / d / f"slot{sl}" / "voice.mp3").exists())
+        if left < need * VOICE_CREDITS:
+            problems.append(f"ElevenLabs kredisi önümüzdeki 3 günün seslerine yetmiyor ({left:,} kredi)")
+    except Exception as e:
+        problems.append(f"ElevenLabs: {redact(str(e))[:120]}")
+    try:
+        from media import gemini
+        spend = load_json(DATA / "spend.json", {}).get(now().strftime("%Y-%m"), {})
+        from media import budget
+        info.append(f"Gemini bu ay: görsel ${spend.get('image', 0):.2f}, canlı sahne ${spend.get('video', 0):.2f}")
+        info += budget.status_lines()
+        if budget.gemini_left() < 4:
+            problems.append(f"Gemini bakiyesi azaldı (≈${budget.gemini_left():.2f}). Bitince görsel üretilemez.")
+    except Exception as e:
+        problems.append(f"Gemini: {redact(str(e))[:120]}")
+    if now().date() >= dt.date(2026, 12, 19):
+        info.append("Hatırlatma: Instagram görünen adı artık 'Asırların Sesi' yapılabilir (Claude'a söyle).")
+    meta_exp = dt.date(2027, 3, 5)
+    days = (meta_exp - now().date()).days
+    if days <= 14:
+        problems.append(f"Meta veri erişimi {days} gün içinde yenilenmeli (Graph API Explorer)")
+    plan = load_json(PLAN, {"slots": []})
+    last = max((s["date"] for s in plan["slots"]), default="")
+    info.append(f"Plan son tarihi: {last or 'yok'}")
+    if send and problems:
+        notify("🚨 <b>Sistem uyarısı</b>\n" + "\n".join(f"• {p}" for p in problems))
+    return problems, info
+
+
+BANK = DATA / "bank.json"
+BANK_PER_DAY = 5          # voices recorded in advance per day
+CLOUD_BANK_PER_DAY = 2    # cloud minutes are limited (GitHub Actions free tier)
+VOICE_CREDITS = 1100      # ~1 min narration (eleven_v3 ≈ 1 credit per character)
+
+
+JOBS = []  # cloud mode: heavy work queued here and run in this same process after tick
+
+
+def _spawn(*args):
+    """Run heavy work in its own process so tick (publishing) never waits for it.
+    In the cloud there is no background: queue it for the end of this run."""
+    if CLOUD:
+        JOBS.append(list(args))
+        return
+    with open(RUNS / "launchd.log", "a") as out:
+        subprocess.Popen(["/usr/bin/caffeinate", "-i", sys.executable, str(Path(__file__).resolve()), *args],
+                         cwd=str(ROOT), stdout=out, stderr=subprocess.STDOUT, start_new_session=True)
+
+
+def run_jobs():
+    while JOBS:
+        cmd, *args = JOBS.pop(0)
+        try:
+            if cmd == "produce-due":
+                produce_due(args)
+            elif cmd == "redo":
+                redo(args[0])
+            elif cmd == "bank":
+                voice_bank(CLOUD_BANK_PER_DAY if CLOUD else BANK_PER_DAY)
+        except Exception as e:
+            log(f"job {cmd} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
+            notify(f"🚨 <b>Hata</b> ({cmd}): {redact(str(e))[:300]}")
+
+
+# ------------------------------------------------------------------ video storage (cloud)
+ASSET_TAG = "videolar"
+
+
+def _gh(*args, check=True):
+    return subprocess.run(["gh", "release", *args], cwd=ROOT, capture_output=True, text=True, check=check)
+
+
+def asset_put(path, name):
+    """Keep the Instagram copy of a video between cloud runs (private repo release asset)."""
+    if _gh("view", ASSET_TAG, check=False).returncode != 0:
+        _gh("create", ASSET_TAG, "--title", "Videolar (otomatik)", "--notes", "Yayın bekleyen videolar")
+    tmp = Path(path).with_name(name)
+    if tmp != Path(path):
+        import shutil
+        shutil.copy(path, tmp)
+    _gh("upload", ASSET_TAG, str(tmp), "--clobber")
+
+
+def asset_del(name):
+    _gh("delete-asset", ASSET_TAG, name, "-y", check=False)
+
+
+def local_video(item):
+    """The file to upload: master if present here, else its Instagram copy, else the stored asset."""
+    run = RUNS / item["date"] / f"slot{item['slot']}"
+    for p in (Path(item["video"]), ROOT / item["video"], run / "reel.mp4", run / "reel_ig0.mp4"):
+        if p.exists():
+            return str(p)
+    if item.get("video_asset"):
+        run.mkdir(parents=True, exist_ok=True)
+        _gh("download", ASSET_TAG, "-p", item["video_asset"], "-D", str(run), "--clobber")
+        got = run / item["video_asset"]
+        dest = run / "reel_ig0.mp4"
+        got.rename(dest)
+        return str(dest)
+    raise FileNotFoundError(f"video yok: {item['id']}")
+
+
+def _lock(path=None):
+    import fcntl
+    fh = open(path or LOCK, "w")
+    try:
+        fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        return fh
+    except BlockingIOError:
+        fh.close()
+        return None
+
+
+def produce_due(dates):
+    fh = _lock()
+    if not fh:
+        log("produce already running")
+        return
+    with fh:
+        for d in dates:
+            _produce_missing(dt.date.fromisoformat(d) if isinstance(d, str) else d)
+
+
+def _produce_missing(date):
+    if True:  # kept indentation
+        missing = [s for s in ("1", "2") if not any(i["date"] == date.isoformat() and i["slot"] == s
+                                                     and not i.get("test") for i in load_json(QUEUE, []))]
+        if missing:
+            notify(f"🎬 {date:%d.%m} videoları üretiliyor ({len(missing)} adet)…")
+            produce(date, tuple(missing))
+
+
+def LOCK_BUSY():
+    fh = _lock()
+    if fh:
+        fh.close()
+        return False
+    return True
+
+
+def voice_bank(limit=BANK_PER_DAY):
+    """Use ElevenLabs credits before the monthly reset: write, fact-check and voice upcoming episodes
+    in advance (images/video are made later, near the air date). Keeps enough credits for every
+    in-cycle episode that has no voice yet."""
+    from media import voice
+    fh = _lock()
+    if not fh:
+        log("bank: production running, later")
+        return 0
+    with fh:
+        save_json(BANK, dict(load_json(BANK, {}), date=now().date().isoformat()))
+        today = now().date()
+        done, d, slot = 0, today + dt.timedelta(days=2), "1"   # today/tomorrow: normal production
+        while done < limit and d <= today + dt.timedelta(days=75):
+            run = RUNS / d.isoformat() / f"slot{slot}"
+            if not (run / "voice.mp3").exists():
+                left, reset = voice.subscription()
+                if not reset:
+                    break
+                unvoiced_in_cycle = sum(
+                    1 for k in range((reset - today).days) for sl in ("1", "2")
+                    if not (RUNS / (today + dt.timedelta(k)).isoformat() / f"slot{sl}" / "voice.mp3").exists())
+                spare = left - unvoiced_in_cycle * VOICE_CREDITS - 4000
+                if left < VOICE_CREDITS + 1000 or (d >= reset and spare < VOICE_CREDITS):
+                    log(f"bank: stop at {d} (left {left}, spare {spare})")
+                    break
+                plan = load_json(PLAN, {"slots": []})
+                if not any(s["date"] == d.isoformat() for s in plan["slots"]):
+                    last = max(s["date"] for s in plan["slots"])
+                    plan_week(dt.date.fromisoformat(last) + dt.timedelta(days=1), quiet=True)
+                hit = [s for s in load_json(PLAN, {"slots": []})["slots"]
+                       if s["date"] == d.isoformat() and str(s["slot"]) == slot]
+                if not hit:
+                    log(f"bank: no plan for {d} slot{slot}")
+                    break
+                run.mkdir(parents=True, exist_ok=True)
+                script = get_script(hit[0], run)
+                record_voice(script, run)
+                done += 1
+                log(f"bank: voiced {d} slot{slot} ({hit[0]['series_title']} {hit[0]['part']}/{hit[0]['parts']})")
+            d, slot = (d, "2") if slot == "1" else (d + dt.timedelta(days=1), "1")
+        b = load_json(BANK, {})
+        b["voiced_total"] = b.get("voiced_total", 0) + done
+        save_json(BANK, b)
+        return done
+
+
+def bank_status():
+    voiced = sorted(p.parent.parent.name for p in RUNS.glob("20*/slot*/voice.mp3"))
+    future = [v for v in voiced if v > now().date().isoformat()]
+    return f"Ses bankası: {len(future)} bölümün sesi hazır" + (f" ({future[-1][8:]}.{future[-1][5:7]}'e kadar)" if future else "")
+
+
+def tick():
+    """Run every 10 min and at login/wake: do whatever is due. Safe to run repeatedly."""
+    st = load_json(STATE, {})
+    t = now()
+    today = t.date().isoformat()
+
+    # 1) publishing: due slots whose time has passed and are not yet handled
+    for slot, hhmm in SLOTS.items():
+        key = f"pub-{today}-{slot}"
+        if t.strftime("%H:%M") >= hhmm and not st.get(key):
+            st[key] = t.isoformat()
+            save_json(STATE, st)
+            publish_slot(slot)
+
+    # 1b) late approvals: approved after its time passed -> publish now (10:00-22:30, 2h gap between posts)
+    last_pub = max((i.get("published_at", "") for i in load_json(QUEUE, [])), default="")
+    gap_ok = not last_pub or (t - dt.datetime.fromisoformat(last_pub)).total_seconds() > 7200
+    late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test")
+            and i.get("retry_after", "") <= t.isoformat()
+            and f"{i['date']} {SLOTS[i['slot']]}" <= t.strftime("%Y-%m-%d %H:%M")]
+    if late and gap_ok and "10:00" <= t.strftime("%H:%M") <= "22:30":
+        publish_slot(late[0]["slot"], dt.date.fromisoformat(late[0]["date"]))
+
+    # 2) weekly plan: keep at least 3 days ahead
+    plan = load_json(PLAN, {"slots": []})
+    last = max((s["date"] for s in plan["slots"]), default="")
+    if last < (t.date() + dt.timedelta(days=3)).isoformat() and st.get("plan-try") != today:
+        st["plan-try"] = today
+        save_json(STATE, st)
+        plan_week(dt.date.fromisoformat(last) + dt.timedelta(days=1) if last >= today else t.date())
+
+    # 3) production: as soon as the Mac is on, make tomorrow's videos (and today's if missing)
+    due = []
+    for d in (t.date(), t.date() + dt.timedelta(days=1)):
+        if d == t.date() and t.strftime("%H:%M") >= SLOTS["2"]:
+            continue
+        key = f"prod-{d.isoformat()}"
+        tries = st.get(key, 0)
+        have = [i for i in load_json(QUEUE, []) if i["date"] == d.isoformat() and not i.get("test")]
+        planned = [s for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == d.isoformat()]
+        if planned and len(have) < 2 and tries < 3:
+            st[key] = tries + 1
+            save_json(STATE, st)
+            due.append(d.isoformat())
+    if due:
+        _spawn("produce-due", *due)
+    # 3b) voice bank: once a day when nothing else is due, record upcoming voices before the credits reset
+    elif load_json(BANK, {}).get("date") != today and not LOCK_BUSY():
+        _spawn("bank")
+
+    # 4) analytics once a day after 22:00 (or the next time the Mac is on)
+    if st.get("analytics") != today and t.hour >= 22 or st.get("analytics", "") < (t.date() - dt.timedelta(days=1)).isoformat():
+        st["analytics"] = today
+        save_json(STATE, st)
+        analytics()
+
+    # 5) daily health check (once per day)
+    if st.get("health") != today:
+        st["health"] = today
+        save_json(STATE, st)
+        health_report()
+
+
+# ------------------------------------------------------------------ bot
+HELP = ("<b>Komutlar</b>\n/durum – son videoların durumu\n/plan – önümüzdeki yayınlar\n"
+        "/saglik – sistem kontrolü (krediler, bağlantılar)\n/uret – yarının videolarını şimdi üret\n"
+        "/log – son hata kayıtları\n/yardim – bu liste")
+
+
+def _bot_handlers():
+    from publish import telegram
+
+    def on_music(item):
+        tried = item.setdefault("music_tried", [])
+        cur = (item.get("music") or {}).get("audio_id")
+        if cur and cur not in tried:
+            tried.append(cur)
+        new = pick_music(item.get("script_meta", {}).get("mood", "huzun"), exclude=tried,
+                         era=(item.get("plan") or {}).get("era", ""))
+        if new:
+            tried.append(new["audio_id"])
+        return new or item.get("music")
+
+    def spawn(*args):
+        if CLOUD:
+            JOBS.append(list(args))
+            return
+        subprocess.Popen([sys.executable, str(ROOT / "huzur.py"), *args], cwd=ROOT,
+                         stdout=open(RUNS / "spawn.log", "a"), stderr=subprocess.STDOUT)
+
+    def on_redo(item):
+        spawn("redo", item["id"])
+
+    def on_text(text):
+        t = text.strip().lower().split("@")[0]
+        if t in ("/durum", "durum"):
+            q = load_json(QUEUE, [])[-6:]
+            telegram.send_text("\n".join(f"{i['slot_label']} · {i['title']} → {i['state']}" for i in q) or "Kuyruk boş")
+        elif t == "/plan":
+            plan = load_json(PLAN, {"slots": []})
+            today = now().date().isoformat()
+            telegram.send_text("\n".join(f"{s['date'][5:]} {SLOTS[str(s['slot'])]} · {s['series_title']} "
+                                         f"{s['part']}/{s['parts']}" for s in plan["slots"] if s["date"] >= today)
+                               or "Plan yok")
+        elif t == "/saglik":
+            problems, info = health_report(send=False)
+            telegram.send_text(("✅ Her şey yolunda\n" if not problems else
+                                "🚨 Sorunlar:\n" + "\n".join(f"• {p}" for p in problems) + "\n\n")
+                               + "\n".join(info))
+        elif t == "/uret":
+            q = load_json(QUEUE, [])
+            todo = [now().date() + dt.timedelta(days=k) for k in range(1, 4)]
+            todo = [d for d in todo if sum(1 for i in q if i["date"] == d.isoformat() and not i.get("test")) < 2]
+            if not todo:
+                telegram.send_text("✅ Önümüzdeki 3 günün videoları zaten hazır.")
+            else:
+                telegram.send_text(f"🎬 {todo[0]:%d.%m} videoları üretiliyor (~20–30 dk), hazır olunca gelecek.")
+                spawn("produce-due", todo[0].isoformat())
+        elif t == "/log":
+            lines = [l for l in LOG.read_text().splitlines() if "FAIL" in l or "error" in l.lower()][-8:] \
+                if LOG.exists() else []
+            telegram.send_text("\n".join(l[:200] for l in lines) or "Hata kaydı yok 👍")
+        else:
+            telegram.send_text(HELP)
+
+    return on_music, on_redo, on_text
+
+
+def run_bot():
+    from publish import telegram
+    log("bot started")
+    telegram.poll_forever(*_bot_handlers())
+
+
+def cloud_run():
+    """One GitHub Actions run: answer Telegram, do what is due, run queued heavy work."""
+    from publish import telegram
+    n = telegram.poll_once(*_bot_handlers())
+    if n:
+        log(f"cloud: {n} telegram updates")
+    run_jobs()
+    tick()
+    run_jobs()
+    if LOG.exists():  # keep the committed log small
+        lines = LOG.read_text().splitlines()[-3000:]
+        LOG.write_text("\n".join(lines) + "\n")
+
+
+def redo(item_id):
+    from publish import telegram
+    q = load_json(QUEUE, [])
+    item = next(i for i in q if i["id"] == item_id)
+    date = dt.date.fromisoformat(item["date"])
+    new = produce_one(date, item["slot"], test=item.get("test", False), item_id=item_id)
+    new = telegram.send_for_approval(new)
+    q = load_json(QUEUE, [])
+    for i, x in enumerate(q):
+        if x["id"] == item_id:
+            q[i] = new
+    save_json(QUEUE, q)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd")
+    ap.add_argument("arg", nargs="?")
+    ap.add_argument("more", nargs="*")
+    ap.add_argument("--date")
+    ap.add_argument("--slot")
+    ap.add_argument("--test", action="store_true")
+    ap.add_argument("--ahead", type=int, default=0, help="produce for N days later")
+    a = ap.parse_args()
+    date = dt.date.fromisoformat(a.date) if a.date else now().date() + dt.timedelta(days=a.ahead)
+    cmds = {
+        "plan-week": lambda: plan_week(date),
+        "produce": lambda: produce(date, (a.slot,) if a.slot else ("1", "2"), test=a.test),
+        "publish": lambda: publish_slot(a.arg),
+        "bot": run_bot,
+        "analytics": analytics,
+        "redo": lambda: redo(a.arg),
+        "tick": tick,
+        "cloud": cloud_run,
+        "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
+        "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
+        "health": lambda: print(health_report(send=False)),
+    }
+    if a.cmd not in cmds:
+        ap.error("bilinmeyen komut")
+    try:
+        cmds[a.cmd]()
+    except KeyboardInterrupt:
+        raise
+    except Exception as e:
+        log(f"{a.cmd} FAILED: {e}\n{traceback.format_exc()[-2000:]}")
+        notify(f"🚨 <b>Hata</b> ({a.cmd}): {redact(str(e))[:400]}\n/log ile ayrıntı görebilirsin.")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

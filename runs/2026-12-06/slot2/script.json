@@ -1,0 +1,252 @@
+{
+ "title": "SURLARIN DİBİNE GÖMÜN",
+ "badge": "",
+ "hook_type": "sahne_ortasi",
+ "structure": "tek_an",
+ "palette": "altin_safak",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] İstanbul surlarının önünde bir ordu bekliyor. Çadırlardan birinde seksenini aşmış, hasta bir ihtiyar yatıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. An early medieval Arab army camp at dusk before the massive double land walls of Constantinople with towers, seen from a low wide angle. In the foreground a simple goat-hair tent with its flap half open; inside, instead of any person, a small soft amber glow rests on a humble bedding, a wooden staff and a water jug beside it. Rows of distant tents, campfire smoke, tiny soldiers seen from behind far away, faces not visible. Golden dawn palette: amber, ochre, soft rose sky, deep shadows. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "fx": [
+    "mist",
+    "embers",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.62
+    ]
+   ],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push-in toward the tent. The tent flap moves softly in the wind, thin campfire smoke drifts across the frame, light mist rolls near the distant city walls, the amber glow inside the tent pulses faintly. No faces turning, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4"
+  },
+  {
+   "narration": "Adı Ebu Eyyub el-Ensari. Peygamber Efendimiz Medine'ye hicret ettiğinde, onu kendi evinde misafir eden adam.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. A modest two-storey mud-brick house in old Medina at golden hour, palm trees around, a wooden door slightly open. Fresh camel footprints in the sand lead up to the door; no camel rider, no human figure anywhere. In the doorway a small soft amber light glows. Warm amber, ochre and soft rose palette, long gentle shadows, eye-level wide shot. No text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.52
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s2.png"
+  },
+  {
+   "narration": "Bu yaşta ta Medine'den buraya, ordunun içinde gelmiş. Ama artık ayağa bile kalkamıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "fx": [
+    "candle",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Tam o sırada ordunun komutanı Yezid çadıra giriyor. Yanına gelip soruyor: \"Bir isteğin var mı?\"",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. Interior of a simple goat-hair tent lit by a single oil lamp. A 7th-century Arab commander in a dark cloak, mail shirt and turban kneels on a rug, seen from behind, face not visible, his sword laid on the ground beside him. Facing him on humble bedding there is no person, only a small soft amber light glowing gently. A clay water jug and a wooden staff nearby. Warm amber and ochre palette, deep brown shadows. No text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "fx": [
+    "candle",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png"
+  },
+  {
+   "narration": "[pause] Ebu Eyyub'un tek bir isteği var.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "fx": [
+    "candle",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png"
+  },
+  {
+   "narration": "[whispers] \"Ben ölünce beni düşman topraklarına götürün.\"",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. The colossal land walls of Constantinople at first light, seen from below on the open plain: layered stone and brick towers, a deep moat, a lonely path leading toward the foot of the walls. No people. A faint golden mist hangs low over the ground, a soft rose and amber sky behind the towers. Low-angle upward view emphasizing the height of the walls. No text, no letters, no writing on banners.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png"
+  },
+  {
+   "narration": "\"Gidebildiğiniz en uzak yerde beni gömün.\"",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.78
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Çok geçmeden vefat ediyor. Ordu naaşını surlara doğru taşıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. A long column of early Arab soldiers seen from behind, faces not visible, walking across the plain toward the towering walls of Constantinople at dawn. On their shoulders they carry a simple wooden bier; on the bier there is no body, only a small soft amber light glowing. Spears held low, cloaks moving in the wind, dust rising under their feet. Warm amber, ochre and soft rose palette. No text, no letters, no writing on banners.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png"
+  },
+  {
+   "narration": "Ve tam istediği yere, surların dibine defnediyorlar.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. At the foot of the great stone walls of Constantinople, a fresh simple grave mound of earth marked by a plain stone, no inscription. Above the grave a small soft amber light glows. In the background, soldiers walking away seen from behind, faces not visible. Early morning golden light breaking over the towers, thin mist on the ground. Warm amber, ochre and rose palette. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.68
+   ],
+   "fx": [
+    "mist",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png"
+  },
+  {
+   "narration": "[sad] Peygamberini evinde ağırlayan adam, şimdi İstanbul'un misafiri.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "mist",
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png"
+  }
+ ],
+ "caption": "Seksenini aşmış bir sahabe, surların önünde ölürken tek bir şey istedi.\n\nEbu Eyyub el-Ensari (r.a.), Peygamber Efendimiz (s.a.v.) Medine'ye hicret ettiğinde onu evinde misafir eden sahabedir. İlerlemiş yaşına rağmen Emevilerin Kostantiniyye kuşatmasına katıldı ve orada hastalanıp vefat etti. Vasiyeti üzerine ordu onu surların dibine defnetti; kabri bugün İstanbul'un Eyüp semtindedir.\n\nSeri: Ebu Eyyub el-Ensari — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuEyyubelEnsari #sahabe #İstanbul #İslamtarihi #Eyüpsultan #asırlarınsesi #tarih",
+ "sources": [
+  "İbn Sa'd, et-Tabakâtü'l-kübrâ, Ebû Eyyûb el-Ensârî maddesi",
+  "Ahmed b. Hanbel, el-Müsned (Ebû Eyyûb'un Yezîd'e vasiyeti: 'Ölünce beni bindirip düşman topraklarında gidebildiğiniz en uzak yere götürün ve orada gömün')",
+  "TDV İslâm Ansiklopedisi, \"Ebû Eyyûb el-Ensârî\" maddesi — https://islamansiklopedisi.org.tr/ebu-eyyub-el-ensari"
+ ],
+ "summary": "Kostantiniyye kuşatmasında, seksenini aşmış ve hastalanmış sahabe Ebu Eyyub el-Ensari çadırında yatarken ordunun komutanı Yezid ona bir isteği olup olmadığını sorar. Ebu Eyyub, öldüğünde düşman topraklarında gidilebilen en uzak yere gömülmek ister. Çok geçmeden vefat eder; ordu naaşını taşıyıp surların dibine defneder. Peygamber'i evinde ağırlayan adam İstanbul'un misafiri olur.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 7: Tırnak içindeki söz kaynaktaki vasiyete uyduruldu. Müsned'deki rivayette Ebu Eyyub yalnızca 'düşman topraklarında gidebildiğiniz en uzak yere götürüp gömün' diyor, 'surların dibi' ifadesi onun sözü değil. Söz \"Gidebildiğiniz en uzak yerde beni gömün.\" yapıldı. Surların dibine gömülmesi sahne 9'da anlatıcının ağzından zaten veriliyor.",
+   "Sahne 4: Kaynakta olmayan 'yanına diz çöküp' ayrıntısı çıkarıldı. Yezid'in ziyareti ve 'Bir isteğin var mı?' sorusu rivayette geçtiği için korundu.",
+   "Sahne 8: Rivayette naaş binek üzerinde taşınıyor ('fe'rkebû bî'), omuzda değil. 'Ordu onu omuzlarında' yerine 'Ordu naaşını surlara doğru taşıyor' yazıldı.",
+   "Yaş kontrol edildi: Doğumu yaklaşık 576, vefatı 672/674 kabul edilir; rivayetler 80 ile 90 yaş arasında değişir. 'Seksenini aşmış' ifadesi doğru olduğu için olduğu gibi bırakıldı.",
+   "Kutsal kişi kuralları kontrol edildi: Ebu Eyyub (r.a.) her sahnede yalnızca amber ışıkla gösteriliyor. Hz. Muhammed (s.a.v.) yalnızca deve iziyle simgeleniyor. Kalabalıkların yüzü görünmüyor. Değişiklik gerekmedi.",
+   "Teknik kontroller yapıldı: Anlatım yaklaşık 105 kelime. Başlık 21 karakter. Tek veo sahne 1'de ve yeni resimde. Altı yeni resim ve dört geriye dönük reuse var. Hepsi kurala uygun."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ebu-eyyub-el-ensari",
+   "https://en.wikipedia.org/wiki/Abu_Ayyub_al-Ansari",
+   "https://www.islamveihsan.com/ebu-eyyub-el-ensarinin-ra-kabri-neden-istanbulda.html",
+   "https://ktb.gov.tr/EN-113805/eyup-sultan-mausoleum.html"
+  ]
+ },
+ "_plan_key": "ebu-eyyub-an-1"
+}

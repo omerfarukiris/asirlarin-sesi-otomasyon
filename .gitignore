@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+# heavy media stays out of git (videos live as release assets)
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.wav
+assets/
+runs/_test*/
+runs/*.log
+!runs/huzur.log
+runs/**/storyboard.json
+launchd/
+tools/redo_dec6_7.sh
+data/.*.lock

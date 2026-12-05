@@ -1,0 +1,187 @@
+"""Instagram Graph API: upload Reel (resumable) with library music attached, then publish. Never prints secrets."""
+import json
+import os
+from pathlib import Path
+import time
+
+import requests
+
+from config import redact, secrets
+
+GV = "v23.0"
+
+
+def _env():
+    s = secrets()
+    return s["META_PAGE_TOKEN"], s["IG_USER_ID"]
+
+
+def _check(r):
+    try:
+        j = r.json()
+    except ValueError:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    if r.status_code >= 400 or "error" in j:
+        raise RuntimeError(redact(json.dumps(j)[:500]))
+    return j
+
+
+def _ig_copy(video_path, tier=0):
+    """Meta's upload server (rupload) must finish processing within ~30 s, or it drops the file
+    ('ProcessingFailedError', 0 bytes received, container stuck IN_PROGRESS forever). Tested 6 Dec 2026:
+    1080p failed even at 10 MB; 720p ~1.2 Mbps (9.6 MB for 88 s) passed in 22 s. So upload a 720p copy;
+    tier 1 is a lighter fallback."""
+    import subprocess
+    src = Path(video_path)
+    if tier == 0 and src.name.endswith("_ig0.mp4"):
+        return str(src)  # already the upload copy (cloud: downloaded from storage)
+    rate = ["1200k", "800k"][tier]
+    out = src.with_name(f"{src.stem}_ig{tier}.mp4")
+    if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=720:1280",
+                        "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow",
+                        "-crf", "24", "-maxrate", rate, "-bufsize", str(int(rate[:-1]) * 2) + "k",
+                        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
+                        str(out)], check=True)
+    return str(out)
+
+
+def status(cid):
+    tok, _ = _env()
+    st = _check(requests.get(f"https://graph.facebook.com/{GV}/{cid}",
+                             params={"fields": "status_code,status,video_status", "access_token": tok}, timeout=30))
+    if (st.get("video_status") or {}).get("uploading_phase", {}).get("status") == "error":
+        return "ERROR", "upload never arrived"  # stays IN_PROGRESS forever otherwise
+    return st.get("status_code"), st.get("status", "")
+
+
+def start_container(video_path, caption, audio_id=None, audio_volume=25):
+    """Create the Reel container and upload a 720p copy in one request. Verifies that Meta really
+    received the bytes (video_status); if not, retries once with a lighter copy in a new container."""
+    tok, ig = _env()
+    params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+              "share_to_feed": "true", "access_token": tok}
+    if audio_id:
+        params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": audio_volume,
+                                                    "video_volume": 100})
+    last = None
+    for tier in (0, 1):
+        path = _ig_copy(video_path, tier)
+        size = os.path.getsize(path)
+        c = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media", data=params, timeout=60))
+        uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GV}/{c['id']}"
+        _ilog(f"container {c['id']}: uploading {size // 1_000_000} MB (720p tier {tier})")
+        with open(path, "rb") as f:
+            r = requests.post(uri, data=f.read(), timeout=300, headers={
+                "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)})
+        time.sleep(5)
+        vs = requests.get(f"https://graph.facebook.com/{GV}/{c['id']}", params={
+            "fields": "video_status", "access_token": tok}, timeout=30).json().get("video_status", {})
+        up = vs.get("uploading_phase", {})
+        if r.status_code == 200 or up.get("status") == "complete":
+            _ilog("upload complete, Instagram is processing")
+            return c["id"]
+        last = f"upload {r.status_code}: {r.text[:120]} / {up.get('errors')}"
+        _ilog(f"upload not received ({last}); trying a lighter copy")
+    raise RuntimeError(last or "upload failed")
+
+
+def create_container(video_path, caption, audio_id=None, audio_volume=25, cover_offset_ms=None):
+    tok, ig = _env()
+    video_path = _ig_copy(video_path)
+    params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
+              "share_to_feed": "true", "access_token": tok}
+    if audio_id:
+        params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": audio_volume,
+                                                    "video_volume": 100})
+    if cover_offset_ms is not None:
+        params["thumb_offset"] = str(int(cover_offset_ms))
+    c = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media", data=params, timeout=60))
+    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GV}/{c['id']}"
+    _ilog(f"container {cid}: uploading {os.path.getsize(video_path)//1_000_000} MB")
+    _upload_chunks(uri, video_path, tok)
+    _ilog("upload sent, waiting for Instagram processing")
+    try:
+        return _wait(cid, tok)
+    except RuntimeError as e:
+        _ilog(f"direct upload not accepted ({e}); trying temporary-address fallback")
+        return _create_from_url(video_path, params, tok)
+
+
+def _ilog(msg):
+    with open(Path(__file__).resolve().parent.parent / "runs" / "huzur.log", "a") as f:
+        f.write(f"{time.strftime('%Y-%m-%d %H:%M:%S')} ig: {msg}\n")  # direct upload really failed: let Instagram fetch it
+
+
+def _upload_chunks(uri, video_path, tok):
+    """Whole file in ONE request (parts make the container fail). Instagram usually answers with a
+    misleading 400 'ProcessingFailedError' even when the video is fine, so the container status decides."""
+    size = os.path.getsize(video_path)
+    with open(video_path, "rb") as f:
+        data = f.read()
+    for attempt in range(3):
+        try:
+            requests.post(uri, data=data, timeout=900, headers={
+                "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)})
+            return
+        except requests.RequestException:
+            if attempt == 2:
+                raise
+            time.sleep(10)
+
+
+def _create_from_url(video_path, params, tok):
+    from publish.tunnel import public_url
+    _, ig = _env()
+    p = {k: v for k, v in params.items() if k != "upload_type"}
+    with public_url(Path(video_path)) as url:
+        p["video_url"] = url
+        cid = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media", data=p, timeout=60))["id"]
+        return _wait(cid, tok)
+
+
+def _wait(cid, tok):
+    for _ in range(40):  # every 30 s, max 20 min (status polls count toward Meta's hourly app limit)
+        time.sleep(30)
+        st = _check(requests.get(f"https://graph.facebook.com/{GV}/{cid}",
+                                 params={"fields": "status_code,status", "access_token": tok}, timeout=30))
+        if _ % 2 == 0:
+            _ilog(f"status {st.get('status_code')}")
+        if st.get("status_code") == "FINISHED":
+            return cid
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {st.get('status_code')}: {st.get('status', '')}")
+    raise RuntimeError("container processing timeout")
+
+
+def publish(container_id):
+    tok, ig = _env()
+    mid = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media_publish",
+                               data={"creation_id": container_id, "access_token": tok}, timeout=60))["id"]
+    info = _check(requests.get(f"https://graph.facebook.com/{GV}/{mid}",
+                               params={"fields": "permalink,timestamp", "access_token": tok}, timeout=30))
+    return {"media_id": mid, "permalink": info.get("permalink"), "timestamp": info.get("timestamp")}
+
+
+def quota():
+    tok, ig = _env()
+    j = _check(requests.get(f"https://graph.facebook.com/{GV}/{ig}/content_publishing_limit",
+                            params={"fields": "quota_usage,config", "access_token": tok}, timeout=30))
+    return j.get("data", [{}])[0]
+
+
+def insights(media_id):
+    tok, _ = _env()
+    metrics = "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time"
+    r = requests.get(f"https://graph.facebook.com/{GV}/{media_id}/insights",
+                     params={"metric": metrics, "access_token": tok}, timeout=30)
+    j = _check(r)
+    return {m["name"]: (m.get("values") or [{}])[0].get("value") for m in j.get("data", [])}
+
+
+def recent_media(limit=30):
+    tok, ig = _env()
+    j = _check(requests.get(f"https://graph.facebook.com/{GV}/{ig}/media",
+                            params={"fields": "id,caption,permalink,timestamp,media_product_type",
+                                    "limit": limit, "access_token": tok}, timeout=30))
+    return j.get("data", [])

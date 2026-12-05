@@ -1,0 +1,66 @@
+"""Spread the prepaid Gemini balance and ElevenLabs monthly credits evenly over the planned videos.
+
+Gemini is prepaid (1500 TL ≈ $29.5 loaded 2026-12-05, no auto-reload): when it hits 0 the API stops.
+Rule: images always come first; the live (Omni) scene is added only when the remaining balance,
+after reserving image money for every video left in the horizon, still covers it.
+"""
+import datetime as dt
+
+from config import DATA, load_json, save_json
+
+BUDGET = DATA / "budget.json"
+DEFAULT = {
+    "gemini_loaded_usd": 29.5,          # 1500 TRY prepaid on 2026-12-05
+    "gemini_loaded_on": "2026-12-05",
+    "horizon_end": "2027-01-05",        # ElevenLabs cycle end; plan the Gemini money over the same window
+    "videos_per_day": 2,
+    "image_cost_per_video": 0.22,       # 5 paintings + QA retries
+    "omni_cost": 0.42,                  # 6 s, 720p
+    "reserve_usd": 1.5,                 # keep for redo requests
+}
+
+
+def cfg():
+    c = load_json(BUDGET, None)
+    if not c:
+        c = DEFAULT.copy()
+        save_json(BUDGET, c)
+    return c
+
+
+def gemini_spent_since_load():
+    c = cfg()
+    spend = load_json(DATA / "spend.json", {})
+    total = 0.0
+    for month, v in spend.items():
+        if month >= c["gemini_loaded_on"][:7]:
+            total += v.get("image", 0) + v.get("video", 0)
+    return total
+
+
+def gemini_left():
+    return cfg()["gemini_loaded_usd"] - gemini_spent_since_load()
+
+
+def videos_left(today=None):
+    c = cfg()
+    today = today or dt.date.today()
+    days = max((dt.date.fromisoformat(c["horizon_end"]) - today).days, 1)
+    return days * c["videos_per_day"]
+
+
+def omni_allowed(part=1, today=None):
+    """Live scene only if money remains after reserving images for all remaining videos.
+    Only series openers (part 1) get a live scene."""
+    if part != 1:  # cost cut (user decision 2026-12-05): live scene only in a series' first episode
+        return False
+    c = cfg()
+    spare = gemini_left() - c["reserve_usd"] - videos_left(today) * c["image_cost_per_video"]
+    return spare >= c["omni_cost"]
+
+
+def status_lines():
+    c = cfg()
+    left = gemini_left()
+    return [f"Gemini bakiye ≈ ${left:.2f} / ${c['gemini_loaded_usd']:.2f} "
+            f"({videos_left()} video için, video başı ≈ ${left / max(videos_left(), 1):.2f})"]
