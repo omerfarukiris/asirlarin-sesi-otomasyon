@@ -8,8 +8,9 @@
   "title": "Ayn Calut'un Kahramanları 1/2",
   "series_id": "ayn-calut",
   "part": 1,
+  "parts": 2,
   "video": "runs/2026-12-05/slot1/reel.mp4",
-  "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
+  "caption": "▶ 2. bölüm profilde 👆\n\nKöle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
   "music": {
    "audio_id": "u-saad-bagdade",
    "title": "Saad Bagdade",
@@ -78,8 +79,13 @@
    "start": 18.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "sent",
   "test": false,
+  "checks": {
+   "duration": 77.8,
+   "lufs": -14.4,
+   "problems": []
+  },
   "plan": {
    "date": "2026-12-05",
    "slot": "1",
@@ -97,29 +103,16 @@
    "mood": "destan",
    "question": "Moğolları durduran sultanın sonu ne oldu?"
   },
-  "checks": {
-   "duration": 88.5,
-   "lufs": -14.5,
-   "problems": [
-    "süre 88.5s"
-   ]
-  },
   "script_meta": {
    "hook_type": "oyle_bir_ki",
    "structure": "kahraman_portresi",
    "palette": "teal_gece",
    "mood": "destan",
    "title": "KÖLE SULTAN KUTUZ",
-   "summary": "Rivayete göre bir şehzade olan Kutuz, Moğol istilasında esir düşüp köle olarak satıldı. Kahire'de Memlük askeri olarak yetişti ve Mısır sultanı oldu. Bağdat'ı yıkan Hülagü'nün 'teslim olun' mektubuna boyun eğmedi, elçileri idam ettirdi. Ayn Calut'ta saflar sarsılınca miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları ağır bir yenilgiye uğrattı. Ama Kahire'ye dönerken, bir av molasında, zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü."
+   "summary": "Kutuz çocukken köle olarak satılmış, sonra Mısır sultanı olmuştu. Moğol elçilerini idam ettirdi, Ayn Calut'ta miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları durdurdu. Zaferden sonra Kahire'ye dönerken, yolda onu kendi ordusunun içinden bir tehlike bekliyordu."
   },
-  "publish_tries": 0,
-  "slow_notified": true,
   "video_asset": "2026-12-05-1.mp4",
-  "music_tried": [
-   "216311493805813",
-   "u-saad-bagdade"
-  ],
-  "tg_message_id": 61
+  "tg_message_id": 67
  },
  {
   "id": "2026-12-06-2",
@@ -199,8 +192,9 @@
   "title": "Ayn Calut'un Kahramanları 2/2",
   "series_id": "ayn-calut",
   "part": 2,
+  "parts": 2,
   "video": "runs/2026-12-06/slot1/reel.mp4",
-  "caption": "Moğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nMoğol'u durduran sultan, kendi zafer alayını neden göremedi?\n\nKutuz, Ayn Calut'ta Moğolları yendikten yaklaşık elli gün sonra Kahire'ye dönerken av sırasında kendi komutanlarının saldırısıyla öldürüldü. Makrizî'nin anlattığına göre çadırdaki komutanlar \"Onu kim öldürdü?\" diye sorunca Baybars \"Ben\" dedi ve sultanın yerine oturması istendi. Kutuz için süslenen Kahire'ye yeni sultan Baybars girdi.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #aynCalut #kutuz #baybars #memlükler #tarih #asırlarınsesi #moğollar",
   "music": {
    "audio_id": "u-saad-bagdade",
    "title": "Saad Bagdade",
@@ -266,14 +260,14 @@
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
-   "start": 106.5,
+   "start": 95.8,
    "embedded": true
   },
   "state": "sent",
   "test": false,
   "checks": {
-   "duration": 69.1,
-   "lufs": -14.5,
+   "duration": 71.4,
+   "lufs": -14.7,
    "problems": []
   },
   "plan": {
@@ -302,7 +296,7 @@
    "title": "ZAFER ALAYI GELMEDİ",
    "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince komutanlar 'Onun yerine sen otur' diyor. Sultan için süslenen Kahire'ye sultanın katili yeni sultan olarak giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
   },
-  "tg_message_id": 66,
-  "video_asset": "2026-12-06-1.mp4"
+  "video_asset": "2026-12-06-1.mp4",
+  "tg_message_id": 71
  }
 ]

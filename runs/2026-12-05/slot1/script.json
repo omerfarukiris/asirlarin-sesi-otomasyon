@@ -20,7 +20,9 @@
    "lights": [],
    "veo": true,
    "veo_prompt": "Slow gentle camera push toward the boy seen from behind, his robe and the hanging lanterns sway softly in the evening wind, fine dust drifts through amber lantern light, distant crowd stays still and far away, no faces turning, no new people, no text, no dialogue, no music",
-   "image": "s1.png"
+   "image": "s1.png",
+   "headline": "KÖLE PAZARINDA | SATILMIŞTI",
+   "accent": "gold"
   },
   {
    "narration": "Rivayete göre bir şehzadeydi. Moğollar ülkesini yakınca esir düştü.",
@@ -37,7 +39,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png"
+   "image": "s1.png",
+   "headline": "BİR ŞEHZADE | ESİR DÜŞTÜ",
+   "accent": "red"
   },
   {
    "narration": "Elden ele satıldı, sonunda Kahire'ye ulaştı. Orada Memlük, yani köle kökenli bir asker oldu.",
@@ -53,7 +57,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s3.png"
+   "image": "s3.png",
+   "headline": "KAHİRE'DE | MEMLÜK OLDU",
+   "accent": "gold"
   },
   {
    "narration": "Ok attı, kılıç salladı, adım adım yükseldi. Yıllar sonra Mısır tahtına oturdu.",
@@ -70,7 +76,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s3.png"
+   "image": "s3.png",
+   "headline": "MISIR | TAHTINA OTURDU",
+   "accent": "gold"
   },
   {
    "narration": "O sırada Moğol hükümdarı Hülagü, Bağdat'ı yerle bir etmişti. Sırada Mısır vardı.",
@@ -87,7 +95,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s5.png"
+   "image": "s5.png",
+   "headline": "BAĞDAT | YERLE BİR",
+   "accent": "red"
   },
   {
    "narration": "Ama onu asıl büyük yapan bu taht değildi. Kahire'ye Moğol elçileri geldi. Mektubun özü kısaydı: Teslim olun.",
@@ -112,7 +122,9 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png"
+   "image": "s6.png",
+   "headline": "MOĞOL ELÇİLERİ | TESLİM OLUN",
+   "accent": "red"
   },
   {
    "narration": "Kutuz eğilmedi. Elçileri idam ettirdi, başlarını şehrin kapısına astırdı.",
@@ -134,7 +146,9 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png"
+   "image": "s6.png",
+   "headline": "KUTUZ | EĞİLMEDİ",
+   "accent": "red"
   },
   {
    "narration": "İki ordu Ayn Calut'ta, küçük bir pınarın başında karşılaştı.",
@@ -151,7 +165,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png"
+   "image": "s8.png",
+   "headline": "İKİ ORDU | AYN CALUT'TA",
+   "accent": "red"
   },
   {
    "narration": "Moğol atlıları sol kanada yüklendi. Saflar sarsıldı.",
@@ -168,7 +184,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png"
+   "image": "s8.png",
+   "headline": "SOL KANAT | SARSILDI",
+   "accent": "red"
   },
   {
    "narration": "[shouts] Kutuz miğferini çıkarıp yere fırlattı. 'Vâ İslâmâh!' diye haykırdı. Yani: Ah, İslam'ım!",
@@ -185,7 +203,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png"
+   "image": "s10.png",
+   "headline": "MİĞFERİNİ FIRLATTI | VÂ İSLÂMÂH!",
+   "accent": "red"
   },
   {
    "narration": "Ordu toparlandı. Yenilmez sanılan Moğollar ağır bir yenilgiye uğradı.",
@@ -202,10 +222,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png"
+   "image": "s10.png",
+   "headline": "YENİLMEZ MOĞOLLAR | AĞIR YENİLGİ",
+   "accent": "gold"
   },
   {
-   "narration": "[pause] Ama hikâyenin sonu zafer değildi. Kahire'ye dönerken, bir av molasında, kendi emirleri onu kılıçladı.",
+   "narration": "[pause] Ama hikâyenin sonu bu zafer değildi. Kutuz, ordusuyla Kahire'ye doğru yola çıktı.",
    "image_prompt": "Warm hand-painted 2D storybook illustration, a lonely royal hunting camp in the desert at night, a single silk tent with its flap open, a fallen curved sword and a hunting falcon's empty perch on the sand, distant riders galloping away seen from behind, faces not visible, deep teal moonlit dunes, cold mist low on the ground, faint amber glow of a dying campfire, wide quiet composition, vertical 9:16, no text, no letters",
    "motion": "drift",
    "focus": [
@@ -218,10 +240,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png"
+   "image": "s12.png",
+   "headline": "HİKÂYENİN SONU | ZAFER DEĞİLDİ",
+   "accent": "gold"
   },
   {
-   "narration": "[sad] Zaferin üzerinden iki ay bile geçmemişti.",
+   "narration": "[sad] Ve o yolda, onu kendi ordusunun içinden bir tehlike bekliyordu.",
    "reuse": 12,
    "image_prompt": "",
    "motion": "close_in",
@@ -235,10 +259,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png"
+   "image": "s12.png",
+   "headline": "KENDİ ORDUSUNDAN | BİR TEHLİKE",
+   "accent": "red"
   },
   {
-   "narration": "Moğolları durdurdu, ama sarayına dönemedi. Ayn Calut'un sultanı: Seyfeddin Kutuz. Devamı bu akşam.",
+   "narration": "Ayn Calut'un sultanı Seyfeddin Kutuz'un başına ne geldi? Devamı profilimizde, 2. bölümde.",
    "reuse": 10,
    "image_prompt": "",
    "motion": "close_right",
@@ -252,7 +278,9 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png"
+   "image": "s10.png",
+   "headline": "KUTUZ'UN BAŞINA | NE GELDİ?",
+   "accent": "gold"
   }
  ],
  "caption": "Köle pazarında satılan bir çocuk, durdurulamaz denen Moğol ordusunu nasıl durdurdu?\n\nSeyfeddin Kutuz, Moğol istilasında esir düşüp köle olarak satıldı ve Mısır'da Memlük askeri olarak yetişti. Hülagü'nün teslim çağrısını reddetti, Ayn Calut'ta Moğolları ağır bir yenilgiye uğrattı. Ama zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.\n\nSeri: Ayn Calut'un Kahramanları — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kutuz #AynCalut #Memlükler #Moğollar #İslamTarihi #Tarih #AsırlarınSesi",
@@ -262,7 +290,7 @@
   "Encyclopaedia Britannica, \"Battle of Ain Jalut\" — https://www.britannica.com/event/Battle-of-Ain-Jalut",
   "Makrîzî, es-Sülûk li-ma'rifeti düveli'l-mülûk (miğfer ve 'Vâ İslâmâh' rivayeti)"
  ],
- "summary": "Rivayete göre bir şehzade olan Kutuz, Moğol istilasında esir düşüp köle olarak satıldı. Kahire'de Memlük askeri olarak yetişti ve Mısır sultanı oldu. Bağdat'ı yıkan Hülagü'nün 'teslim olun' mektubuna boyun eğmedi, elçileri idam ettirdi. Ayn Calut'ta saflar sarsılınca miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları ağır bir yenilgiye uğrattı. Ama Kahire'ye dönerken, bir av molasında, zaferden iki ay geçmeden kendi emirleri tarafından öldürüldü.",
+ "summary": "Kutuz çocukken köle olarak satılmış, sonra Mısır sultanı olmuştu. Moğol elçilerini idam ettirdi, Ayn Calut'ta miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları durdurdu. Zaferden sonra Kahire'ye dönerken, yolda onu kendi ordusunun içinden bir tehlike bekliyordu.",
  "_factcheck": {
   "changes": [
    "Sahne 13: 'elli gün bile geçmemişti' yerine 'iki ay bile geçmemişti' yazıldı. Ayn Calut 3 Eylül 1260; Kutuz'un ölümü kaynağa göre 22–24 Ekim 1260 (TDV: 16 Zilkade 658 / 23 Ekim). Arada 49–51 gün var, yani 'elli günden az' her kaynakta doğru değil.",
