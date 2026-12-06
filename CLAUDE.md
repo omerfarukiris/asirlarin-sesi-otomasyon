@@ -33,6 +33,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - `media/mix.py`: `reel_voice.mp4` (sadece anlatım) + parça → `reel.mp4` (müzik -30 LUFS, fade). `produce_one` otomatik yapar; bulutta `{id}_voice.mp4` de saklanır.
 - Telegram "Müziği değiştir": `apply_music` yeniden karıştırır, yeni önizleme gönderir (düğmeler yeni mesaja geçer). Yayında `audio_id` gönderilmez (`music.embedded`).
 
+## Müzik telifi (6 Ara 2026, kullanıcı onayı)
+- Kullanıcının şarkıları (`shorts/music` klasörü → `tools/muzik_ekle.py`, launchd `com.huzurnotlar.muzik` otomatik içeri alır) her ~3 videodan 1'inde (`mix.OWN_SHARE`); kalanında lisanslı katalog. Seri içinde aynı şarkı devam eder.
+- `copyright_watch()` (tick): yayınlanan her videonun `copyright_check_information` sonucunu okur; eşleşme varsa şarkı `approved: false` yapılır ve Telegram'a uyarı gider. Gömülü telifli müzik sessize alınırsa seslendirme de gider; hesap tekrar eden ihlallerde kısıtlanabilir.
+
 ## Instagram yükleme (publish/instagram.py) — 6 Ara 2026'da çözüldü
 - **Asıl sebep:** Meta'nın yükleme sunucusu (rupload) dosyayı ~30 sn içinde işleyemezse düşürüyor. 400 ProcessingFailedError dönüyor, `video_status.uploading_phase` = error / 0 bayt / FILE_NOT_FOUND, container sonsuza kadar IN_PROGRESS kalıyor. 1080p 10 MB bile düştü; **720p ~1,2 Mbps** (88 sn → 9,6 MB) 22–28 sn'de geçti.
 - `start_container`: 720p kopya (`*_ig0.mp4`) tek istekte yüklenir, sonra `video_status` ile gerçekten ulaştığı doğrulanır; ulaşmadıysa daha hafif kopyayla (`*_ig1.mp4`, 800k) bir kez daha denenir. `status()` ulaşmamış yüklemeyi hemen ERROR sayar.

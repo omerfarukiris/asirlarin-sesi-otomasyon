@@ -612,6 +612,49 @@ def _publish_item(q, item):
     log(f"published {item['id']} -> {res['permalink']}")
 
 
+def copyright_watch():
+    """After each post: read Instagram's copyright scan. A song that gets matched is taken out of the
+    library (so the account does not pile up strikes) and the owner is told on Telegram."""
+    from media import mix
+    from publish import instagram
+    q = load_json(QUEUE, [])
+    changed = False
+    for it in q:
+        if it.get("state") != "published" or not it.get("media_id") or it.get("copyright"):
+            continue
+        if it.get("published_at", "") < (now() - dt.timedelta(days=3)).isoformat():
+            it["copyright"] = {"status": "skipped"}
+            changed = True
+            continue
+        try:
+            status, matches = instagram.copyright_check(it["media_id"])
+        except Exception as e:  # noqa: BLE001
+            log(f"copyright check failed {it['id']}: {e}")
+            continue
+        if status != "complete":
+            continue
+        it["copyright"] = {"status": status, "matches": matches, "checked": now().isoformat()}
+        changed = True
+        if not matches:
+            continue
+        music = it.get("music") or {}
+        actions = sorted({a.get("action", "") for m in matches
+                          for a in (m.get("owner_copyright_policy") or {}).get("actions", [])} - {""})
+        who = ", ".join(sorted({m.get("author", "") for m in matches} - {""})) or "bilinmiyor"
+        lib = load_json(mix.EMBED, [])
+        for m in lib:
+            if m["audio_id"] == music.get("audio_id"):
+                m["approved"] = False
+                m["blocked"] = {"by": who, "actions": actions, "video": it["id"], "at": now().isoformat()}
+        save_json(mix.EMBED, lib)
+        notify(f"⚠️ <b>Telif uyarısı</b>: {it['title']}\nHak sahibi: {who}\nInstagram'ın işlemi: "
+               f"{', '.join(actions) or 'eşleşme bildirildi'}\n🎵 '{music.get('title', '?')}' kütüphaneden çıkarıldı, "
+               "bir daha kullanılmayacak.\n{it.get('permalink', '')}")
+        log(f"copyright match on {it['id']}: {who} {actions}; removed {music.get('title')}")
+    if changed:
+        save_json(QUEUE, q)
+
+
 def record_history(item):
     hist = load_json(HISTORY, [])
     meta = item.get("script_meta", {})
@@ -973,6 +1016,12 @@ def tick():
     # 3b) voice bank: once a day when nothing else is due, record upcoming voices before the credits reset
     elif load_json(BANK, {}).get("date") != today and not LOCK_BUSY():
         _spawn("bank")
+
+    # 3c) copyright scan of recent posts (Instagram finishes it within minutes to hours)
+    try:
+        copyright_watch()
+    except Exception as e:  # noqa: BLE001
+        log(f"copyright watch failed: {e}")
 
     # 4) analytics once a day after 22:00 (or the next time the Mac is on)
     if st.get("analytics") != today and t.hour >= 22 or st.get("analytics", "") < (t.date() - dt.timedelta(days=1)).isoformat():

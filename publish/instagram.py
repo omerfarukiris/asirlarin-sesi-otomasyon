@@ -163,6 +163,16 @@ def publish(container_id):
     return {"media_id": mid, "permalink": info.get("permalink"), "timestamp": info.get("timestamp")}
 
 
+def copyright_check(media_id):
+    """Instagram's own copyright scan of a published video: (status, matches) or (None, []) if not ready."""
+    tok, _ = _env()
+    j = requests.get(f"https://graph.facebook.com/{GV}/{media_id}", timeout=30, params={
+        "fields": "copyright_check_information", "access_token": tok}).json()
+    info = j.get("copyright_check_information") or {}
+    st = info.get("status") or {}
+    return st.get("status"), (info.get("copyright_matches") or []) if st.get("matches_found") else []
+
+
 def quota():
     tok, ig = _env()
     j = _check(requests.get(f"https://graph.facebook.com/{GV}/{ig}/content_publishing_limit",

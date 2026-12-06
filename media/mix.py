@@ -18,6 +18,7 @@ from config import DATA, ROOT, load_json
 EMBED = DATA / "music" / "embed.json"
 CACHE = DATA / "music" / "cache"
 TAG = "muzik"
+OWN_SHARE = 0.34     # owner's (possibly copyrighted) songs in ~1 of 3 videos; licensed catalog in the rest
 BED_LUFS = -30        # rivals: music ~15 dB under the voice (voice ends up ~-16 LUFS)
 
 
@@ -43,7 +44,7 @@ def pick(mood="huzun", exclude=(), recent=()):
         return [m for m in p if m.get("mood") == mood] or p
     lib = library()
     own, cat = pool([m for m in lib if m.get("priority")]), pool([m for m in lib if not m.get("priority")])
-    choice = own if own and (random.random() < 0.8 or not cat) else (cat or own)
+    choice = own if own and (random.random() < OWN_SHARE or not cat) else (cat or own)
     if not choice:
         return None
     m = dict(random.choice(choice))
