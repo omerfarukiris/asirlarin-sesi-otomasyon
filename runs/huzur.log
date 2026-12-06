@@ -290,3 +290,30 @@ RuntimeError: senarist failed:
 2026-12-06 21:57:03 image 7 QA fail: ['Sağ alt köşede imzaya benzeyen okunur bir karalama var (yazı/filigran kuralı).', 'İsimsiz kalabalıkta yüzler seçiliyor: soldaki miğferli askerin yüzü açıkça görünüyor, sağdaki askerlerin yüzleri de kısmen seçiliyor.', 'İsimsiz ulağın yüzü ön planda açıkça çizilmiş; tercih edilen kadraj arkadan/uzaktan olmalı.', 'Ulağın atının üzerinde kan lekeleri var; sahne gereksiz yere kanlı görünüyor.']
 2026-12-06 21:57:30 image 8 QA fail: ['Sol altta ışık saçan, beyaz cübbeli bir insan figürü var. Tarifte yok; kutsal kişi (peygamber/sahabe) gibi algılanıyor ve insan bedeni/silueti olarak çizilmiş, bu kutsal kişi kuralını ihlal ediyor.', 'Ordunun ortasında anlamsız parlayan ışık noktaları var; tarifte yok, dikkati dağıtıyor.']
 2026-12-06 21:57:59 image 11 QA fail: ['Soldaki geminin önünde parlayan, beyaz-ışıklı bir insan silueti (hayalet gibi bir figür) var. Tarifte böyle bir şey yok ve kutsal bir kişinin silueti gibi algılanabilir; kutsal kişi kuralını ihlal ediyor.', 'Sağdaki kalabalıkta bazı figürler yandan görünüyor; yüzleri tam seçilmiyor ama sınırda.']
+2026-12-06 22:06:11 cloud FAILED: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+larin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1224, in cloud_run
+    n = telegram.poll_once(*_bot_handlers())
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/publish/telegram.py", line 136, in poll_once
+    ups = _api("getUpdates", offset=off, timeout=0, allowed_updates=json.dumps(["callback_query", "message"]))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/publish/telegram.py", line 20, in _api
+    r = requests.post(f"https://api.telegram.org/bot{tok}/{method}", data=kw, files=files, timeout=300)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+2026-12-06 22:06:13 notify failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
