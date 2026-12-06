@@ -258,3 +258,5 @@ RuntimeError: senarist failed:
 2026-12-06 12:55:08 image 11 QA fail: ['Gökyüzünden şehre inen beyaz-altın ışık sütunu var. Bu sembol kanalda yalnızca peygamberler için kullanılıyor; tarifte böyle bir öğe yok, izleyici yanlış anlayabilir.', 'Taş yolun ortasında yüzen amber bir ışık küresi var. Bu sembol sahabe için ayrılmış; tarifte yok ve sahnede anlamsız duruyor.', "Altın kubbeli iki Kubbetü's-Sahra benzeri yapı çizilmiş. Kudüs 638'de teslim alındığında Kubbetü's-Sahra yoktu (691'de yapıldı), bu bir tarih hatası. Aynı yapının iki kez görünmesi de tutarsız.", 'Tarif kubbelerinde haç olan kiliseleri öne çıkarmak istiyor ama kiliseler sağ kenarda küçük kalmış; öne çıkan yapılar altın kubbeler.']
 2026-12-06 12:55:15 canlı sahne atlandı: sadece 1. bölümde var
 2026-12-06 13:09:50 sent for approval: 2026-12-07-2
+2026-12-06 13:11:27 bot started
+2026-12-06 13:41:33 yedek tetikleme (son çalıştırma 4295s önce)
