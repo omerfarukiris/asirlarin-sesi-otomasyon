@@ -1030,6 +1030,9 @@ def tick():
             notify("⚠️ Bulutta Claude anahtarı eksik: yayın ve onaylar çalışıyor, yeni video üretimi bekliyor.")
         return
 
+    if st.get("uretim_durdu"):  # owner paused new videos (narration being reworked); publishing goes on
+        return
+
     # 2) weekly plan: keep at least 3 days ahead
     plan = load_json(PLAN, {"slots": []})
     last = max((s["date"] for s in plan["slots"]), default="")
