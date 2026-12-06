@@ -32,8 +32,8 @@
 Son 14 videoda kullanılan kanca türü, anlatı yapısı, renk paleti ve müzik art arda tekrar edilmez. Bu kayıtlar sana `history` alanında verilir.
 
 ### 6. Büyüme
-- İlk 2 saniyede güçlü bir kanca olur.
-- Her video tek bir anı tamamlar. Seri devam ediyorsa son satır sıradaki anı açıkça söyler ("Sıradaki bölüm: …").
+- İlk 5–8 saniyede somut bir durum (yer + tehlike/çelişki + kim) kurulur; bağlam hemen ardından 2–3 cümlede verilir.
+- Her bölüm kendi ana sorusunu cevaplar. Seri devam ediyorsa tek açık soru ve "Devamı profilde." ile biter; sonraki bölümün olayını duyurmaz. 2+ bölüm "Geçen bölümde" ile başlamaz.
 - Gereksiz uzatma yapılmaz.
 
 ## Stil

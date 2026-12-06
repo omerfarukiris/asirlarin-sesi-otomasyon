@@ -12,16 +12,17 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - İsimsiz kalabalıkta yüz görünmesi.
    - Örtüsüz kadın.
 4. **Teknik kontrolleri yap.** Uymayanı düzelt:
-   - Anlatım 60–135 kelime arasında; tek bir an anlatılıyor ve tamamlanıyor; nerede/kim/ne dedi net.
-   - İlk cümle en fazla 14 kelime ve izleyiciyi bir sahnenin ortasına koyar; tarih, özgeçmiş ya da arka planla açılmaz.
+   - Anlatım çoğunlukla 100–170 kelime (en fazla 190); bölümün ana sorusu cevaplanıyor; nerede/kim/ne oldu ve neden net.
+   - İlk cümle en fazla 14 kelime ve izleyiciyi somut bir duruma koyar; biyografi listesiyle açılmaz.
+   - 2+ bölüm "Geçen bölümde" ile başlamıyor; bölüm sonraki bölümün olayını duyurmuyor; sonda genel nasihat cümlesi yok (varsa çıkar).
    - Tırnak içindeki her söz kaynaklarda (kronik, hadis, menâkıb) geçiyor; uydurma konuşma ya da iç düşünce varsa çıkar ya da eyleme çevir. Sözün kaynağını `sources` alanına yaz.
    - Sohbet dilini "düzeltme": şimdiki zaman, "diyor", "deyince" gibi anlatım bilerek seçildi; yazı diline çevirme.
    - Bölüm 1 ise tam 1 sahnede `veo: true` (yeni resim olan bir sahnede); değilse hiç `veo` yok.
-   - Her ~6 sn'ye 1 sahne; yaklaşık yarısında (en fazla 7) `image_prompt` dolu, diğerleri `reuse` ile önceki bir sahneye bağlı ve `close_*` hareketli.
+   - Her ~5–6 sn'ye 1 sahne; yaklaşık yarısında (en fazla 8) `image_prompt` dolu, diğerleri `reuse` ile önceki bir sahneye bağlı ve `close_*` hareketli.
    - 1. sahne yeni resim; `reuse` hep daha önceki bir sahneyi gösteriyor.
    - Başlık en fazla 22 karakter.
    - Rakamlar anlatımda yazıyla yazılmış.
-5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle (tartışmalıysa "kaynaklara göre").
+5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle. Kaynakların doğruladığını kesin, rivayet ya da tartışmalı olanı "kaynaklara göre" / "rivayete göre" diye ver; tartışmalı gerekçeyi kesin gerçek gibi sunma. Aynı adı taşıyan farklı kişileri karıştırma (ör. 1254'te öldürülen Faris ed-Din Aktay ile 1260'ta çadırda konuşan emîr Aktay farklı kişilerdir).
 6. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" bölümde en fazla 1 kez; daha fazla tartışmalı ayrıntı varsa onu çıkar.
 
 ## Çıktı JSON

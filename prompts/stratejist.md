@@ -71,30 +71,26 @@ Görevin `dates` listesindeki günleri planlamak. **Her gün 2 seri** yayınlan�
 }
 ```
 
-## Konu seçimi ve bölümleme (rakip analizi, data/rakip_analizi.md)
-**Her video bir AN'dır, bir konu değil.** Instagram'da 0,3–1,8 milyon izlenenler hep tek bir sahne ve akılda kalan bir sözdür. Örnekler:
-- Yavuz'un çölde atından inmesi ("Fahr-i Kâinat yalın ayak yürürken…")
-- Hutbedeki "Hâkim değil, hâdimiz" düzeltmesi
-- Musab'ın yamalı hırkası
-- Hz. Ali'nin yüzüne tükürülünce kılıcını indirmemesi
-
-"Ayn Calut Savaşı" ya da "Süleymaniye'nin inşası" gibi konu başlıkları tutmaz; olay sıralayan videolar 2–5 bin izlenmede kalıyor.
+## Konu seçimi ve bölümleme (araştırma: data/arastirma_2026-12.md)
+**Her bölüm, tek bir olay zincirini anlatan bir hikâyedir; bir konu başlığı ya da biyografi değildir.** Büyük kıssa hesaplarında en çok izlenen tarih hikâyeleri (70–110 sn) tek kahramanın tek bir olayını anlatır: Talha'nın Uhud'da Peygamber Efendimiz'e siper olması, Mus'ab'ın ipekten kefene giden yolu, Selahaddin'in Kudüs'e girdiği gün yaptıkları. "Ayn Calut Savaşı" ya da "Kutuz'un hayatı" gibi başlıklar tutmaz.
 
 **Her slot için şunları belirle:**
-- `topic`: tek bir an (yer + kişi + ne oldu)
-- `beats`: sahne → gerilim → kaynakta geçen söz ya da eylem → tek cümlelik ders
-- `quote`: kaynakta geçen vurucu söz ya da eylem
-- `beats` içinde dönüm noktası olan her eylemin **sebebini** de yaz (kim, neden); senarist bunu anlatacak
+- `topic`: bölümün olayı (yer + kişi + ne oldu)
+- `ana_soru`: bölümün cevapladığı tek soru
+- `beats`: olay zinciri, 4–7 halka. Her halkada neden → karar (kim, neden) → karşılık → sonuç. Sonucu belirleyen her kişi zincirde önceden görünür.
+- `baglam`: kancadan sonra verilecek 2–3 cümlelik arka plan (izleyicinin olayı anlaması için gereken kural ya da ilişki)
+- `quote`: kaynakta geçen söz ya da eylem varsa (zorunlu değil; uydurma yok)
+- `kesin_rivayet`: hangi bilgilerin kaynaklarca kesin, hangilerinin rivayet ya da tartışmalı olduğu
 - `question`: izleyicinin merak edeceği soru
-- Seride: `baslangic_ani` (bölümün açıldığı an) ve `bitis_ani` (bölümün bittiği merak anı); bir sonraki bölümün `baslangic_ani` buranın devamıdır
+- Seride: `baslangic_ani` (bölümün açıldığı an) ve `bitis_ani` (bölümün bittiği an ve bıraktığı açık soru). Bir sonraki bölümün `baslangic_ani` buranın hemen devamıdır.
 
-Kaynakta gerçek bir söz ya da çarpıcı bir eylem yoksa o anı seçme.
+Kaynakta sağlam bir olay zinciri yoksa o hikâyeyi seçme.
 
 **Karışım:**
 - ~%60: **tanınan isimlerin az bilinen anları.** Sahabe, Hz. Peygamber'in hayatından anlar, Hz. Ali, Hz. Ömer, Yavuz, Fatih, Osman Gazi, Selahaddin, İmam Ebu Hanife, İmam Şafii, İmam Gazali…
 - ~%40: **az bilinen kahramanların tehlikeli anları.** Kutuz'a gelen mektup, Abdullah bin Huzâfe ile Bizans kralı…
 
-**Bölüm sayısı hikâyeye göre:** Hikâyenin anlaşılması için kaç an gerekiyorsa o kadar bölüm (1–4). 3 anlık bir hikâyeyi 2 bölüme **sıkıştırma**; bir bölüme iki büyük an koyma, aradaki önemli adımı atlama. İzleyici hiçbir bölümde "bir anda oradan buraya nasıl geldik?" dememeli. Bilgi verirken bile ders gibi değil, sahne sahne anlat.
+**Bölüm sayısı hikâyeye göre:** Her bölüm 50–90 sn'de rahat anlatılacak bir olay zinciri taşır; hikâye kaç zincir gerektiriyorsa o kadar bölüm (1–4). 3 anlık bir hikâyeyi 2 bölüme **sıkıştırma**; bir bölüme iki büyük an koyma, aradaki önemli adımı atlama. İzleyici hiçbir bölümde "bir anda oradan buraya nasıl geldik?" dememeli. Bilgi verirken bile ders gibi değil, sahne sahne anlat.
 
 **Yayın düzeni (6 Ara 2026'dan beri): her gün 2 seri.** Saat 12:00'de bir seri, 20:00'de başka bir seri; bir serinin **bütün bölümleri aynı saatte birlikte**, 1. bölümden başlayarak yayınlanır (izleyici 1. bölümü bitirince devamı için profile gelir). Bir seri günler arasına **yayılmaz**.
 - `slot` değerleri: 12:00 serisi → 1. bölüm `"1"`, 2. bölüm `"1p2"`, 3. bölüm `"1p3"`, 4. bölüm `"1p4"`; 20:00 serisi → `"2"`, `"2p2"`, `"2p3"`, `"2p4"`. Tek bölümlük hikâye sadece `"1"` ya da `"2"`.

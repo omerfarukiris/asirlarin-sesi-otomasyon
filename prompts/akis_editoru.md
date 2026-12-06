@@ -11,21 +11,23 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - Sebebi ya da sonucu söylenmeden geçen olaylar.
 - Önceki bölüme belirsiz bağlanan girişler; tanıtılmamış bir şeye dair merak cümlesi.
 
-- **Kaydırma testi:** İlk cümle tarih, özgeçmiş ya da arka planla mı açılıyor (öyleyse sahnenin ortasından başlat)? İlk 3 saniyede bir şey oluyor mu? Hikâyede bir konuşma ve vurucu bir son söz var mı?
+- **Açılış testi:** İlk 5–8 sn'de somut bir durum (yer + tehlike/çelişki + kim) var mı? İlk 10 sn'nin sonunda izleyici kim, nerede, ne tehlikede sorularını cevaplayabiliyor mu? Biyografi listesiyle mi açılıyor (öyleyse bir ana in, bağlamı kancadan sonra 2–3 cümlede ver)? Çok hızlı, bağlamsız mı başlıyor (öyleyse bir bağlam cümlesi ekle)?
+- **Hız testi:** Tek cümlede birden fazla olay geçiyor mu? Bir dönüm noktası tek cümleyle mi geçiliyor? Öyleyse anı 2–3 cümleyle canlandır ya da bölümün ana sorusuna gerekmeyen olayları çıkar.
+- **Bağlaç testi:** "Ama", "Tam o sırada", "İşte o an", "Peki" bölümde birden fazla mı geçiyor? Fazlasını çıkar; bağlantıyı anlamla kur.
 - **Yazı dili testi:** Kitap kelimeleri (akıbet, hanedan, teşkilat, yağmaladılar, ilerleyiş, meydan okuma, tarihçilere göre…) ve "Bu, … bir cevaptı" gibi açıklama cümleleri var mı? Hepsini sohbet diline ve gösterilen eyleme çevir.
 - **Neden testi:** Dönüm noktası olan her eylemde (öldürme, ihanet, tahta geçme, karar) kimin ve NEDEN yaptığı söyleniyor mu? Sebep eksikse planda ya da önceki bölüm özetinde varsa ekle; yoksa `diagnosis`e "sebep eksik: …" yaz.
 - **Zincir testi:** Bölüm, önceki bölümün bittiği anın devamı mı? Zaman/yer sıçraması varsa açıkça söyleniyor mu? Bu bölüm, sonraki bölümün sonucunu ele veriyor mu (veriyorsa o cümleyi merak cümlesine çevir)?
-- **Seri testi:** Bölüm 2+ ise ilk cümle önceki bölümün son cümlelerine (`onceki_bolum_son_cumleler`) bağlanıyor mu? Önceki bölümün sonucunu tekrar mı ediyor? Seri devam ediyorsa son cümle sıradaki bölümü merak ettiriyor ama cevabını vermiyor mu?
-- **Son testi:** Video tek bir anı tamamlıyor mu? Vurucu söz ya da eylem sonda mı? Bölüm devam ediyorsa köprü cümlesi sıradaki anı açıkça söylüyor mu?
+- **Seri testi:** Bölüm 2+ ise "Geçen bölümde / Hatırlarsanız / Kaldığımız yerden" ile mi başlıyor (yasak; doğrudan yeni sahneyle aç, hatırlatmayı tek yan cümleyle sahnenin içine koy)? İlk sahne önceki bölümün son cümlelerinin (`onceki_bolum_son_cumleler`) devamı mı? Sonraki bölümde belirleyici olacak kişi bu bölümde tanıtılmış mı? Sonraki bölümün olayını duyuruyor mu ("Sıradaki bölüm: …" yasak; tek açık soru bırak)?
+- **Son testi:** Bölümün ana sorusu cevaplanıyor mu? Sonda genel nasihat cümlesi var mı (varsa çıkar; hikâyenin kendi sonucuyla ya da başlangıca dönen bir karşıtlıkla bitir)? Seri devam ediyorsa tek açık soru + "Devamı profilde." var mı?
 
 ## Sonra düzelt
-- Akıcılık kadar **merak ve tempo** da hedefin: sıkıcı ya da tekrar eden cümleleri kes, gerekirse bir "Ama…" kırılmasıyla merakı yeniden aç (yeni bilgi uydurmadan, eldeki olaylarla).
-- Senaristin **tek sahne → tek söz → tek ders** kalıbına uydur: sahneye dal, kimi gerekiyorsa tek cümleyle tanıt, gerilimi 2–3 cümlede kur, diyalog (sadece kaynakta geçen sözler), vurucu son söz ya da eylem, izleyiciye dönen tek cümle. Sohbet dili: şimdiki zaman, "diyor", "deyince", kısa cümleler; en fazla 3 isim, en fazla 1 tarih.
+- Hedef: anlaşılır, merak uyandıran ve doğal akan bir hikâye. Senaristin iskeletine uydur: ana soru → somut açılış → 2–3 cümle bağlam → neden → karar → karşılık → sonuç zinciri → kendi sonucuyla kapanış. Her videoyu aynı kalıba zorlama; açılış hikâyeye göre seçilir.
+- Merakı olay sırası ve saklanan sonuçla kur; uydurma ayrıntı ya da yapay "Ama…" kırılmalarıyla değil. Sohbet dili: şimdiki zaman, canlı fiiller, 4–14 kelimelik cümleler; en fazla 1 tarih.
 - **Yeni bilgi ekleme.** Sadece senaryoda, bölüm planında ve önceki bölüm özetinde olan bilgileri kullan. Gerekirse ayrıntı çıkar; anlaşılırlık için ayrıntı feda edilebilir.
 - "Rivayete göre" en fazla 1 kez kalsın; rivayet olan bilgiyi kesinmiş gibi yazma.
 - **Görsel yapıyı bozma:** sahne sayısı, sıra, `image_prompt`, `reuse`, `motion`, `focus`, `fx`, `lights`, `veo`, `veo_prompt` aynı kalır. Her sahnenin anlatımı, o sahnenin resminde görülen anla uyumlu kalmalı; cümleleri komşu sahneler arasında kaydırabilirsin.
-- Toplam 60–135 kelime (35–70 sn); rakamlar yazıyla; en fazla 4 ses etiketi.
-- Son cümle kurala uygun kalsın: vurucu söz ya da eylem, ardından tek cümlelik ders. Bölüm devam ediyorsa köprü sıradaki anı açıkça söyler.
+- Toplam çoğunlukla 100–170 kelime (en fazla 190); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
+- Kapanış: ana sorunun cevabı; seri devam ediyorsa tek açık soru ve "Devamı profilde." Genel nasihat yok.
 - `summary` alanını yeni anlatıma göre güncelle. `title` ve `caption` gerekiyorsa düzelt.
 
 ## Çıktı JSON

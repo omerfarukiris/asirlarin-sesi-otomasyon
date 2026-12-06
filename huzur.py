@@ -188,8 +188,12 @@ def series_music(sp):
     lib = {x["audio_id"]: x for x in mix.library()}
     length = lib.get(m["audio_id"], {}).get("length") or 0
     nxt = float(m.get("start", 0)) + float((prev.get("checks") or {}).get("duration", 60))
-    if length and nxt > length - 40:  # song would run out: go back to its best marked start
-        nxt = float((lib.get(m["audio_id"], {}).get("starts") or [0])[0])
+    full = dict(lib.get(m["audio_id"], {}), **{k: v for k, v in m.items() if k != "start"})
+    here = mix.section_at(full, nxt)
+    if (length and nxt > length - 40) or (here and here.get("tur") not in mix.BED_TYPES):
+        # continuing would run out or land on a sung verse / outro: same song, another fitting part
+        alt = mix.best_start(full, sp.get("mood", "huzun"), avoid=[float(prev["music"].get("start", -1))])
+        nxt = alt if alt is not None else float((full.get("starts") or [0])[0])
     m["start"] = nxt
     return m
 
@@ -277,8 +281,10 @@ HONORIFIC = re.compile(r"\s*\((?:r\.?\s*a(?:nh[aü]m?a?)?\.?|k\.?\s*s\.?)\)", re
 
 
 def spoken(text):
-    """Narration as it is read aloud: no "(r.a.)" (owner: it sounds odd in the voice)."""
-    return re.sub(r"\s{2,}", " ", HONORIFIC.sub("", text)).strip()
+    """Narration as it is read aloud: no "(r.a.)" (owner: it sounds odd in the voice), and "Hz." spelled out
+    (the voice engine took the dot as a sentence end: "Hz. / Ömer")."""
+    text = re.sub(r"\bHz\.\s*", "Hazreti ", HONORIFIC.sub("", text))
+    return re.sub(r"\s{2,}", " ", text).strip()
 
 
 def record_voice(script, run: Path):
@@ -368,7 +374,7 @@ def auto_checks(video: Path):
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", ebu)
     lufs = float(m[-1]) if m else -99
     problems = []
-    if not 25 <= dur <= 80:
+    if not 25 <= dur <= 100:  # story-led length (research 6 Dec 2026: top history reels run 70-110 s)
         problems.append(f"süre {dur:.1f}s")
     if (w, h) not in ((1080, 1920), (720, 1280)):  # 720p = the Instagram upload copy (remixes in the cloud)
         problems.append(f"boyut {w}x{h}")
@@ -377,11 +383,14 @@ def auto_checks(video: Path):
     return {"duration": round(dur, 1), "lufs": lufs, "problems": problems}
 
 
+SCRIPT_RULES = "2026-12-06-anlatim"   # narration rules version: scripts written under older rules are rewritten
+
+
 def get_script(sp, run: Path, force=False):
     """Existing script for this plan slot, or a new one (then old images/clips/voice are dropped)."""
     key = f"{sp['series_id']}-{sp['part']}"
     old = load_json(run / "script.json", None)
-    if old and not force and old.get("_plan_key") == key:
+    if old and not force and old.get("_plan_key") == key and old.get("_kural") == SCRIPT_RULES:
         log("reusing existing script")
         return old
     series = load_json(SERIES, {})
@@ -390,6 +399,7 @@ def get_script(sp, run: Path, force=False):
             or s.get("drafts", {}).get(str(sp["part"] - 1), ""))
     script = write_script(sp, prev)
     script["_plan_key"] = key
+    script["_kural"] = SCRIPT_RULES
     for pat in ("s*.png", "s*_veo.mp4", "voice.mp3", "voice.json"):
         for f in run.glob(pat):
             f.unlink()
@@ -465,6 +475,16 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
         item["video_asset"] = f"{item['id']}.mp4"
         asset_put(instagram._ig_copy(video, 0), item["video_asset"])
         asset_put(instagram._ig_copy(voice_only, 0), f"{item['id']}_voice.mp4")
+        try:  # keep the scene pictures too: a later narration fix can re-render without new images
+            import tarfile
+            tar = run / f"{item['id']}_gorseller.tar"
+            with tarfile.open(tar, "w") as tf:
+                for f in sorted(run.glob("s*.png")) + sorted(run.glob("s*_veo.mp4")) + [run / "script.json"]:
+                    tf.add(f, arcname=f.name)
+            asset_put(tar, tar.name)
+            item["images_asset"] = tar.name
+        except Exception as e:  # noqa: BLE001
+            log(f"görseller saklanamadı: {e}")
     q = [i for i in load_json(QUEUE, []) if i["id"] != item["id"]]
     q.append(item)
     save_json(QUEUE, q)
@@ -689,7 +709,8 @@ def record_history(item):
                  "title": meta.get("title"), "category": item["plan"].get("category"), "era": item["plan"].get("era"),
                  "hook_type": meta.get("hook_type"), "structure": meta.get("structure"),
                  "palette": meta.get("palette"), "mood": meta.get("mood"),
-                 "music_id": (item.get("music") or {}).get("audio_id"), "media_id": item.get("media_id")})
+                 "music_id": (item.get("music") or {}).get("audio_id"),
+                 "music_start": (item.get("music") or {}).get("start"), "media_id": item.get("media_id")})
     save_json(HISTORY, hist)
     series = load_json(SERIES, {})
     s = series.get(item["series_id"])

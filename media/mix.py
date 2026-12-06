@@ -18,7 +18,7 @@ from config import DATA, ROOT, load_json
 EMBED = DATA / "music" / "embed.json"
 CACHE = DATA / "music" / "cache"
 TAG = "muzik"
-OWN_SHARE = 0.34     # owner's (possibly copyrighted) songs in ~1 of 3 videos; licensed catalog in the rest
+OWN_SHARE = 1.0      # only the owner's songs (6 Dec 2026: the catalog's foreign tracks were rejected)
 BED_LUFS = -30        # rivals: music ~15 dB under the voice (voice ends up ~-16 LUFS)
 
 
@@ -48,9 +48,48 @@ def pick(mood="huzun", exclude=(), recent=()):
     if not choice:
         return None
     m = dict(random.choice(choice))
-    if m.get("starts"):
-        m["start"] = float(random.choice(m["starts"]))
+    start = best_start(m, mood, avoid=recent_starts(m["audio_id"]))
+    if start is not None:
+        m["start"] = start
     return m
+
+
+MOOD_WORDS = {"huzun": ("duygusal", "dingin", "sakin", "solo", "hüzün", "melankol", "yavaş"),
+              "huzur": ("dingin", "sakin", "huzur", "solo", "yumuşak", "yavaş"),
+              "destan": ("epik", "coşku", "yükselen", "ritim", "davul", "dramatik", "güçlü"),
+              "gerilim": ("gerilim", "dramatik", "ritim", "davul", "karanlık")}
+BED_TYPES = ("enstrümantal", "mırıltı/koro", "giriş")   # under a voice: no sung verses, no outro
+
+
+def best_start(m, mood="huzun", need=75, avoid=()):
+    """Start point from the song's analysed sections (tools/muzik_ekle.py): a wordless part whose
+    character fits the episode's mood, with enough music after it; not the start used last time."""
+    length = m.get("length") or 0
+    room = lambda x: not length or length - float(x.get("bas", 0)) >= min(need, length * 0.5)  # noqa: E731
+    allsec = [x for x in m.get("sections") or [] if room(x)]
+    secs = [x for x in allsec if x.get("tur") in BED_TYPES]
+    if len(secs) < 2:  # mostly sung songs (Saad Bagdade): the chorus is the next best bed
+        secs += [x for x in allsec if x.get("tur") == "nakarat"]
+    if not secs:
+        return float(random.choice(m["starts"])) if m.get("starts") else None
+    words = MOOD_WORDS.get(mood, ())
+    fit = [x for x in secs if any(w in (x.get("not", "") + " " + x.get("tur", "")).lower() for w in words)]
+    fit = fit if len(fit) >= 2 else secs   # one matching part only: keep variety across all fitting parts
+    fresh = [x for x in fit if float(x["bas"]) not in set(avoid)] or fit
+    return float(random.choice(fresh)["bas"])
+
+
+def recent_starts(audio_id, n=6):
+    hist = load_json(DATA / "history.json", [])[-n:]
+    return [float(h["music_start"]) for h in hist
+            if h.get("music_id") == audio_id and h.get("music_start") is not None]
+
+
+def section_at(m, t):
+    for x in m.get("sections") or []:
+        if float(x.get("bas", 0)) <= t < float(x.get("bit", 1e9)):
+            return x
+    return None
 
 
 def duration(path) -> float:

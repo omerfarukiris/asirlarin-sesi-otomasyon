@@ -75,9 +75,9 @@ def subscription():
             dt.datetime.fromtimestamp(reset).date() if reset else None)
 
 
-def tighten(mp3: Path, words, gap=0.36, long_gap=0.58, floor_db=-38):
+def tighten(mp3: Path, words, gap=0.45, long_gap=0.7, floor_db=-38):
     """Shorten the dead air ElevenLabs leaves between sentences (0.6-1.4 s) so the story flows like the
-    rivals' narration. Sentence ends keep ~0.3 s, dramatic stops ('...', ':', '?', '!') ~0.5 s.
+    rivals' narration. Sentence ends keep ~0.45 s, dramatic stops ('...', ':', '?', '!') ~0.7 s (owner, 6 Dec: let it breathe).
     Rewrites the mp3 in place and returns the word timings shifted to match."""
     import subprocess
     import numpy as np
