@@ -7,105 +7,60 @@
  "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Dev bir kayalık. Birkaç gemi dibine sessizce yanaşıyor.",
-   "image_prompt": "Night scene, early 8th century, several small wooden sailing ships with dark sails quietly approaching the foot of a gigantic limestone rock rising from the sea, Strait of Gibraltar, moonlight breaking through clouds, warm golden lantern glow on the decks, deep indigo sea with amber reflections, low wide angle from the water, warm hand-painted 2D storybook illustration, altin safak palette of gold, amber and deep blue, tiny distant figures on deck seen from behind, faces not visible, no text, no letters",
+   "narration": "[calm] Yedi yüz on bir yılının baharı. Gemiler, dev bir kayalığın dibine yanaşıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Pre-dawn sea at the foot of a massive limestone rock rising from the water, several wooden sailing ships with furled sails gliding toward the rocky shore, small lanterns glowing on the decks, first golden-amber light on the horizon behind the rock, deep indigo sky fading to gold, calm dark water with gentle reflections. Wide shot from the sea. Tiny distant figures on deck seen from behind, faces not visible. No text, no letters, no writing on sails.",
    "motion": "push_in",
    "focus": [
-    0.55,
+    0.5,
     0.45
    ],
    "fx": [
     "mist"
    ],
-   "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the giant rock at night, ships gently rocking on calm waves, sea mist drifting across the water, lantern flames softly flickering, moonlit clouds slowly moving, no new people, no faces turning, no text",
-   "image": "s1.png",
-   "headline": "DEV BİR | KAYALIK",
-   "accent": "gold"
-  },
-  {
-   "narration": "İlk inen Tarık bin Ziyad. Onu Kuzey Afrika valisi Musa bin Nusayr gönderdi.",
-   "image_prompt": "A commander in a simple dark cloak and turban stepping from a small boat onto wet rocks at the foot of a huge cliff at night, seen from behind, face not visible, a curved sword at his side and a torch in his raised hand, soldiers with spears climbing out behind him in the distance, golden torchlight against deep blue night, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
-   "motion": "rise",
-   "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "embers"
-   ],
    "lights": [
     [
+     0.35,
+     0.62
+    ],
+    [
      0.58,
-     0.32
+     0.66
     ]
    ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "İLK İNEN | TARIK BİN ZİYAD",
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the giant rock at dawn. Ships drift slowly toward the shore, soft waves lap against the hulls, lantern flames flicker, thin sea mist moves across the water, the golden light on the horizon slowly brightens. Figures stay seen from behind, no faces turn, no new people. No text, no dialogue, no music.",
+   "image": "s1.png",
+   "headline": "711 BAHARI | GEMİLER YANAŞIYOR",
    "accent": "gold"
   },
   {
-   "narration": "Karşı kıyı İspanya. Oradaki Vizigot krallığı taht kavgasıyla çalkalanıyor. Kıyıda onları durduracak bir ordu yok.",
-   "image_prompt": "An empty stone watchtower on a quiet coastal hill at dawn, its brazier cold and dark, abandoned spears leaning against the wall, a distant hilltop castle on the horizon under a pale golden sky, no guards anywhere, wide shot, warm hand-painted 2D storybook illustration, altin safak palette of soft gold and dusty blue, no text, no letters, no flags with writing",
-   "motion": "pan_left",
-   "focus": [
-    0.4,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "headline": "VİZİGOTLAR | TAHT KAVGASINDA",
-   "accent": "red"
-  },
-  {
-   "narration": "Yedi bin kişilik küçük ordu kayalığa çıkıyor. Bu kayalık bugün bile onun adını taşıyor: Cebel-i Tarık. Tarık'ın dağı.",
+   "narration": "Gemilerden yaklaşık yedi bin asker iniyor. Ayak bastıkları yer, koca bir krallığın toprağı. Başlarında Tarık bin Ziyad var.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.45,
-    0.6
+    0.58,
+    0.64
    ],
    "fx": [
     "mist"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.58,
+     0.66
+    ]
+   ],
    "veo": false,
    "veo_prompt": "",
    "image": "s1.png",
-   "headline": "CEBEL-İ TARIK | TARIK'IN DAĞI",
-   "accent": "gold"
-  },
-  {
-   "narration": "Ama haber kuzeye ulaşıyor. Kral Rodrigo oradaki savaşını yarıda bırakıyor.",
-   "image_prompt": "A Visigothic king in a crimson cloak and iron crown on a white horse, seen from behind, face not visible, turning his horse sharply away from a mountain battlefield in northern Spain, a messenger on a dusty horse beside him, banners without any writing, smoke on distant green hills, late afternoon golden light, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
-   "motion": "handheld",
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s5.png",
-   "headline": "KRAL RODRIGO | YARIDA BIRAKIYOR",
+   "headline": "7.000 ASKER | KRALLIĞIN TOPRAĞINDA",
    "accent": "red"
   },
   {
-   "narration": "[excited] Ve çok daha büyük bir orduyla güneye iniyor.",
-   "image_prompt": "A vast army marching south across golden plains of Spain, endless rows of spearmen and heavy cavalry seen from far above and behind, faces not visible, plain banners without writing, a huge dust cloud rising into an amber sunset sky, epic wide aerial view, warm hand-painted 2D storybook illustration, altin safak palette with deep gold and rust, no text, no letters",
-   "motion": "pull_out",
+   "narration": "Bu kayalık bugün hâlâ onun adını taşıyor. Cebel-i Tarık. Yani Tarık'ın dağı.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A lone commander in a simple turban and dark cloak, a sword at his side, standing on a high ledge of the great rock at sunrise, seen from behind, face not visible, looking across the strait toward a green distant coast. Golden dawn light, warm ochre and amber rock, soft rose sky, ships anchored far below in the bay. Low angle from behind. No text, no letters.",
+   "motion": "rise",
    "focus": [
     0.5,
     0.4
@@ -116,77 +71,80 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "ÇOK DAHA | BÜYÜK ORDU",
-   "accent": "red"
+   "image": "s3.png",
+   "headline": "CEBEL-İ TARIK | TARIK'IN DAĞI",
+   "accent": "gold"
   },
   {
-   "narration": "Arkada deniz var. Ama Tarık geri dönmüyor. Önce çevredeki kıyıları alıyor, sonra Musa'dan yardım istiyor.",
-   "reuse": 2,
-   "image_prompt": "",
-   "motion": "close_right",
+   "narration": "Tarık, Tanca şehrinin komutanı. Onu buraya Kuzey Afrika valisi Musa bin Nusayr gönderdi.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Inside a North African governor's tent in warm golden lamplight, an older governor with a white beard and turban seated on cushions seen from behind and slightly to the side, face not visible, a map of the sea and two coasts unrolled on a low wooden table, oil lamps, brass vessels, a curved sword resting on the table. Golden and amber tones. No text, no letters on the map.",
+   "motion": "pan_left",
    "focus": [
-    0.58,
-    0.35
+    0.55,
+    0.6
    ],
    "fx": [
-    "embers"
+    "candle"
    ],
    "lights": [
     [
-     0.58,
-     0.32
+     0.25,
+     0.35
+    ],
+    [
+     0.78,
+     0.38
     ]
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "ARKADA DENİZ | GERİ DÖNMÜYOR",
-   "accent": "red"
-  },
-  {
-   "narration": "Musa beş bin asker daha gönderiyor.",
-   "image_prompt": "Daylight, a new fleet of wooden ships with full sails arriving at a rocky shore beneath a towering limestone rock, soldiers with shields wading ashore seen from behind, faces not visible, others waiting on the beach watching the ships, bright golden morning sun on turquoise water, wide shot, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
-   "motion": "pan_right",
-   "focus": [
-    0.6,
-    0.5
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s8.png",
-   "headline": "MUSA'DAN | BEŞ BİN ASKER",
+   "image": "s4.png",
+   "headline": "TANCA KOMUTANI | MUSA GÖNDERDİ",
    "accent": "gold"
   },
   {
-   "narration": "Artık on iki bin kişiler. Ama karşıdaki ordu hâlâ çok daha büyük.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "narration": "Çünkü bu topraklarda, Vizigot krallığında taht kavgası var. Soylular birbirine düşmüş. Kıyıyı koruyan neredeyse kimse yok.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A shadowy stone throne hall of a Visigothic palace, an empty throne at the far end lit by a shaft of golden light, groups of nobles in fur-trimmed cloaks arguing in small clusters seen from behind, faces not visible, a fallen crown-shaped iron circlet on the steps. Warm amber light against deep shadows. No text, no letters, no writing on banners.",
+   "motion": "pull_out",
    "focus": [
-    0.55,
-    0.25
+    0.5,
+    0.35
    ],
    "fx": [
-    "mist"
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
-   "headline": "ON İKİ BİN | ÇOK DAHA BÜYÜĞE KARŞI",
+   "image": "s5.png",
+   "headline": "VİZİGOTLAR | TAHT KAVGASI",
    "accent": "red"
   },
   {
-   "narration": "[pause] Sonunda iki ordu Vadi Lekke'de karşı karşıya geliyor. Tarık askerlerinin önüne çıkıyor.",
-   "image_prompt": "Two armies facing each other across a shallow river valley in southern Spain, the small army in the foreground seen from behind, faces not visible, a lone commander in a dark cloak and turban on horseback riding out in front of his soldiers, the enormous enemy army filling the far hills, plain banners without writing, dramatic golden dawn light with long shadows, wide shot, warm hand-painted 2D storybook illustration, altin safak palette with red-gold accents, no text, no letters",
-   "motion": "drift",
+   "narration": "Tarık, askerleriyle kıyıya yerleşiyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
    "focus": [
     0.48,
+    0.42
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "headline": "TARIK | KIYIYA YERLEŞİYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Haber, kuzeyde savaşan Vizigot kralı Rodrigo'ya ulaşıyor. [pause] Kral seferi bırakıyor ve güneye dönüyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A dusty messenger on a galloping horse arriving at a large military camp in rugged northern mountains at sunset, tents and campfires, a king in a red cloak standing before the largest tent seen from behind, face not visible, turning toward the rider. Golden evening light, long shadows, amber mountain ridges. No text, no letters, no writing on banners.",
+   "motion": "handheld",
+   "focus": [
+    0.4,
     0.55
    ],
    "fx": [
@@ -196,18 +154,17 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png",
-   "headline": "VADİ LEKKE | KARŞI KARŞIYA",
+   "image": "s7.png",
+   "headline": "KRAL RODRİGO | GÜNEYE DÖNÜYOR",
    "accent": "red"
   },
   {
-   "narration": "Geri dönecek yeri olmayan, sadece ileriye bakar. Peki Tarık askerlerine ne diyecek? Sıradaki bölüm: Vadi Lekke'de Tarık'ın sözü.",
-   "reuse": 10,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Yanında, kaynaklara göre Tarık'ınkinden kat kat büyük bir ordu var.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A vast Visigothic army marching south through a wide golden valley, endless columns of spearmen and armored horsemen seen from behind and from far away, faces not visible, plain colored banners without any symbols or writing, dust clouds rising, low golden sun. High wide angle. No text, no letters.",
+   "motion": "pan_right",
    "focus": [
-    0.48,
-    0.55
+    0.5,
+    0.5
    ],
    "fx": [
     "dust"
@@ -215,79 +172,171 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png",
-   "headline": "TARIK | NE DİYECEK?",
+   "image": "s8.png",
+   "headline": "KAT KAT | BÜYÜK ORDU",
+   "accent": "red"
+  },
+  {
+   "narration": "Tarık'ın önünde iki yol var. Ya gemilere binip geri dönecek, ya da burada kalacak.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.38,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "headline": "İKİ YOL | DÖNMEK YA DA KALMAK",
    "accent": "gold"
+  },
+  {
+   "narration": "Tarık geri dönmüyor. Musa'ya haber yollayıp yardım istiyor ve kıyıda bekliyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "headline": "TARIK | GERİ DÖNMÜYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Musa, beş bin asker daha gönderiyor. Ordu on iki bin kişiye çıkıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A second wave of wooden ships crossing a calm strait in bright golden morning light, soldiers with spears and round shields standing on the decks seen from behind, faces not visible, the great rock rising on the horizon ahead, sparkling water, seagulls. Warm gold and soft blue tones. No text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s11.png",
+   "headline": "5.000 ASKER | ORDU 12.000",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yine de karşılarındaki ordu çok daha kalabalık.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "headline": "KARŞIDAKİ ORDU | ÇOK DAHA KALABALIK",
+   "accent": "red"
+  },
+  {
+   "narration": "Temmuz ayında iki ordu, Vadi Lekke'de karşı karşıya geliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A river valley in summer heat, two armies facing each other across a shallow river: on the near side a smaller army of soldiers with turbans, spears and round shields seen from behind, faces not visible; on the far side a much larger army stretching across the hills. In front of the near army, a lone commander on a dark horse seen from behind. Golden afternoon light, amber dust, dry grass. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "headline": "VADİ LEKKE | KARŞI KARŞIYA",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] Tarık atını, askerlerinin önüne sürüyor.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "headline": "TARIK | ÖNE SÜRÜYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Bir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak? [pause] Devamı profilde.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "headline": "BİR AVUÇ ASKER | NASIL KARŞI KOYACAK?",
+   "accent": "red"
   }
  ],
- "headlines": [
-  {
-   "headline": "DEV KAYALIK | GEMİLER",
-   "accent": "gold"
-  },
-  {
-   "headline": "İLK İNEN | TARIK",
-   "accent": "gold"
-  },
-  {
-   "headline": "KIYIDA | ORDU YOK",
-   "accent": "gold"
-  },
-  {
-   "headline": "TARIK'IN | DAĞI",
-   "accent": "gold"
-  },
-  {
-   "headline": "KRAL | GERİ DÖNÜYOR",
-   "accent": "red"
-  },
-  {
-   "headline": "DEV BİR | ORDU",
-   "accent": "red"
-  },
-  {
-   "headline": "TARIK | DÖNMÜYOR",
-   "accent": "gold"
-  },
-  {
-   "headline": "BEŞ BİN | ASKER DAHA",
-   "accent": "gold"
-  },
-  {
-   "headline": "KARŞIDA | DAHA BÜYÜK ORDU",
-   "accent": "red"
-  },
-  {
-   "headline": "VADİ LEKKE'DE | KARŞI KARŞIYA",
-   "accent": "red"
-  },
-  {
-   "headline": "SADECE | İLERİYE",
-   "accent": "gold"
-  }
- ],
- "caption": "Bir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak?\n\nKuzey Afrika valisi Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, 711 baharında boğazı geçip dev bir kayalığa çıktı. Vizigot kralı Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye indi. O kayalık bugün hâlâ onun adını taşıyor: Cebelitarık, yani \"Tarık'ın dağı\".\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkbinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #tarih",
+ "headlines": [],
+ "caption": "Bugün haritada adını taşıyan bir kayalık, bir kararın hatırası.\nYedi yüz on bir yılında Tarık bin Ziyad, Kuzey Afrika valisi Musa bin Nusayr'ın emriyle boğazı geçip bugünkü Cebelitarık'a çıktı. Vizigot krallığı taht kavgasıyla bölünmüşken Kral Rodrigo kuzeydeki seferini bırakıp büyük bir orduyla güneye indi. Tarık geri dönmedi, Musa'dan yardım istedi ve iki ordu Vadi Lekke'de karşılaştı.\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#TarıkBinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #Tarih",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Târık b. Ziyâd\" maddesi — https://islamansiklopedisi.org.tr/tarik-b-ziyad",
-  "İbn Abdülhakem, Fütûhu Mısr ve'l-Mağrib (Endülüs'ün fethi bölümü)",
-  "el-Makkarî, Nefhu't-tîb (Rodrigo'nun Basklarla savaşırken geri çağrılması)",
-  "Encyclopaedia Britannica, \"Ṭāriq ibn Ziyād\" — https://www.britannica.com/biography/Tariq-ibn-Ziyad",
-  "Encyclopaedia Britannica, \"Battle of Guadalete\" / \"Roderick\"",
-  "https://en.wikipedia.org/wiki/Battle_of_Guadalete"
+  "İbn Abdülhakem, Fütûhu Mısr ve'l-Mağrib (Tarık'ın geçişi, Musa'nın takviyesi)",
+  "TDV İslâm Ansiklopedisi, 'Târık b. Ziyâd', 'Mûsâ b. Nusayr', 'Cebelitârık' ve 'Endülüs' maddeleri",
+  "Encyclopaedia Britannica, 'Ṭāriq ibn Ziyād' ve 'Battle of Guadalete'",
+  "Roger Collins, The Arab Conquest of Spain 710–797 (Rodrigo'nun kuzey seferi, taht kavgası)"
  ],
- "summary": "Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, taht kavgası yüzünden savunmasız kalan İspanya kıyısına yedi bin kişiyle çıkar. Çıktığı kayalık bugün hâlâ onun adını taşır (Cebel-i Tarık). Kral Rodrigo kuzeydeki savaşı bırakıp çok daha büyük bir orduyla güneye iner. Arkasında deniz olan Tarık geri dönmez. Önce çevredeki kıyıları alır, sonra Musa'dan yardım ister ve beş bin kişilik takviye gelir. On iki bin kişi yine de çok daha büyük bir orduyla Vadi Lekke'de karşı karşıya gelir ve Tarık askerlerinin önüne çıkar.",
+ "summary": "Ana soru: Tarık bin Ziyad boğazı neden geçti, kendisinden kat kat büyük bir orduyla karşılaşınca ne yaptı? Yedi yüz on bir baharında Tanca komutanı Tarık, Musa bin Nusayr'ın emriyle yedi bin askerle bugün adını taşıyan kayalığa çıkıyor; Vizigot krallığındaki taht kavgası kıyıyı savunmasız bırakmış. Kral Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye iniyor. Tarık geri dönmüyor, Musa'dan yardım isteyip kıyıda bekliyor; beş bin asker daha geliyor, ordu on iki bine çıkıyor. Temmuzda iki ordu Vadi Lekke'de karşılaşıyor ve Tarık atını askerlerinin önüne sürüyor. Bölüm, bir avuç askerin bir krallığın ordusuna nasıl karşı koyacağı sorusuyla bitiyor.",
  "_factcheck": {
   "changes": [
-   "Sahne 1: 'Gece.' çıkarıldı. Karaya gece çıkıldığına dair kaynak bulunamadı (Britannica/Glick tarih olarak 28 Nisan 711 veriyor, saat yok). Açılış şöyle oldu: 'Dev bir kayalık. Birkaç gemi dibine sessizce yanaşıyor.' Ona uygun olarak başlık da 'DEV KAYALIK | GEMİLER' yapıldı.",
-   "Sahne 3: 'Kıyıyı bekleyen kimse yok' ifadesi kesin ve abartılı bulundu; yerine 'Kıyıda onları durduracak bir ordu yok.' yazıldı. Rodrigo'nun ordusu kuzeyde savaşıyordu, ama bölgede yerel kuvvetler vardı. Başlık da 'KIYIDA | ORDU YOK' oldu.",
-   "Sahne 7: 'kıyıda bekliyor' çıkarıldı. Kaynaklara göre Tarık karaya çıktıktan sonra Cezîretülhadrâ (Algeciras) çevresini alıp ilerledi, kıyıda beklemedi. Yerine 'Önce çevredeki kıyıları alıyor, sonra Musa'dan yardım istiyor.' yazıldı.",
-   "Sahne 11: Ortak kurala uymak için kapanış 'Sıradaki bölüm: …' kalıbına çevrildi."
+   "1. sahne: 'bir bahar gecesi' ve 'Karanlıkta' çıkarıldı. Geçişin gece yapıldığını kaynaklar kesin söylemiyor; resim de şafakta geçiyor. Yeni cümle: 'Yedi yüz on bir yılının baharı. Gemiler, dev bir kayalığın dibine yanaşıyor.'",
+   "Açıklama: 'bir gecede verilen bir kararın hatırası' ifadesi 'bir kararın hatırası' yapıldı; gece ayrıntısı doğrulanmadı.",
+   "Doğrulananlar: Tarık o sırada Tanca valisi/komutanıydı. Musa bin Nusayr'ın emriyle 92/711'de geçti. Ordu yedi bin kişiydi, çoğu Berberîydi. Musa beş bin asker daha gönderdi, toplam on iki bin oldu (İbn Abdülhakem / el-Makkarî rivayeti, yaygın kabul). Rodrigo bu sırada kuzeyde Basklarla savaşıyordu. Savaş Temmuz 711'de Vâdilekke'de (Guadalete) oldu. Kayalığın adı Cebel-i Tarık'tan gelir. Herhangi bir değişiklik gerekmedi.",
+   "Teknik kontrol: yaklaşık 170 kelime, 8 yeni resim, veo yalnızca 1. sahnede, reuse sahneleri öncekilere bağlı ve close_* hareketli, başlık 13 karakter. Rakamlar yazıyla yazılmış. Kutsal kişi kuralı ihlali yok (Musa ve Tarık sahabe değil, arkadan çizilmiş)."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Battle_of_Guadalete (al-Maqqarî, İbn Abdülhakem, Mozarab Kroniği ve Glick'e yaptığı atıflarla: 7.000 asker + 5.000 takviye = 12.000; Rodrigo Pamplona yakınında Basklarla savaşıyordu; Vâdilekke, Temmuz 711)",
-   "https://islamansiklopedisi.org.tr/tarik-b-ziyad (403 hatası verdi, açılamadı)",
-   "https://www.britannica.com/biography/Tariq-ibn-Ziyad (403 hatası verdi, açılamadı)"
+   "https://islamansiklopedisi.org.tr/tarik-b-ziyad",
+   "https://islamansiklopedisi.org.tr/musa-b-nusayr",
+   "https://islamansiklopedisi.org.tr/cebelitarik",
+   "https://islamansiklopedisi.org.tr/tanca",
+   "https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/tarik-ibn-ziyad"
   ]
  },
- "_plan_key": "tarik-endulus-1"
+ "_plan_key": "tarik-endulus-1",
+ "_kural": "2026-12-06-anlatim"
 }
