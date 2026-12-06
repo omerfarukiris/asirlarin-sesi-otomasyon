@@ -286,5 +286,53 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-elif-dedim-kurtlar-vadisi",
+  "title": "Elif Dedim - Kurtlar Vadisi",
+  "mood": "huzun",
+  "heard": "Akustik gitar, ney ve duygu yüklü erkek vokal içeren hüzünlü Türk halk müziği icrası.",
+  "starts": [
+   0,
+   33,
+   119,
+   232
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 33,
+    "tur": "giriş",
+    "not": "Akustik gitar ile yumuşak ve sakin enstrümantal başlanğıç"
+   },
+   {
+    "bas": 33,
+    "bit": 119,
+    "tur": "sözlü kıta",
+    "not": "Erkek vokal ilk kıta (Elif dedim...)"
+   },
+   {
+    "bas": 119,
+    "bit": 147,
+    "tur": "enstrümantal",
+    "not": "Derin ve duygusal ney solosunun girdiği ara bölüm"
+   },
+   {
+    "bas": 147,
+    "bit": 232,
+    "tur": "sözlü kıta",
+    "not": "İkinci vokal kıtası (Elif noktalandı...)"
+   },
+   {
+    "bas": 232,
+    "bit": 295,
+    "tur": "çıkış",
+    "not": "Hüzünlü ney solosu ve gitar ile enstrümantal kapanış"
+   }
+  ],
+  "length": 295,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
