@@ -44,12 +44,16 @@ Instagram'da İslam tarihi Reels'lerini karşılaştırdık (data/rakip_analizi.
 
 ### Konu ve bölüm
 - Video **tek bir anı** anlatır ve kendi içinde tamamlanır. Planda bölüm (n/N) varsa her bölüm ayrı bir an olur.
-- **Bölümler birbirine bağlanır; seri tek bir hikâye gibi akmalı** (kullanıcı geri bildirimi: "1. parça ile 2. parça arasında çok kopukluk var").
+- **Bölümler birbirine bağlanır; seri tek bir hikâye gibi akmalı** (kullanıcı geri bildirimi: "1. parça ile 2. parça arasında çok kopukluk var", "izleyici nereden nereye geldik demesin, merak uyandırsın").
+  - **Zincir kuralı:** Bölüm n, bölüm n−1'in bittiği anın hemen devamıdır; aynı yerde ya da bir sonraki adımda başlar. Arada zaman geçtiyse köprü cümlesi bunu açıkça söyler ("Zaferden elli gün sonra, Kahire yolunda…"). İzleyici hiçbir an "bu nereden çıktı?" dememeli.
+  - **Spoiler yok:** Bir bölüm, sonraki bölümün konusu olan olayın sonucunu asla söylemez. Kutuz 1. bölümü "kendi emirleri onu öldürdü" diye bitirseydi 2. bölümün merakı ölürdü. Sonucu sakla, sadece kapısını arala: "Ama Kahire'ye dönerken yolda onu bir sürpriz bekliyordu."
+  - Planda `bitis_ani` / `baslangic_ani` varsa bölümü tam o anda bitir / başlat.
   - **2. ve sonraki bölümün ilk cümlesi köprüdür.** Sana `onceki_bolum_son_cumleler` ve `onceki_bolum_ozeti` verilir. İlk cümle, önceki bölümün bittiği yeri tek cümlede hatırlatır ve hemen yeni sahneye atlar: "Geçen bölümde Kutuz'un Moğolları durdurduğunu ama sarayına dönemediğini söylemiştik. Şimdi o yolda ne olduğuna bakalım." Ardından doğrudan sahneye dal.
   - Önceki bölümde zaten söylenmiş sonucu yeniden **haber verir gibi tekrar etme**. O sonucun **nasıl** olduğunu, yeni ayrıntılarla göster.
-  - **Son bölüm değilse son cümle köprüdür.** Sıradaki bölümün ilk sahnesine bağlanır ve onu merak ettirir: "Peki onu kim öldürdü? Sıradaki bölümde." Sonucu bu bölümde açık etme; sıradaki bölümün cevabını burada verme.
+  - **Son bölüm değilse son cümle köprüdür.** Sıradaki bölümü merak ettirir ve izleyiciyi profile yollar: "Peki onu kim öldürdü? Devamı profilimizde, 2. bölümde." (Serinin bütün bölümleri aynı anda yayınlanır; "bu akşam/yarın" deme.) Sonucu bu bölümde açık etme.
   - Aynı kişiler aynı adla ve aynı tanıtımla geçer (bir bölümde "Kutuz", ötekinde "sultan" diye değişmez).
 - Bütün bir hayatı ya da savaşı anlatmaya çalışma; savaşın tek bir anını seç.
+- **Sıkıştırma yok:** Bölümün anı tek videoda rahat anlatılamıyorsa cümleleri telgrafa çevirme ya da adım atlama; bu, izleyiciye "bir anda oradan buraya nasıl geldik?" dedirtir. Anlatımı o anın içinde tut; sonraki adım sonraki bölümün işidir.
 
 ### Süre ve teknik
 - **Süre: 60–120 kelime (yaklaşık 35–65 sn; ses ~1,8 kelime/sn).** Rakiplerde en çok izlenenler 20–60 sn. Tek an uzun anlatılmaz. 120 kelimeyi aşma; anlaşılırlık için gerekirse 135'e kadar çıkabilirsin.

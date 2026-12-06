@@ -19,3 +19,4 @@ tools/redo_dec6_7.sh
 data/.*.lock
 data/music/cache/
 data/music/ekle/
+runs/**/voice_raw.mp3

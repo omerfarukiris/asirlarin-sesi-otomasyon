@@ -269,16 +269,30 @@ def record_voice(script, run: Path):
     """Voice for a script; reuses voice.mp3 recorded earlier (voice bank) when the text is unchanged."""
     from media import voice
     text = " ".join(sc["narration"].strip() for sc in script["scenes"])
+    import shutil
     vj = load_json(run / "voice.json", None)
+    raw = run / "voice_raw.mp3"
+    pace = f"{voice.tighten.__defaults__[0]}/{voice.tighten.__defaults__[1]}"
     if vj and vj.get("text") == text and (run / "voice.mp3").exists():
-        if not vj.get("tight"):  # recorded before gap tightening (voice bank): tighten once
+        if vj.get("pace") == pace:
+            return vj["words"]
+        if raw.exists() and vj.get("raw_words"):  # pacing changed: re-tighten from the raw take (free)
+            shutil.copy(raw, run / "voice.mp3")
+            vj["words"] = voice.tighten(run / "voice.mp3", vj["raw_words"])
+        elif not vj.get("tight"):  # old recording (voice bank): keep it as the raw take, tighten once
+            shutil.copy(run / "voice.mp3", raw)
+            vj["raw_words"] = vj["words"]
             vj["words"] = voice.tighten(run / "voice.mp3", vj["words"])
-            vj["tight"] = True
-            save_json(run / "voice.json", vj)
+        else:
+            return vj["words"]
+        vj.update(tight=True, pace=pace)
+        save_json(run / "voice.json", vj)
         return vj["words"]
-    words = voice.tts(text, run / "voice.mp3")
-    words = voice.tighten(run / "voice.mp3", words)
-    save_json(run / "voice.json", {"text": text, "words": words, "made": now().isoformat(), "tight": True})
+    raw_words = voice.tts(text, raw)
+    shutil.copy(raw, run / "voice.mp3")
+    words = voice.tighten(run / "voice.mp3", raw_words)
+    save_json(run / "voice.json", {"text": text, "words": words, "raw_words": raw_words, "made": now().isoformat(),
+                                   "tight": True, "pace": pace})
     return words
 
 
@@ -316,7 +330,13 @@ def build_storyboard(script, run: Path):
     for a, b in zip(scenes, scenes[1:]):
         a["end"] = b["start"]
     scenes[-1]["end"] = off + words[-1]["e"] + 1.6
-    sb = {"title": script["title"][:24], "badge": script.get("badge", ""), "audio": "voice.mp3",
+    m = re.match(r"BÖLÜM (\d+)/(\d+)", script.get("badge") or "")
+    end_note = ""
+    if m and int(m.group(1)) < int(m.group(2)):
+        end_note = f"▶ {int(m.group(1)) + 1}. BÖLÜM PROFİLDE"
+    elif m and int(m.group(2)) > 1:
+        end_note = "serinin tamamı profilde"
+    sb = {"title": script["title"][:24], "badge": script.get("badge", ""), "audio": "voice.mp3", "end_note": end_note,
           "offset": off, "tail": 1.6, "words": words, "scenes": scenes}
     save_json(run / "storyboard.json", sb)
     return sb
@@ -396,6 +416,11 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     if chk["problems"]:
         log(f"auto-check problems: {chk['problems']}")
     caption = script["caption"]
+    if sp["parts"] > 1:  # all parts go out together: send viewers to the profile for the rest
+        lead = (f"▶ {sp['part'] + 1}. bölüm profilde 👆" if sp["part"] < sp["parts"]
+                else f"◀ Önceki bölüm{'ler' if sp['parts'] > 2 else ''} profilde 👆")
+        if not caption.startswith(("▶", "◀")):
+            caption = lead + "\n\n" + caption
     if "yapay zek" not in caption.lower():
         caption += "\n\nYapay zekâ ile görselleştirilmiştir."
     if not item_id:  # ids are date-slot; never take over another video's record (dates were shifted once)
@@ -406,7 +431,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     item = {"id": item_id, "date": date.isoformat(), "slot": slot,
             "publish_at": f"{date.isoformat()} {SLOTS[slot]}", "slot_label": ("🧪 TEST · " if test else "") +
             f"{date:%d.%m} {SLOTS[slot]}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
-            "series_id": sp["series_id"], "part": sp["part"], "video": str(video), "caption": caption,
+            "series_id": sp["series_id"], "part": sp["part"], "parts": sp["parts"], "video": str(video),
+            "caption": caption,
             "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp,
             "script_meta": {k: script.get(k) for k in ("hook_type", "structure", "palette", "mood", "title", "summary")}}
     item["video"] = str(video.relative_to(ROOT))
@@ -466,7 +492,47 @@ def _publish_slot(slot: str, date: dt.date | None = None):
     if not due:
         log(f"publish slot{slot}: nothing approved")
         return
-    _publish_item(q, due[0])  # oldest approved video first; the rest waits for the next slot
+    for item in due:  # oldest first; a series goes out as one block at its last part's slot
+        group = series_group(q, item)
+        if len(group) == 1:
+            _publish_item(q, item)
+            return
+        last = max((i["date"], i["slot"]) for i in group)
+        if (date.isoformat(), slot) < last:
+            continue  # wait for the series' last slot
+        if not all(i["state"] == "approved" for i in group):
+            missing = [i["title"] for i in group if i["state"] != "approved"]
+            st = load_json(STATE, {})
+            if st.get(f"seri-bekliyor-{item['series_id']}") != now().date().isoformat():
+                st[f"seri-bekliyor-{item['series_id']}"] = now().date().isoformat()
+                save_json(STATE, st)
+                notify("⏳ Seri birlikte yayınlanacak, şu bölümlerin onayı bekleniyor: " + ", ".join(missing))
+            continue
+        publish_series(group)
+        return
+    log(f"publish slot{slot}: series waiting for their last slot / approvals")
+
+
+def series_group(q, item):
+    """All parts of item's series that are in the queue (published ones excluded)."""
+    if int(item.get("parts") or (item.get("plan") or {}).get("parts", 1)) <= 1:
+        return [item]
+    g = [i for i in q if i.get("series_id") == item.get("series_id") and not i.get("test")
+         and i["state"] not in ("rejected", "published", "obsolete_old_style")]
+    return sorted(g, key=lambda i: int(i.get("part", 0)))
+
+
+def publish_series(group):
+    """Last part first, part 1 last: the profile grid then reads 1, 2, 3 and followers' feed gets part 1."""
+    for it in sorted(group, key=lambda i: -int(i.get("part", 0))):
+        q = load_json(QUEUE, [])
+        cur = next(i for i in q if i["id"] == it["id"])
+        cur.pop("retry_after", None)
+        _publish_item(q, cur)
+        if cur.get("state") != "published":
+            log(f"series stopped at {cur['id']} (not published)")
+            return
+        time.sleep(20)
 
 
 def publish_item(item_id):
@@ -704,7 +770,12 @@ def asset_put(path, name, tag=ASSET_TAG):
     if tmp != Path(path):
         import shutil
         shutil.copy(path, tmp)
-    _gh("upload", tag, str(tmp), "--clobber")
+    for attempt in range(4):  # GitHub uploads sometimes drop: retry
+        r = _gh("upload", tag, str(tmp), "--clobber", check=False)
+        if r.returncode == 0:
+            return
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"asset upload failed: {name}: {r.stderr[-200:]}")
 
 
 def asset_del(name, tag=ASSET_TAG):

@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-XF = 0.14  # half-length of a scene transition (rivals cut fast: flash / punch-in / whip)
+XF = 0.17  # half-length of a scene transition (owner: brisk, a touch calmer than the rivals)
 FONT_PATH = next((f for f in ("/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
                                  "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
                                  "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf")
@@ -263,12 +263,12 @@ def tag_img(text):
     return np.asarray(im, np.float32)
 
 
-def end_card():
+def end_card(note=""):
     im = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     t = "Asırların Sesi"
     d.text(((W - FONT_T.getlength(t)) / 2, 40), t, font=FONT_T, fill=WHITE, stroke_width=4, stroke_fill=INK)
-    s = "takip et • devamı geliyor"
+    s = note or "takip et • yeni hikâyeler her gün"
     d.text(((W - FONT_B.getlength(s)) / 2, 115), s, font=FONT_B, fill=GOLD, stroke_width=3, stroke_fill=INK)
     return np.asarray(im, np.float32)
 
@@ -281,8 +281,8 @@ def over(base, rgba, y, alpha=1.0):
 
 
 # ---------------- transitions ----------------
-TRANS = ("flash", "punch", "whip_l", "punch", "whip_r", "flash")
-SHOT = 2.6                     # target length of one shot inside a long scene
+TRANS = ("flash", "punch", "dissolve", "punch", "flash", "dissolve")
+SHOT = 3.1                     # target length of one shot inside a long scene
 SHOT_CYCLE = ("close_in", "pan_left", "close_rise", "push_in", "close_right", "pan_right")
 
 
@@ -308,7 +308,7 @@ def transition(kind, a, b, k):
     if kind == "flash":
         base = a if k < 0.5 else b
         w = max(0.0, 1 - abs(k - 0.5) * 2) ** 1.5
-        return screen(base, np.full_like(base, 255.0), 0.85 * w)
+        return screen(base, np.full_like(base, 255.0), 0.75 * w)
     if kind == "punch":
         if k < 0.5:
             return _zoom(a, 1 + 0.10 * (k * 2) ** 2)
@@ -364,8 +364,8 @@ class Scene:
         lt = (t - s0 + XF) / (dur / n + 2 * XF)
         fr = self.fx.apply(camera(self.img, lt, motion, self.focus), t)
         kick = t - s0
-        if 0 <= kick < 0.3:  # small punch-in as each shot lands
-            fr = _zoom(fr, 1 + 0.06 * (1 - kick / 0.3) ** 2)
+        if 0 <= kick < 0.38:  # small push as each shot lands
+            fr = _zoom(fr, 1 + 0.045 * (1 - kick / 0.38) ** 2)
         return fr
 
 
@@ -386,7 +386,7 @@ def render(sb_path, out_path):
         starts = [w["s"] + off for w in ph]
         subs.append((ph[0]["s"] + off, ph[-1]["e"] + off, starts, imgs))
     card = text_card(sb.get("title", ""), sb.get("badge", ""))
-    endc = end_card()
+    endc = end_card(sb.get("end_note", ""))
     tag = tag_img(("ASIRLARIN SESİ" + (f" · {sb['badge']}" if sb.get("badge") else "")).upper())
     heads = []  # (start, end, time line 2 appears, img line1 only, img both lines)
     for i, sc in enumerate(sb["scenes"]):
