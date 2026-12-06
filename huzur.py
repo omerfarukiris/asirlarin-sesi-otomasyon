@@ -1109,9 +1109,12 @@ def _bot_handlers():
 
 
 def run_bot():
+    """Mac: answers Telegram instantly while the Mac is awake and shares every change with the cloud."""
     from publish import telegram
+    from tools import veri_esitle
     log("bot started")
-    telegram.poll_forever(*_bot_handlers())
+    telegram.poll_forever(*_bot_handlers(), before=veri_esitle.pull,
+                          after=lambda: veri_esitle.push("telegram (Mac)"))
 
 
 def selftest():

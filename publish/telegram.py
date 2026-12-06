@@ -102,6 +102,12 @@ def handle_callback(cb, on_music, on_redo):
     if str(cb["from"]["id"]) != str(owner_chat()):
         return
     action, item_id = cb["data"].split(":", 1)
+    try:  # answer at once so the button stops spinning (Telegram drops answers after ~15 s)
+        _api("answerCallbackQuery", callback_query_id=cb["id"],
+             text={"ok": "✅ Onay alındı", "no": "İptal ediliyor", "music": "🎵 Müzik değişiyor (~1 dk)",
+                   "redo": "🔁 Yeniden yapılıyor"}.get(action, "Alındı"))
+    except Exception:  # noqa: BLE001  too old (cloud handled it later): the action still applies
+        pass
     q = load_json(QUEUE, [])
     item = next((i for i in q if i["id"] == item_id), None)
     note = "Bulunamadı"
@@ -121,7 +127,7 @@ def handle_callback(cb, on_music, on_redo):
             on_redo(item)
     elif item:
         note = f"Durum: {item['state']}"
-    _api("answerCallbackQuery", callback_query_id=cb["id"], text=note[:190])
+    log_note = note  # the answer was already sent at the start
 
 
 def poll_once(on_music, on_redo, on_text=None):
@@ -141,7 +147,7 @@ def poll_once(on_music, on_redo, on_text=None):
     return len(ups)
 
 
-def poll_forever(on_music, on_redo, on_text=None):
+def poll_forever(on_music, on_redo, on_text=None, before=None, after=None):
     off = load_json(OFFSET, {"offset": 0})["offset"]
     while True:
         try:
@@ -150,6 +156,13 @@ def poll_forever(on_music, on_redo, on_text=None):
             print("poll error:", redact(str(e))[:200], flush=True)
             time.sleep(15)
             continue
+        if ups and before:
+            try:
+                before()
+            except Exception as e:  # noqa: BLE001
+                print("sync error:", redact(str(e))[:200], flush=True)
+            off = max(off, load_json(OFFSET, {"offset": 0})["offset"])
+            ups = [u for u in ups if u["update_id"] >= off]
         for u in ups:
             off = u["update_id"] + 1
             save_json(OFFSET, {"offset": off})
@@ -160,6 +173,11 @@ def poll_forever(on_music, on_redo, on_text=None):
                     on_text(u["message"].get("text", ""))
             except Exception as e:
                 print("handler error:", redact(str(e))[:300], flush=True)
+        if ups and after:
+            try:
+                after()
+            except Exception as e:  # noqa: BLE001
+                print("sync error:", redact(str(e))[:200], flush=True)
 
 
 def send_music_sample(music, reply_to=None):
