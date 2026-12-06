@@ -1,0 +1,291 @@
+{
+ "title": "KİLİSEDE KILMADI",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "soru",
+ "structure": "soru_kancasi",
+ "palette": "teal_gece",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Hz. Ömer, devesinin yularını çekerek Kudüs sokaklarına giriyor. Bütün şehir ona bakıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, ancient Jerusalem stone street at early evening, deep teal and night-blue sky with warm amber oil lamps in arched windows, a small glowing amber light orb moving along the street beside a simple camel led by its halter, a distant crowd of townspeople in robes seen from behind, face not visible, limestone walls and domes in the distance, low wide-angle shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KUDÜS'TE | İLK GECE",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Şehrin patriği Sofronyus onu en kutsal kiliselerine götürüyor: Kıyame Kilisesi'ne.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, exterior of a grand old Byzantine church in Jerusalem at dusk, large stone dome and arched doorway, teal night sky with first stars, warm golden lamplight spilling from the open doors, an elderly patriarch in dark robes and tall headdress seen from behind, face not visible, walking toward the doors, a small glowing amber light orb beside him, stone steps in front of the entrance, low angle, no text, no letters",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KIYAME | KİLİSESİ",
+   "accent": "gold",
+   "image": "s2.png"
+  },
+  {
+   "narration": "Tam kapıya geldiklerinde namaz vakti giriyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "NAMAZ | VAKTİ",
+   "accent": "gold",
+   "image": "s2.png"
+  },
+  {
+   "narration": "Patrik eliyle içeriyi gösteriyor ve onu burada namaz kılmaya çağırıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of an ancient Byzantine church at night, hundreds of candles and hanging oil lamps, stone columns, mosaics without any writing, deep teal shadows and warm gold candlelight, an elderly patriarch in dark robes seen from behind, face not visible, gesturing with an open hand toward the spacious interior, a small glowing amber light orb waiting at the threshold of the doorway, wide shot, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.6,
+     0.35
+    ],
+    [
+     0.75,
+     0.4
+    ],
+    [
+     0.85,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BURADA | KIL",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Kapı ardına kadar açık. Peki Kudüs'ü alan halife orada namaz kılacak mı?",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.2,
+    0.62
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.6,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KILACAK | MI?",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Hz. Ömer teşekkür ediyor ama kabul etmiyor. Kapının önündeki basamaklara çıkıyor, namazını orada kılıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, stone steps outside the arched doorway of an old Byzantine church at night, a small glowing amber light orb resting low on the steps above a simple woven prayer mat, teal night sky, warm candlelight glowing from inside the church behind, a few townspeople watching from a distance seen from behind, face not visible, calm peaceful atmosphere, medium wide shot, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KAPININ | DIŞINDA",
+   "accent": "gold",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Namaz bitince patrik şaşkın. Hz. Ömer sebebini söylüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, an elderly patriarch in dark robes and tall headdress seen from behind, face not visible, standing on church steps at night facing a small glowing amber light orb, a simple woven prayer mat between them, hanging lanterns, teal and night-blue tones with warm gold light, medium shot, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.25
+    ],
+    [
+     0.85,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "PATRİK | ŞAŞKIN",
+   "accent": "gold",
+   "image": "s7.png"
+  },
+  {
+   "narration": "[pause] Rivayete göre şöyle diyor: \"Burada kılsaydım, benden sonrakiler 'Ömer burada kıldı' deyip burayı mescit yapardı.\"",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.85,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "MESCİT | YAPARLARDI",
+   "accent": "gold",
+   "image": "s7.png"
+  },
+  {
+   "narration": "Yani tek bir namaz yüzünden bile kilisenin onların elinden gitmesini istemiyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KİLİSE | KORUNDU",
+   "accent": "gold",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Sonra Kudüs halkına yazılı bir söz veriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of a scribe's hands in plain robes rolling a parchment and pressing a red wax seal by the light of an oil lamp, no legible writing visible, wooden table, reed pen and inkwell, deep teal shadows and warm amber lamplight, a small glowing amber light orb softly visible in the background, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KUDÜS'E | SÖZ",
+   "accent": "gold",
+   "image": "s10.png"
+  },
+  {
+   "narration": "Canlarına, mallarına, kiliselerine ve haçlarına kimse dokunmayacak.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Jerusalem skyline at night, church domes with crosses standing peacefully, townspeople holding small lamps walking home seen from behind, face not visible, teal night sky with stars, warm windows glowing, calm and safe atmosphere, wide panoramic shot, no text, no letters",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "DOKUNULMAYACAK | HAÇLAR",
+   "accent": "gold",
+   "image": "s11.png"
+  },
+  {
+   "narration": "[whispers] Fetih yıkmak değil, korumaktır.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "FETİH | KORUMAKTIR",
+   "accent": "gold",
+   "image": "s11.png"
+  }
+ ],
+ "caption": "Kudüs'ü alan halifeye kilisenin kapısı açıldı, ama o içeride namaz kılmadı. Rivayete göre Hz. Ömer (r.a.), Patrik Sofronyus'un davetine rağmen namazını Kıyame Kilisesi'nin dışında kıldı; burayı sonradan kimse mescide çevirmesin diye. Kudüs halkına verdiği emanname ise canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağını söylüyordu.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #KıyameKilisesi #Adalet #AsırlarınSesi",
+ "sources": [
+  "Taberî, Târîhu'r-Rusül ve'l-Mülûk — Kudüs (İlya) halkına verilen emanname (can, mal, kilise ve haçların güvencesi)",
+  "Saîd b. Bitrîk (Eutychius), Nazmü'l-Cevher — Hz. Ömer'in Kıyame Kilisesi dışında, kapı basamaklarında namaz kılması ve 'Ömer burada kıldı' sözü rivayeti",
+  "TDV İslâm Ansiklopedisi, 'Kudüs' ve 'Ömer' maddeleri",
+  "Britannica, 'Church of the Holy Sepulchre', 'Umar I', 'Saint Sophronius'"
+ ],
+ "summary": "Hz. Ömer (r.a.) Kudüs'e girince şehrin patriği Sofronyus onu Kıyame Kilisesi'ne götürüyor; namaz vakti girince içeride kılmaya çağırıyor. Hz. Ömer teşekkür edip kabul etmiyor, kilisenin önündeki basamaklarda kılıyor. Rivayete göre sebebini, içeride kılsaydı sonrakilerin burayı mescide çevireceği diye açıklıyor. Ardından Kudüs halkına canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağına dair yazılı söz veriyor.",
+ "_factcheck": {
+  "changes": [
+   "5. sahne: Kaynağa (Saîd b. Bitrîk) göre Hz. Ömer kilisenin avlusuna kadar giriyor; asıl soru içeride namaz kılıp kılmaması. Soru 'içeri girecek mi?' yerine 'orada namaz kılacak mı?' yapıldı.",
+   "6. sahne: 'teşekkür ediyor ama girmiyor' yerine 'teşekkür ediyor ama kabul etmiyor' yazıldı. Basamaklarda namaz kılması rivayetle uyumlu hâle getirildi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kudus",
+   "https://islamansiklopedisi.org.tr/omer",
+   "https://www.britannica.com/topic/Church-of-the-Holy-Sepulchre",
+   "https://www.britannica.com/biography/Umar-I",
+   "https://www.britannica.com/biography/Saint-Sophronius"
+  ]
+ },
+ "_plan_key": "omer-kudus-2"
+}

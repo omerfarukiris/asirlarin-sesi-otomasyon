@@ -1,0 +1,312 @@
+{
+ "title": "HALİFE YAYA GELDİ",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "duygusal_an",
+ "structure": "az_bilinen_detay",
+ "palette": "altin_safak",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Kudüs surlarında koca bir kalabalık yola bakıyor. Şehir, anahtarları sadece halifeye verecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, ancient Jerusalem stone walls and a large arched wooden gate at golden dawn, a distant crowd of robed townspeople standing on top of the walls seen from behind, faces not visible, all looking toward an empty dusty road winding through olive hills, soft golden sunrise light, palette of amber gold, warm ochre and soft rose, low-angle wide shot, drifting dust in the air, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push-in toward the city gate, morning mist drifting along the base of the walls, robes and cloth banners without any writing moving softly in the wind, fine dust floating in golden light, crowd stays still and seen from behind, no faces turning, no new people, no text, no dialogue, no music",
+   "headline": "KUDÜS | HALİFEYİ BEKLİYOR",
+   "accent": "gold",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4"
+  },
+  {
+   "narration": "Bekledikleri adam, Bizans'ı ve Sasanileri yenen devletin başı.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BİZANS'I YENEN | DEVLETİN BAŞI",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Ama yoldan tek bir deve geliyor. Ne asker var, ne sancak.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a long empty dusty road through golden olive hills toward Jerusalem, a single lone camel far away on the road, small in the frame, long morning shadows, no soldiers, no banners, vast quiet landscape, palette of amber gold and warm ochre with soft blue sky, wide establishing shot from a hilltop, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "TEK BİR | DEVE",
+   "accent": "gold",
+   "image": "s3.png"
+  },
+  {
+   "narration": "Rivayete göre devenin üstünde hizmetkârı oturuyor. Yularını tutup yürüyen ise halife Hz. Ömer (r.a.).",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a camel walking on a dusty road, a simple servant in a plain wool cloak riding on the camel seen from behind, face not visible, beside the camel's head a small warm glowing amber orb of light floats at walking height holding the end of a rough rope lead, the rope clearly visible between the light and the camel, patched simple saddle bags, golden morning light, palette of amber gold and warm ochre, medium shot from behind, no text",
+   "motion": "drift",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "fx": [
+    "amber_light",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "YULARI TUTAN | HALİFE",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Yol boyu deveye sırayla biniyorlar. Şehre gelirken sıra hizmetkârda.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.38,
+    0.55
+   ],
+   "fx": [
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SIRA | HİZMETKÂRDA",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Tam o sırada önlerine çamurlu bir su çıkıyor. Halife mestlerini çıkarıp omzuna atıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a shallow muddy stream crossing the road, the camel standing at the water's edge, a small warm glowing amber orb of light beside it, a pair of worn leather boots resting on a flat stone next to the light, a rough rope lead trailing into the water, reeds and wet mud, golden late-morning light reflecting on the water, palette of amber gold, warm brown and soft teal water, low-angle medium shot, no text",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "amber_light",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "MESTLERİNİ | ÇIKARIYOR",
+   "accent": "gold",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Yamalı elbisesiyle, deveyi çekerek suya giriyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.7
+   ],
+   "fx": [
+    "amber_light",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÇAMURA | YÜRÜYOR",
+   "accent": "gold",
+   "image": "s6.png"
+  },
+  {
+   "narration": "Karşılamaya gelen komutan Ebu Ubeyde (r.a.) bunu görünce dayanamıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, on the far bank of a muddy stream a group of mounted soldiers in polished armor and fine cloaks seen from behind, faces not visible, horses with decorated bridles, in front of them a second small warm glowing amber orb of light beside a resting sword and a commander's spear planted in the ground, golden light, palette of amber gold, warm bronze and soft cream, wide shot across the water, no text, no writing on any banner",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "amber_light",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.58,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "EBU UBEYDE | DAYANAMIYOR",
+   "accent": "gold",
+   "image": "s8.png"
+  },
+  {
+   "narration": "\"Ey müminlerin emiri, şehir halkının seni böyle görmesini istemem\" diyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.58,
+    0.5
+   ],
+   "fx": [
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.58,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BÖYLE | GÖRMESİNLER",
+   "accent": "gold",
+   "image": "s8.png"
+  },
+  {
+   "narration": "[pause] Hz. Ömer dönüp bakıyor: \"Biz en hor görülen kavimdik. Allah bizi İslam ile şerefli kıldı.\"",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, two small warm glowing amber orbs of light facing each other in the middle of a shallow golden stream, one near a camel holding a rough rope lead, ripples spreading in the water between them, the walls of Jerusalem faint on the horizon, soft golden backlight and long reflections, palette of amber gold and warm ochre with pale teal water, intimate medium-wide shot at water level, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "amber_light",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.62,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İSLAM İLE | ŞEREFLENDİK",
+   "accent": "gold",
+   "image": "s10.png"
+  },
+  {
+   "narration": "\"Şerefi başka yerde ararsak, Allah bizi yine alçaltır.\"",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BAŞKA YERDE | ARARSAK",
+   "accent": "gold",
+   "image": "s10.png"
+  },
+  {
+   "narration": "[whispers] Şeref kılıkta değil, imanda. Sıradaki bölüm: patrik onu kilisede namaza çağırıyor... peki ne yapacak?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of wet mud on a road with bare footprints and camel hoof prints side by side leading toward the golden gate of Jerusalem in the distance, a small warm glowing amber orb of light far ahead near the gate, late golden light, palette of amber gold and warm brown, low ground-level shot, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "amber_light",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ŞEREF | İMANDA",
+   "accent": "gold",
+   "image": "s12.png"
+  }
+ ],
+ "caption": "Bizans'ı ve Sasanileri yenen devletin başı Kudüs'e neden yaya ve çamura bata çıka girdi?\n\nKudüs, şehrin anahtarlarını yalnızca halifeye teslim edeceğini söyleyince Hz. Ömer (r.a.) yola çıktı. Su geçidinde mestlerini çıkarıp devesini çekerek yürüdü. Ebu Ubeyde (r.a.) çekinince, Hâkim'in el-Müstedrek'te aktardığı o meşhur cevabı verdi.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #EbuUbeyde #AsırlarınSesi #Tevazu",
+ "sources": [
+  "Hâkim, el-Müstedrek, Kitâbü'l-îmân (Târık b. Şihâb rivayeti: su geçidi, mestler ve 'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz' sözü)",
+  "İbn Kesîr, el-Bidâye ve'n-Nihâye, Kudüs'ün fethi (h. 15/16)",
+  "Taberî, Târîhu'r-rusul ve'l-mülûk, Kudüs'ün teslimi",
+  "TDV İslâm Ansiklopedisi, 'Ömer' ve 'Kudüs' maddeleri"
+ ],
+ "summary": "Kudüs, anahtarları yalnızca halifeye vereceğini söylüyor. Bizans'ı ve Sasanileri yenen devletin başı Hz. Ömer (r.a.) geliyor; rivayete göre devenin üstünde hizmetkârı oturuyor, kendisi yularını tutup yürüyor. Çamurlu bir suda mestlerini omzuna atıp deveyi çekerek suya giriyor. Ebu Ubeyde (r.a.) 'Şehir halkı seni böyle görmesin' diye çekiniyor. Hz. Ömer, Allah'ın onları İslam ile şerefli kıldığını, şerefi başka yerde ararlarsa alçalacaklarını söylüyor. Sıradaki bölümde patrik onu kilisede namaza çağırıyor.",
+ "_factcheck": {
+  "changes": [
+   "2. sahne: 'dünyanın en güçlü devletinin başı' abartılı bulundu; yerine olgusal ifade kondu: 'Bizans'ı ve Sasanileri yenen devletin başı'. Başlık da buna göre değişti.",
+   "4–5. sahne: Hizmetkârın deveye binip halifenin yularını tuttuğu ayrıntı popüler bir rivayet. Hâkim'in el-Müstedrek'teki Târık b. Şihâb rivayetinde Hz. Ömer kendi devesinden iniyor. Bu yüzden 'rivayete göre' ifadesi ayrıntının ilk geçtiği 4. sahneye taşındı. 5. sahnede yine 'rivayete göre' denmiyor; böylece bölümde tek kez kaldı.",
+   "Açıklama: 'dünyanın en güçlü devletinin başı' ifadesi 2. sahnedeki gibi düzeltildi.",
+   "Ebu Ubeyde'nin sözü ('Şehir halkının seni böyle görmesini istemem') ve Hz. Ömer'in cevabı ('Biz en hor görülen kavimdik… Allah bizi yine alçaltır') Müstedrek rivayetiyle uyumlu bulundu, dokunulmadı. Su geçidi, mestleri omza atma ve deveyi çekerek yürüme de bu rivayette geçiyor.",
+   "Teknik kontrol: İlk cümle 7 kelime. 1. bölüm, veo yalnızca 1. sahnede. Yeni resimli sahne sayısı 7. Reuse sahneleri hep daha önceki bir sahneyi gösteriyor. Başlık 17 karakter. Anlatım yaklaşık 130 kelime, sınırın içinde. Sahabe yalnızca amber ışıkla gösteriliyor, kalabalığın yüzü görünmüyor. Bunlar uygun bulundu."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/omer",
+   "https://islamansiklopedisi.org.tr/kudus",
+   "https://islamansiklopedisi.org.tr/ebu-ubeyde-b-cerrah",
+   "https://www.britannica.com/biography/Umar-I"
+  ]
+ },
+ "_plan_key": "omer-kudus-1"
+}

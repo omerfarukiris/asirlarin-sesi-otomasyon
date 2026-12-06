@@ -119,7 +119,12 @@
   },
   "media_id": "18145404418722432",
   "permalink": "https://www.instagram.com/reel/DgmePbZOuie/",
-  "published_at": "2026-12-06T11:56:08.171604+03:00"
+  "published_at": "2026-12-06T11:56:08.171604+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-06T12:30:29.100916+03:00"
+  }
  },
  {
   "id": "2026-12-06-2",
@@ -188,7 +193,12 @@
   },
   "media_id": "18341926846302295",
   "permalink": "https://www.instagram.com/reel/DglXADUhbiS/",
-  "published_at": "2026-12-06T01:33:19.907188+03:00"
+  "published_at": "2026-12-06T01:33:19.907188+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-06T12:30:29.393059+03:00"
+  }
  },
  {
   "id": "2026-12-06-1",
@@ -311,6 +321,128 @@
   },
   "media_id": "18133552121480426",
   "permalink": "https://www.instagram.com/reel/Dgmd9XLhgoK/",
-  "published_at": "2026-12-06T11:53:27.471714+03:00"
+  "published_at": "2026-12-06T11:53:27.471714+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-06T12:30:29.690441+03:00"
+  }
+ },
+ {
+  "id": "2026-12-07-1",
+  "date": "2026-12-07",
+  "slot": "1",
+  "publish_at": "2026-12-07 12:00",
+  "slot_label": "07.12 12:00",
+  "title": "Hz. Ömer Kudüs'te 1/2",
+  "series_id": "omer-kudus",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-07/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBizans'ı ve Sasanileri yenen devletin başı Kudüs'e neden yaya ve çamura bata çıka girdi?\n\nKudüs, şehrin anahtarlarını yalnızca halifeye teslim edeceğini söyleyince Hz. Ömer (r.a.) yola çıktı. Su geçidinde mestlerini çıkarıp devesini çekerek yürüdü. Ebu Ubeyde (r.a.) çekinince, Hâkim'in el-Müstedrek'te aktardığı o meşhur cevabı verdi.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #EbuUbeyde #AsırlarınSesi #Tevazu",
+  "music": {
+   "audio_id": "348589539223330",
+   "title": "Muwashshah (feat. Yair Dalal) – Jim Santi Owen",
+   "mood": "huzur",
+   "heard": "ud, tef, bendir, darbuka",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 10,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 65.8,
+   "lufs": -14.1,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "1",
+   "series_id": "omer-kudus",
+   "series_title": "Hz. Ömer Kudüs'te",
+   "part": 1,
+   "parts": 2,
+   "topic": "Kudüs önleri, 638: Halife Hz. Ömer (r.a.) şehre devesinin üstünde değil, devenin yularını tutarak yürüyerek geliyor; sıra hizmetkârındaydı.",
+   "beats": "Kudüs, anahtarları yalnızca halifeye teslim edeceğini söylüyor. Hz. Ömer yanında tek bir hizmetkâr ve tek bir deveyle yola çıkıyor; ikisi deveye sırayla biniyor. Şehre varıldığında sıra hizmetkârda. Bir çamurdan geçerken Ebu Ubeyde (r.a.) halifenin görünüşünden çekiniyor. Hz. Ömer'in cevabı: 'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz.' Ders: izzet kılıkta değil, imandadır. Sıradaki bölüm: kilisede kılınmayan namaz.",
+   "quote": "'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz; izzeti başka yerde ararsak Allah bizi zelil eder.' (Hâkim, el-Müstedrek)",
+   "question": "Dünyanın en güçlü devletinin başı bir şehre neden yamalı elbiseyle ve yaya girdi?",
+   "category": "sahabe",
+   "era": "Hulefa-i Raşidin",
+   "hook_type": "duygusal_an",
+   "structure": "az_bilinen_detay",
+   "palette": "altin_safak",
+   "mood": "huzur"
+  },
+  "script_meta": {
+   "hook_type": "duygusal_an",
+   "structure": "az_bilinen_detay",
+   "palette": "altin_safak",
+   "mood": "huzur",
+   "title": "HALİFE YAYA GELDİ",
+   "summary": "Kudüs, anahtarları yalnızca halifeye vereceğini söylüyor. Bizans'ı ve Sasanileri yenen devletin başı Hz. Ömer (r.a.) geliyor; rivayete göre devenin üstünde hizmetkârı oturuyor, kendisi yularını tutup yürüyor. Çamurlu bir suda mestlerini omzuna atıp deveyi çekerek suya giriyor. Ebu Ubeyde (r.a.) 'Şehir halkı seni böyle görmesin' diye çekiniyor. Hz. Ömer, Allah'ın onları İslam ile şerefli kıldığını, şerefi başka yerde ararlarsa alçalacaklarını söylüyor. Sıradaki bölümde patrik onu kilisede namaza çağırıyor."
+  },
+  "video_asset": "2026-12-07-1.mp4",
+  "tg_message_id": 91
+ },
+ {
+  "id": "2026-12-07-2",
+  "date": "2026-12-07",
+  "slot": "2",
+  "publish_at": "2026-12-07 20:00",
+  "slot_label": "07.12 20:00",
+  "title": "Hz. Ömer Kudüs'te 2/2",
+  "series_id": "omer-kudus",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-07/slot2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nKudüs'ü alan halifeye kilisenin kapısı açıldı, ama o içeride namaz kılmadı. Rivayete göre Hz. Ömer (r.a.), Patrik Sofronyus'un davetine rağmen namazını Kıyame Kilisesi'nin dışında kıldı; burayı sonradan kimse mescide çevirmesin diye. Kudüs halkına verdiği emanname ise canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağını söylüyordu.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #KıyameKilisesi #Adalet #AsırlarınSesi",
+  "music": {
+   "audio_id": "348589539223330",
+   "title": "Muwashshah (feat. Yair Dalal) – Jim Santi Owen",
+   "mood": "huzur",
+   "heard": "ud, tef, bendir, darbuka",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 10,
+   "embedded": true,
+   "start": 65.8
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 60.8,
+   "lufs": -14.4,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "2",
+   "series_id": "omer-kudus",
+   "series_title": "Hz. Ömer Kudüs'te",
+   "part": 2,
+   "parts": 2,
+   "topic": "Kudüs, Kıyame Kilisesi: Patrik Sophronius Hz. Ömer'i (r.a.) içeride namaza davet ediyor, Hz. Ömer kilisenin dışında kılıyor.",
+   "beats": "Namaz vakti giriyor, patrik kilisenin içini gösteriyor. Hz. Ömer reddedip dışarıda kılıyor. Sebep: 'Burada kılarsam Müslümanlar sonradan 'Ömer burada kıldı' deyip burayı mescide çevirir.' Bu rivayet olarak verilecek. Kudüs ahalisine verilen eman: kiliselere ve haçlara dokunulmayacak. Ders: fetih yıkmak değil, korumaktır.",
+   "quote": "Rivayete göre: 'Burada namaz kılarsam, benden sonrakiler burayı mescit yapar.'",
+   "question": "Fatih bir halife, kendisine açılan kilisede neden namaz kılmadı?",
+   "category": "sahabe",
+   "era": "Hulefa-i Raşidin",
+   "hook_type": "soru",
+   "structure": "soru_kancasi",
+   "palette": "teal_gece",
+   "mood": "umut"
+  },
+  "script_meta": {
+   "hook_type": "soru",
+   "structure": "soru_kancasi",
+   "palette": "teal_gece",
+   "mood": "umut",
+   "title": "KİLİSEDE KILMADI",
+   "summary": "Hz. Ömer (r.a.) Kudüs'e girince şehrin patriği Sofronyus onu Kıyame Kilisesi'ne götürüyor; namaz vakti girince içeride kılmaya çağırıyor. Hz. Ömer teşekkür edip kabul etmiyor, kilisenin önündeki basamaklarda kılıyor. Rivayete göre sebebini, içeride kılsaydı sonrakilerin burayı mescide çevireceği diye açıklıyor. Ardından Kudüs halkına canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağına dair yazılı söz veriyor."
+  },
+  "video_asset": "2026-12-07-2.mp4",
+  "tg_message_id": 92
  }
 ]
