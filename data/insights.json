@@ -1,4 +1,148 @@
 {
- "videos": {},
+ "videos": {
+  "18145404418722432": {
+   "title": "Ayn Calut'un Kahramanları 1/2",
+   "plan": {
+    "date": "2026-12-05",
+    "slot": "1",
+    "series_id": "ayn-calut",
+    "series_title": "Ayn Calut'un Kahramanları",
+    "part": 1,
+    "parts": 2,
+    "topic": "Kutuz portresi: köle pazarından Moğolları durduran sultana",
+    "beats": "Açılış: Kutuz öyle bir sultandı ki çocukken köle olarak satılmıştı (rivayete göre Harezm hanedanından bir şehzadeydi, Moğol istilasında esir düştü). Mısır'da Memlük askeri olarak yetişip sultan oluşu. Moğolların Bağdat'ı yıkması ve Kahire'ye gelen 'teslim olun' mektubu; Kutuz'un elçileri idam ettirmesi. Ayn Calut (1260): saflar sarsılırken miğferini atıp 'Vâ İslâmâh!' diye haykırması, Moğolların ilk büyük yenilgisi. Dönüş: Ama hikâyenin sonu zafer değildi; Kahire'ye dönerken kendi emirleri onu öldürdü, zaferin üzerinden elli gün bile geçmemişti. Kapanış: karşıtlık + lakap + isim.",
+    "category": "fetih",
+    "era": "Memlük",
+    "hook_type": "oyle_bir_ki",
+    "structure": "kahraman_portresi",
+    "palette": "teal_gece",
+    "mood": "destan",
+    "question": "Moğolları durduran sultanın sonu ne oldu?"
+   },
+   "meta": {
+    "hook_type": "oyle_bir_ki",
+    "structure": "kahraman_portresi",
+    "palette": "teal_gece",
+    "mood": "destan",
+    "title": "KÖLE SULTAN KUTUZ",
+    "summary": "Kutuz çocukken köle olarak satılmış, sonra Mısır sultanı olmuştu. Moğol elçilerini idam ettirdi, Ayn Calut'ta miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları durdurdu. Zaferden sonra Kahire'ye dönerken, yolda onu kendi ordusunun içinden bir tehlike bekliyordu."
+   }
+  },
+  "18341926846302295": {
+   "title": "Ebu Eyyub el-Ensari'nin Vasiyeti 1/1",
+   "plan": {
+    "series_id": "ebu-eyyub-an",
+    "series_title": "Ebu Eyyub el-Ensari'nin Vasiyeti",
+    "part": 1,
+    "parts": 1,
+    "topic": "Seksen yaşını geçmiş Ebu Eyyub el-Ensari'nin İstanbul surları önündeki son vasiyeti",
+    "beats": "Hazır senaryo var (test).",
+    "quote": "Ben ölünce beni düşman topraklarına götürün, gidebildiğiniz en uzak yerde beni gömün.",
+    "category": "sahabe",
+    "era": "Emevi",
+    "hook_type": "sahne_ortasi",
+    "structure": "tek_an",
+    "palette": "altin_safak",
+    "mood": "huzun",
+    "date": "2026-12-06",
+    "slot": "2"
+   },
+   "meta": {
+    "hook_type": "sahne_ortasi",
+    "structure": "tek_an",
+    "palette": "altin_safak",
+    "mood": "huzun",
+    "title": "SURLARIN DİBİNE GÖMÜN",
+    "summary": "Kostantiniyye kuşatmasında, seksenini aşmış ve hastalanmış sahabe Ebu Eyyub el-Ensari çadırında yatarken ordunun komutanı Yezid ona bir isteği olup olmadığını sorar. Ebu Eyyub, öldüğünde düşman topraklarında gidilebilen en uzak yere gömülmek ister. Çok geçmeden vefat eder; ordu naaşını taşıyıp surların dibine defneder. Peygamber'i evinde ağırlayan adam İstanbul'un misafiri olur."
+   }
+  },
+  "18133552121480426": {
+   "title": "Ayn Calut'un Kahramanları 2/2",
+   "plan": {
+    "date": "2026-12-06",
+    "slot": "1",
+    "series_id": "ayn-calut",
+    "series_title": "Ayn Calut'un Kahramanları",
+    "part": 2,
+    "parts": 2,
+    "topic": "Ekim 1260, Kahire yolu: Moğolları yenen Kutuz zaferden yaklaşık 50 gün sonra kendi emirlerinin eliyle öldürülüyor.",
+    "beats": "Video sondan başlıyor: Kahire zafer için süslenmiş ama sultan gelmiyor. Dönüş yolunda, av sırasında Baybars ve emirler Kutuz'u öldürüyor. Kahire'yi süsleyen zafer, tahta Baybars'ın çıkmasıyla sonuçlanıyor. Kutuz'un kabri uzun süre bilinmiyor. Ders: tarihi değiştiren adam zaferinin tadını çıkaramadı.",
+    "quote": "Süslenmiş Kahire'ye sultanın yerine katilinin girmesi; tahta Baybars'ın oturması (Makrizî, İbn Tağriberdî).",
+    "question": "Moğol'u durduran sultan neden kendi zafer alayını göremedi?",
+    "category": "fetih",
+    "era": "Memlük",
+    "hook_type": "celiski",
+    "structure": "sondan_basla",
+    "palette": "col_oglesi",
+    "mood": "huzun"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "sondan_basla",
+    "palette": "col_oglesi",
+    "mood": "huzun",
+    "title": "ZAFER ALAYI GELMEDİ",
+    "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince komutanlar 'Onun yerine sen otur' diyor. Sultan için süslenen Kahire'ye sultanın katili yeni sultan olarak giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
+   }
+  },
+  "18093139976687083": {
+   "title": "Hz. Ömer Kudüs'te 1/2",
+   "plan": {
+    "date": "2026-12-07",
+    "slot": "1",
+    "series_id": "omer-kudus",
+    "series_title": "Hz. Ömer Kudüs'te",
+    "part": 1,
+    "parts": 2,
+    "topic": "Kudüs önleri, 638: Halife Hz. Ömer (r.a.) şehre devesinin üstünde değil, devenin yularını tutarak yürüyerek geliyor; sıra hizmetkârındaydı.",
+    "beats": "Kudüs, anahtarları yalnızca halifeye teslim edeceğini söylüyor. Hz. Ömer yanında tek bir hizmetkâr ve tek bir deveyle yola çıkıyor; ikisi deveye sırayla biniyor. Şehre varıldığında sıra hizmetkârda. Bir çamurdan geçerken Ebu Ubeyde (r.a.) halifenin görünüşünden çekiniyor. Hz. Ömer'in cevabı: 'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz.' Ders: izzet kılıkta değil, imandadır. Sıradaki bölüm: kilisede kılınmayan namaz.",
+    "quote": "'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz; izzeti başka yerde ararsak Allah bizi zelil eder.' (Hâkim, el-Müstedrek)",
+    "question": "Dünyanın en güçlü devletinin başı bir şehre neden yamalı elbiseyle ve yaya girdi?",
+    "category": "sahabe",
+    "era": "Hulefa-i Raşidin",
+    "hook_type": "duygusal_an",
+    "structure": "az_bilinen_detay",
+    "palette": "altin_safak",
+    "mood": "huzur"
+   },
+   "meta": {
+    "hook_type": "duygusal_an",
+    "structure": "az_bilinen_detay",
+    "palette": "altin_safak",
+    "mood": "huzur",
+    "title": "HALİFE YAYA GELDİ",
+    "summary": "Kudüs, anahtarları yalnızca halifeye vereceğini söylüyor. Bizans'ı ve Sasanileri yenen devletin başı Hz. Ömer (r.a.) geliyor; rivayete göre devenin üstünde hizmetkârı oturuyor, kendisi yularını tutup yürüyor. Çamurlu bir suda mestlerini omzuna atıp deveyi çekerek suya giriyor. Ebu Ubeyde (r.a.) 'Şehir halkı seni böyle görmesin' diye çekiniyor. Hz. Ömer, Allah'ın onları İslam ile şerefli kıldığını, şerefi başka yerde ararlarsa alçalacaklarını söylüyor. Sıradaki bölümde patrik onu kilisede namaza çağırıyor."
+   }
+  },
+  "18109603853455670": {
+   "title": "Hz. Ömer Kudüs'te 2/2",
+   "plan": {
+    "date": "2026-12-07",
+    "slot": "2",
+    "series_id": "omer-kudus",
+    "series_title": "Hz. Ömer Kudüs'te",
+    "part": 2,
+    "parts": 2,
+    "topic": "Kudüs, Kıyame Kilisesi: Patrik Sophronius Hz. Ömer'i (r.a.) içeride namaza davet ediyor, Hz. Ömer kilisenin dışında kılıyor.",
+    "beats": "Namaz vakti giriyor, patrik kilisenin içini gösteriyor. Hz. Ömer reddedip dışarıda kılıyor. Sebep: 'Burada kılarsam Müslümanlar sonradan 'Ömer burada kıldı' deyip burayı mescide çevirir.' Bu rivayet olarak verilecek. Kudüs ahalisine verilen eman: kiliselere ve haçlara dokunulmayacak. Ders: fetih yıkmak değil, korumaktır.",
+    "quote": "Rivayete göre: 'Burada namaz kılarsam, benden sonrakiler burayı mescit yapar.'",
+    "question": "Fatih bir halife, kendisine açılan kilisede neden namaz kılmadı?",
+    "category": "sahabe",
+    "era": "Hulefa-i Raşidin",
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "teal_gece",
+    "mood": "umut"
+   },
+   "meta": {
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "teal_gece",
+    "mood": "umut",
+    "title": "KİLİSEDE KILMADI",
+    "summary": "Hz. Ömer (r.a.) Kudüs'e girince şehrin patriği Sofronyus onu Kıyame Kilisesi'ne götürüyor; namaz vakti girince içeride kılmaya çağırıyor. Hz. Ömer teşekkür edip kabul etmiyor, kilisenin önündeki basamaklarda kılıyor. Rivayete göre sebebini, içeride kılsaydı sonrakilerin burayı mescide çevireceği diye açıklıyor. Ardından Kudüs halkına canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağına dair yazılı söz veriyor."
+   }
+  }
+ },
  "summary": []
 }
