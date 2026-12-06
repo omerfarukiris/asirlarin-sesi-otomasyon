@@ -1,0 +1,355 @@
+{
+ "title": "PARASI OLMAYANLAR",
+ "badge": "BÖLÜM 2/3",
+ "hook_type": "sasirtici_rakam",
+ "structure": "kronolojik",
+ "palette": "teal_gece",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] On dinar. Kudüs'te bir erkeğin özgürlüğü bu kadar ediyor. Kapının önünde uzun bir kuyruk var. İçinde, elinde boş bir kese tutan yaşlı bir adam.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dusk at the great stone gate of medieval Jerusalem, a long winding queue of people in simple robes and cloaks waiting before the gate, in the foreground an old man seen from behind, face not visible, holding an empty cloth coin purse hanging limp from his hand, teal night palette with deep blue shadows and soft torchlight amber accents on the walls, wide shot at eye level, no text, no writing",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.62
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÖZGÜRLÜĞÜN FİYATI | ON DİNAR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kadına beş dinar, çocuğa iki. Kapıdaki görevliler parayı tek tek sayıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a low wooden table beside a city gate at night, scribes seen from behind, faces not visible, counting gold dinar coins into small piles, an open ledger with blank pages, oil lamps casting warm pools of light, teal night palette with deep blue stone and golden coin highlights, medium shot from slightly above, no text, no writing",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.4
+    ],
+    [
+     0.72,
+     0.38
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KADINA BEŞ | ÇOCUĞA İKİ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Selahaddin'le yapılan anlaşma açık. Fidyesini ödeyen şehirden çıkıyor. Ödeyemeyen esir sayılıyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÖDEYEMEYEN | ESİR",
+   "accent": "red"
+  },
+  {
+   "narration": "Şehirde on binlerce insan var. Binlercesinin cebinde tek bir dinar bile yok.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a crowded narrow street of medieval Jerusalem at night, a large crowd of poor people in worn robes seen from behind, faces not visible, sitting against stone walls with bundles and empty hands, fully covered women among them, teal night palette with cold blue light and a few dim lanterns, high wide angle looking down the street, no text, no writing",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.8,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BİNLERCESİNDE | TEK DİNAR YOK",
+   "accent": "gold"
+  },
+  {
+   "narration": "Selahaddin'in kardeşi Âdil bu kalabalığı görüyor. Ağabeyinin çadırına gidiyor ve ondan bin esir istiyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, interior of a large Ayyubid command tent at night, two commanders in turbans and mail seen from behind, faces not visible, one standing before the other who sits on a low cushion, a curved sword resting on a carpet, brass lamp glowing between them, teal night palette with warm amber lamp light, medium wide shot, no text, no writing",
+   "motion": "drift",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÂDİL İSTİYOR | BİN ESİR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Selahaddin kabul ediyor. Âdil o bin kişiyi tek kuruş almadan serbest bırakıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "TEK KURUŞ | ALMADAN",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Sonra Selahaddin kendisi emir veriyor: Yaşlılar ve yoksullar fidyesiz çıkabilir.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, elderly people and poor families walking slowly out through an open city gate at night, seen from behind, faces not visible, an old man leaning on a wooden staff, fully covered women holding children's hands, the road beyond lit by pale moonlight, teal night palette with silver-blue light and soft amber from gate torches, low angle wide shot, no text, no writing",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.15,
+     0.3
+    ],
+    [
+     0.85,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "YAŞLILAR VE YOKSULLAR | FİDYESİZ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Böyle kaç kişinin kurtulduğu tartışmalı. Yine de kapıdan çıkanların arasında boş keseli yaşlılar var.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BOŞ KESELİLER | ÇIKIYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Müslümanların şehre girdiği gün de anlamlı. Receb'in yirmi yedisi, yani Miraç gecesi.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, Ayyubid horsemen and soldiers with plain banners entering the gate of Jerusalem under a starry night sky, seen from behind, faces not visible, the city rooftops and distant domes glowing softly ahead, crescent moon above, teal night palette with deep blue sky and warm gold torchlight, wide shot from behind the riders, no text, no writing on banners",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.5
+    ],
+    [
+     0.6,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ŞEHRE GİRİŞ | MİRAÇ GECESİ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şehrin en büyük din adamı, Kudüs patriği de çıkıyor. Kiliselerin hazinesini arabalara yüklemiş.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a line of ox carts leaving a city gate at night loaded with gold vessels, chests and silver candlesticks, a tall robed clergyman walking beside the carts seen from behind, face not visible, guards with torches, teal night palette with gleaming gold treasure highlights, medium wide side angle, no text, no writing",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.35
+    ],
+    [
+     0.7,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "PATRİK ÇIKIYOR | HAZİNEYLE",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yanındakiler itiraz ediyor. Bu servetle esirler kurtulabilir.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BU SERVETLE | ESİRLER KURTULUR",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] Aktarılana göre Selahaddin tek cümle söylüyor: \"Antlaşmayı bozmayız.\" Arabalar yoluna devam ediyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SELAHADDİN: | ANTLAŞMAYI BOZMAYIZ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şehir yavaş yavaş boşalıyor. Kubbetü's-Sahra'nın tepesinde ise hâlâ kocaman bir haç duruyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, the Dome of the Rock at dawn seen from an empty stone courtyard, a large metal cross standing on top of the golden dome, empty streets around, a few distant figures leaving seen from behind, teal palette shifting from night blue to pale dawn light catching the dome, low angle wide shot, no text, no writing",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KUBBENİN TEPESİNDE | HÂLÂ HAÇ",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] Selahaddin şehirde ilk iş ne yapacak? Devamı profilde.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İLK NE | YAPILACAK?",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Kudüs'te fidyesini ödeyemeyen binlerce insanın kaderi tek bir kararla değişti.\nAnlaşmaya göre her erkek on, her kadın beş, her çocuk iki dinar ödeyecekti. Parası olmayanlar için önce Âdil bin esiri, sonra Selahaddin yaşlıları ve yoksulları serbest bıraktı. Hazinesini götüren patriğe ise antlaşma gereği dokunulmadı.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #SelahaddinEyyubi #Kudüs #İslamTarihi #Eyyubiler #Haçlılar #Tarih #AsırlarınSesi",
+ "sources": [
+  "İmâdüddin el-İsfahânî, el-Feth el-kussî fi'l-feth el-kudsî (fidye miktarları, patriğin hazinesi, çevresindekilerin itirazı)",
+  "İbnü'l-Esîr, el-Kâmil fi't-târîh (teslim şartları ve fidye: erkeğe 10, kadına 5, çocuğa 2 dinar; patrik için Selahaddin'in 'Ona ihanet etmem' sözü, anlatımda 'Antlaşmayı bozmayız' diye aktarıldı)",
+  "Bahâeddin İbn Şeddâd, en-Nevâdirü's-sultâniyye (giriş günü 27 Receb 583 / 2 Ekim 1187)",
+  "Ernoul Vakayinamesi (Âdil'in bin esir istemesi; Selahaddin'in yaşlıları fidyesiz bırakması)",
+  "TDV İslâm Ansiklopedisi, 'Selâhaddîn-i Eyyûbî' ve 'Kudüs' maddeleri"
+ ],
+ "summary": "Ana soru: Parası olmayanlar şehirden nasıl çıktı? Selahaddin'le yapılan anlaşmaya göre fidye erkeğe on, kadına beş, çocuğa iki dinar. Ödeyemeyen esir sayılıyor ve binlerce yoksulun parası yok. Âdil kalabalığı görünce ağabeyinden bin esir istiyor ve onları karşılıksız salıyor. Selahaddin de yaşlıları ve yoksulları fidyesiz bırakıyor (kurtulanların sayısı tartışmalı). Şehre Receb'in yirmi yedisinde, Miraç gecesi giriliyor. Kudüs patriği kiliselerin hazinesiyle çıkıyor; çevresindekiler itiraz edince Selahaddin'in 'Antlaşmayı bozmayız' dediği aktarılıyor. Şehir boşalırken Kubbetü's-Sahra'nın tepesinde hâlâ haç duruyor. Açık soru: Selahaddin şehirde ilk iş ne yapacak?",
+ "_factcheck": {
+  "changes": [
+   "Sahne 11: 'Komutanlar itiraz ediyor' → 'Yanındakiler itiraz ediyor'. Kaynaklarda (İmâdüddin, İbnü'l-Esîr) itiraz eden yalnız komutanlar değil, Selahaddin'in çevresindekiler; İmâdüddin de bunların arasında.",
+   "Sahne 11: 'yüzlerce esir' çıkarıldı. Sayıyı doğrulayan bir kaynak yok, cümle 'esirler kurtulabilir' oldu.",
+   "sources: 'Antlaşmayı bozmayız' sözünün kaynağına İbnü'l-Esîr de eklendi. Onun aktardığı biçim 'Ona ihanet etmem' (lâ ağdiru bihi); anlatımdaki 'Aktarılana göre' ifadesi bu yüzden korundu.",
+   "sources: Yaşlıların fidyesiz bırakılmasının kaynağına Ernoul Vakayinamesi eklendi. Çocuk fidyesi kaynaklarda iki dinar (İbnü'l-Esîr) ya da bir dinar olarak geçiyor; anlatımdaki 'iki' İbnü'l-Esîr'e uyuyor.",
+   "Kontrol: Erkeğe on, kadına beş, çocuğa iki dinar; Âdil'in bin esir isteyip karşılıksız salması (Ernoul); şehre 27 Receb 583 / 2 Ekim 1187'de, Miraç gecesinde girilmesi; patriğin hazineyle çıkması; Kubbetü's-Sahra'daki haç ve Âdil'in Selahaddin'in küçük kardeşi olması doğrulandı. Görsel kuralları, sahne/reuse yapısı, veo yokluğu, başlık uzunluğu ve kelime sayısı (~178) uygun."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/selahaddin-i-eyyubi",
+   "https://sourcebooks.web.fordham.edu/source/1187saladin.asp",
+   "https://www.worldhistory.org/trans/tr/2-1553/selahaddin-eyyubinin-kudus-fethi-1187/",
+   "https://kureansiklopedi.com/tr/detay/selahaddin-i-eyyubi-4d7d1",
+   "https://www.Britannica.Com/event/Crusades/The-Crusader-states-to-1187",
+   "https://www.Wikipedia.org/wiki/Siege_of_Jerusalem_(1187)"
+  ]
+ },
+ "_plan_key": "selahaddin-kudus-2",
+ "_kural": "2026-12-06-anlatim"
+}

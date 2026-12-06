@@ -1,0 +1,266 @@
+{
+ "title": "KUBBEYİ YIKARIZ DEDİ",
+ "badge": "BÖLÜM 1/3",
+ "hook_type": "tarih_yer",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Kudüs, bin yüz seksen yedi. Selahaddin'in ordusu kuzey surunda koca bir gedik açıyor. Şehir düşmek üzere.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The northern stone walls of medieval Jerusalem under a hazy late-afternoon sun, a large jagged breach collapsing in the wall, stones tumbling, thick ochre dust rising, tiny silhouettes of soldiers far away seen from behind, faces not visible. Palette: sun-bleached sand, ochre, burnt sienna, pale washed-out blue sky. Low wide angle from outside the walls, epic scale. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the breached stone wall; dust drifting slowly from the collapsed stones, faint smoke rising and bending in the wind, small embers floating. No faces turning, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Kapıdan tek bir atlı çıkıyor. Şehri savunan Haçlı komutanı Balian.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A lone armored crusader knight on horseback riding out of a great arched stone gate of Jerusalem, seen from behind, face not visible, long cloak, a plain undecorated pennant on his lance, dusty road stretching toward a distant camp of many tents on a hill. Palette: sand, ochre, faded terracotta, pale blue sky. Medium-wide shot from behind the rider, the gate arch framing him. No text, no letters, no symbols on banners.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Doğruca Müslüman ordusunun sultanı Selahaddin'in çadırına gidiyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu şehir seksen sekiz yıldır Haçlıların elinde. İlk girdiklerinde halkı kılıçtan geçirmişlerdi.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Panoramic view of medieval Jerusalem with the golden Dome of the Rock at its center, the sky heavy with dark smoke clouds as if remembering a past tragedy, empty silent streets, no people visible. Palette: muted ochre and sand stone, dusty gold dome, smoky grey-brown sky with a pale blue gap. Wide establishing shot from a hill. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selahaddin birkaç ay önce Hıttin'de Haçlı ordusunu dağıtmış. Şimdi o katliamın hesabını sorabilecek güçte.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A vast Ayyubid army camp on a hillside facing the walls of Jerusalem: hundreds of tents, horses, plain unmarked banners fluttering, siege engines (mangonels) in the foreground, soldiers seen from far away and from behind, faces not visible. Palette: sand, ochre, warm white tents, pale blue sky with bright midday haze. High wide angle. No text, no letters, no writing on banners.",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Balian şehri teslim etmeyi teklif ediyor. Karşılığında halkın canının bağışlanmasını istiyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Inside a large sultan's tent with sunlit canvas walls and carpets: a crusader knight standing with helmet under his arm, seen from behind, face not visible; across from him a seated sultan in a white turban and robes, seen from behind over his shoulder, face not visible; guards at the tent entrance seen from behind. A low table with a sword lying on it. Palette: warm sand canvas glow, ochre, deep red carpet, pale blue light at the entrance. Over-the-shoulder medium shot. No text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selahaddin reddediyor. Rivayete göre cevabı şu: \"Siz bu şehri nasıl aldıysanız, ben de öyle alacağım.\"",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Balian son kozunu oynuyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ellerindeki binlerce Müslüman esiri öldüreceklerini söylüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The Dome of the Rock and the Al-Aqsa Mosque standing on the Temple Mount esplanade at golden hour, completely empty courtyard, long shadows, a faint ominous haze of smoke drifting in from the city walls behind. Palette: golden dome, sand-colored stone, ochre shadows, pale blue sky fading warm. Medium-wide shot at eye level. No people, no text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkacaklar. Sonra son nefeslerine kadar savaşacaklar.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selahaddin komutanlarını topluyor ve onlara danışıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A council inside the sultan's tent: a circle of Ayyubid emirs in turbans and robes sitting on carpets, all seen from behind or in shadow, faces not visible; the sultan in a white turban at the far side seen from behind; oil lamps glowing, a map of the city drawn as simple lines on a low table with no letters. Palette: warm amber lamp glow, ochre canvas, deep red carpets, sand tones. Medium-high angle. No text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.7,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kılıçla girerlerse esirler ölecek, mescidler yıkılacak. Karar çıkıyor: Şehir kılıçla değil, anlaşmayla alınacak.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.7,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şart şu: Şehirdeki herkes, özgürlüğü için bir fidye ödeyecek.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. At the open gate of Jerusalem, a long line of townspeople waiting, seen from behind, faces not visible, women fully covered; in the foreground a wooden table with a scale, a pile of gold coins and a ledger with no readable writing, a clerk's hand counting coins. Palette: sand, ochre, gold coins glinting, pale blue sky. Low angle from behind the table looking toward the crowd and gate. No text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[whispers] Peki o fidyeyi ödeyemeyenlere ne olacak? Devamı profilde.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Selahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",
+ "sources": [
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, 583 yılı olayları (Balian'ın görüşmesi ve tehdidi, Selahaddin'in cevabı, fidye şartı)",
+  "İmâdüddin el-İsfahânî, el-Feth el-Kussî fi'l-Feth el-Kudsî",
+  "Bahâeddin İbn Şeddâd, en-Nevâdirü's-Sultâniyye",
+  "TDV İslâm Ansiklopedisi, 'Selâhaddîn-i Eyyûbî' ve 'Kudüs' maddeleri"
+ ],
+ "summary": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması.",
+ "_factcheck": {
+  "changes": [
+   "Düzeltme gerekmedi: 1187 kuzey sur gediği, Balian'ın görüşmesi, 1099'dan 1187'ye seksen sekiz yıl, Hıttin'in birkaç ay önce (4 Temmuz 1187) olması, Selahaddin'in 1099 katliamına gönderme yapan cevabı, Balian'ın beş bin kadar Müslüman esiri öldürüp Kubbetü's-Sahra ile Mescid-i Aksa'yı yıkma tehdidi, komutanlara danışma ve fidye şartı İbnü'l-Esîr'in anlatımıyla ve ikincil kaynaklarla uyumlu.",
+   "Teknik kontrol geçti: yaklaşık 147 kelime, ilk cümle 4 kelime, anlatımda tek tarih (yazıyla), başlık 20 karakter, sadece 1. sahnede veo var ve sahne yeni resimli, 8 yeni resim var, bütün reuse'lar önceki sahneleri gösteriyor ve close_* hareketli, 'Rivayete göre' 1 kez geçiyor, sonda genel nasihat yok.",
+   "Kutsal kişi ve görsel kuralları geçti: sahabe ya da peygamber çizilmiyor, kalabalık ve kişiler arkadan ve yüzsüz, kadınlar tam örtülü."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
+   "https://sourcebooks.web.fordham.edu/med/salahdin.asp",
+   "https://www.Britannica.Com/event/Crusades/The-Crusader-states-to-1187",
+   "https://www.depts.ttu.edu/history/AffiliatedPrograms/jhowe/syllabi/battle_of_hattin_its_after.php",
+   "https://historyhit.com/?p=1204"
+  ]
+ },
+ "_plan_key": "selahaddin-kudus-1",
+ "_kural": "2026-12-06-anlatim"
+}

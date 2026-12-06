@@ -124,7 +124,11 @@
   "title": "Selahaddin Kudüs Kapısında",
   "parts": 3,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması.",
+   "2": "Ana soru: Parası olmayanlar şehirden nasıl çıktı? Selahaddin'le yapılan anlaşmaya göre fidye erkeğe on, kadına beş, çocuğa iki dinar. Ödeyemeyen esir sayılıyor ve binlerce yoksulun parası yok. Âdil kalabalığı görünce ağabeyinden bin esir istiyor ve onları karşılıksız salıyor. Selahaddin de yaşlıları ve yoksulları fidyesiz bırakıyor (kurtulanların sayısı tartışmalı). Şehre Receb'in yirmi yedisinde, Miraç gecesi giriliyor. Kudüs patriği kiliselerin hazinesiyle çıkıyor; çevresindekiler itiraz edince Selahaddin'in 'Antlaşmayı bozmayız' dediği aktarılıyor. Şehir boşalırken Kubbetü's-Sahra'nın tepesinde hâlâ haç duruyor. Açık soru: Selahaddin şehirde ilk iş ne yapacak?"
+  }
  },
  "kanuni-zigetvar": {
   "id": "kanuni-zigetvar",
@@ -136,6 +140,20 @@
  "musab-kefen": {
   "id": "musab-kefen",
   "title": "Mus'ab bin Umeyr: İpekten Kefene",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "heysem-nil": {
+  "id": "heysem-nil",
+  "title": "İbnü'l-Heysem ve Nil'in Sırrı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "ukbe-okyanus": {
+  "id": "ukbe-okyanus",
+  "title": "Ukbe bin Nâfi: Okyanusun Kıyısında",
   "parts": 2,
   "done": 0,
   "summaries": {}
