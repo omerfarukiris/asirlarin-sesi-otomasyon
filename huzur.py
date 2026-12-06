@@ -273,10 +273,18 @@ def make_veo(script, run: Path, part=1, slot="2"):
             return
 
 
+HONORIFIC = re.compile(r"\s*\((?:r\.?\s*a(?:nh[aü]m?a?)?\.?|k\.?\s*s\.?)\)", re.I)
+
+
+def spoken(text):
+    """Narration as it is read aloud: no "(r.a.)" (owner: it sounds odd in the voice)."""
+    return re.sub(r"\s{2,}", " ", HONORIFIC.sub("", text)).strip()
+
+
 def record_voice(script, run: Path):
     """Voice for a script; reuses voice.mp3 recorded earlier (voice bank) when the text is unchanged."""
     from media import voice
-    text = " ".join(sc["narration"].strip() for sc in script["scenes"])
+    text = spoken(" ".join(sc["narration"].strip() for sc in script["scenes"]))
     import shutil
     vj = load_json(run / "voice.json", None)
     raw = run / "voice_raw.mp3"

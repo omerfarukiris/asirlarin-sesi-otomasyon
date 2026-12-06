@@ -26,7 +26,7 @@
 ### 4. Üslup
 - Saygılı, heyecanlı, sade Türkçe; kısa cümleler.
 - Abartı yapılmaz, nefret dili kullanılmaz; başka millet ya da mezhepler aşağılanmaz.
-- "Hz.", "(s.a.v.)", "(r.a.)" doğru kullanılır.
+- "Hz.", "(s.a.v.)" doğru kullanılır. **Seslendirme metninde (narration) "(r.a.)" yazma**; seste garip duruyor (kullanıcı isteği). Açıklama/caption metninde kullanılabilir.
 
 ### 5. Kısır döngü yok
 Son 14 videoda kullanılan kanca türü, anlatı yapısı, renk paleti ve müzik art arda tekrar edilmez. Bu kayıtlar sana `history` alanında verilir.
