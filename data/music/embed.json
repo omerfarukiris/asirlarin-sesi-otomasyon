@@ -400,5 +400,59 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-from-here-ft-cae",
+  "title": "From Here (Ft Cae)",
+  "mood": "huzur",
+  "heard": "Yumuşak kadın vokalli, lo-fi ritimli, akustik gitar ve melankolik synth altyapılı chill pop",
+  "starts": [
+   0,
+   33,
+   98,
+   129
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 33,
+    "tur": "giriş",
+    "not": "Sakin gitar ve klavye eşliğinde duygusal kadın vokali"
+   },
+   {
+    "bas": 33,
+    "bit": 98,
+    "tur": "enstrümantal",
+    "not": "Lo-fi ritim girişi, akustik gitar solo ve synth melodileri"
+   },
+   {
+    "bas": 98,
+    "bit": 129,
+    "tur": "sözlü kıta",
+    "not": "Ritimli ve akıcı kadın vokali"
+   },
+   {
+    "bas": 129,
+    "bit": 161,
+    "tur": "mırıltı/koro",
+    "not": "Vokal mırıltıları, cazımsı enstrümantal melodi ve lo-fi beat"
+   },
+   {
+    "bas": 161,
+    "bit": 194,
+    "tur": "sözlü kıta",
+    "not": "Samimi, duygusal vokal ve ritim"
+   },
+   {
+    "bas": 194,
+    "bit": 206,
+    "tur": "çıkış",
+    "not": "Sönümlenen müzik ve kısa zil sesi kapanışı"
+   }
+  ],
+  "length": 206,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
