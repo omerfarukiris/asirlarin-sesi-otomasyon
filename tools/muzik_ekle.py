@@ -31,7 +31,7 @@ EXT = {".mp3", ".m4a", ".wav", ".aac", ".flac", ".ogg"}
 PROMPT = (
     "Bu şarkı, İslam tarihi hikâyesi anlatan Instagram Reels videolarında seslendirmenin ALTINDA kısık fon müziği "
     "olarak kullanılacak (her videoda ~40-70 sn'lik bir kısmı). Şarkının TAMAMINI dikkatle dinle. Sadece JSON döndür:\n"
-    '{"mood":"huzun|huzur|destan","tarz":"kısa tarif (çalgılar, vokal var mı)",'
+    '{"mood":"huzun|huzur|destan","tarz":"kısa tarif (çalgılar, vokal var mı)","soz_dili":"yok|türkçe|arapça|farsça|ingilizce|diğer",'
     '"bolumler":[{"bas":saniye,"bit":saniye,"tur":"giriş|enstrümantal|mırıltı/koro|nakarat|sözlü kıta|çıkış","not":"kısa"}],'
     '"baslangiclar":[saniye,...]}\n'
     "baslangiclar: fon için en iyi 3-5 başlangıç noktası; önce sözsüz/enstrümantal ya da mırıltılı kısımlar, "
@@ -132,7 +132,11 @@ def main():
         lib = [m for m in lib if m["audio_id"] != sid]
         lib.append({"audio_id": sid, "title": title, "mood": a["mood"], "heard": a.get("tarz", ""),
                     "starts": a["baslangiclar"], "sections": a.get("bolumler", []), "length": round(length),
-                    "source": "kullanıcı", "priority": True, "approved": True})
+                    "source": "kullanıcı", "priority": True,
+                    "approved": a.get("soz_dili") not in ("ingilizce", "diğer"),
+                    "lang": a.get("soz_dili", "")})
+        if a.get("soz_dili") in ("ingilizce", "diğer"):
+            print(f"  ! {title}: sözler {a.get('soz_dili')}; kanal tarzına uymadığı için kullanılmayacak")
         shutil.move(str(src), DONE / src.name)
         print(f"✓ {title}: {round(length)} sn, {a['mood']}, başlangıçlar {a['baslangiclar']} | {a.get('tarz', '')[:60]}")
     save_json(EMBED, lib)

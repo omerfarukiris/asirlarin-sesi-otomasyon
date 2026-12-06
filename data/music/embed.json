@@ -5,7 +5,11 @@
   "mood": "huzur",
   "heard": "Koro mırıltısı (vokal drone), yaylı çalgılar ve ambiyans pedi",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "2331915213559269",
@@ -13,8 +17,12 @@
   "mood": "huzun",
   "heard": "keman, bağlama, yaylılar",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 4
+  "approved": false,
+  "n": 4,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "2327166300652782",
@@ -22,8 +30,12 @@
   "mood": "destan",
   "heard": "ney, darbuka, bendir, ud, yaylılar",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 2
+  "approved": false,
+  "n": 2,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "658899457775904",
@@ -31,8 +43,12 @@
   "mood": "huzun",
   "heard": "keman, yaylılar, bağlama / ud",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 6
+  "approved": false,
+  "n": 6,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "315821023972649",
@@ -40,7 +56,11 @@
   "mood": "huzun",
   "heard": "Ney/duduk solo, ney üflemesi, yaylı grubu, atmosferik ped ve piyano",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "2173805929555185",
@@ -48,8 +68,12 @@
   "mood": "huzur",
   "heard": "ney, bendir, kanun, kudüm, vokaliz",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 11
+  "approved": false,
+  "n": 11,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "2326751167583028",
@@ -57,7 +81,11 @@
   "mood": "huzun",
   "heard": "Ney, kanun/ud, yaylı çalgılar, koro mırıltısı (vokalizasyon)",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "1091586699039129",
@@ -65,7 +93,11 @@
   "mood": "huzun",
   "heard": "Ney ve arkaplan dem (drone) sesi",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "948449740176870",
@@ -73,8 +105,12 @@
   "mood": "huzun",
   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 1
+  "approved": false,
+  "n": 1,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "1941675846329817",
@@ -82,7 +118,11 @@
   "mood": "huzur",
   "heard": "Koro mırıltısı, synth pad, atmosferik yaylılar",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "216311493805813",
@@ -90,7 +130,11 @@
   "mood": "destan",
   "heard": "Girişte koro mırıltısı / vokalleri, devamında senfonik yaylı çalgılar (keman, çello)",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "542440871593391",
@@ -98,7 +142,11 @@
   "mood": "huzur",
   "heard": "Ney, ritim sazlar (bendir), vokal mırıltı/melizma, yaylı/pad altyapı",
   "source": "ig_audio katalog",
-  "approved": null
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "u-saad-bagdade",
@@ -458,7 +506,11 @@
   "length": 206,
   "source": "kullanıcı",
   "priority": true,
-  "approved": true
+  "approved": false,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "İngilizce sözlü"
+  }
  },
  {
   "audio_id": "431645345907382",
@@ -466,8 +518,12 @@
   "mood": "huzur",
   "heard": "ney, bendir, kudüm, ortam sesleri",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 3
+  "approved": false,
+  "n": 3,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "749796038706480",
@@ -475,8 +531,12 @@
   "mood": "huzur",
   "heard": "ney, keman (yaylılar), bendir, def, darbuka",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 5
+  "approved": false,
+  "n": 5,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "1887807918199300",
@@ -484,8 +544,12 @@
   "mood": "huzun",
   "heard": "bağlama",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 7
+  "approved": false,
+  "n": 7,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "389130718188553",
@@ -493,8 +557,12 @@
   "mood": "huzur",
   "heard": "ney, mey, darbuka, bendir",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 8
+  "approved": false,
+  "n": 8,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "147615442551337",
@@ -502,8 +570,12 @@
   "mood": "huzur",
   "heard": "ud, bendir, def, darbuka",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 9
+  "approved": false,
+  "n": 9,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  },
  {
   "audio_id": "348589539223330",
@@ -511,7 +583,11 @@
   "mood": "huzur",
   "heard": "ud, tef, bendir, darbuka",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
-  "n": 10
+  "approved": false,
+  "n": 10,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  }
  }
 ]

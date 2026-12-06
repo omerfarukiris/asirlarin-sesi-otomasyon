@@ -18,7 +18,7 @@ from config import DATA, ROOT, load_json
 EMBED = DATA / "music" / "embed.json"
 CACHE = DATA / "music" / "cache"
 TAG = "muzik"
-OWN_SHARE = 0.34     # owner's (possibly copyrighted) songs in ~1 of 3 videos; licensed catalog in the rest
+OWN_SHARE = 1.0      # owner: only his own Turkish/Islamic songs; the (foreign) catalog is never used
 BED_LUFS = -30        # rivals: music ~15 dB under the voice (voice ends up ~-16 LUFS)
 
 
