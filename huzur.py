@@ -80,6 +80,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
     old = load_json(PLAN, {"slots": []})
     keep = [s for s in old["slots"] if s["date"] < start.isoformat()]
     plan["slots"] = keep + plan["slots"]
+    plan["made_at"] = now().isoformat()
     save_json(PLAN, plan)
     for s in plan["slots"]:
         series.setdefault(s["series_id"], {"id": s["series_id"], "title": s["series_title"],

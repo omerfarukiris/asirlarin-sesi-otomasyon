@@ -7,7 +7,7 @@ Each dir holds copies of data/*.json (and data/music/embed.json). Rules:
 - tg_offset: the larger offset (never re-handle a Telegram button).
 - state / series / bank: union, OURS wins on the same key.
 - spend: per month and kind, the larger number.
-- plan: the copy whose plan reaches further.
+- plan: the newest plan (made_at), then the one that reaches further.
 - music library: union by track; a track blocked (approved: false) on either side stays blocked.
 """
 import json
@@ -51,8 +51,8 @@ def merge(ours, theirs):
     out["spend.json"] = spend
 
     p1, p2 = load(ours, "plan.json", {"slots": []}), load(theirs, "plan.json", {"slots": []})
-    last = lambda p: max((s["date"] for s in p.get("slots", [])), default="")  # noqa: E731
-    out["plan.json"] = p1 if last(p1) >= last(p2) else p2
+    last = lambda p: (p.get("made_at", ""), max((s["date"] for s in p.get("slots", [])), default=""))  # noqa: E731
+    out["plan.json"] = p1 if last(p1) >= last(p2) else p2   # the newest plan wins (a re-plan may be shorter)
 
     e1, e2 = load(ours, "embed.json", []), load(theirs, "embed.json", [])
     lib = {m["audio_id"]: m for m in e2}
