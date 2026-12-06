@@ -445,7 +445,8 @@
   "tg_message_id": 93,
   "music_tried": [
    "u-onbesliler-dizi-muzikleri-artovali"
-  ]
+  ],
+  "cover_ms": 150
  },
  {
   "id": "2026-12-07-2",
@@ -564,6 +565,7 @@
   "tg_message_id": 94,
   "music_tried": [
    "u-onbesliler-dizi-muzikleri-artovali"
-  ]
+  ],
+  "cover_ms": 150
  }
 ]
