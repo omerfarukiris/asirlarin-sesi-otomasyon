@@ -398,9 +398,7 @@
   "checks": {
    "duration": 65.8,
    "lufs": -14.2,
-   "problems": [
-    "boyut 720x1280"
-   ]
+   "problems": []
   },
   "plan": {
    "date": "2026-12-07",
@@ -519,9 +517,7 @@
   "checks": {
    "duration": 60.8,
    "lufs": -14.5,
-   "problems": [
-    "boyut 720x1280"
-   ]
+   "problems": []
   },
   "plan": {
    "date": "2026-12-07",
