@@ -79,7 +79,7 @@
    "start": 18.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 77.8,
@@ -112,7 +112,14 @@
    "summary": "Kutuz çocukken köle olarak satılmış, sonra Mısır sultanı olmuştu. Moğol elçilerini idam ettirdi, Ayn Calut'ta miğferini atıp 'Vâ İslâmâh!' diye haykırdı ve Moğolları durdurdu. Zaferden sonra Kahire'ye dönerken, yolda onu kendi ordusunun içinden bir tehlike bekliyordu."
   },
   "video_asset": "2026-12-05-1.mp4",
-  "tg_message_id": 67
+  "tg_message_id": 67,
+  "pending_container": {
+   "id": "18088628036557701",
+   "at": "2026-12-06T11:55:07.819437+03:00"
+  },
+  "media_id": "18145404418722432",
+  "permalink": "https://www.instagram.com/reel/DgmePbZOuie/",
+  "published_at": "2026-12-06T11:56:08.171604+03:00"
  },
  {
   "id": "2026-12-06-2",
@@ -263,7 +270,7 @@
    "start": 95.8,
    "embedded": true
   },
-  "state": "sent",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 71.4,
@@ -297,6 +304,13 @@
    "summary": "Kahire, Ayn Calut'un galibi Kutuz için süslenmiş bekliyor ama kapıdan başkası giriyor. Birkaç gün önce Kahire yolundaki bir avda komutanı Baybars sultanın elini tutup bırakmıyor; bu işaretle komutanlar Kutuz'u öldürüyor. Çadırda 'Onu kim öldürdü?' sorusuna Baybars 'Ben' deyince komutanlar 'Onun yerine sen otur' diyor. Sultan için süslenen Kahire'ye sultanın katili yeni sultan olarak giriyor; rivayete göre Kutuz'un mezarı bile gizleniyor."
   },
   "video_asset": "2026-12-06-1.mp4",
-  "tg_message_id": 71
+  "tg_message_id": 71,
+  "pending_container": {
+   "id": "18088627907557701",
+   "at": "2026-12-06T11:52:40.004646+03:00"
+  },
+  "media_id": "18133552121480426",
+  "permalink": "https://www.instagram.com/reel/Dgmd9XLhgoK/",
+  "published_at": "2026-12-06T11:53:27.471714+03:00"
  }
 ]

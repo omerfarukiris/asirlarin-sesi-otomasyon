@@ -13,5 +13,35 @@
   "mood": "huzun",
   "music_id": "34621598510771830",
   "media_id": "18341926846302295"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "1",
+  "series_id": "ayn-calut",
+  "part": 2,
+  "title": "ZAFER ALAYI GELMEDİ",
+  "category": "fetih",
+  "era": "Memlük",
+  "hook_type": "celiski",
+  "structure": "sondan_basla",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "music_id": "u-saad-bagdade",
+  "media_id": "18133552121480426"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "1",
+  "series_id": "ayn-calut",
+  "part": 1,
+  "title": "KÖLE SULTAN KUTUZ",
+  "category": "fetih",
+  "era": "Memlük",
+  "hook_type": "oyle_bir_ki",
+  "structure": "kahraman_portresi",
+  "palette": "teal_gece",
+  "mood": "destan",
+  "music_id": "u-saad-bagdade",
+  "media_id": "18145404418722432"
  }
 ]
