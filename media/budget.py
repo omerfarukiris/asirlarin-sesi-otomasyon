@@ -13,7 +13,7 @@ DEFAULT = {
     "gemini_loaded_usd": 29.5,          # 1500 TRY prepaid on 2026-12-05
     "gemini_loaded_on": "2026-12-05",
     "horizon_end": "2027-01-05",        # ElevenLabs cycle end; plan the Gemini money over the same window
-    "videos_per_day": 2,
+    "videos_per_day": 4.5,          # two series a day (6 Dec 2026)
     "image_cost_per_video": 0.22,       # 5 paintings + QA retries
     "omni_cost": 0.42,                  # 6 s, 720p
     "reserve_usd": 1.5,                 # keep for redo requests
@@ -49,13 +49,13 @@ def videos_left(today=None):
     return days * c["videos_per_day"]
 
 
-def omni_allowed(part=1, today=None):
-    """Live scene only if money remains after reserving images for all remaining videos.
-    Only series openers (part 1) get a live scene."""
-    if part != 1:  # cost cut (user decision 2026-12-05): live scene only in a series' first episode
+def omni_allowed(part=1, today=None, slot="2"):
+    """Live scene: one a day (owner, 6 Dec 2026: two series a day, "canlı sahneleri biraz azalt") -
+    only in part 1 of the 20:00 series, and only while a week of images stays paid for."""
+    if part != 1 or str(slot).split("p")[0] != "2":
         return False
     c = cfg()
-    spare = gemini_left() - c["reserve_usd"] - videos_left(today) * c["image_cost_per_video"]
+    spare = gemini_left() - c["reserve_usd"] - 7 * c["videos_per_day"] * c["image_cost_per_video"]
     return spare >= c["omni_cost"]
 
 

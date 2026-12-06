@@ -11,7 +11,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Telegram onay botu: @huzurnotlar_onay_bot. Anahtarlar: `~/.config/huzur-notlar/*.env` (asla yazdırma).
 
 ## Akış
-- Günde 2 Reels: 12:00 ve 20:00. 2–4 bölümlük seriler. Süre 35–65 sn (60–120 kelime); asla 5–10 sn video yok.
+- **Günde 2 seri** (6 Ara 2026, kullanıcı isteği): 12:00'de bir seri, 20:00'de başka bir seri; serinin bütün bölümleri o saatte, 1. bölümden başlayarak birlikte yayınlanır. Slotlar: `1`, `1p2`, `1p3` (12:00) ve `2`, `2p2`, `2p3` (20:00); `config.slot_time()`. Plan 4 günlük. Süre 35–65 sn (60–120 kelime).
+- Canlı (Omni) sahne günde 1: sadece 20:00 serisinin 1. bölümü (`budget.omni_allowed`). Bakiye ~4,5 video/gün ile Aralık sonuna yakın biter → Telegram'dan yükleme sorulur.
+- Kapak (`media/cover.py`): seri adı + "N. BÖLÜM / M" rozeti + bölüm başlığı videonun ilk ~0,75 sn'sine basılır, `thumb_offset=150` ile Instagram kapağı olur (API ayrı kapak yüklemeye izin vermiyor; sayfa izni yok).
 - Ekip (`prompts/*.md`, `claude -p` ile): stratejist (haftalık plan) → senarist → **akis_editoru** (akış + merak) → dogrulayici (web ile tarih kontrolü) → görseller (Gemini, gorsel_kontrol QA) → ses (ElevenLabs) → render (`media/render.py`) → Telegram onayı → yayın (Graph API, müzik IG kütüphanesinden).
 - Anlatım (6 Ara 2026, rakip analizi `data/rakip_analizi.md`): **her video tek bir AN**: sahneye dal → gerilim → kaynakta geçen söz → vurucu son → izleyiciye tek cümle. Sohbet dili (şimdiki zaman, "diyor", "deyince"), kitap kelimesi yok, tarih en fazla 1, 35–65 sn (60–120 kelime). Uydurma söz/iç düşünce yok. Kullanıcı eski videoları "akademik ve sıkıcı" buldu.
 - Maliyet: ~5–7 yeni resim + yarısı yakın çekim (`reuse`); canlı Omni sahnesi **sadece serinin 1. bölümünde**. Ortalama ~19 TL/video Google.

@@ -20,7 +20,8 @@ import traceback
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from config import (CLOUD, DATA, ROOT, RUNS, SACRED_RULES, SLOTS, STYLE_PREFIX, TZ, load_json, redact, save_json)
+from config import (CLOUD, DATA, ROOT, RUNS, SACRED_RULES, SLOTS, STYLE_PREFIX, TZ, block, load_json, redact,
+                    save_json, slot_time)
 
 TZI = ZoneInfo(TZ)
 QUEUE = DATA / "queue.json"
@@ -67,7 +68,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
     upcoming = sorted({s["series_title"] for s in existing if s["date"] >= now().date().isoformat()})
     task = json.dumps({
         "start_date": start.isoformat(),
-        "dates": [(start + dt.timedelta(d)).isoformat() for d in range(7)],
+        "dates": [(start + dt.timedelta(d)).isoformat() for d in range(4)],  # 2 series/day ≈ 18 videos
         "insights": load_json(INSIGHTS, {}).get("summary", []),
         "history": hist, "open_series": open_series,
         "already_planned_not_published": upcoming,
@@ -87,11 +88,17 @@ def plan_week(start: dt.date | None = None, quiet=False):
     lines = [f"🗓 <b>Haftalık plan</b>\n{plan.get('week_note', '')}\n"]
     for s in plan["slots"]:
         if s["date"] >= start.isoformat():
-            lines.append(f"{s['date'][5:]} {SLOTS[str(s['slot'])]} · {s['series_title']} {s['part']}/{s['parts']}")
+            lines.append(f"{s['date'][5:]} {slot_time(s['slot'])} · {s['series_title']} {s['part']}/{s['parts']}")
     if not quiet:
         notify("\n".join(lines))
     log(f"planned {len(plan['slots'])} slots from {start}")
     return plan
+
+
+def planned_slots(date: str):
+    """Slots planned for a day, in publishing order (12:00 series first, part by part)."""
+    sl = [str(s["slot"]) for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == date]
+    return sorted(set(sl), key=lambda x: (slot_time(x), x))
 
 
 def slot_plan(date: dt.date, slot: str):
@@ -189,7 +196,7 @@ def series_music(sp):
 def write_script(sp, prev_summary):
     from agents.llm import run_role
     hist = load_json(HISTORY, [])[-14:]
-    when = "bu akşam" if str(sp["slot"]) == "1" else "yarın"
+    when = "hemen şimdi, profilde (serinin bütün bölümleri aynı anda yayınlanıyor)"
     task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
                        "onceki_bolum_son_cumleler": prev_part_tail(sp), "sonraki_bolum_zamani": when,
                        "history": [{k: h.get(k) for k in ("hook_type", "structure", "palette", "title")} for h in hist]},
@@ -245,10 +252,10 @@ def make_images(script, run: Path):
         sc["image"] = out.name
 
 
-def make_veo(script, run: Path, part=1):
+def make_veo(script, run: Path, part=1, slot="2"):
     from media import budget, gemini
-    if not budget.omni_allowed(part):
-        log("canlı sahne atlandı: " + ("sadece 1. bölümde var" if part > 1 else "bütçe resimlere ayrıldı"))
+    if not budget.omni_allowed(part, slot=slot):
+        log("canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)")
         return
     for i, sc in enumerate(script["scenes"]):
         if sc.get("veo_file") and (run / sc["veo_file"]).exists():
@@ -397,7 +404,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     save_json(run / "script.json", script)
     if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
         make_images(script, run)
-    make_veo(script, run, part=sp["part"])
+    make_veo(script, run, part=sp["part"], slot=slot)
     save_json(run / "script.json", script)
     build_storyboard(script, run)
     video = run / "reel.mp4"
@@ -437,8 +444,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
                   for i in load_json(QUEUE, [])):
             item_id += "b"
     item = {"id": item_id, "date": date.isoformat(), "slot": slot,
-            "publish_at": f"{date.isoformat()} {SLOTS[slot]}", "slot_label": ("🧪 TEST · " if test else "") +
-            f"{date:%d.%m} {SLOTS[slot]}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
+            "publish_at": f"{date.isoformat()} {slot_time(slot)}", "slot_label": ("🧪 TEST · " if test else "") +
+            f"{date:%d.%m} {slot_time(slot)}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
             "series_id": sp["series_id"], "part": sp["part"], "parts": sp["parts"], "video": str(video),
             "caption": caption,
             "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp, "cover_ms": cover_ms,
@@ -469,7 +476,7 @@ def produce(date: dt.date, slots=("1", "2"), test=False):
             log(f"sent for approval: {item['id']}")
         except Exception as e:
             log(f"produce slot{slot} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
-            notify(f"⚠️ {date:%d.%m} {SLOTS[slot]} videosu üretilemedi: {redact(str(e))[:300]}\n"
+            notify(f"⚠️ {date:%d.%m} {slot_time(slot)} videosu üretilemedi: {redact(str(e))[:300]}\n"
                    "Bir sonraki denemede tekrar denenecek.")
 
 
@@ -489,11 +496,13 @@ def _publish_slot(slot: str, date: dt.date | None = None):
     from publish import instagram
     date = date or now().date()
     q = load_json(QUEUE, [])
-    key = lambda i: (i["date"], i["slot"])  # noqa: E731
+    key = lambda i: (i["date"], slot_time(i["slot"]), i["slot"])  # noqa: E731
+    here = (date.isoformat(), slot_time(slot))
     due = sorted((i for i in q if not i.get("test") and i["state"] == "approved"
-                  and key(i) <= (date.isoformat(), slot)
+                  and key(i)[:2] <= here
                   and i.get("retry_after", "") <= now().isoformat()), key=key)
-    own = next((i for i in q if i["date"] == date.isoformat() and i["slot"] == slot and not i.get("test")), None)
+    own = next((i for i in q if i["date"] == date.isoformat() and block(i["slot"]) == block(slot)
+                and not i.get("test") and i["state"] in ("sent", "produced")), None)
     if own and own["state"] in ("sent", "produced"):
         notify(f"⏳ <b>{own['title']}</b> henüz onaylanmadı, yayınlanmadı. "
                "Onaylarsan bir sonraki yayın saatinde gider.")
@@ -505,8 +514,8 @@ def _publish_slot(slot: str, date: dt.date | None = None):
         if len(group) == 1:
             _publish_item(q, item)
             return
-        last = max((i["date"], i["slot"]) for i in group)
-        if (date.isoformat(), slot) < last:
+        last = max(key(i)[:2] for i in group)
+        if here < last:
             continue  # wait for the series' last slot
         if not all(i["state"] == "approved" for i in group):
             missing = [i["title"] for i in group if i["state"] != "approved"]
@@ -742,7 +751,7 @@ def health_report(send=True):
         info.append(f"ElevenLabs: {left:,} kredi kaldı (yenilenme {reset:%d.%m})" if reset else f"ElevenLabs: {left:,} kredi")
         info.append(bank_status())
         nxt = [(now().date() + dt.timedelta(k)).isoformat() for k in range(3)]
-        need = sum(1 for d in nxt for sl in ("1", "2") if not (RUNS / d / f"slot{sl}" / "voice.mp3").exists())
+        need = sum(1 for d in nxt for sl in planned_slots(d) if not (RUNS / d / f"slot{sl}" / "voice.mp3").exists())
         if left < need * VOICE_CREDITS:
             problems.append(f"ElevenLabs kredisi önümüzdeki 3 günün seslerine yetmiyor ({left:,} kredi)")
     except Exception as e:
@@ -901,8 +910,8 @@ def produce_due(dates):
 
 def _produce_missing(date):
     if True:  # kept indentation
-        missing = [s for s in ("1", "2") if not any(i["date"] == date.isoformat() and i["slot"] == s
-                                                     and not i.get("test") for i in load_json(QUEUE, []))]
+        missing = [s for s in planned_slots(date.isoformat()) if not any(
+            i["date"] == date.isoformat() and i["slot"] == s and not i.get("test") for i in load_json(QUEUE, []))]
         if missing:
             notify(f"🎬 {date:%d.%m} videoları üretiliyor ({len(missing)} adet)…")
             produce(date, tuple(missing))
@@ -928,35 +937,48 @@ def voice_bank(limit=BANK_PER_DAY):
     with fh:
         save_json(BANK, dict(load_json(BANK, {}), date=now().date().isoformat()))
         today = now().date()
-        done, d, slot = 0, today + dt.timedelta(days=2), "1"   # today/tomorrow: normal production
+        done, d = 0, today + dt.timedelta(days=2)   # today/tomorrow: normal production
+        left, reset = voice.subscription()
+
+        def unvoiced(day):  # unplanned days: 2 series ≈ 4 videos
+            sl = planned_slots(day.isoformat())
+            return sum(1 for x in sl if not (RUNS / day.isoformat() / f"slot{x}" / "voice.mp3").exists()) if sl else 4
         while done < limit and d <= today + dt.timedelta(days=75):
-            run = RUNS / d.isoformat() / f"slot{slot}"
-            if not (run / "voice.mp3").exists():
+            plan = load_json(PLAN, {"slots": []})
+            if not any(s["date"] == d.isoformat() for s in plan["slots"]):
+                last = max(s["date"] for s in plan["slots"])
+                plan_week(dt.date.fromisoformat(last) + dt.timedelta(days=1), quiet=True)
+            slots = planned_slots(d.isoformat())
+            if not slots:
+                log(f"bank: no plan for {d}")
+                break
+            stop = False
+            for slot in slots:
+                if done >= limit:
+                    break
+                run = RUNS / d.isoformat() / f"slot{slot}"
+                if (run / "voice.mp3").exists():
+                    continue
                 left, reset = voice.subscription()
                 if not reset:
+                    stop = True
                     break
-                unvoiced_in_cycle = sum(
-                    1 for k in range((reset - today).days) for sl in ("1", "2")
-                    if not (RUNS / (today + dt.timedelta(k)).isoformat() / f"slot{sl}" / "voice.mp3").exists())
+                unvoiced_in_cycle = sum(unvoiced(today + dt.timedelta(k)) for k in range((reset - today).days))
                 spare = left - unvoiced_in_cycle * VOICE_CREDITS - 4000
                 if left < VOICE_CREDITS + 1000 or (d >= reset and spare < VOICE_CREDITS):
                     log(f"bank: stop at {d} (left {left}, spare {spare})")
+                    stop = True
                     break
-                plan = load_json(PLAN, {"slots": []})
-                if not any(s["date"] == d.isoformat() for s in plan["slots"]):
-                    last = max(s["date"] for s in plan["slots"])
-                    plan_week(dt.date.fromisoformat(last) + dt.timedelta(days=1), quiet=True)
-                hit = [s for s in load_json(PLAN, {"slots": []})["slots"]
-                       if s["date"] == d.isoformat() and str(s["slot"]) == slot]
-                if not hit:
-                    log(f"bank: no plan for {d} slot{slot}")
-                    break
+                sp = next(s for s in load_json(PLAN, {"slots": []})["slots"]
+                          if s["date"] == d.isoformat() and str(s["slot"]) == slot)
                 run.mkdir(parents=True, exist_ok=True)
-                script = get_script(hit[0], run)
+                script = get_script(sp, run)
                 record_voice(script, run)
                 done += 1
-                log(f"bank: voiced {d} slot{slot} ({hit[0]['series_title']} {hit[0]['part']}/{hit[0]['parts']})")
-            d, slot = (d, "2") if slot == "1" else (d + dt.timedelta(days=1), "1")
+                log(f"bank: voiced {d} slot{slot} ({sp['series_title']} {sp['part']}/{sp['parts']})")
+            if stop:
+                break
+            d += dt.timedelta(days=1)
         b = load_json(BANK, {})
         b["voiced_total"] = b.get("voiced_total", 0) + done
         save_json(BANK, b)
@@ -988,7 +1010,7 @@ def tick():
     gap_ok = not last_pub or (t - dt.datetime.fromisoformat(last_pub)).total_seconds() > 7200
     late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test")
             and i.get("retry_after", "") <= t.isoformat()
-            and f"{i['date']} {SLOTS[i['slot']]}" <= t.strftime("%Y-%m-%d %H:%M")]
+            and f"{i['date']} {slot_time(i['slot'])}" <= t.strftime("%Y-%m-%d %H:%M")]
     if late and gap_ok and "10:00" <= t.strftime("%H:%M") <= "22:30":
         publish_slot(late[0]["slot"], dt.date.fromisoformat(late[0]["date"]))
 
@@ -1016,7 +1038,7 @@ def tick():
         tries = st.get(key, 0)
         have = [i for i in load_json(QUEUE, []) if i["date"] == d.isoformat() and not i.get("test")]
         planned = [s for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == d.isoformat()]
-        if planned and len(have) < 2 and tries < 3:
+        if planned and len(have) < len(planned) and tries < 3:
             st[key] = tries + 1
             save_json(STATE, st)
             due.append(d.isoformat())
@@ -1090,7 +1112,7 @@ def _bot_handlers():
         elif t == "/plan":
             plan = load_json(PLAN, {"slots": []})
             today = now().date().isoformat()
-            telegram.send_text("\n".join(f"{s['date'][5:]} {SLOTS[str(s['slot'])]} · {s['series_title']} "
+            telegram.send_text("\n".join(f"{s['date'][5:]} {slot_time(s['slot'])} · {s['series_title']} "
                                          f"{s['part']}/{s['parts']}" for s in plan["slots"] if s["date"] >= today)
                                or "Plan yok")
         elif t == "/saglik":

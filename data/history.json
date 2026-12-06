@@ -43,5 +43,35 @@
   "mood": "destan",
   "music_id": "u-saad-bagdade",
   "media_id": "18145404418722432"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "1",
+  "series_id": "omer-kudus",
+  "part": 1,
+  "title": "HALİFE YAYA GELDİ",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "duygusal_an",
+  "structure": "az_bilinen_detay",
+  "palette": "altin_safak",
+  "mood": "huzur",
+  "music_id": "u-onbesliler-dizi-muzikleri-artovali",
+  "media_id": "18093139976687083"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2",
+  "series_id": "omer-kudus",
+  "part": 2,
+  "title": "KİLİSEDE KILMADI",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "soru",
+  "structure": "soru_kancasi",
+  "palette": "teal_gece",
+  "mood": "umut",
+  "music_id": "u-onbesliler-dizi-muzikleri-artovali",
+  "media_id": "18109603853455670"
  }
 ]

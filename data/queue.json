@@ -408,7 +408,7 @@
    "start": 26.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 65.8,
@@ -446,7 +446,14 @@
   "music_tried": [
    "u-onbesliler-dizi-muzikleri-artovali"
   ],
-  "cover_ms": 150
+  "cover_ms": 150,
+  "pending_container": {
+   "id": "18088697438557701",
+   "at": "2026-12-06T20:09:27.682740+03:00"
+  },
+  "media_id": "18093139976687083",
+  "permalink": "https://www.instagram.com/reel/DgnW0AbBzv9/",
+  "published_at": "2026-12-06T20:10:14.366205+03:00"
  },
  {
   "id": "2026-12-07-2",
@@ -528,7 +535,7 @@
    "start": 91.8,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 60.8,
@@ -566,6 +573,13 @@
   "music_tried": [
    "u-onbesliler-dizi-muzikleri-artovali"
   ],
-  "cover_ms": 150
+  "cover_ms": 150,
+  "pending_container": {
+   "id": "18088697636557701",
+   "at": "2026-12-06T20:11:03.722561+03:00"
+  },
+  "media_id": "18109603853455670",
+  "permalink": "https://www.instagram.com/reel/DgnW_srBiAG/",
+  "published_at": "2026-12-06T20:11:51.410262+03:00"
  }
 ]
