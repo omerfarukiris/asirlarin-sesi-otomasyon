@@ -523,8 +523,8 @@ def series_group(q, item):
 
 
 def publish_series(group):
-    """Last part first, part 1 last: the profile grid then reads 1, 2, 3 and followers' feed gets part 1."""
-    for it in sorted(group, key=lambda i: -int(i.get("part", 0))):
+    """Part 1 first, then 2, 3 … (owner's choice: the story is posted in reading order)."""
+    for it in sorted(group, key=lambda i: int(i.get("part", 0))):
         q = load_json(QUEUE, [])
         cur = next(i for i in q if i["id"] == it["id"])
         cur.pop("retry_after", None)

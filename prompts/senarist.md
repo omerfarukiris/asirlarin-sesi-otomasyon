@@ -38,6 +38,8 @@ Instagram'da İslam tarihi Reels'lerini karşılaştırdık (data/rakip_analizi.
 - **Kısa cümleler (3–12 kelime)**, ama telgraf gibi değil. Cümleler "Tam o sırada", "Bunu duyunca", "Ama" ile birbirine akar.
 - **Tarih en fazla 1 kez**, çoğu zaman hiç. Rakamlar sadece hikâyenin parçasıysa ("yüz elli bin kişilik ordu").
 - **İsim en fazla 3.** Sahnede olmayan kimseyi anma.
+- **Neden–sonuç asla atlanmaz** (kullanıcı geri bildirimi: "Kutuz'u Baybars öldürdü ama neden bir anda Kutuz öldü, Baybars sultan oldu?"). Hikâyenin dönüm noktası olan her eylemde izleyici **kimin, neden** yaptığını bilmeli. Sebep bir önceki olaydaysa onu kısa bir cümleyle hikâyenin içine yerleştir: "Baybars'ın içinde eski bir yara vardı: yıllar önce Kutuz, onun komutanı Aktay'ın öldürülmesine ortak olmuştu. Üstelik zaferden sonra istediği Halep valiliği ona verilmedi." Sebebi kaynaklar tartışıyorsa "kaynaklara göre" de ama mutlaka söyle.
+- Bir kişi bir anda sahneye çıkıp hikâyeyi değiştiriyorsa (birinin tahta geçmesi, ihanet, ölüm), onu daha önceki bir cümlede tanıt ve niyetini hissettir. Hiçbir şey "bir anda" olmamalı.
 - **Açıklama yapma, göster:** "Bu açık bir meydan okumaydı." yerine "Elçilerin başları şehrin kapısına asıldı."
 - "Rivayete göre" / "kaynaklara göre" en fazla 1 kez, sadece gerçekten tartışmalı yerde. Kesin olanı kesin söyle.
 - **Dinleyici testi:** Hiç bilmeyen biri izleyince şunları söyleyebilmeli: Nerede? Kim ne dedi? Neden etkileyici?

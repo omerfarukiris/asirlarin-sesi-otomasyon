@@ -21,7 +21,8 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - 1. sahne yeni resim; `reuse` hep daha önceki bir sahneyi gösteriyor.
    - Başlık en fazla 22 karakter.
    - Rakamlar anlatımda yazıyla yazılmış.
-5. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" bölümde en fazla 1 kez; daha fazla tartışmalı ayrıntı varsa onu çıkar.
+5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle (tartışmalıysa "kaynaklara göre").
+6. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" bölümde en fazla 1 kez; daha fazla tartışmalı ayrıntı varsa onu çıkar.
 
 ## Çıktı JSON
 

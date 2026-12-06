@@ -13,6 +13,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 
 - **Kaydırma testi:** İlk cümle tarih, özgeçmiş ya da arka planla mı açılıyor (öyleyse sahnenin ortasından başlat)? İlk 3 saniyede bir şey oluyor mu? Hikâyede bir konuşma ve vurucu bir son söz var mı?
 - **Yazı dili testi:** Kitap kelimeleri (akıbet, hanedan, teşkilat, yağmaladılar, ilerleyiş, meydan okuma, tarihçilere göre…) ve "Bu, … bir cevaptı" gibi açıklama cümleleri var mı? Hepsini sohbet diline ve gösterilen eyleme çevir.
+- **Neden testi:** Dönüm noktası olan her eylemde (öldürme, ihanet, tahta geçme, karar) kimin ve NEDEN yaptığı söyleniyor mu? Sebep eksikse planda ya da önceki bölüm özetinde varsa ekle; yoksa `diagnosis`e "sebep eksik: …" yaz.
 - **Zincir testi:** Bölüm, önceki bölümün bittiği anın devamı mı? Zaman/yer sıçraması varsa açıkça söyleniyor mu? Bu bölüm, sonraki bölümün sonucunu ele veriyor mu (veriyorsa o cümleyi merak cümlesine çevir)?
 - **Seri testi:** Bölüm 2+ ise ilk cümle önceki bölümün son cümlelerine (`onceki_bolum_son_cumleler`) bağlanıyor mu? Önceki bölümün sonucunu tekrar mı ediyor? Seri devam ediyorsa son cümle sıradaki bölümü merak ettiriyor ama cevabını vermiyor mu?
 - **Son testi:** Video tek bir anı tamamlıyor mu? Vurucu söz ya da eylem sonda mı? Bölüm devam ediyorsa köprü cümlesi sıradaki anı açıkça söylüyor mu?

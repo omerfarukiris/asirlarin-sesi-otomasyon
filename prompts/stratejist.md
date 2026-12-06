@@ -84,6 +84,7 @@ Görevin gelecek 7 günün **14 yayın yerini** planlamak. Her gün 2 yayın var
 - `topic`: tek bir an (yer + kişi + ne oldu)
 - `beats`: sahne → gerilim → kaynakta geçen söz ya da eylem → tek cümlelik ders
 - `quote`: kaynakta geçen vurucu söz ya da eylem
+- `beats` içinde dönüm noktası olan her eylemin **sebebini** de yaz (kim, neden); senarist bunu anlatacak
 - `question`: izleyicinin merak edeceği soru
 - Seride: `baslangic_ani` (bölümün açıldığı an) ve `bitis_ani` (bölümün bittiği merak anı); bir sonraki bölümün `baslangic_ani` buranın devamıdır
 
@@ -95,6 +96,6 @@ Kaynakta gerçek bir söz ya da çarpıcı bir eylem yoksa o anı seçme.
 
 **Bölüm sayısı hikâyeye göre:** Hikâyenin anlaşılması için kaç an gerekiyorsa o kadar bölüm (1–4). 3 anlık bir hikâyeyi 2 bölüme **sıkıştırma**; bir bölüme iki büyük an koyma, aradaki önemli adımı atlama. İzleyici hiçbir bölümde "bir anda oradan buraya nasıl geldik?" dememeli. Bilgi verirken bile ders gibi değil, sahne sahne anlat.
 
-**Yayın düzeni:** Bir serinin bütün bölümleri **aynı anda** yayınlanır (izleyici 1. bölümü bitirince devamı için profile gelir). Bu yüzden serinin bölümlerini art arda slotlara koy; son bölümün slotunda hepsi birlikte yayınlanır. Örnek: 2 bölümlük seri → aynı günün 12:00 ve 20:00 slotları, 20:00'de ikisi birlikte. Tek videolar kendi saatinde yayınlanır.
+**Yayın düzeni:** Bir serinin bütün bölümleri **aynı anda** yayınlanır (izleyici 1. bölümü bitirince devamı için profile gelir). Bu yüzden serinin bölümlerini art arda slotlara koy; son bölümün slotunda hepsi birlikte, 1. bölümden başlayarak sırayla yayınlanır. Örnek: 2 bölümlük seri → aynı günün 12:00 ve 20:00 slotları, 20:00'de ikisi birlikte. Tek videolar kendi saatinde yayınlanır.
 
 **Seri:** Aynı kişinin ya da dönemin art arda anları olabilir (n/N). Seri **tek bir hikâyenin ardışık sahneleri** gibi kurulur: her bölümün `baslangic_ani` bir önceki bölümün `bitis_ani`nın hemen devamıdır; aradaki sıçramalar kısa ve açık olur. Bir bölüm, sonraki bölümün olayını anlatmaz ve sonucunu ele vermez; merakla biter. Her bölüm tek başına izlenebilir ve kendi sorusunu cevaplar; köprü cümlesi sıradaki anı açıkça söyler. Bir anı "devamı yarın" diye ortadan bölme.
