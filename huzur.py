@@ -403,6 +403,14 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     video = run / "reel.mp4"
     voice_only = run / "reel_voice.mp4"
     render(run / "storyboard.json", voice_only)
+    cover_ms = None
+    try:  # cover: series title + part badge on the opening frames; Instagram takes it via thumb_offset
+        from media import cover
+        cover.stamp(voice_only, cover.make_for(voice_only, sp["series_title"], sp["part"], sp["parts"],
+                                               script.get("title", "")))
+        cover_ms = cover.COVER_MS
+    except Exception as e:  # a cover must never stop a video
+        log(f"cover failed: {e}")
     from media import mix
     recent = [h.get("music_id") for h in load_json(HISTORY, [])[-8:]]
     music = series_music(sp) or mix.pick(script.get("mood", "huzun"), recent=recent)
@@ -433,7 +441,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
             f"{date:%d.%m} {SLOTS[slot]}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
             "series_id": sp["series_id"], "part": sp["part"], "parts": sp["parts"], "video": str(video),
             "caption": caption,
-            "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp,
+            "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp, "cover_ms": cover_ms,
             "script_meta": {k: script.get(k) for k in ("hook_type", "structure", "palette", "mood", "title", "summary")}}
     item["video"] = str(video.relative_to(ROOT))
     if CLOUD:  # the runner is thrown away: keep the upload copy (and the narration-only copy) for later runs
@@ -567,7 +575,8 @@ def _publish_item(q, item):
         if not pend:
             m = item.get("music") or {}
             cid = instagram.start_container(local_video(item), item["caption"],
-                                            audio_id=None if m.get("embedded") else m.get("audio_id"))
+                                            audio_id=None if m.get("embedded") else m.get("audio_id"),
+                                            thumb_offset=item.get("cover_ms"))
             pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
             save_json(QUEUE, q)
             code = None

@@ -55,7 +55,7 @@ def status(cid):
     return st.get("status_code"), st.get("status", "")
 
 
-def start_container(video_path, caption, audio_id=None, audio_volume=25):
+def start_container(video_path, caption, audio_id=None, audio_volume=25, thumb_offset=None):
     """Create the Reel container and upload a 720p copy in one request. Verifies that Meta really
     received the bytes (video_status); if not, retries once with a lighter copy in a new container."""
     tok, ig = _env()
@@ -64,6 +64,8 @@ def start_container(video_path, caption, audio_id=None, audio_volume=25):
     if audio_id:
         params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": audio_volume,
                                                     "video_volume": 100})
+    if thumb_offset is not None:  # the cover is stamped on the opening frames (media/cover.py)
+        params["thumb_offset"] = str(int(thumb_offset))
     last = None
     for tier in (0, 1):
         path = _ig_copy(video_path, tier)
