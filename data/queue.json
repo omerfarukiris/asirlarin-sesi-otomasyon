@@ -597,8 +597,8 @@
   "series_id": "tarik-endulus",
   "part": 1,
   "parts": 2,
-  "video": "runs/2026-12-07/slot1/reel.mp4",
-  "caption": "▶ 2. bölüm profilde 👆\n\nBugün haritada adını taşıyan bir kayalık, bir kararın hatırası.\nYedi yüz on bir yılında Tarık bin Ziyad, Kuzey Afrika valisi Musa bin Nusayr'ın emriyle boğazı geçip bugünkü Cebelitarık'a çıktı. Vizigot krallığı taht kavgasıyla bölünmüşken Kral Rodrigo kuzeydeki seferini bırakıp büyük bir orduyla güneye indi. Tarık geri dönmedi, Musa'dan yardım istedi ve iki ordu Vadi Lekke'de karşılaştı.\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#TarıkBinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #Tarih",
+  "video": "runs/2026-12-07/slot1_tarik/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak?\n\nKuzey Afrika valisi Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, 711 baharında boğazı geçip dev bir kayalığa çıktı. Vizigot kralı Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye indi. O kayalık bugün hâlâ onun adını taşıyor: Cebelitarık, yani \"Tarık'ın dağı\".\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkbinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #tarih",
   "music": {
    "audio_id": "u-feat-sufism-home",
    "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
@@ -698,7 +698,7 @@
    "summary": "Ana soru: Tarık bin Ziyad boğazı neden geçti, kendisinden kat kat büyük bir orduyla karşılaşınca ne yaptı? Yedi yüz on bir baharında Tanca komutanı Tarık, Musa bin Nusayr'ın emriyle yedi bin askerle bugün adını taşıyan kayalığa çıkıyor; Vizigot krallığındaki taht kavgası kıyıyı savunmasız bırakmış. Kral Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye iniyor. Tarık geri dönmüyor, Musa'dan yardım isteyip kıyıda bekliyor; beş bin asker daha geliyor, ordu on iki bine çıkıyor. Temmuzda iki ordu Vadi Lekke'de karşılaşıyor ve Tarık atını askerlerinin önüne sürüyor. Bölüm, bir avuç askerin bir krallığın ordusuna nasıl karşı koyacağı sorusuyla bitiyor."
   },
   "video_asset": "2026-12-07-1b.mp4",
-  "images_asset": "2026-12-07-1b_gorseller.tar",
-  "tg_message_id": 101
+  "tg_message_id": 103,
+  "images_asset": "2026-12-07-1b_gorseller.tar"
  }
 ]
