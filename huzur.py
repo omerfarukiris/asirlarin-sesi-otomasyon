@@ -354,7 +354,7 @@ def auto_checks(video: Path):
     problems = []
     if not 25 <= dur <= 80:
         problems.append(f"süre {dur:.1f}s")
-    if (w, h) != (1080, 1920):
+    if (w, h) not in ((1080, 1920), (720, 1280)):  # 720p = the Instagram upload copy (remixes in the cloud)
         problems.append(f"boyut {w}x{h}")
     if not -18 <= lufs <= -12:
         problems.append(f"ses {lufs} LUFS")
