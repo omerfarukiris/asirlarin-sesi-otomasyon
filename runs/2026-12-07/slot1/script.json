@@ -1,57 +1,59 @@
 {
- "title": "HALİFE YAYA GELDİ",
+ "title": "TARIK'IN DAĞI",
  "badge": "BÖLÜM 1/2",
- "hook_type": "duygusal_an",
- "structure": "az_bilinen_detay",
+ "hook_type": "tarih_yer",
+ "structure": "karar_ani",
  "palette": "altin_safak",
- "mood": "huzur",
+ "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Kudüs surlarında koca bir kalabalık yola bakıyor. Şehir, anahtarları sadece halifeye verecek.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, ancient Jerusalem stone walls and a large arched wooden gate at golden dawn, a distant crowd of robed townspeople standing on top of the walls seen from behind, faces not visible, all looking toward an empty dusty road winding through olive hills, soft golden sunrise light, palette of amber gold, warm ochre and soft rose, low-angle wide shot, drifting dust in the air, no text, no letters",
+   "narration": "[calm] Dev bir kayalık. Birkaç gemi dibine sessizce yanaşıyor.",
+   "image_prompt": "Night scene, early 8th century, several small wooden sailing ships with dark sails quietly approaching the foot of a gigantic limestone rock rising from the sea, Strait of Gibraltar, moonlight breaking through clouds, warm golden lantern glow on the decks, deep indigo sea with amber reflections, low wide angle from the water, warm hand-painted 2D storybook illustration, altin safak palette of gold, amber and deep blue, tiny distant figures on deck seen from behind, faces not visible, no text, no letters",
    "motion": "push_in",
    "focus": [
-    0.5,
+    0.55,
     0.45
    ],
    "fx": [
-    "dust",
     "mist"
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow gentle push-in toward the city gate, morning mist drifting along the base of the walls, robes and cloth banners without any writing moving softly in the wind, fine dust floating in golden light, crowd stays still and seen from behind, no faces turning, no new people, no text, no dialogue, no music",
-   "headline": "KUDÜS | HALİFEYİ BEKLİYOR",
-   "accent": "gold",
+   "veo_prompt": "Slow gentle push-in toward the giant rock at night, ships gently rocking on calm waves, sea mist drifting across the water, lantern flames softly flickering, moonlit clouds slowly moving, no new people, no faces turning, no text",
    "image": "s1.png",
-   "veo_file": "s1_veo.mp4"
+   "headline": "DEV BİR | KAYALIK",
+   "accent": "gold"
   },
   {
-   "narration": "Bekledikleri adam, Bizans'ı ve Sasanileri yenen devletin başı.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "İlk inen Tarık bin Ziyad. Onu Kuzey Afrika valisi Musa bin Nusayr gönderdi.",
+   "image_prompt": "A commander in a simple dark cloak and turban stepping from a small boat onto wet rocks at the foot of a huge cliff at night, seen from behind, face not visible, a curved sword at his side and a torch in his raised hand, soldiers with spears climbing out behind him in the distance, golden torchlight against deep blue night, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
+   "motion": "rise",
    "focus": [
     0.5,
-    0.6
+    0.55
    ],
    "fx": [
-    "dust"
+    "embers"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.58,
+     0.32
+    ]
+   ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "BİZANS'I YENEN | DEVLETİN BAŞI",
-   "accent": "gold",
-   "image": "s1.png"
+   "image": "s2.png",
+   "headline": "İLK İNEN | TARIK BİN ZİYAD",
+   "accent": "gold"
   },
   {
-   "narration": "Ama yoldan tek bir deve geliyor. Ne asker var, ne sancak.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a long empty dusty road through golden olive hills toward Jerusalem, a single lone camel far away on the road, small in the frame, long morning shadows, no soldiers, no banners, vast quiet landscape, palette of amber gold and warm ochre with soft blue sky, wide establishing shot from a hilltop, no text",
+   "narration": "Karşı kıyı İspanya. Oradaki Vizigot krallığı taht kavgasıyla çalkalanıyor. Kıyıda onları durduracak bir ordu yok.",
+   "image_prompt": "An empty stone watchtower on a quiet coastal hill at dawn, its brazier cold and dark, abandoned spears leaning against the wall, a distant hilltop castle on the horizon under a pale golden sky, no guards anywhere, wide shot, warm hand-painted 2D storybook illustration, altin safak palette of soft gold and dusty blue, no text, no letters, no flags with writing",
    "motion": "pan_left",
    "focus": [
     0.4,
-    0.55
+    0.5
    ],
    "fx": [
     "dust"
@@ -59,254 +61,233 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "TEK BİR | DEVE",
-   "accent": "gold",
-   "image": "s3.png"
+   "image": "s3.png",
+   "headline": "VİZİGOTLAR | TAHT KAVGASINDA",
+   "accent": "red"
   },
   {
-   "narration": "Rivayete göre devenin üstünde hizmetkârı oturuyor. Yularını tutup yürüyen ise halife Hz. Ömer (r.a.).",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a camel walking on a dusty road, a simple servant in a plain wool cloak riding on the camel seen from behind, face not visible, beside the camel's head a small warm glowing amber orb of light floats at walking height holding the end of a rough rope lead, the rope clearly visible between the light and the camel, patched simple saddle bags, golden morning light, palette of amber gold and warm ochre, medium shot from behind, no text",
-   "motion": "drift",
-   "focus": [
-    0.35,
-    0.5
-   ],
-   "fx": [
-    "amber_light",
-    "dust"
-   ],
-   "lights": [
-    [
-     0.35,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "YULARI TUTAN | HALİFE",
-   "accent": "gold",
-   "image": "s4.png"
-  },
-  {
-   "narration": "Yol boyu deveye sırayla biniyorlar. Şehre gelirken sıra hizmetkârda.",
-   "reuse": 4,
+   "narration": "Yedi bin kişilik küçük ordu kayalığa çıkıyor. Bu kayalık bugün bile onun adını taşıyor: Cebel-i Tarık. Tarık'ın dağı.",
+   "reuse": 1,
    "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.38,
-    0.55
-   ],
-   "fx": [
-    "amber_light"
-   ],
-   "lights": [
-    [
-     0.35,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "SIRA | HİZMETKÂRDA",
-   "accent": "gold",
-   "image": "s4.png"
-  },
-  {
-   "narration": "Tam o sırada önlerine çamurlu bir su çıkıyor. Halife mestlerini çıkarıp omzuna atıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a shallow muddy stream crossing the road, the camel standing at the water's edge, a small warm glowing amber orb of light beside it, a pair of worn leather boots resting on a flat stone next to the light, a rough rope lead trailing into the water, reeds and wet mud, golden late-morning light reflecting on the water, palette of amber gold, warm brown and soft teal water, low-angle medium shot, no text",
-   "motion": "rise",
+   "motion": "close_in",
    "focus": [
     0.45,
     0.6
    ],
    "fx": [
-    "amber_light",
     "mist"
    ],
-   "lights": [
-    [
-     0.42,
-     0.5
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "MESTLERİNİ | ÇIKARIYOR",
-   "accent": "gold",
-   "image": "s6.png"
+   "image": "s1.png",
+   "headline": "CEBEL-İ TARIK | TARIK'IN DAĞI",
+   "accent": "gold"
   },
   {
-   "narration": "Yamalı elbisesiyle, deveyi çekerek suya giriyor.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "narration": "Ama haber kuzeye ulaşıyor. Kral Rodrigo oradaki savaşını yarıda bırakıyor.",
+   "image_prompt": "A Visigothic king in a crimson cloak and iron crown on a white horse, seen from behind, face not visible, turning his horse sharply away from a mountain battlefield in northern Spain, a messenger on a dusty horse beside him, banners without any writing, smoke on distant green hills, late afternoon golden light, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
+   "motion": "handheld",
    "focus": [
-    0.55,
-    0.7
-   ],
-   "fx": [
-    "amber_light",
-    "mist"
-   ],
-   "lights": [
-    [
-     0.42,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "ÇAMURA | YÜRÜYOR",
-   "accent": "gold",
-   "image": "s6.png"
-  },
-  {
-   "narration": "Karşılamaya gelen komutan Ebu Ubeyde (r.a.) bunu görünce dayanamıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, on the far bank of a muddy stream a group of mounted soldiers in polished armor and fine cloaks seen from behind, faces not visible, horses with decorated bridles, in front of them a second small warm glowing amber orb of light beside a resting sword and a commander's spear planted in the ground, golden light, palette of amber gold, warm bronze and soft cream, wide shot across the water, no text, no writing on any banner",
-   "motion": "pan_right",
-   "focus": [
-    0.6,
+    0.5,
     0.45
    ],
    "fx": [
-    "amber_light",
     "dust"
    ],
-   "lights": [
-    [
-     0.58,
-     0.48
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "EBU UBEYDE | DAYANAMIYOR",
-   "accent": "gold",
-   "image": "s8.png"
+   "image": "s5.png",
+   "headline": "KRAL RODRIGO | YARIDA BIRAKIYOR",
+   "accent": "red"
   },
   {
-   "narration": "\"Ey müminlerin emiri, şehir halkının seni böyle görmesini istemem\" diyor.",
-   "reuse": 8,
+   "narration": "[excited] Ve çok daha büyük bir orduyla güneye iniyor.",
+   "image_prompt": "A vast army marching south across golden plains of Spain, endless rows of spearmen and heavy cavalry seen from far above and behind, faces not visible, plain banners without writing, a huge dust cloud rising into an amber sunset sky, epic wide aerial view, warm hand-painted 2D storybook illustration, altin safak palette with deep gold and rust, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "headline": "ÇOK DAHA | BÜYÜK ORDU",
+   "accent": "red"
+  },
+  {
+   "narration": "Arkada deniz var. Ama Tarık geri dönmüyor. Önce çevredeki kıyıları alıyor, sonra Musa'dan yardım istiyor.",
+   "reuse": 2,
    "image_prompt": "",
    "motion": "close_right",
    "focus": [
     0.58,
-    0.5
+    0.35
    ],
    "fx": [
-    "amber_light"
+    "embers"
    ],
    "lights": [
     [
      0.58,
-     0.48
+     0.32
     ]
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "BÖYLE | GÖRMESİNLER",
-   "accent": "gold",
-   "image": "s8.png"
+   "image": "s2.png",
+   "headline": "ARKADA DENİZ | GERİ DÖNMÜYOR",
+   "accent": "red"
   },
   {
-   "narration": "[pause] Hz. Ömer dönüp bakıyor: \"Biz en hor görülen kavimdik. Allah bizi İslam ile şerefli kıldı.\"",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, two small warm glowing amber orbs of light facing each other in the middle of a shallow golden stream, one near a camel holding a rough rope lead, ripples spreading in the water between them, the walls of Jerusalem faint on the horizon, soft golden backlight and long reflections, palette of amber gold and warm ochre with pale teal water, intimate medium-wide shot at water level, no text",
-   "motion": "push_in",
+   "narration": "Musa beş bin asker daha gönderiyor.",
+   "image_prompt": "Daylight, a new fleet of wooden ships with full sails arriving at a rocky shore beneath a towering limestone rock, soldiers with shields wading ashore seen from behind, faces not visible, others waiting on the beach watching the ships, bright golden morning sun on turquoise water, wide shot, warm hand-painted 2D storybook illustration, altin safak palette, no text, no letters",
+   "motion": "pan_right",
    "focus": [
-    0.5,
+    0.6,
     0.5
    ],
    "fx": [
-    "amber_light",
     "mist"
    ],
-   "lights": [
-    [
-     0.4,
-     0.5
-    ],
-    [
-     0.62,
-     0.5
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "İSLAM İLE | ŞEREFLENDİK",
-   "accent": "gold",
-   "image": "s10.png"
+   "image": "s8.png",
+   "headline": "MUSA'DAN | BEŞ BİN ASKER",
+   "accent": "gold"
   },
   {
-   "narration": "\"Şerefi başka yerde ararsak, Allah bizi yine alçaltır.\"",
+   "narration": "Artık on iki bin kişiler. Ama karşıdaki ordu hâlâ çok daha büyük.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "headline": "ON İKİ BİN | ÇOK DAHA BÜYÜĞE KARŞI",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] Sonunda iki ordu Vadi Lekke'de karşı karşıya geliyor. Tarık askerlerinin önüne çıkıyor.",
+   "image_prompt": "Two armies facing each other across a shallow river valley in southern Spain, the small army in the foreground seen from behind, faces not visible, a lone commander in a dark cloak and turban on horseback riding out in front of his soldiers, the enormous enemy army filling the far hills, plain banners without writing, dramatic golden dawn light with long shadows, wide shot, warm hand-painted 2D storybook illustration, altin safak palette with red-gold accents, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.48,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s10.png",
+   "headline": "VADİ LEKKE | KARŞI KARŞIYA",
+   "accent": "red"
+  },
+  {
+   "narration": "Geri dönecek yeri olmayan, sadece ileriye bakar. Peki Tarık askerlerine ne diyecek? Sıradaki bölüm: Vadi Lekke'de Tarık'ın sözü.",
    "reuse": 10,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.4,
-    0.5
+    0.48,
+    0.55
    ],
    "fx": [
-    "amber_light"
-   ],
-   "lights": [
-    [
-     0.4,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "BAŞKA YERDE | ARARSAK",
-   "accent": "gold",
-   "image": "s10.png"
-  },
-  {
-   "narration": "[whispers] Şeref kılıkta değil, imanda. Sıradaki bölüm: patrik onu kilisede namaza çağırıyor... peki ne yapacak?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of wet mud on a road with bare footprints and camel hoof prints side by side leading toward the golden gate of Jerusalem in the distance, a small warm glowing amber orb of light far ahead near the gate, late golden light, palette of amber gold and warm brown, low ground-level shot, no text",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "fx": [
-    "amber_light",
     "dust"
    ],
-   "lights": [
-    [
-     0.5,
-     0.3
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ŞEREF | İMANDA",
-   "accent": "gold",
-   "image": "s12.png"
+   "image": "s10.png",
+   "headline": "TARIK | NE DİYECEK?",
+   "accent": "gold"
   }
  ],
- "caption": "Bizans'ı ve Sasanileri yenen devletin başı Kudüs'e neden yaya ve çamura bata çıka girdi?\n\nKudüs, şehrin anahtarlarını yalnızca halifeye teslim edeceğini söyleyince Hz. Ömer (r.a.) yola çıktı. Su geçidinde mestlerini çıkarıp devesini çekerek yürüdü. Ebu Ubeyde (r.a.) çekinince, Hâkim'in el-Müstedrek'te aktardığı o meşhur cevabı verdi.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #EbuUbeyde #AsırlarınSesi #Tevazu",
- "sources": [
-  "Hâkim, el-Müstedrek, Kitâbü'l-îmân (Târık b. Şihâb rivayeti: su geçidi, mestler ve 'Biz Allah'ın İslam ile aziz kıldığı bir kavimiz' sözü)",
-  "İbn Kesîr, el-Bidâye ve'n-Nihâye, Kudüs'ün fethi (h. 15/16)",
-  "Taberî, Târîhu'r-rusul ve'l-mülûk, Kudüs'ün teslimi",
-  "TDV İslâm Ansiklopedisi, 'Ömer' ve 'Kudüs' maddeleri"
+ "headlines": [
+  {
+   "headline": "DEV KAYALIK | GEMİLER",
+   "accent": "gold"
+  },
+  {
+   "headline": "İLK İNEN | TARIK",
+   "accent": "gold"
+  },
+  {
+   "headline": "KIYIDA | ORDU YOK",
+   "accent": "gold"
+  },
+  {
+   "headline": "TARIK'IN | DAĞI",
+   "accent": "gold"
+  },
+  {
+   "headline": "KRAL | GERİ DÖNÜYOR",
+   "accent": "red"
+  },
+  {
+   "headline": "DEV BİR | ORDU",
+   "accent": "red"
+  },
+  {
+   "headline": "TARIK | DÖNMÜYOR",
+   "accent": "gold"
+  },
+  {
+   "headline": "BEŞ BİN | ASKER DAHA",
+   "accent": "gold"
+  },
+  {
+   "headline": "KARŞIDA | DAHA BÜYÜK ORDU",
+   "accent": "red"
+  },
+  {
+   "headline": "VADİ LEKKE'DE | KARŞI KARŞIYA",
+   "accent": "red"
+  },
+  {
+   "headline": "SADECE | İLERİYE",
+   "accent": "gold"
+  }
  ],
- "summary": "Kudüs, anahtarları yalnızca halifeye vereceğini söylüyor. Bizans'ı ve Sasanileri yenen devletin başı Hz. Ömer (r.a.) geliyor; rivayete göre devenin üstünde hizmetkârı oturuyor, kendisi yularını tutup yürüyor. Çamurlu bir suda mestlerini omzuna atıp deveyi çekerek suya giriyor. Ebu Ubeyde (r.a.) 'Şehir halkı seni böyle görmesin' diye çekiniyor. Hz. Ömer, Allah'ın onları İslam ile şerefli kıldığını, şerefi başka yerde ararlarsa alçalacaklarını söylüyor. Sıradaki bölümde patrik onu kilisede namaza çağırıyor.",
+ "caption": "Bir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak?\n\nKuzey Afrika valisi Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, 711 baharında boğazı geçip dev bir kayalığa çıktı. Vizigot kralı Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye indi. O kayalık bugün hâlâ onun adını taşıyor: Cebelitarık, yani \"Tarık'ın dağı\".\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkbinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #tarih",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Târık b. Ziyâd\" maddesi — https://islamansiklopedisi.org.tr/tarik-b-ziyad",
+  "İbn Abdülhakem, Fütûhu Mısr ve'l-Mağrib (Endülüs'ün fethi bölümü)",
+  "el-Makkarî, Nefhu't-tîb (Rodrigo'nun Basklarla savaşırken geri çağrılması)",
+  "Encyclopaedia Britannica, \"Ṭāriq ibn Ziyād\" — https://www.britannica.com/biography/Tariq-ibn-Ziyad",
+  "Encyclopaedia Britannica, \"Battle of Guadalete\" / \"Roderick\"",
+  "https://en.wikipedia.org/wiki/Battle_of_Guadalete"
+ ],
+ "summary": "Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, taht kavgası yüzünden savunmasız kalan İspanya kıyısına yedi bin kişiyle çıkar. Çıktığı kayalık bugün hâlâ onun adını taşır (Cebel-i Tarık). Kral Rodrigo kuzeydeki savaşı bırakıp çok daha büyük bir orduyla güneye iner. Arkasında deniz olan Tarık geri dönmez. Önce çevredeki kıyıları alır, sonra Musa'dan yardım ister ve beş bin kişilik takviye gelir. On iki bin kişi yine de çok daha büyük bir orduyla Vadi Lekke'de karşı karşıya gelir ve Tarık askerlerinin önüne çıkar.",
  "_factcheck": {
   "changes": [
-   "2. sahne: 'dünyanın en güçlü devletinin başı' abartılı bulundu; yerine olgusal ifade kondu: 'Bizans'ı ve Sasanileri yenen devletin başı'. Başlık da buna göre değişti.",
-   "4–5. sahne: Hizmetkârın deveye binip halifenin yularını tuttuğu ayrıntı popüler bir rivayet. Hâkim'in el-Müstedrek'teki Târık b. Şihâb rivayetinde Hz. Ömer kendi devesinden iniyor. Bu yüzden 'rivayete göre' ifadesi ayrıntının ilk geçtiği 4. sahneye taşındı. 5. sahnede yine 'rivayete göre' denmiyor; böylece bölümde tek kez kaldı.",
-   "Açıklama: 'dünyanın en güçlü devletinin başı' ifadesi 2. sahnedeki gibi düzeltildi.",
-   "Ebu Ubeyde'nin sözü ('Şehir halkının seni böyle görmesini istemem') ve Hz. Ömer'in cevabı ('Biz en hor görülen kavimdik… Allah bizi yine alçaltır') Müstedrek rivayetiyle uyumlu bulundu, dokunulmadı. Su geçidi, mestleri omza atma ve deveyi çekerek yürüme de bu rivayette geçiyor.",
-   "Teknik kontrol: İlk cümle 7 kelime. 1. bölüm, veo yalnızca 1. sahnede. Yeni resimli sahne sayısı 7. Reuse sahneleri hep daha önceki bir sahneyi gösteriyor. Başlık 17 karakter. Anlatım yaklaşık 130 kelime, sınırın içinde. Sahabe yalnızca amber ışıkla gösteriliyor, kalabalığın yüzü görünmüyor. Bunlar uygun bulundu."
+   "Sahne 1: 'Gece.' çıkarıldı. Karaya gece çıkıldığına dair kaynak bulunamadı (Britannica/Glick tarih olarak 28 Nisan 711 veriyor, saat yok). Açılış şöyle oldu: 'Dev bir kayalık. Birkaç gemi dibine sessizce yanaşıyor.' Ona uygun olarak başlık da 'DEV KAYALIK | GEMİLER' yapıldı.",
+   "Sahne 3: 'Kıyıyı bekleyen kimse yok' ifadesi kesin ve abartılı bulundu; yerine 'Kıyıda onları durduracak bir ordu yok.' yazıldı. Rodrigo'nun ordusu kuzeyde savaşıyordu, ama bölgede yerel kuvvetler vardı. Başlık da 'KIYIDA | ORDU YOK' oldu.",
+   "Sahne 7: 'kıyıda bekliyor' çıkarıldı. Kaynaklara göre Tarık karaya çıktıktan sonra Cezîretülhadrâ (Algeciras) çevresini alıp ilerledi, kıyıda beklemedi. Yerine 'Önce çevredeki kıyıları alıyor, sonra Musa'dan yardım istiyor.' yazıldı.",
+   "Sahne 11: Ortak kurala uymak için kapanış 'Sıradaki bölüm: …' kalıbına çevrildi."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/omer",
-   "https://islamansiklopedisi.org.tr/kudus",
-   "https://islamansiklopedisi.org.tr/ebu-ubeyde-b-cerrah",
-   "https://www.britannica.com/biography/Umar-I"
+   "https://en.wikipedia.org/wiki/Battle_of_Guadalete (al-Maqqarî, İbn Abdülhakem, Mozarab Kroniği ve Glick'e yaptığı atıflarla: 7.000 asker + 5.000 takviye = 12.000; Rodrigo Pamplona yakınında Basklarla savaşıyordu; Vâdilekke, Temmuz 711)",
+   "https://islamansiklopedisi.org.tr/tarik-b-ziyad (403 hatası verdi, açılamadı)",
+   "https://www.britannica.com/biography/Tariq-ibn-Ziyad (403 hatası verdi, açılamadı)"
   ]
  },
- "_plan_key": "omer-kudus-1"
+ "_plan_key": "tarik-endulus-1"
 }

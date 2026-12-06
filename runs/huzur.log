@@ -273,3 +273,14 @@ RuntimeError: senarist failed:
 2026-12-06 20:11:51 published 2026-12-07-2 -> https://www.instagram.com/reel/DgnW_srBiAG/
 2026-12-06 20:15:38 planned 22 slots from 2026-12-07
 2026-12-06 20:19:01 planned 22 slots from 2026-12-07
+2026-12-06 20:19:46 publish slot2: nothing approved
+2026-12-06 20:19:47 produce 2026-12-07 slot1: Tarık bin Ziyad: Endülüs'ün Kapısı 1/2
+2026-12-06 20:21:33 flow edit: Kaydırma testi: açılış iyi, sahnenin ortasından başlıyor ('Gece. Karanlıkta gemiler…'); ilk 3 saniyede bir şey oluyor.; Zincir testi: 'Cebel-i Tarık' adı 9. sahnede, takviye ile Vadi Lekke arasında kalıyordu. Gerilimi kesiyordu ve zamanda öne atlıyordu; kayalığa çıkış anına (4. sahne, aynı resim) ta
+2026-12-06 20:23:41 image 8 QA fail: ['Sağda, kayalığın dibinde beyaz, parlak bir ışık sütunu var. Bu, peygamberler için ayrılan `light_column` efektine benziyor ve sahnede peygamber yok. İzleyiciyi yanıltabilir.', 'Soldaki geminin içinde de amber/altın renkli, dikey ve parlak bir ışık lekesi var. Sahabe ışığıyla (`amber_light`) karışabilir.', 'Ortadaki geminin direği kayalığın önünde eğik ve kopuk duruyor; küçük bir çizim bozukluğu.']
+2026-12-06 20:23:57 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-06 20:44:10 sent for approval: 2026-12-07-1b
+2026-12-06 20:44:10 produce 2026-12-07 slot1p2: Tarık bin Ziyad: Endülüs'ün Kapısı 2/2
+2026-12-06 20:45:44 flow edit: Seri testi: ilk cümle 'Geçen bölümde … söylemiştik' diye bir özetle açılıyor. Kaydırmayı durdurmuyor ve önceki bölümün son anına doğrudan bağlanmıyor. Sahnenin ortasından başlatıldı: 'Vadi Lekke. İki ordu karşı karşıya.'; Kaydırma testi: ilk 3 saniyede eylem yoktu, önce özet vardı. Tarık'ın atını ön
+2026-12-06 20:47:32 image 6 QA fail: ["Uyum: Tarifte ve anlatımda komutan hücumun en önünde olmalı ('en önde komutanını görünce'). Görselde ise siyah atlı komutan ordunun ortasında, hatta gerisinde kalıyor; askerlerin çoğu ondan önde koşuyor. Sahnenin ana fikri ters görünüyor.", "Kutsal kişi, bozukluk ve yazı açısından sorun yok: herkes arkadan görünüyor, yüz seçilmiyor, harf, logo ya da filigran yok. Üslup sıcak, elle boyanmış 2D'ye yakın, kabul edilebilir."]
+2026-12-06 20:47:50 image 6 QA fail: ["Uyum sorunu: Tarif ve anlatım komutanın hücumun EN ÖNÜNDE olmasını istiyor ('en önde komutanını görünce'). Görselde ise komutan ordunun ARKASINDA; askerler onun önünde duruyor, o da onlara doğru at sürüyor. Sahnenin anlamı ters çıkmış.", "Ordu hücum etmiyor, yerinde dizilmiş duruyor. Tarifteki 'öne doğru akan ordu' hissi yok."]
+2026-12-06 20:48:29 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)

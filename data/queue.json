@@ -453,7 +453,12 @@
   },
   "media_id": "18093139976687083",
   "permalink": "https://www.instagram.com/reel/DgnW0AbBzv9/",
-  "published_at": "2026-12-06T20:10:14.366205+03:00"
+  "published_at": "2026-12-06T20:10:14.366205+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-06T20:19:46.554918+03:00"
+  }
  },
  {
   "id": "2026-12-07-2",
@@ -580,6 +585,124 @@
   },
   "media_id": "18109603853455670",
   "permalink": "https://www.instagram.com/reel/DgnW_srBiAG/",
-  "published_at": "2026-12-06T20:11:51.410262+03:00"
+  "published_at": "2026-12-06T20:11:51.410262+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-06T20:19:46.793218+03:00"
+  }
+ },
+ {
+  "id": "2026-12-07-1b",
+  "date": "2026-12-07",
+  "slot": "1",
+  "publish_at": "2026-12-07 12:00",
+  "slot_label": "07.12 12:00",
+  "title": "Tarık bin Ziyad: Endülüs'ün Kapısı 1/2",
+  "series_id": "tarik-endulus",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-07/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak?\n\nKuzey Afrika valisi Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, 711 baharında boğazı geçip dev bir kayalığa çıktı. Vizigot kralı Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye indi. O kayalık bugün hâlâ onun adını taşıyor: Cebelitarık, yani \"Tarık'ın dağı\".\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkbinZiyad #Endülüs #Cebelitarık #İslamTarihi #Emeviler #Fetih #tarih",
+  "music": {
+   "audio_id": "u-feat-sufism-home",
+   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "mood": "destan",
+   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "starts": [
+    0,
+    79,
+    150,
+    293
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 15,
+     "tur": "giriş",
+     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+    },
+    {
+     "bas": 15,
+     "bit": 79,
+     "tur": "sözlü kıta",
+     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+    },
+    {
+     "bas": 79,
+     "bit": 150,
+     "tur": "nakarat",
+     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+    },
+    {
+     "bas": 150,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+    },
+    {
+     "bas": 232,
+     "bit": 293,
+     "tur": "nakarat",
+     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+    },
+    {
+     "bas": 293,
+     "bit": 345,
+     "tur": "mırıltı/koro",
+     "not": "Yoğun ritim ve koro zikir nakaratı"
+    },
+    {
+     "bas": 345,
+     "bit": 367,
+     "tur": "çıkış",
+     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+    }
+   ],
+   "length": 368,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 150.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 64.3,
+   "lufs": -14.2,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "1",
+   "series_id": "tarik-endulus",
+   "series_title": "Tarık bin Ziyad: Endülüs'ün Kapısı",
+   "part": 1,
+   "parts": 2,
+   "topic": "711 baharı: Tarık bin Ziyad küçük bir orduyla boğazı geçip bugün adını taşıyan kayalığa (Cebel-i Tarık) çıkıyor",
+   "beats": "Sahne: gece gemilerden kayalığa çıkış. Tarık'ı Kuzey Afrika valisi Musa bin Nusayr gönderdi; Vizigot krallığındaki taht kavgası boğazın öbür yakasını savunmasız bıraktı. Gerilim: Kral Rodrigo kuzeydeki seferini bırakıp çok daha büyük bir orduyla güneye iniyor. Tarık geri dönmüyor; Musa'dan yardım istiyor ve kıyıda bekliyor. Eylem: Musa takviye gönderiyor. Ders: geri dönülecek yeri olmayan, ileriye bakar.",
+   "quote": "Kayalığın bugün bile 'Tarık'ın dağı' (Cebelitarık) diye anılması",
+   "question": "Bir avuç asker, bütün bir krallığın ordusuna nasıl karşı koyacak?",
+   "baslangic_ani": "Karanlıkta gemiler kayalığın dibine yanaşıyor",
+   "bitis_ani": "İki ordu Vadi Lekke'de karşı karşıya geliyor; Tarık askerlerinin önüne çıkıyor",
+   "category": "fetih",
+   "era": "Emevi",
+   "hook_type": "tarih_yer",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "tarih_yer",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "destan",
+   "title": "TARIK'IN DAĞI",
+   "summary": "Musa bin Nusayr'ın gönderdiği Tarık bin Ziyad, taht kavgası yüzünden savunmasız kalan İspanya kıyısına yedi bin kişiyle çıkar. Çıktığı kayalık bugün hâlâ onun adını taşır (Cebel-i Tarık). Kral Rodrigo kuzeydeki savaşı bırakıp çok daha büyük bir orduyla güneye iner. Arkasında deniz olan Tarık geri dönmez. Önce çevredeki kıyıları alır, sonra Musa'dan yardım ister ve beş bin kişilik takviye gelir. On iki bin kişi yine de çok daha büyük bir orduyla Vadi Lekke'de karşı karşıya gelir ve Tarık askerlerinin önüne çıkar."
+  },
+  "video_asset": "2026-12-07-1b.mp4",
+  "tg_message_id": 100
  }
 ]
