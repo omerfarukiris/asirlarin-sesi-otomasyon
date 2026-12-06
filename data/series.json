@@ -107,5 +107,33 @@
   "summaries": {
    "1": "Kostantiniyye kuşatmasında, seksenini aşmış ve hastalanmış sahabe Ebu Eyyub el-Ensari çadırında yatarken ordunun komutanı Yezid ona bir isteği olup olmadığını sorar. Ebu Eyyub, öldüğünde düşman topraklarında gidilebilen en uzak yere gömülmek ister. Çok geçmeden vefat eder; ordu naaşını taşıyıp surların dibine defneder. Peygamber'i evinde ağırlayan adam İstanbul'un misafiri olur."
   }
+ },
+ "huzafe-kazan": {
+  "id": "huzafe-kazan",
+  "title": "Abdullah bin Huzâfe ve Bizans Kralı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "selahaddin-kudus": {
+  "id": "selahaddin-kudus",
+  "title": "Selahaddin Kudüs Kapısında",
+  "parts": 3,
+  "done": 0,
+  "summaries": {}
+ },
+ "kanuni-zigetvar": {
+  "id": "kanuni-zigetvar",
+  "title": "Kanuni'nin Son Seferi",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "musab-kefen": {
+  "id": "musab-kefen",
+  "title": "Mus'ab bin Umeyr: İpekten Kefene",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
  }
 }
