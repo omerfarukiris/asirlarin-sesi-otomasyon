@@ -20,7 +20,9 @@ GIT_ID = ["-c", "user.name=otomasyon", "-c", "user.email=otomasyon@users.noreply
 
 
 def git(*a, check=False):
-    return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=check)
+    # identity on every call: a rebase also writes commits, and on a runner without user.name it failed with
+    # "Committer identity unknown" -> the queue was never saved and the next run re-made the videos (8 Dec 2026)
+    return subprocess.run(["git", *GIT_ID, *a], cwd=ROOT, capture_output=True, text=True, check=check)
 
 
 def pull():
@@ -45,7 +47,7 @@ def push(msg="durum"):
         pull()
         git("add", "-A", "data", "runs")
         if git("diff", "--cached", "--quiet").returncode != 0:
-            git(*GIT_ID, "commit", "-q", "-m", msg)
+            git("commit", "-q", "-m", msg)
         # rebase our commits onto the other side's; -X theirs = on a data conflict our side wins.
         # Never `reset --soft` here: that commits the whole index, and a runner with an old checkout
         # silently reverted newer code that way (7 Dec 2026).

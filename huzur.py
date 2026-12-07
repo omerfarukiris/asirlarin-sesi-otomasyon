@@ -1123,6 +1123,15 @@ def _produce_missing(date):
     if True:  # kept indentation
         missing = [s for s in planned_slots(date.isoformat()) if not any(
             i["date"] == date.isoformat() and i["slot"] == s and not i.get("test") for i in load_json(QUEUE, []))]
+        if missing and shutil.which("gh"):
+            # a video already stored as an asset but missing from the queue = its record was lost: never re-make
+            # it on every hourly run (8 Dec 2026: Yavuz was made 3 times); a person decides (redo / produce-due)
+            r = _gh("view", ASSET_TAG, "--json", "assets", "-q", ".assets[].name", check=False)
+            have = set(r.stdout.split()) if r.returncode == 0 else set()
+            made = [s for s in missing if f"{date.isoformat()}-{s}.mp4" in have]
+            if made:
+                log(f"produce {date}: {made} zaten üretilmiş (asset var) ama kuyrukta yok, yeniden üretilmiyor")
+                missing = [s for s in missing if s not in made]
         if missing:
             notify(f"🎬 {date:%d.%m} videoları üretiliyor ({len(missing)} adet)…")
             produce(date, tuple(missing))
