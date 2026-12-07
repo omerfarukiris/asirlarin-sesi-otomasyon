@@ -1063,50 +1063,61 @@
   "series_id": "alparslan-malazgirt",
   "part": 3,
   "parts": 3,
-  "video": "runs/2026-12-07/slot2p3/reel.mp4",
+  "video": "runs/2026-12-07/alparslan_yeni/2026-12-07-2p3__yayin.mp4",
   "caption": "◀ Önceki bölümler profilde 👆\n\nKendisine kötülük edeceğini söyleyen esir imparatora sultan ne cevap verdi?\n\nMalazgirt'te esir düşen Bizans imparatoru Romanos Diyojen, Sultan Alparslan'ın çadırına getirildi. İbnü'l-Esir'in anlattığına göre sultan ona, \"Ben senin elinde olsaydım ne yapardın?\" diye sordu. İmparatorun cevabına rağmen Alparslan onu affetti; fidye ve antlaşmayla, şeref kaftanı giydirip askerlerle uğurladı. Bu zaferle Anadolu'nun kapısı Türklere açıldı.\n\nSeri: Alparslan ve Malazgirt — Bölüm 3/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Alparslan #Malazgirt #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
   "music": {
-   "audio_id": "u-",
-   "title": "الناس للناس",
-   "mood": "huzun",
-   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+   "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+   "mood": "destan",
+   "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
    "starts": [
-    0,
-    13,
-    37,
-    50
+    6,
+    39,
+    56
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 13,
+     "bit": 6,
      "tur": "giriş",
-     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+     "not": "Derin vokal mırıltı/drone girişi"
     },
     {
-     "bas": 13,
-     "bit": 37,
+     "bas": 6,
+     "bit": 39,
      "tur": "enstrümantal",
-     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+     "not": "Ud ve tempolu ritim çalgıları ile ana tema"
     },
     {
-     "bas": 37,
-     "bit": 50,
+     "bas": 39,
+     "bit": 56,
      "tur": "enstrümantal",
-     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+     "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
     },
     {
-     "bas": 50,
-     "bit": 102,
+     "bas": 56,
+     "bit": 110,
      "tur": "enstrümantal",
-     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+     "not": "Keman ve udun coşkulu ve tempolu uyumu"
+    },
+    {
+     "bas": 110,
+     "bit": 128,
+     "tur": "enstrümantal",
+     "not": "Ana temanın güçlendirilmiş tekrarı"
+    },
+    {
+     "bas": 128,
+     "bit": 154,
+     "tur": "çıkış",
+     "not": "Yükselen tempo ile görkemli kapanış"
     }
    ],
-   "length": 102,
+   "length": 115,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
-   "start": 37.0,
+   "start": 39.0,
    "embedded": true
   },
   "state": "approved",
@@ -1147,9 +1158,7 @@
   },
   "video_asset": "2026-12-07-2p3.mp4",
   "images_asset": "2026-12-07-2p3_gorseller.tar",
-  "tg_message_id": 113,
-  "publish_tries": 1,
-  "retry_after": "2026-12-07T20:14:51.587517+03:00"
+  "tg_message_id": 113
  },
  {
   "id": "2026-12-08-1",
