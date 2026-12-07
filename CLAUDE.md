@@ -1,5 +1,7 @@
 # Asırların Sesi — otomatik Instagram Reels kanalı
 
+> Yeni sohbete başlarken önce `DEVIR.md` dosyasını oku (güncel durum, bugünkü dersler, açık işler).
+
 Kullanıcı ile **her zaman Türkçe** konuş. Kanal tamamen Claude'a devredildi; kullanıcı sadece Telegram'dan video onaylar.
 Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis önerme.
 
