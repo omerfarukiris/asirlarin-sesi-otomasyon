@@ -54,9 +54,9 @@ function harita(spec) {
   // noktalar çok yakınsa haritayı fazla büyütme: kutuyu en az ~5 derece yap
   let lons = pts.map(p => +p.lon), lats = pts.map(p => +p.lat);
   const cx = (Math.min(...lons) + Math.max(...lons)) / 2, cy = (Math.min(...lats) + Math.max(...lats)) / 2;
-  const half = Math.max(2.5, (Math.max(...lons) - Math.min(...lons)) / 2, (Math.max(...lats) - Math.min(...lats)) / 2);
+  const half = Math.max(2.0, (Math.max(...lons) - Math.min(...lons)) / 2, (Math.max(...lats) - Math.min(...lats)) / 2);
   const box = { type: 'MultiPoint', coordinates: [...pts.map(p => [+p.lon, +p.lat]), [cx - half, cy - half], [cx + half, cy + half]] };
-  const proj = geoMercator().fitExtent([[250, 600], [830, 1080]], box);
+  const proj = geoMercator().fitExtent([[150, 570], [930, 1100]], box);
   const gp = geoPath(proj).digits(0);
   const inView = poly => { const b = geoPath(proj).bounds({ type: 'Polygon', coordinates: poly });
     return b[1][0] > -200 && b[0][0] < W + 200 && b[1][1] > -200 && b[0][1] < H + 200; };
@@ -88,9 +88,9 @@ function harita(spec) {
   const placed = [];
   const labels = pts.map((p, i) => {
     const name = upper(p.ad), year = esc(p.yil || '');
-    const w = Math.max(name.length * 33, year.length * 26), h = (year ? 48 : 0) + 46;
+    const w = Math.max(name.length * 37, year.length * 29), h = (year ? 50 : 0) + 50;
     const [x, y] = xy[i];
-    const yr = year ? 48 : 0;
+    const yr = year ? 50 : 0;
     // ly = ad satırının taban çizgisi (noktaya göre); kutu: büyük harf ~36 px yukarı, yıl satırı altta
     const cands = [
       { side: 'above', dx: 0, ly: -40 - yr, anchor: 'middle', bx: x - w / 2 },
@@ -121,7 +121,7 @@ function harita(spec) {
     ${i ? '<circle class="burst" r="14" fill="none" stroke="#E4342C" stroke-width="6" opacity="0"/>' : ''}
     <circle class="dot" r="13" fill="${GOLD}" stroke="${INK}" stroke-width="4"/>
     <text class="lbl" x="${l.dx}" y="${l.ly}" text-anchor="${l.anchor}">${l.name}</text>
-    ${l.year ? `<text class="yr" x="${l.dx}" y="${l.ly + 48}" text-anchor="${l.anchor}">${l.year}</text>` : ''}
+    ${l.year ? `<text class="yr" x="${l.dx}" y="${l.ly + 50}" text-anchor="${l.anchor}">${l.year}</text>` : ''}
   </g>`).join('\n');
   const routes = legs.map((d, i) => `<path class="route-glow" id="r${i}g" d="${d}"/><path class="route" id="r${i}" d="${d}"/>`).join('\n');
 
@@ -132,14 +132,15 @@ function harita(spec) {
 
   const css = `
   #root { position:relative; width:${W}px; height:${H}px; overflow:hidden;
-          background: radial-gradient(ellipse 80% 60% at 50% 38%, #24190e 0%, #120c07 55%, #050302 100%); }
+          background: radial-gradient(ellipse 85% 60% at 50% 42%, #173040 0%, #0c1c26 50%, #04090d 100%); }
   #cam { transform-origin: 50% 42%; }
-  .land { fill:url(#landGrad); stroke:rgba(242,193,78,.55); stroke-width:2.2; filter:url(#paper); }
-  .grat { fill:none; stroke:rgba(242,193,78,.10); stroke-width:1.4; }
+  .land { fill:url(#landGrad); stroke:rgba(242,193,78,.8); stroke-width:2.6; filter:url(#paper); }
+  .coast { fill:none; stroke:rgba(242,193,78,.28); stroke-width:14; filter:url(#blur); }
+  .grat { fill:none; stroke:rgba(160,200,215,.10); stroke-width:1.4; }
   .route { fill:none; stroke:${GOLD}; stroke-width:9; stroke-linecap:round; }
   .route-glow { fill:none; stroke:rgba(242,193,78,.35); stroke-width:26; stroke-linecap:round; filter:url(#blur); }
-  .lbl { font-family:${SERIF}; font-weight:700; font-size:46px; fill:#fff; stroke:${INK}; stroke-width:10px; paint-order:stroke; letter-spacing:1px; }
-  .yr { font-family:${SERIF}; font-weight:700; font-size:42px; fill:${GOLD}; stroke:${INK}; stroke-width:9px; paint-order:stroke; }
+  .lbl { font-family:${SERIF}; font-weight:700; font-size:50px; fill:#fff; stroke:${INK}; stroke-width:11px; paint-order:stroke; letter-spacing:1px; }
+  .yr { font-family:${SERIF}; font-weight:700; font-size:44px; fill:${GOLD}; stroke:${INK}; stroke-width:10px; paint-order:stroke; }
   #head { fill:#fff7dc; filter:url(#blur2); }
   #vig { position:absolute; inset:0; background: radial-gradient(ellipse 75% 65% at 50% 40%, transparent 55%, rgba(0,0,0,.75) 100%); }
   #title { position:absolute; top:290px; left:60px; right:60px; text-align:center; font-family:${SERIF}; font-weight:700; }
@@ -151,12 +152,13 @@ function harita(spec) {
       <div id="vig"></div>
       <svg viewBox="0 0 ${W} ${H}">
         <defs>
-          <radialGradient id="landGrad" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#5a4426"/><stop offset="1" stop-color="#2a1f12"/></radialGradient>
+          <radialGradient id="landGrad" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#8a6c44"/><stop offset="1" stop-color="#4d3a22"/></radialGradient>
           <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g" result="g2"><feFuncA type="linear" slope=".18"/></feComponentTransfer><feComposite in="g2" in2="SourceGraphic" operator="in" result="tex"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="tex"/></feMerge></filter>
           <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
           <filter id="blur2"><feGaussianBlur stdDeviation="3"/></filter>
         </defs>
         <path class="grat" d="${gratD}"/>
+        <path class="coast" d="${landD}"/>
         <path class="land" d="${landD}"/>
         ${routes}
         <circle id="head" r="12" cx="-50" cy="-50" opacity="0"/>
