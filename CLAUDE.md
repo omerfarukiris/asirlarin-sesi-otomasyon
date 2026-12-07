@@ -58,5 +58,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 ## YouTube Shorts (7 Ara 2026, yarım kaldı)
 - Kanal açıldı: "Asırların Sesi" @asirlarinsesitr (UCLfr_a-jBDqQcb9ogcKh8WA), kullanıcının Google hesabında.
 - Bekleyen: Google Cloud girişi 2 adımlı doğrulama istiyor; kullanıcı "şimdilik bekle" dedi. Açınca: proje + YouTube Data API v3 + OAuth (yayın durumu "Production", yoksa yenileme anahtarı 7 günde biter) + API denetim başvurusu.
-- Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir (sonradan açılamaz) → onaya kadar yükleme yapma, YouTube kopyalarını sakla, onay gelince sırayla yükle.
+- Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
 - Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
+
+## Bütçe (7 Ara 2026)
+- Gemini bakiyesi 31 Aralık'a kadar yetmeli: ucuz model (flash-lite) + `render.sharp_upscale` + `budget.max_new_images()` (video başı yeni resim hakkı, şu an ~3).
+- `tools/veri_esitle.py` asla `reset --soft` yapmaz (eski kodlu bulut kopyası yeni kodu geri almıştı).

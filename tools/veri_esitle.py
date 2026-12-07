@@ -46,10 +46,14 @@ def push(msg="durum"):
         git("add", "-A", "data", "runs")
         if git("diff", "--cached", "--quiet").returncode != 0:
             git(*GIT_ID, "commit", "-q", "-m", msg)
-        r = git("pull", "-q", "--rebase", "-X", "theirs")
+        # rebase our commits onto the other side's; -X theirs = on a data conflict our side wins.
+        # Never `reset --soft` here: that commits the whole index, and a runner with an old checkout
+        # silently reverted newer code that way (7 Dec 2026).
+        r = git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
         if r.returncode != 0:
             git("rebase", "--abort")
-            git("reset", "-q", "--soft", "origin/main")
+            import time
+            time.sleep(5)
             continue
         if git("push", "-q").returncode == 0:
             return True
