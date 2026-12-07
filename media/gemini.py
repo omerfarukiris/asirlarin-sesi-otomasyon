@@ -7,7 +7,7 @@ from pathlib import Path
 
 import requests
 
-from config import (DATA, GEMINI_IMAGE_MODEL, IMAGE_PRICE_USD, VEO_MODEL, VEO_MONTHLY_CAP_USD, VEO_PRICE_PER_SEC,
+from config import (DATA, GEMINI_IMAGE_MODEL, GEMINI_IMAGE_SIZE, IMAGE_PRICE_USD, VEO_MODEL, VEO_MONTHLY_CAP_USD, VEO_PRICE_PER_SEC,
                     VEO_SECONDS, load_json, redact, save_json, secrets)
 
 BASE = "https://generativelanguage.googleapis.com/v1beta"
@@ -58,7 +58,7 @@ def image(prompt: str, out: Path, refs=(), aspect="9:16") -> Path:
                                      "data": base64.b64encode(Path(ref).read_bytes()).decode()}})
     parts.append({"text": prompt})
     body = {"contents": [{"parts": parts}],
-            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": aspect}}}
+            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": aspect, "imageSize": GEMINI_IMAGE_SIZE}}}
     d = _post(f"{BASE}/models/{GEMINI_IMAGE_MODEL}:generateContent", body, 180)
     add_spend("image", IMAGE_PRICE_USD)
     for c in d.get("candidates", []):

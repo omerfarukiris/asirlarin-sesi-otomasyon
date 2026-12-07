@@ -14,7 +14,7 @@ DEFAULT = {
     "gemini_loaded_on": "2026-12-05",
     "horizon_end": "2027-01-05",        # ElevenLabs cycle end; plan the Gemini money over the same window
     "videos_per_day": 4.5,          # two series a day (6 Dec 2026)
-    "image_cost_per_video": 0.22,       # 5 paintings + QA retries
+    "image_cost_per_video": 0.85,       # ~8 paintings at 2K flash-image + QA retries
     "omni_cost": 0.42,                  # 6 s, 720p
     "reserve_usd": 1.5,                 # keep for redo requests
 }
