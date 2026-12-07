@@ -22,7 +22,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "ÖZGÜRLÜĞÜN FİYATI | ON DİNAR",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s1.png"
   },
   {
    "narration": "Kadına beş dinar, çocuğa iki. Kapıdaki görevliler parayı tek tek sayıyor.",
@@ -48,7 +49,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "KADINA BEŞ | ÇOCUĞA İKİ",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s2.png"
   },
   {
    "narration": "Selahaddin'le yapılan anlaşma açık. Fidyesini ödeyen şehirden çıkıyor. Ödeyemeyen esir sayılıyor.",
@@ -71,7 +73,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "ÖDEYEMEYEN | ESİR",
-   "accent": "red"
+   "accent": "red",
+   "image": "s2.png"
   },
   {
    "narration": "Şehirde on binlerce insan var. Binlercesinin cebinde tek bir dinar bile yok.",
@@ -97,7 +100,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "BİNLERCESİNDE | TEK DİNAR YOK",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s4.png"
   },
   {
    "narration": "Selahaddin'in kardeşi Âdil bu kalabalığı görüyor. Ağabeyinin çadırına gidiyor ve ondan bin esir istiyor.",
@@ -119,7 +123,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "ÂDİL İSTİYOR | BİN ESİR",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s5.png"
   },
   {
    "narration": "Selahaddin kabul ediyor. Âdil o bin kişiyi tek kuruş almadan serbest bırakıyor.",
@@ -142,7 +147,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "TEK KURUŞ | ALMADAN",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s5.png"
   },
   {
    "narration": "[pause] Sonra Selahaddin kendisi emir veriyor: Yaşlılar ve yoksullar fidyesiz çıkabilir.",
@@ -169,7 +175,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "YAŞLILAR VE YOKSULLAR | FİDYESİZ",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s7.png"
   },
   {
    "narration": "Böyle kaç kişinin kurtulduğu tartışmalı. Yine de kapıdan çıkanların arasında boş keseli yaşlılar var.",
@@ -187,7 +194,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "BOŞ KESELİLER | ÇIKIYOR",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s7.png"
   },
   {
    "narration": "Müslümanların şehre girdiği gün de anlamlı. Receb'in yirmi yedisi, yani Miraç gecesi.",
@@ -213,7 +221,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "ŞEHRE GİRİŞ | MİRAÇ GECESİ",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s9.png"
   },
   {
    "narration": "Şehrin en büyük din adamı, Kudüs patriği de çıkıyor. Kiliselerin hazinesini arabalara yüklemiş.",
@@ -240,7 +249,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "PATRİK ÇIKIYOR | HAZİNEYLE",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s10.png"
   },
   {
    "narration": "Yanındakiler itiraz ediyor. Bu servetle esirler kurtulabilir.",
@@ -263,7 +273,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "BU SERVETLE | ESİRLER KURTULUR",
-   "accent": "red"
+   "accent": "red",
+   "image": "s10.png"
   },
   {
    "narration": "[pause] Aktarılana göre Selahaddin tek cümle söylüyor: \"Antlaşmayı bozmayız.\" Arabalar yoluna devam ediyor.",
@@ -286,7 +297,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "SELAHADDİN: | ANTLAŞMAYI BOZMAYIZ",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s5.png"
   },
   {
    "narration": "Şehir yavaş yavaş boşalıyor. Kubbetü's-Sahra'nın tepesinde ise hâlâ kocaman bir haç duruyor.",
@@ -303,7 +315,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "KUBBENİN TEPESİNDE | HÂLÂ HAÇ",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s13.png"
   },
   {
    "narration": "[whispers] Selahaddin şehirde ilk iş ne yapacak? Devamı profilde.",
@@ -321,7 +334,8 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "İLK NE | YAPILACAK?",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s13.png"
   }
  ],
  "caption": "Kudüs'te fidyesini ödeyemeyen binlerce insanın kaderi tek bir kararla değişti.\nAnlaşmaya göre her erkek on, her kadın beş, her çocuk iki dinar ödeyecekti. Parası olmayanlar için önce Âdil bin esiri, sonra Selahaddin yaşlıları ve yoksulları serbest bıraktı. Hazinesini götüren patriğe ise antlaşma gereği dokunulmadı.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #SelahaddinEyyubi #Kudüs #İslamTarihi #Eyyubiler #Haçlılar #Tarih #AsırlarınSesi",

@@ -35,12 +35,7 @@ def _ig_copy(video_path, tier=0):
     src = Path(video_path)
     if tier == 0 and src.name.endswith("_ig0.mp4"):
         return str(src)  # already the upload copy (cloud: downloaded from storage)
-    # Meta's upload server drops files it cannot process in ~30 s: keep the copy near 10 MB however long the
-    # video is (82 s at 1200k = 13 MB failed on 7 Dec 2026; the 800k retry passed)
-    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                str(src)], capture_output=True, text=True).stdout.strip() or 60)
-    kbps = min([1200, 800][tier], int(10_000 * 8 / max(dur, 1)) - 130)
-    rate = f"{max(kbps, 500)}k"
+    rate = ["1200k", "800k"][tier]
     out = src.with_name(f"{src.stem}_ig{tier}.mp4")
     if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=720:1280",

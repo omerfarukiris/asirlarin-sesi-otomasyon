@@ -25,7 +25,4 @@ def run_role(role: str, task: str, tools=(), timeout=900, cwd=None) -> dict:
     try:
         return json.loads(body)
     except json.JSONDecodeError as e:
-        try:  # a note or a second object after the first one ("Extra data"): take the first object
-            return json.JSONDecoder().raw_decode(body.lstrip())[0]
-        except (json.JSONDecodeError, ValueError):
-            raise RuntimeError(f"{role} returned invalid JSON: {e}: {body[:300]}")
+        raise RuntimeError(f"{role} returned invalid JSON: {e}: {body[:300]}")

@@ -18,7 +18,7 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - Tırnak içindeki her söz kaynaklarda (kronik, hadis, menâkıb) geçiyor; uydurma konuşma ya da iç düşünce varsa çıkar ya da eyleme çevir. Sözün kaynağını `sources` alanına yaz.
    - Sohbet dilini "düzeltme": şimdiki zaman, "diyor", "deyince" gibi anlatım bilerek seçildi; yazı diline çevirme.
    - Bölüm 1 ise tam 1 sahnede `veo: true` (yeni resim olan bir sahnede); değilse hiç `veo` yok.
-   - Her ~5–6 sn'ye 1 sahne; en fazla `yeni_resim_hakki` (yoksa 4) sahnede `image_prompt` dolu, diğerleri `reuse` ile önceki bir sahneye bağlı ve `close_*` hareketli.
+   - Her ~5–6 sn'ye 1 sahne; yaklaşık yarısında (en fazla 8) `image_prompt` dolu, diğerleri `reuse` ile önceki bir sahneye bağlı ve `close_*` hareketli.
    - 1. sahne yeni resim; `reuse` hep daha önceki bir sahneyi gösteriyor.
    - Başlık en fazla 22 karakter.
    - Rakamlar anlatımda yazıyla yazılmış.

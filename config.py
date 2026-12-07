@@ -28,10 +28,9 @@ TARGET_SECONDS = (35, 50)
 # monthly cost caps (USD) – Veo falls back to motion stills when exceeded
 VEO_MONTHLY_CAP_USD = 20.0
 VEO_PRICE_PER_SEC = 0.07            # Gemini Omni 1.2 Flash 720p ($12/1M video tokens)
-IMAGE_PRICE_USD = 0.035           # gemini-3.1-flash-lite-image (owner, 7 Dec 2026: 2K flash was too costly; budget must last to 31 Dec)
+IMAGE_PRICE_USD = 0.035           # gemini-3.1-flash-lite-image (~half of flash-image)
 
 GEMINI_IMAGE_MODEL = "gemini-3.1-flash-lite-image"
-GEMINI_IMAGE_SIZE = ""             # lite draws 768x1376; media/render.py upscales and sharpens it for free
 VEO_MODEL = "gemini-omni-1.2-flash"   # via Interactions API (Veo 3.1 preview shut down)
 VEO_SECONDS = 6
 ELEVEN_VOICE_NAME = "Seyfullah Kartal"

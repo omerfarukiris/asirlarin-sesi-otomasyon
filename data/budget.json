@@ -1,9 +1,9 @@
 {
  "gemini_loaded_usd": 29.5,
  "gemini_loaded_on": "2026-12-05",
- "horizon_end": "2026-12-31",
+ "horizon_end": "2027-01-05",
  "videos_per_day": 4.5,
- "image_cost_per_video": 0.16,
+ "image_cost_per_video": 0.22,
  "omni_cost": 0.42,
  "reserve_usd": 1.5
 }

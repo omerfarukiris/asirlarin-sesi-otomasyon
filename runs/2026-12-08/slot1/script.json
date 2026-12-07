@@ -85,8 +85,8 @@
   },
   {
    "narration": "Bir gün bir şey duyuyor. Peygamber Efendimiz, Erkam adlı bir sahabenin evinde İslam'ı anlatıyor. Mus'ab gizlice gidiyor, dinliyor ve Müslüman oluyor.",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "A modest stone house on a hillside near Mount Safa in Mecca at dusk, its wooden door slightly open with warm lamplight spilling onto the stone step, a small amber light orb approaching the doorway along a narrow alley, purple-gold evening sky, distant silhouettes of city roofs, no human figures, warm hand-painted 2D storybook illustration, altin safak palette, wide shot from slightly above, no text",
+   "motion": "rise",
    "focus": [
     0.5,
     0.55
@@ -105,8 +105,7 @@
    "veo_prompt": "",
    "headline": "ERKAM'IN EVİNDE | MÜSLÜMAN OLDU",
    "accent": "gold",
-   "reuse": 3,
-   "image": "s3.png"
+   "image": "s5.png"
   },
   {
    "narration": "Bunu kimseye söylemiyor. Çünkü İslam'ı seçmek, bütün bu hayatı kaybetmek demek.",
@@ -130,12 +129,12 @@
    "veo_prompt": "",
    "headline": "BÜTÜN HAYATINI | KAYBETMEK",
    "accent": "gold",
-   "image": "s3.png"
+   "image": "s5.png"
   },
   {
    "narration": "Bir sabah Osman bin Talha, onu gizlice namaz kılarken görüyor. Gidip ailesine haber veriyor.",
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "A quiet secluded rocky corner outside Mecca at early morning, a small amber light orb low on a simple prayer mat between boulders, in the foreground a half-open wooden gate in a stone wall with its shadow stretching long across the sand, no human figures, pale gold sunrise sky, warm hand-painted 2D storybook illustration, altin safak palette, over-the-gate angle, no text",
+   "motion": "pan_left",
    "focus": [
     0.6,
     0.6
@@ -149,13 +148,12 @@
    "veo_prompt": "",
    "headline": "NAMAZDA | GÖRÜLDÜ",
    "accent": "red",
-   "reuse": 3,
-   "image": "s3.png"
+   "image": "s7.png"
   },
   {
    "narration": "[pause] Annesi, dininden dönsün diye onu o odaya kapatıyor.",
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Close dramatic view of a thick wooden door with an iron bolt being slid shut from the outside in an old Meccan house, a fold of fine gold-embroidered silk lying on the floor inside, long shadows, a thin line of warm light under the door, no human figures, warm hand-painted 2D storybook illustration, altin safak palette with deeper brown shadows, low angle, no text",
+   "motion": "handheld",
    "focus": [
     0.45,
     0.5
@@ -168,8 +166,7 @@
    "veo_prompt": "",
    "headline": "ODAYA | KAPATILDI",
    "accent": "red",
-   "reuse": 3,
-   "image": "s3.png"
+   "image": "s8.png"
   },
   {
    "narration": "Mus'ab dininden dönmüyor. Günler geçiyor, yine dönmüyor.",
@@ -188,12 +185,12 @@
    "veo_prompt": "",
    "headline": "YİNE DE | DÖNMÜYOR",
    "accent": "gold",
-   "image": "s3.png"
+   "image": "s8.png"
   },
   {
    "narration": "Sonunda bir fırsat buluyor. Diğer Müslümanlarla denizi aşıp Habeşistan'a hicret ediyor.",
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "A small wooden sailing boat crossing the calm Red Sea at sunrise, a few small amber light orbs on its deck, other distant passengers seen from behind with faces not visible, golden sun reflecting on gentle waves, faint green African coastline on the horizon, warm hand-painted 2D storybook illustration, altin safak palette, wide shot, no text, no writing on sails",
+   "motion": "drift",
    "focus": [
     0.5,
     0.55
@@ -207,13 +204,12 @@
    "veo_prompt": "",
    "headline": "DENİZİ AŞTI | HABEŞİSTAN",
    "accent": "gold",
-   "reuse": 3,
-   "image": "s3.png"
+   "image": "s10.png"
   },
   {
    "narration": "Mekke'ye döndüğünde o eski genç yok. Teni sertleşmiş, elbisesi kaba.",
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "A dusty desert road leading toward Mecca in afternoon light, a small amber light orb walking along it, beside it a coarse patched wool cloak with visible leather patches draped over a rock, a worn walking staff, dry wind lifting sand, warm hand-painted 2D storybook illustration, altin safak palette in muted ochre tones, medium-wide angle, no text",
+   "motion": "pull_out",
    "focus": [
     0.5,
     0.6
@@ -227,8 +223,7 @@
    "veo_prompt": "",
    "headline": "O ESKİ GENÇ | ARTIK YOK",
    "accent": "gold",
-   "reuse": 3,
-   "image": "s3.png"
+   "image": "s11.png"
   },
   {
    "narration": "[sad] Rivayete göre bir gün yamalı bir elbiseyle geliyor. Peygamber Efendimiz onun eski bolluğunu hatırlıyor ve ağlıyor.",
@@ -247,7 +242,7 @@
    "veo_prompt": "",
    "headline": "YAMALI ELBİSE | AĞLATTI",
    "accent": "gold",
-   "image": "s3.png"
+   "image": "s11.png"
   },
   {
    "narration": "Mus'ab, inancı için ipeği bırakıp yamayı seçmişti. [pause] Peki onu asıl sınav nerede bekliyordu? Devamı profilde.",

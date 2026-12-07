@@ -291,15 +291,65 @@ RuntimeError: senarist failed:
 2026-12-06 21:57:30 image 8 QA fail: ['Sol altta ışık saçan, beyaz cübbeli bir insan figürü var. Tarifte yok; kutsal kişi (peygamber/sahabe) gibi algılanıyor ve insan bedeni/silueti olarak çizilmiş, bu kutsal kişi kuralını ihlal ediyor.', 'Ordunun ortasında anlamsız parlayan ışık noktaları var; tarifte yok, dikkati dağıtıyor.']
 2026-12-06 21:57:59 image 11 QA fail: ['Soldaki geminin önünde parlayan, beyaz-ışıklı bir insan silueti (hayalet gibi bir figür) var. Tarifte böyle bir şey yok ve kutsal bir kişinin silueti gibi algılanabilir; kutsal kişi kuralını ihlal ediyor.', 'Sağdaki kalabalıkta bazı figürler yandan görünüyor; yüzleri tam seçilmiyor ama sınırda.']
 2026-12-06 23:24:35 yedek tetikleme (son çalıştırma 4751s önce)
-2026-12-07 11:54:07 bot started
-2026-12-07 11:54:32 yedek tetikleme (son çalıştırma 31303s önce)
-2026-12-07 12:00:05 yeni resim 8 -> 3 (bütçe sınırı 3)
-2026-12-07 12:00:09 ig: container 18088788785557701: uploading 12 MB (720p tier 0)
-2026-12-07 14:01:51 publish failed (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-07-1b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-07/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-07 14:01:51 series stopped at 2026-12-07-1b (not published)
-2026-12-07 14:01:52 publish failed (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-07-1b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-07/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-07 14:01:52 series stopped at 2026-12-07-1b (not published)
-2026-12-07 14:01:53 produce 2026-12-08 slot1: Mus'ab bin Umeyr: İpekten Kefene 1/2
-2026-12-07 14:01:53 reusing existing script
-2026-12-07 14:01:53 yeni resim 8 -> 3 (bütçe sınırı 3)
-2026-12-07 14:02:24 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-07 11:55:09 produce 2026-12-08 slot1: Mus'ab bin Umeyr: İpekten Kefene 1/2
+2026-12-07 11:55:09 reusing existing script
+2026-12-07 11:55:34 image 5 QA fail: ["Arka plandaki şehir siluetinde minareler ve kubbeli camiler var. Sahne yaklaşık 614 yılında, İslam'ın ilk gizli döneminde Mekke'de geçiyor; o zaman minare ve kubbeli cami yoktu. Bu tarihsel bir hata."]
+2026-12-07 11:56:02 image 8 QA fail: ["Tarifte 'insan figürü yok' deniyor ama sol kenardan sürgüyü çeken bir kol ve el görünüyor. Bu el anneye ait sayılır; kadınların tam örtülü çizilmesi kuralına göre çıplak el sorun yaratıyor. Elin şekli de belirsiz ve biraz bozuk.", "Kapı açık duruyor, sürgü kapanmış görünmüyor; 'dışarıdan sürgüyle kapatılan kapı' anlatımı zayıf kalıyor."]
+2026-12-07 11:56:22 image 10 QA fail: ["Teknedeki yolcular sağdaki üç kapüşonlu insan bedeni ve silueti olarak arkadan çizilmiş. Habeşistan'a hicret eden Müslümanlar sahabedir. Kurala göre sahabe yalnızca küçük amber ışık olarak gösterilebilir; insan bedeni, silueti ya da arkadan görünüşü çizilemez."]
+2026-12-07 11:56:43 image 11 QA fail: ["Arka plandaki şehir dönemine uymuyor: minareler, yeşil kubbe ve büyük kale surları 7. yüzyıl Mekke'sinde yoktu. Yeşil kubbe ayrıca Medine'deki Mescid-i Nebevî'yi akla getiriyor, Mekke'yi değil. Sahnede tarihî bir yanlışlık var.", 'Bunun dışında kural ihlali yok: amber ışık ve kaba yamalı hırka doğru çizilmiş, uzaktaki figürler arkadan ve yüzsüz, yazı yok, A stili uygun.']
+2026-12-07 11:57:00 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-07 12:21:10 sent for approval: 2026-12-08-1
+2026-12-07 12:21:10 produce 2026-12-08 slot1p2: Mus'ab bin Umeyr: İpekten Kefene 2/2
+2026-12-07 12:23:28 flow edit: Zincir/zaman: Önceki bölüm Mus'ab'ın Mekke'ye dönüşüyle bitiyor, bu bölüm doğrudan Uhud'a geçiyor; zaman sıçraması söylenmemiş. Açılışa 'Yıllar sonra' eklendi.; Açılış testi: İlk cümlelerde yer (Uhud) ve kim (Mus'ab) var ama tehlike yok. Mus'ab'ın kim olduğu sancakla aynı cümlede veriliyor, sancağın
+2026-12-07 12:24:43 image 1 QA fail: ["Kutsal kişi kuralı ihlali: Uhud'daki Müslüman ordusu ve tepedeki okçular sahabedir, ama insan bedeniyle çizilmişler. Okçular soldaki tepede yandan görünüyor, ön-sağdaki askerler orta boyda ve bedenleri açıkça seçiliyor. Sahabe yalnızca amber ışık olarak gösterilebilir.", 'Sağdaki kalabalıkta bazı askerlerin yüzü yandan kısmen seçiliyor; isimsiz kalabalıkta yüz görünmemeli.', 'Uyum: amber ışık küresi sancağı tutmuyor, direğin yanında havada duruyor. Tarifte ışığın sancağı tutması isteniyordu.']
+2026-12-07 12:24:53 image 1 QA fail: ["Amber ışık küresinden çıkan bir insan eli sancak direğini kavrıyor. Sahabe (Mus'ab bin Umeyr) için el, beden ya da siluet yasak; yalnızca ışık olmalı.", 'Sancak direğinin üstündeki yatay çubuk, direği belirgin bir Hıristiyan haçına benzetiyor. İslam tarihi bağlamında yanlış ve hassas bir sembol.', 'Tarifte geçen soldaki tepe ve arkadan görünen küçük okçular görselde yok (küçük uyum eksiği).']
+2026-12-07 12:25:15 image 2 QA fail: ['Sahnenin ortasında, ışık sütununa benzeyen beyaz-parlak bir ışık var. Bu, peygamber ışığı (light_column) gibi okunuyor ve Mekke ordusunun yanında duruyor. Hz. Muhammed (s.a.v.) için ışık bile konmaz; tarifte de böyle bir öğe yok.', 'Ön plandaki ortadaki figürün başı parlayan bir ışıkla çizilmiş. Bu, insan bedeni olan kutsal bir kişi (sahabe/peygamber) gibi görünüyor ve kutsal kişi kuralını çiğniyor.', 'Uzaktaki Mekke ordusunun içinde küçük amber ışıklar var. Bu ışıklar sahabe ışığı gibi okunuyor, yeri yanlış ve tarifte yok.']
+2026-12-07 12:25:37 image 3 QA fail: ['Uhud okçuları sahabedir; insan bedeni olarak (arkadan da olsa) çizilmiş. Kurala göre sahabe yalnızca küçük amber ışık olarak gösterilebilir.', 'Okçulara emir veren merkezdeki ayakta duran figür, Peygamber Efendimiz (s.a.v.) ya da komutan Abdullah b. Cübeyr (sahabe) olarak algılanabilir; insan figürü olarak çizilmesi yasak.', 'Tepenin üzerinde beyaz ışık sütunu var; Hz. Muhammed (s.a.v.) için ışık da konmaz, yalnızca sembol kullanılır.', 'Uzaktaki sancakta yazıya benzeyen işaretler seçiliyor.']
+2026-12-07 12:25:56 image 4 QA fail: ['Sahnede Uhud okçuları insan bedeniyle çizilmiş: tepeden inen okçular arkadan, tepede kalanlar uzaktan siluet olarak görünüyor. Bu okçular sahabedir. Kurala göre sahabe yalnızca küçük amber ışık olarak gösterilebilir; arkadan görünüş ya da siluet de yasak.', 'Resmin geri kalanında sorun yok: yazı ve bozukluk görülmüyor, sıcak elle boyanmış 2D stil ve terk edilmiş düşman ordugâhı tarife uyuyor.']
+2026-12-07 12:26:06 image 4 QA fail: ["Arka planda vadinin ortasında dikey, beyaz-altın bir ışık sütunu var. Uhud sahnesinde bu ışık Hz. Muhammed'i (s.a.v.) temsil ediyormuş gibi okunabilir. Kurallara göre Hz. Muhammed (s.a.v.) için ışık da konmaz; ışık sütunu yalnızca peygamberler için ve fx ile eklenir. Bu sahnenin tarifinde de ışık sütunu yok."]
+2026-12-07 12:26:53 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-07 13:00:59 sent for approval: 2026-12-08-1p2
+2026-12-07 13:00:59 produce 2026-12-08 slot2: Selahaddin Kudüs Kapısında 1/3
+2026-12-07 13:00:59 reusing existing script
+2026-12-07 13:02:08 image 13 QA fail: ['Defterin sayfalarında Arapça harflere benzeyen, okunabilir izlenimi veren el yazısı satırlar var; görselde yazı olmamalı.', 'Şehir kapısının ortasında gökten inen beyaz-altın bir ışık sütunu var. Bu efekt yalnızca peygamberler için kullanılıyor ve bu sahnede kutsal bir kişinin varmış gibi algılanmasına yol açabilir; tarifte de böyle bir ışık yok.', 'Soldaki uzak birkaç figür kameraya dönük duruyor; yüzleri belirgin değil ama kalabalığın tamamı arkadan gösterilmeli.']
+2026-12-07 13:27:01 sent for approval: 2026-12-08-2
+2026-12-07 13:27:01 produce 2026-12-08 slot2p2: Selahaddin Kudüs Kapısında 2/3
+2026-12-07 13:27:01 reusing existing script
+2026-12-07 13:27:28 image 4 QA fail: ['Sokağın ortasında parlayan beyaz-altın, insan biçimli bir figür var. Tarifte böyle bir öğe yok. Bu figür bir peygamber ya da kutsal kişi silueti gibi okunabilir; kutsal kişi kuralına göre insan silueti çizilemez.', 'Sağ ortada ve sağ altta, yandan görünen birkaç kişinin yüzü seçilebiliyor (ör. sağdaki sakallı yaşlı adam). İsimsiz kalabalıkta yüz görünmemeli.', 'Bazı figürler başörtüsüz ya da kısa saçlı görünüyor. Kalabalıktaki kadınların tam örtülü olduğu her figürde net değil.']
+2026-12-07 13:27:39 image 4 QA fail: ['Sol alt köşede oturan yaşlı adamın yüzü (sakalı, burnu ve yan profili) açıkça seçiliyor. İsimsiz kalabalıkta yüz görünmemeli.', 'Ön plandaki birkaç oturan figür yandan çizilmiş; tarif ise kalabalığın arkadan görünmesini istiyor.']
+2026-12-07 13:28:11 produce slot2p2 FAILED: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 558 (char 557): {"ok": false, "problems": ["Ön plandaki yaşlı adamın yüzü profilden açıkça görünüyor; isimsiz kalabalıkta yüz seçilmemeli, tarifte de 'arkadan, yüzler görünmez' isteniyor.", "Sağdaki sokakta parlayan beyaz bir insan silueti var (hayalet ya da kutsal kişi gibi duruyor). Kutsal kişi kuralına aykırı ve
+.py", line 341, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 558 (char 557)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 498, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 425, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 248, in make_images
+    qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/agents/llm.py", line 28, in run_role
+    raise RuntimeError(f"{role} returned invalid JSON: {e}: {body[:300]}")
+RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 558 (char 557): {"ok": false, "problems": ["Ön plandaki yaşlı adamın yüzü profilden açıkça görünüyor; isimsiz kalabalıkta yüz seçilmemeli, tarifte de 'arkadan, yüzler görünmez' isteniyor.", "Sağdaki sokakta parlayan beyaz bir insan silueti var (hayalet ya da kutsal kişi gibi duruyor). Kutsal kişi kuralına aykırı ve
+
+2026-12-07 13:28:11 produce 2026-12-08 slot2p3: Selahaddin Kudüs Kapısında 3/3
+2026-12-07 13:30:12 flow edit: Açılış somut (halatlar, eğilen haç) ama kimin şehri aldığı söylenmiyor; ilk 10 sn'de 'kim' sorusu cevapsız kalıyor. 2. sahneye 'Selahaddin şehri yeni almış' bağlam cümlesi eklendi; bu, önceki bölümün açık sorusunu ('ilk iş ne yapacak?') da cevaplıyor.; 2. sahnedeki 'Kaynaklar … yazar' kalıbı yazı di
+2026-12-07 13:31:15 image 3 QA fail: ['Soldaki üst üste konmuş sandıkların üzerinde okunabilir Arapça yazı var ("القرآن" gibi görünüyor). Bu hem \'yazı yok\' kuralını çiğniyor hem de depo sandığının üzerinde Kur\'an adının görünmesi uygunsuz kaçıyor.', 'Bunun dışında sahne uygun: A stilinde, insan yok, tarifteki mescit içi depo sahnesini gösteriyor.']
+2026-12-07 13:31:33 image 4 QA fail: ['Soldaki duvarda Arapça hat/yazı şeridi var; okunur harf görünümünde yazı kuralını ihlal ediyor.', "Ortadaki adam arkadan değil yandan/önden çizilmiş; yüz bölgesi boş ve silik, tuhaf duruyor (tarifte 'arkadan, yüz görünmez' isteniyordu)."]
+2026-12-07 13:31:46 image 4 QA fail: ['İsimsiz işçilerin yüzleri yandan seçilebiliyor: öndeki üç adamın burnu, sakalı ve yüz profili görünüyor. Kurala göre kalabalıkta yüz seçilmemeli; figürler tam arkadan görünmeli.', "Küçük uyum notu: iç mekân Mescid-i Aksâ'dan çok İran (İsfahan) çinili camisine benziyor. Bu tek başına ret sebebi değil."]
+2026-12-07 13:31:58 image 4 QA fail: ['Sağdaki iki adam (ibrikle su döken) yandan görünüyor; burun, sakal ve göz çizgisi seçilebiliyor. İsimsiz kalabalıkta yüz seçilmemeli kuralına aykırı. Ortadaki duvar silen adamın da yüz profili kısmen görünüyor.']
+2026-12-07 13:32:49 image 12 QA fail: ['Ortadaki tepede beyaz cübbeli, ışık saçan bir insan silueti var. Kutsal bir kişi (peygamber ya da sahabe) gibi görünüyor ve insan bedeniyle çizilmiş; bu, kutsal kişi kuralını çiğniyor. Tarifte böyle bir figür de yok.', 'Sağdaki yürüyen grubun başları üzerinde amber ışık topları var. Bu, sahabe ışığının insan bedenleriyle birlikte çizilmesi gibi duruyor ve kafa karıştırıyor. Tarifte de bu yok.', 'Önden ikinci sıradaki deveci yandan görünüyor; tarif arkadan görünüş istiyor. Bu küçük bir sorun.']
+2026-12-07 13:32:57 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-07 14:01:06 sent for approval: 2026-12-08-2p3
+2026-12-07 14:15:44 publish slot1: nothing approved
+2026-12-07 14:15:45 produce 2026-12-08 slot2p2: Selahaddin Kudüs Kapısında 2/3
+2026-12-07 14:15:45 reusing existing script
+2026-12-07 14:15:55 image 1 QA fail: ['İsimsiz kalabalıkta yüzler seçilebiliyor: sol kenardaki sakallı adamın yüzü profilden, sağ kenardaki adamın yüzü önden açıkça görünüyor.', 'Kesenin biraz dolu görünmesi küçük bir sorun; tarifte boş ve sarkık bir kese isteniyor.']
+2026-12-07 14:16:54 image 9 QA fail: ["Kalabalığın içinde ve kapıda yüzleri parlayan, cübbeli insan bedeni şeklinde üç-dört 'ışık figürü' var. Bunlar kutsal kişi (peygamber/sahabe) gibi algılanıyor ve insan silueti olarak çizilmiş; kutsal kişi kuralını çiğniyor. Tarifte de böyle figürler yok.", 'Kapıdaki iki muhafız ve kapı önündeki birkaç kişi kameraya dönük; isimsiz kalabalıkta yüzler seçilebiliyor.', 'Kapının yanındaki duvarda küçük haç benzeri işaretler var; bağlama uymuyor ve gereksiz.']
+2026-12-07 14:17:22 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-07 14:33:34 sent for approval: 2026-12-08-2p2
