@@ -1260,71 +1260,47 @@
   "video": "runs/2026-12-08/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nMekke'nin en şık genci, bedenini örtmeye bile yetmeyen bir kumaşla toprağa verildi.\n\nMus'ab bin Umeyr (r.a.), Uhud'da Müslüman ordusunun sancaktarıydı. Okçular tepeyi bırakıp saflar dağılınca sancağı bırakmadı ve şehit düştü. Habbab bin Eret'in anlattığına göre, geride kalan tek örtü başını örtse ayaklarını, ayaklarını örtse başını açıkta bırakıyordu (Buhârî).\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#MusabBinUmeyr #Uhud #Sahabe #İslamTarihi #AsrıSaadet #Şehit #AsırlarınSesi",
   "music": {
-   "audio_id": "u-bars-manco-gulpembe",
-   "title": "Barış Manço - Gülpembe",
+   "audio_id": "u-",
+   "title": "الناس للناس",
    "mood": "huzun",
-   "heard": "Duygusal akustik gitar, keman ve erkek vokal",
+   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
    "starts": [
     0,
-    27,
-    119,
-    200
+    13,
+    37,
+    50
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 27,
+     "bit": 13,
      "tur": "giriş",
-     "not": "Sakin ve duru akustik gitar arpej girişi"
+     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
     },
     {
-     "bas": 27,
-     "bit": 48,
+     "bas": 13,
+     "bit": 37,
      "tur": "enstrümantal",
-     "not": "Duygusal keman melodisinin eklenişi"
+     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
     },
     {
-     "bas": 48,
-     "bit": 119,
-     "tur": "sözlü kıta",
-     "not": "Yumuşak erkek vokal ve gitar eşliği"
-    },
-    {
-     "bas": 119,
-     "bit": 200,
-     "tur": "nakarat",
-     "not": "Duygusal nakarat bölümü ve keman eşliği"
-    },
-    {
-     "bas": 200,
-     "bit": 327,
+     "bas": 37,
+     "bit": 50,
      "tur": "enstrümantal",
-     "not": "Zengin gitar ritmi üzerine hüzünlü keman solosu"
+     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
     },
     {
-     "bas": 327,
-     "bit": 353,
-     "tur": "sözlü kıta",
-     "not": "Vokal tekrarı (Güz yağmurlarıyla)"
-    },
-    {
-     "bas": 353,
-     "bit": 505,
-     "tur": "nakarat",
-     "not": "Yüksek duygu yüklü ana nakarat tekrarı"
-    },
-    {
-     "bas": 505,
-     "bit": 511,
-     "tur": "çıkış",
-     "not": "Sönümlenen son akorlar"
+     "bas": 50,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
     }
    ],
-   "length": 311,
+   "length": 102,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
-   "start": 200.0,
+   "start": 0.0,
    "embedded": true
   },
   "state": "sent",
@@ -1368,7 +1344,11 @@
   },
   "video_asset": "2026-12-08-1p2.mp4",
   "images_asset": "2026-12-08-1p2_gorseller.tar",
-  "tg_message_id": 119
+  "tg_message_id": 126,
+  "music_tried": [
+   "u-bars-manco-gulpembe",
+   "u-"
+  ]
  },
  {
   "id": "2026-12-08-2",
