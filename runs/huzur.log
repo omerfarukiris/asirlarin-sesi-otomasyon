@@ -479,3 +479,24 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 22:49:27 kod sahnesi 6: sayi 6.47 sn
 2026-12-07 23:00:07 kodtest harita: tamam, 6.0 sn klip, 128 sn sürdü
 2026-12-07 23:00:30 kodtest sayi: tamam, 6.0 sn klip, 24 sn sürdü
+2026-12-08 00:38:40 produce 2026-12-09 slot1: Yavuz Sultan Selim'in İki Anı 1/2
+2026-12-08 00:38:42 görseller yedekten alındı: 2026-12-09-1_gorseller.tar
+2026-12-08 00:38:42 reusing existing script
+2026-12-08 00:38:42 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-08 00:40:49 kod sahnesi 4: harita 6.31 sn
+2026-12-08 00:59:12 sent for approval: 2026-12-09-1
+2026-12-08 00:59:12 produce 2026-12-09 slot1p2: Yavuz Sultan Selim'in İki Anı 2/2
+2026-12-08 00:59:13 görseller yedekten alındı: 2026-12-09-1p2_gorseller.tar
+2026-12-08 00:59:13 reusing existing script
+2026-12-08 00:59:13 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-08 01:00:00 kod sahnesi 13: sayi 8.1 sn
+2026-12-08 01:20:47 sent for approval: 2026-12-09-1p2
+2026-12-08 01:20:47 produce 2026-12-09 slot2: Abdullah bin Huzâfe ve Bizans Kralı 1/2
+2026-12-08 01:20:48 görseller yedekten alındı: 2026-12-09-2_gorseller.tar
+2026-12-08 01:20:48 reusing existing script
+2026-12-08 01:38:18 sent for approval: 2026-12-09-2
+2026-12-08 01:38:18 produce 2026-12-09 slot2p2: Abdullah bin Huzâfe ve Bizans Kralı 2/2
+2026-12-08 01:38:19 görseller yedekten alındı: 2026-12-09-2p2_gorseller.tar
+2026-12-08 01:38:19 reusing existing script
+2026-12-08 01:38:19 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-08 01:59:02 sent for approval: 2026-12-09-2p2

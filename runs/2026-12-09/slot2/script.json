@@ -1,0 +1,395 @@
+{
+ "title": "KRALLIĞIN YARISI",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "karli_mavi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bizans sarayı. Altın sütunların ortasında zincirli bir esir duruyor.",
+   "image_prompt": "Vast Byzantine imperial throne hall in winter, warm hand-painted 2D storybook illustration, icy blue and silver palette with gold accents, tall golden marble columns, cold blue light falling through high arched windows with snow outside, a raised golden throne at the far end with a robed Byzantine emperor seated, seen from behind and far away, face not visible, heavy iron chains lying on the polished floor in the center around a small glowing warm amber light (no human figure, only the light), armored guards with spears standing in shadow along the columns seen from behind, faces not visible, braziers with faint smoke, wide low angle shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": true,
+   "veo_prompt": "Very slow push-in toward the center of the throne hall, soft drifting incense mist, braziers flickering gently, snowflakes falling slowly beyond the arched windows, the small amber light pulses softly; no faces turn, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "vurgu": [
+    "zincirli"
+   ],
+   "headline": "BİZANS SARAYI | ZİNCİRLİ ESİR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Tahttaki kral, bu esire krallığının yarısını vermeye hazır.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yarısını"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Esirin adı Abdullah bin Huzâfe. Yıllar önce Peygamber Efendimiz'in mektubunu İran kisrâsına götüren elçi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "mektubunu"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şimdi Hz. Ömer'in halifeliği. Müslümanlar Bizans'la savaşıyor, bir grup asker esir düşüyor.",
+   "image_prompt": "Snowy Byzantine frontier fortress at dusk, warm hand-painted 2D storybook illustration, icy blue and pale silver palette, massive stone walls and an open iron gate, a line of Byzantine soldiers in helmets and red cloaks marching through the snow toward the gate, seen from behind, faces not visible, between them several small glowing warm amber lights in iron chains (captives shown only as lights, no human figures), archers with bows standing on the battlements seen from behind, torches burning on the walls, footprints in deep snow, wide shot from behind the column, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.66
+    ],
+    [
+     0.5,
+     0.66
+    ],
+    [
+     0.58,
+     0.66
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "esir"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre krala, esirlerden birinin Peygamber Efendimiz'in ashabından olduğu söyleniyor. Kral onu huzuruna getirtiyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.66
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "ashabından"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bir sahabiyi dininden döndürmek, kral için büyük bir zafer. Teklifini yapıyor: \"Hristiyan ol, seni mülküme ortak edeyim.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.52,
+    0.22
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Hristiyan ol"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Abdullah'ın cevabı kısa.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "\"Bütün mülkünü, Arapların bütün mülkünü versen, dinimden göz açıp kapayıncaya kadar bile dönmem.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "dönmem"
+   ],
+   "headline": "DİNİMDEN | DÖNMEM",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kral öfkeleniyor. \"O hâlde seni öldürürüm\" diyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.48,
+    0.25
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "öldürürüm"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "[whispers] Abdullah yerinden kıpırdamıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.64
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kıpırdamıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kral onu bağlatıyor. Okçular okları ellerinin ve ayaklarının hemen yanına atıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "okları"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Her okta teklif yeniden soruluyor. Abdullah her seferinde reddediyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.66
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.66
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "reddediyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Kral son emrini veriyor: büyük bir bakır kazan getirilsin, içi suyla doldurulup kaynatılsın.",
+   "image_prompt": "Dark stone courtyard of a Byzantine palace on a snowy night, warm hand-painted 2D storybook illustration, icy blue palette broken by intense orange firelight, a huge round copper cauldron on an iron stand over roaring flames, steam rising thickly into the cold air, Byzantine servants seen from behind carrying wooden buckets of water and logs, faces not visible, guards with spears in the background seen from behind, snow falling, sparks flying upward, low angle shot emphasizing the cauldron's size, no text, no letters",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers",
+    "snow"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.75
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "bakır kazan"
+   ],
+   "headline": "KAYNAYAN | KAZAN",
+   "accent": "red"
+  },
+  {
+   "narration": "Kazanın altında ateş harlanıyor. Bu kaynayan su kimin için? Devamı profilde.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.75
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Zincirli bir esire bir krallığın yarısı neden teklif edilir?\nAbdullah bin Huzâfe (r.a.), Peygamber Efendimiz'in (s.a.v.) mektubunu İran kisrâsına götüren elçiydi. Hz. Ömer döneminde Bizans'a esir düştü. Rivayete göre kral, dinini bırakması karşılığında ona mülkünün yarısını teklif etti.\nSeri: Abdullah bin Huzâfe ve Bizans Kralı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#islamtarihi #sahabe #abdullahbinhuzafe #hzömer #bizans #asırlarınsesi #tarih #kıssa",
+ "sources": [
+  "İbn Asâkir, Târîhu Dımaşk, Abdullah b. Huzâfe maddesi (\"Hristiyan ol, seni mülküme ortak edeyim\" teklifi, ok ve kazan olayı)",
+  "İbn Hacer, el-İsâbe fî temyîzi's-sahâbe, Abdullah b. Huzâfe maddesi",
+  "Beyhakî, Şuabü'l-îmân (\"Bütün mülkünü versen…\" sözü)",
+  "Zehebî, Siyeru a'lâmi'n-nübelâ, Abdullah b. Huzâfe",
+  "TDV İslâm Ansiklopedisi, \"Abdullah b. Huzâfe\" (https://islamansiklopedisi.org.tr/abdullah-b-huzafe)"
+ ],
+ "summary": "Ana soru: Bir esire krallığın yarısı neden teklif edildi? Hz. Ömer döneminde Bizans'a esir düşen Abdullah bin Huzâfe'nin sahabi olduğunu öğrenen kral, onu dininden döndürmeyi büyük bir zafer sayıyor ve Hristiyan olursa onu mülküne ortak etmeyi teklif ediyor. Abdullah reddediyor; ölüm tehdidi ve yanına atılan oklar karşısında da geri adım atmıyor. Bölüm, kralın büyük bir bakır kazanın kaynatılmasını emretmesiyle ve 'Bu su kimin için?' sorusuyla bitiyor.",
+ "_factcheck": {
+  "changes": [
+   "6. sahne: Kralın sözü kaynaklarda \"Hristiyan ol, seni mülküme ve saltanatıma ortak edeyim\" diye geçiyor; tırnak içindeki söz buna göre \"Hristiyan ol, seni mülküme ortak edeyim.\" yapıldı. Başlıktaki ve 2. sahnedeki \"krallığın yarısı\" ifadesi tırnak dışında kaldığı için olduğu gibi bırakıldı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/abdullah-b-huzafe",
+   "https://sorularlaislamiyet.com/node/180669",
+   "https://sorularlaislamiyet.com/node/425685",
+   "https://kureansiklopedi.com/tr/detay/abdullah-b-huzafe"
+  ]
+ },
+ "_plan_key": "huzafe-kazan-1",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}

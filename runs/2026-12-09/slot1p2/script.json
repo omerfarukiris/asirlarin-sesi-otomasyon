@@ -30,8 +30,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ZAFER GECESİ | SESSİZLİK",
-   "accent": "gold"
+   "headline": "1517 | ZAFERİN GECESİ",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "Ridaniye'de"
+   ]
   },
   {
    "narration": "Yavuz Sultan Selim, örtülü bir naaşın başında ayakta duruyor. Naaş, veziriazamı Hadım Sinan Paşa'nın.",
@@ -53,8 +57,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "NAAŞIN BAŞINDA | YAVUZ",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "naaşın"
+   ]
   },
   {
    "narration": "[pause] Rivayete göre sultan şöyle diyor: \"Mısır'ı aldık, ama Yusuf Sinan'ı kaybettik.\"",
@@ -77,7 +85,11 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "MISIR'I ALDIK | SİNAN'I KAYBETTİK",
-   "accent": "gold"
+   "accent": "red",
+   "image": "s1.png",
+   "vurgu": [
+    "kaybettik"
+   ]
   },
   {
    "narration": "Memlük atlıları, onu sultan sanıp üstüne gitmişti. Yavuz'un yerine o ölmüştü.",
@@ -94,8 +106,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "SULTANIN YERİNE | ŞEHİT",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "sultan sanıp"
+   ]
   },
   {
    "narration": "Üstelik savaş bitmedi. Memlük sultanı Tomanbay meydandan sağ kurtulmuş.",
@@ -111,8 +127,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "TOMANBAY | KAÇTI",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "sağ kurtulmuş"
+   ]
   },
   {
    "narration": "Birkaç gün sonra gece Kahire'ye dalıyor. Sokaklar, evler, damlar savaş yerine dönüyor.",
@@ -129,8 +149,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "KAHİRE SOKAKLARI | YANIYOR",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "Kahire'ye"
+   ]
   },
   {
    "narration": "Günlerce sokak sokak çarpışma sürüyor. Sonunda Tomanbay şehirden çekiliyor.",
@@ -148,8 +172,10 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "SOKAK SOKAK | SAVAŞ",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": []
   },
   {
    "narration": "Nil'in öte yakasında yeniden ordu topluyor. Yine yeniliyor ve çöle kaçıyor.",
@@ -166,8 +192,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "BİR KEZ DAHA | YENİLDİ",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "çöle"
+   ]
   },
   {
    "narration": "Sığınacak yeri kalmayınca bir bedevi şeyhine güveniyor. Şeyh onu Osmanlılara teslim ediyor.",
@@ -184,8 +214,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "SIĞINDIĞI ŞEYH | ELE VERDİ",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "teslim"
+   ]
   },
   {
    "narration": "Son Memlük sultanı, Yavuz'un huzuruna getiriliyor. İki sultan yüz yüze geliyor.",
@@ -207,8 +241,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "İKİ SULTAN | YÜZ YÜZE",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "yüz yüze"
+   ]
   },
   {
    "narration": "Kaynaklara göre Yavuz onu bağışlamayı düşünüyor. Ama Hayır Bey ve Canbirdi Gazâlî, Tomanbay yaşadıkça direnişin bitmeyeceğini söylüyor.",
@@ -230,8 +268,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "AF MI | İDAM MI",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "bağışlamayı"
+   ]
   },
   {
    "narration": "[pause] Nisan, bin beş yüz on yedi. Tomanbay, Kahire'nin Bâbüzüveyle kapısına getiriliyor.",
@@ -247,8 +289,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "KAHİRE | BÂBÜZÜVEYLE",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s12.png",
+   "vurgu": [
+    "Bâbüzüveyle"
+   ]
   },
   {
    "narration": "Halkın gözü önünde orada asılıyor. İki yüz altmış yılı aşan Memlük devri, bu kapıda kapanıyor.",
@@ -265,7 +311,7 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "MEMLÜK DEVRİ | BİTTİ",
+   "headline": "MEMLÜK DEVRİ | KAPANIYOR",
    "accent": "red",
    "kod": {
     "tur": "sayi",
@@ -274,7 +320,11 @@
     "birim": "YIL",
     "alt": "1250 – 1517",
     "alt2": "Bâbüzüveyle kapısında kapandı"
-   }
+   },
+   "image": "s12.png",
+   "vurgu": [
+    "asılıyor"
+   ]
   },
   {
    "narration": "[sad] Yavuz bir ülke kazandı, bir sultanı yendi. Yine de o seferden akılda kalan söz bir yas sözü. Çünkü Mısır'ın bedelini, yerine ölen dostu ödedi.",
@@ -291,8 +341,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ZAFER DEĞİL | YAS",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s12.png",
+   "vurgu": [
+    "yas"
+   ]
   }
  ],
  "caption": "Mısır'ı alan sultan neden \"kaybettik\" dedi?\n\n1517'de Ridaniye zaferinden sonra Yavuz Sultan Selim, kendi yerine şehit düşen veziriazam Hadım Sinan Paşa için yas tuttu. Kaçan Memlük sultanı Tomanbay bir süre direndi; sonunda bir bedevi şeyhi tarafından ele verildi. Yavuz onu bağışlamayı düşündüyse de Hayır Bey ve Canbirdi Gazâlî'nin ısrarıyla 13 Nisan 1517'de Kahire'nin Bâbüzüveyle kapısında asıldı. Memlük devri böylece sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Osmanlı #Mısır #Tomanbay #Ridaniye #İslamTarihi #Kahire #AsırlarınSesi",

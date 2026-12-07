@@ -1,0 +1,336 @@
+{
+ "title": "SAÇLARIM KADAR CANIM",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "duygusal_an",
+ "structure": "soru_kancasi",
+ "palette": "kizil_savas",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Bakır bir kazan kaynıyor. Buharı tavana kadar vuruyor. Bizans kralı, esir Abdullah bin Huzâfe'yi bu kazanın önüne getirtiyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, interior of a dark Byzantine stone throne hall at night, a huge hammered copper cauldron in the center boiling violently over a roaring fire, thick white steam rising up to the vaulted ceiling, deep crimson and ember-orange palette with charcoal shadows, on the right a Byzantine king in a purple robe and golden crown sitting on a raised throne seen from behind, face not visible, armored guards with spears standing in the shadows seen from behind, faces not visible, to the left of the cauldron a small soft warm amber glowing light floating at human height, with simple iron chains lying on the floor beside it, flickering firelight on marble columns and hanging bronze lamps, wide shot, slightly low camera angle, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kazan"
+   ],
+   "headline": "BİZANS | KAYNAYAN KAZAN",
+   "accent": "red"
+  },
+  {
+   "narration": "Abdullah, Hz. Ömer'in ordusundan esir düşmüş bir sahabi. Kral onu ne malla ne de oklarla dininden döndürebildi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "esir"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre önce Müslüman esirlerden biri kazana atılıyor. Abdullah bunu kendi gözleriyle görüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Sıra Abdullah'a geliyor. Askerler onu kaynayan kazana doğru götürüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a narrow torch-lit stone corridor of a Byzantine palace, two armored Byzantine guards with spears and red cloaks walking away from the viewer, seen from behind, faces not visible, between them a small soft warm amber glowing light floating at human height, at the far end of the corridor an archway glowing intense orange-red from a fire, white steam spilling through the arch, deep crimson, ember orange and dark charcoal palette, long shadows on the stone floor, iron wall torches, medium wide shot from behind at eye level, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[sad] Ve Abdullah ağlamaya başlıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "ağlamaya"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kral onu hemen geri çağırtıyor. Sonunda kırıldığını, dininden döneceğini sanıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.78,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kırıldığını"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Neden ağladığını soruyor. Abdullah'ın cevabı bambaşka. Ölümden korktuğu için ağlamıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] \"Bir canım var, o da bu kazanda gidecek. Keşke saçlarım kadar canım olsaydı, hepsi Allah yolunda gitseydi.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.27,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "saçlarım kadar"
+   ],
+   "headline": "KEŞKE | SAÇLARIM KADAR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kral, ölümle korkutamadığı bu adamdan son bir şey istiyor: \"Başımı öp, seni serbest bırakayım.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Başımı öp"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Abdullah bir şart koyuyor: \"Bütün Müslüman esirleri de bırakırsan.\" Kral kabul ediyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.3,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "şart"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Abdullah kralın başını öpüyor. Seksen esir onunla birlikte zindandan çıkıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Seksen esir"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Esirler Medine'ye ulaşıyor. Hz. Ömer olanları dinliyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, the simple mud-brick gate of seventh-century Medina at sunset, a long line of tired freed men in plain robes walking through the gate seen from behind, faces not visible, palm trees and low earthen houses beyond, warm red-orange sky fading to deep crimson, dust in the golden air, in the foreground near the gate two small soft warm amber glowing lights floating side by side at human height, a simple wooden walking staff leaning against the gate wall near one of them, wide shot at eye level, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Ayağa kalkıp diyor ki: \"Her Müslümana düşen, Abdullah bin Huzâfe'nin başını öpmektir. Önce ben öpüyorum.\"",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "Önce ben"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Esirler için bir düşmanın başını öpen adamın başını, şimdi halife öpüyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "halife"
+   ],
+   "headline": "BAŞINI | HALİFE ÖPÜYOR",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Kaynayan bir kazanın önünde ağlayan bir esir, Bizans kralını nasıl yendi?\n\nHz. Ömer döneminde Bizans'a esir düşen sahabi Abdullah bin Huzâfe, ölüm tehdidi karşısında dininden dönmedi. Rivayete göre kral, sonunda başını öpmesi karşılığında onu serbest bırakmayı teklif etti; Abdullah bütün Müslüman esirlerin de bırakılmasını şart koştu. Medine'de Hz. Ömer de onun başını öptü.\n\nSeri: Abdullah bin Huzâfe ve Bizans Kralı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #abdullahbinhuzafe #hzömer #bizans #tarih #asırlarınsesi #reels",
+ "sources": [
+  "İbn Asâkir, Târîhu Medîneti Dımaşk, Abdullah b. Huzâfe maddesi (kazan kıssası ve Hz. Ömer'in sözü: 'Her Müslümana düşen, Abdullah bin Huzâfe'nin başını öpmektir. Önce ben öpüyorum.')",
+  "İbn Hacer el-Askalânî, el-İsâbe fî temyîzi's-sahâbe, Abdullah b. Huzâfe es-Sehmî maddesi",
+  "Zehebî, Siyeru a'lâmi'n-nübelâ, Abdullah b. Huzâfe maddesi (seksen esir rivayeti)",
+  "TDV İslâm Ansiklopedisi, 'Abdullah b. Huzâfe' maddesi (esir sayısı seksen veya yüz)"
+ ],
+ "summary": "Ana soru: Abdullah kazanın önünde neden ağladı? Rivayete göre kral, Abdullah'ın gözü önünde bir Müslüman esiri kaynayan kazana attırıyor. Sıra Abdullah'a geldiğinde Abdullah ağlıyor. Kral onu kırıldı sanıp geri çağırıyor ve neden ağladığını soruyor. Abdullah ölümden korktuğu için değil, Allah yolunda verecek tek canı olduğu için ağladığını söylüyor. Kralın 'başımı öp, seni bırakayım' teklifini bütün Müslüman esirlerin de bırakılması şartıyla kabul ediyor; seksen esir onunla birlikte serbest kalıyor. Medine'de Hz. Ömer onun başını öpüyor. Seri burada kapanıyor.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi. Kazan kıssası, Abdullah'ın 'saçlarım kadar canım' sözü, kralın 'başımı öp' teklifi, bütün esirlerin bırakılması şartı ve Hz. Ömer'in kalkıp onun başını öpmesi kaynaklarla uyumlu. Kazan ayrıntısı bütün kaynaklarda geçmiyor; bu yüzden 3. sahnedeki 'Rivayete göre' ifadesi yeterli.",
+   "Kurtarılan esir sayısı kaynaklarda 'seksen (veya yüz)' diye geçiyor. Zehebî ve İbn Asâkir rivayetine dayanan 'seksen' bırakıldı. 'Rivayete göre' bölümde zaten bir kez kullanıldığı için tekrar eklenmedi.",
+   "Teknik kontrol: anlatım yaklaşık 176 kelime. İlk cümle somut ve kısa. Bölüm 'Geçen bölümde' ile başlamıyor, veo yok, 3 yeni resim var, reuse sahneleri önceki sahneleri gösteriyor ve close_* hareketli. Başlık 19 karakter. Rakamlar yazıyla. Sahabe yalnızca amber ışıkla gösteriliyor ve yüzler görünmüyor."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/abdullah-b-huzafe",
+   "https://sorularlaislamiyet.com/node/425685",
+   "https://sorularlaislamiyet.com/node/180669",
+   "https://sorularlaislamiyet.com/node/348740",
+   "https://www.istiklal.com.tr/islam/abdullah-bin-huzafenin-esarette-imani-sarsmayan-tavri-1077669h",
+   "https://dergipark.org.tr/en/download/article-file/1147719"
+  ]
+ },
+ "_plan_key": "huzafe-kazan-2",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}

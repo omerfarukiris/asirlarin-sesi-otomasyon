@@ -21,8 +21,12 @@
    "lights": [],
    "veo": true,
    "veo_prompt": "Slow gentle push-in toward the red imperial tent; dust cloud billowing and rolling forward, horses' manes and banners whipping in hot wind, drifting cannon smoke and embers. No faces turn to camera, no new people, no text, no dialogue, no music.",
-   "headline": "TOZUN İÇİNDEN | ATLILAR",
-   "accent": "red"
+   "headline": "1517 | RİDANİYE",
+   "accent": "red",
+   "image": "s1.png",
+   "vurgu": [
+    "Ridaniye"
+   ]
   },
   {
    "narration": "Hedefleri tek bir çadır: Osmanlı sultanı Yavuz Selim'in çadırı.",
@@ -39,8 +43,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "HEDEF | SULTANIN ÇADIRI",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "çadır"
+   ]
   },
   {
    "narration": "[pause] O gün orada biri ölecek. Ama ölen, sultan olmayacak.",
@@ -57,8 +65,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ÖLEN | SULTAN DEĞİL",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "ölecek"
+   ]
   },
   {
    "narration": "Yıl bin beş yüz on yedi. Yavuz, Memlüklerle hesaplaşmak için çölü aşıp Mısır'a gelmiş.",
@@ -74,7 +86,7 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ÇÖLÜ AŞIP | MISIR'A",
+   "headline": "",
    "accent": "gold",
    "reuse": 1,
    "kod": {
@@ -101,7 +113,9 @@
       "lat": 30.07
      }
     ]
-   }
+   },
+   "image": "s1.png",
+   "vurgu": []
   },
   {
    "narration": "Yanında veziriazamı Hadım Sinan Paşa var. Seferin baş komutanlarından biri.",
@@ -117,8 +131,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "VEZİRİAZAM | SİNAN PAŞA",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "Hadım Sinan Paşa"
+   ]
   },
   {
    "narration": "Karşıda Memlük sultanı Tomanbay var. Ridaniye'de hendekler kazdırmış, toplarını sıra sıra dizmiş.",
@@ -135,8 +153,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "TOMANBAY'IN | TOPLARI",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "hendekler"
+   ]
   },
   {
    "narration": "Yavuz bu hattın üstüne yürümüyor. Ordusunun bir kısmını tepelerden dolaştırıp yandan vuruyor.",
@@ -153,8 +175,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "TEPELERDEN | YANDAN VURDU",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s5.png",
+   "vurgu": [
+    "yandan"
+   ]
   },
   {
    "narration": "Toplar işe yaramıyor. Tomanbay son bir hamle deniyor: hedef sultanın kendisi.",
@@ -172,8 +198,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "SON HAMLE | HEDEF SULTAN",
-   "accent": "red"
+   "headline": "HEDEF | SULTAN",
+   "accent": "red",
+   "image": "s1.png",
+   "vurgu": [
+    "sultanın kendisi"
+   ]
   },
   {
    "narration": "En seçkin atlıları Osmanlı merkezine dalıyor. Kılıçlar Osmanlı merkezinde parlıyor.",
@@ -190,8 +220,10 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "MERKEZE | DALDILAR",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": []
   },
   {
    "narration": "Rivayete göre atlılar Sinan Paşa'yı Yavuz sanıyor. Bütün hücum onun üstüne çöküyor.",
@@ -208,8 +240,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "YAVUZ SANDILAR | SİNAN PAŞA",
-   "accent": "red"
+   "headline": "",
+   "accent": "gold",
+   "image": "s1.png",
+   "vurgu": [
+    "Yavuz sanıyor"
+   ]
   },
   {
    "narration": "[sad] Veziriazam orada şehit düşüyor. Tomanbay kaçıyor. Memlük ordusu dağılıyor.",
@@ -235,8 +271,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "VEZİRİAZAM | ŞEHİT DÜŞTÜ",
-   "accent": "red"
+   "headline": "VEZİRİAZAM | ŞEHİT",
+   "accent": "red",
+   "image": "s11.png",
+   "vurgu": [
+    "şehit"
+   ]
   },
   {
    "narration": "Akşam zafer haberi geliyor. Ama Sinan Paşa'nın cansız bedeni sultanın önünde.",
@@ -258,8 +298,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ZAFER GELDİ | YAS BAŞLADI",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s11.png",
+   "vurgu": [
+    "cansız bedeni"
+   ]
   },
   {
    "narration": "[pause] Yavuz başında duruyor. Mısır'ın kapısı açılmış; peki sultan şimdi ne diyecek? Devamı profilde.",
@@ -282,8 +326,10 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "headline": "YAVUZ | NE DİYECEK?",
-   "accent": "gold"
+   "headline": "",
+   "accent": "gold",
+   "image": "s11.png",
+   "vurgu": []
   }
  ],
  "caption": "Atlılar sultanı öldürmeye geldi, ama ölen o değildi.\nRidaniye Savaşı, 22 Ocak 1517'de Kahire'nin dışında oldu. Memlük Sultanı Tomanbay savaşı bitirmek için Osmanlı merkezine baskın yaptı. Osmanlı kroniklerine göre baskıncılar veziriazam Hadım Sinan Paşa'yı Yavuz sandı. Sinan Paşa şehit düştü, savaşı Osmanlılar kazandı.\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#yavuzsultanselim #ridaniye #osmanlıtarihi #hadımsinanpaşa #mısırseferi #islamtarihi #asırlarınsesi",
