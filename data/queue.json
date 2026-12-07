@@ -1240,8 +1240,7 @@
    "u-elif-dedim-kurtlar-vadisi",
    "u-"
   ],
-  "publish_tries": 1,
-  "retry_after": "2026-12-07T19:25:44.401036+03:00"
+  "publish_tries": 1
  },
  {
   "id": "2026-12-08-1p2",
@@ -1573,7 +1572,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 88.6,
