@@ -983,7 +983,7 @@
    "start": 13.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 101.8,
@@ -1081,7 +1081,7 @@
    "start": 37.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 95.2,
