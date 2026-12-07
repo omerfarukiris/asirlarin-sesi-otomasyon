@@ -303,3 +303,4 @@ RuntimeError: senarist failed:
 2026-12-07 12:04:34 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-07 12:04:45 ig: container 18088789175557701: uploading 9 MB (720p tier 1)
 2026-12-07 12:05:16 ig: upload complete, Instagram is processing
+2026-12-07 12:05:55 published 2026-12-07-1p2 -> https://www.instagram.com/reel/DgpEMfIB-IW/

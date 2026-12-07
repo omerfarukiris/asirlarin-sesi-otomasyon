@@ -787,7 +787,7 @@
    "start": 293.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 82.9,
@@ -829,7 +829,10 @@
   "pending_container": {
    "id": "18088789175557701",
    "at": "2026-12-07T12:05:16.385604+03:00"
-  }
+  },
+  "media_id": "18121842745815281",
+  "permalink": "https://www.instagram.com/reel/DgpEMfIB-IW/",
+  "published_at": "2026-12-07T12:05:55.545351+03:00"
  },
  {
   "id": "2026-12-07-2b",
