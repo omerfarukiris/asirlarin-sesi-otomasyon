@@ -1239,7 +1239,9 @@
    "u-bars-manco-gulpembe",
    "u-elif-dedim-kurtlar-vadisi",
    "u-"
-  ]
+  ],
+  "publish_tries": 1,
+  "retry_after": "2026-12-07T19:25:44.401036+03:00"
  },
  {
   "id": "2026-12-08-1p2",
