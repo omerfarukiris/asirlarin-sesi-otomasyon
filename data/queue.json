@@ -1383,65 +1383,71 @@
   "video": "runs/2026-12-08/slot2/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nSelahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",
   "music": {
-   "audio_id": "u-feat-sufism-home",
-   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "audio_id": "u-saad-bagdade",
+   "title": "Saad Bagdade",
    "mood": "destan",
-   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
    "starts": [
     0,
-    79,
-    150,
-    293
+    18,
+    37,
+    75
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 15,
+     "bit": 18,
      "tur": "giriş",
-     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+     "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
     },
     {
-     "bas": 15,
-     "bit": 79,
-     "tur": "sözlü kıta",
-     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
-    },
-    {
-     "bas": 79,
-     "bit": 150,
+     "bas": 18,
+     "bit": 37,
      "tur": "nakarat",
-     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+     "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
     },
     {
-     "bas": 150,
-     "bit": 232,
+     "bas": 37,
+     "bit": 57,
      "tur": "sözlü kıta",
-     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+     "not": "Erkek solo vokal kıta okuması"
     },
     {
-     "bas": 232,
-     "bit": 293,
+     "bas": 57,
+     "bit": 115,
      "tur": "nakarat",
-     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+     "not": "Koro zikir ve nakarat tekrarı"
     },
     {
-     "bas": 293,
-     "bit": 345,
+     "bas": 115,
+     "bit": 133,
      "tur": "mırıltı/koro",
-     "not": "Yoğun ritim ve koro zikir nakaratı"
+     "not": "İkinci döngü coşkulu koro girişi"
     },
     {
-     "bas": 345,
-     "bit": 367,
+     "bas": 133,
+     "bit": 152,
+     "tur": "nakarat",
+     "not": "Ritmik ana nakarat tekrarı"
+    },
+    {
+     "bas": 152,
+     "bit": 171,
+     "tur": "sözlü kıta",
+     "not": "Solo vokal ikinci kıta"
+    },
+    {
+     "bas": 171,
+     "bit": 148,
      "tur": "çıkış",
-     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+     "not": "Genel koro ve bitiş zikri"
     }
    ],
-   "length": 368,
+   "length": 149,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
-   "start": 293.0,
+   "start": 0.0,
    "embedded": true
   },
   "state": "sent",
@@ -1485,7 +1491,11 @@
   },
   "video_asset": "2026-12-08-2.mp4",
   "images_asset": "2026-12-08-2_gorseller.tar",
-  "tg_message_id": 120
+  "tg_message_id": 125,
+  "music_tried": [
+   "u-feat-sufism-home",
+   "u-saad-bagdade"
+  ]
  },
  {
   "id": "2026-12-08-2p3",
