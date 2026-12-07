@@ -29,10 +29,18 @@ def merge(ours, theirs):
     out = {}
     q1, q2 = load(ours, "queue.json", []), load(theirs, "queue.json", [])
     by = {i["id"]: i for i in q2}
+    def pick(a, b):
+        """a = ours, b = theirs. A deliberate reset ("reset_at", e.g. a post deleted and re-queued) beats a
+        state that is older than the reset; otherwise the copy that got further wins (tie: ours)."""
+        ra, rb = a.get("reset_at", ""), b.get("reset_at", "")
+        if ra > rb and ra > (b.get("published_at") or ""):
+            return a
+        if rb > ra and rb > (a.get("published_at") or ""):
+            return b
+        return a if RANK.get(a.get("state"), 0) >= RANK.get(b.get("state"), 0) else b
     for i in q1:
         o = by.get(i["id"])
-        if o is None or RANK.get(i.get("state"), 0) >= RANK.get(o.get("state"), 0):
-            by[i["id"]] = i
+        by[i["id"]] = i if o is None else pick(i, o)
     order = [i["id"] for i in q2] + [i["id"] for i in q1 if i["id"] not in {x["id"] for x in q2}]
     out["queue.json"] = [by[k] for k in order]
 
