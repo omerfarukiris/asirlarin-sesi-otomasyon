@@ -20,11 +20,7 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the breached stone wall; dust drifting slowly from the collapsed stones, faint smoke rising and bending in the wind, small embers floating. No faces turning, no new people, no text, no dialogue, no music.",
-   "image": "s1.png",
-   "veo_file": "s1_veo.mp4",
-   "headline": "KUDÜS 1187 | GEDİK AÇILDI",
-   "accent": "red"
+   "veo_prompt": "Slow gentle push-in toward the breached stone wall; dust drifting slowly from the collapsed stones, faint smoke rising and bending in the wind, small embers floating. No faces turning, no new people, no text, no dialogue, no music."
   },
   {
    "narration": "Kapıdan tek bir atlı çıkıyor. Şehri savunan Haçlı komutanı Balian.",
@@ -39,10 +35,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "TEK BİR ATLI | BALIAN",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "Doğruca Müslüman ordusunun sultanı Selahaddin'in çadırına gidiyor.",
@@ -58,10 +51,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "DOĞRUCA | SELAHADDİN'İN ÇADIRINA",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "Bu şehir seksen sekiz yıldır Haçlıların elinde. İlk girdiklerinde halkı kılıçtan geçirmişlerdi.",
@@ -76,10 +66,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "headline": "88 YIL | KILIÇTAN GEÇİRDİLER",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "Selahaddin birkaç ay önce Hıttin'de Haçlı ordusunu dağıtmış. Şimdi o katliamın hesabını sorabilecek güçte.",
@@ -94,10 +81,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s5.png",
-   "headline": "HITTİN'DE | ORDU DAĞILDI",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "Balian şehri teslim etmeyi teklif ediyor. Karşılığında halkın canının bağışlanmasını istiyor.",
@@ -112,10 +96,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "TESLİM TEKLİFİ | CANLAR BAĞIŞLANSIN",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "Selahaddin reddediyor. Rivayete göre cevabı şu: \"Siz bu şehri nasıl aldıysanız, ben de öyle alacağım.\"",
@@ -129,10 +110,7 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "SELAHADDİN | REDDEDİYOR",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "[pause] Balian son kozunu oynuyor.",
@@ -146,10 +124,7 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "BALIAN | SON KOZ",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "Ellerindeki binlerce Müslüman esiri öldüreceklerini söylüyor.",
@@ -165,10 +140,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s9.png",
-   "headline": "BİNLERCE ESİR | ÖLDÜRÜLECEK",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkacaklar. Sonra son nefeslerine kadar savaşacaklar.",
@@ -184,10 +156,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s9.png",
-   "headline": "MESCİD-İ AKSA | YIKILACAK",
-   "accent": "red"
+   "veo_prompt": ""
   },
   {
    "narration": "Selahaddin komutanlarını topluyor ve onlara danışıyor.",
@@ -211,10 +180,7 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s11.png",
-   "headline": "SELAHADDİN | DANIŞIYOR",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "Kılıçla girerlerse esirler ölecek, mescidler yıkılacak. Karar çıkıyor: Şehir kılıçla değil, anlaşmayla alınacak.",
@@ -239,10 +205,7 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s11.png",
-   "headline": "KILIÇLA DEĞİL | ANLAŞMAYLA",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "Şart şu: Şehirdeki herkes, özgürlüğü için bir fidye ödeyecek.",
@@ -257,10 +220,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s13.png",
-   "headline": "HERKES | FİDYE ÖDEYECEK",
-   "accent": "gold"
+   "veo_prompt": ""
   },
   {
    "narration": "[whispers] Peki o fidyeyi ödeyemeyenlere ne olacak? Devamı profilde.",
@@ -276,10 +236,7 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": "",
-   "image": "s13.png",
-   "headline": "ÖDEYEMEYENLER | NE OLACAK?",
-   "accent": "red"
+   "veo_prompt": ""
   }
  ],
  "caption": "Selahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",

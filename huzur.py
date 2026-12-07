@@ -202,7 +202,9 @@ def write_script(sp, prev_summary):
     from agents.llm import run_role
     hist = load_json(HISTORY, [])[-14:]
     when = "hemen şimdi, profilde (serinin bütün bölümleri aynı anda yayınlanıyor)"
+    from media import budget
     task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
+                       "yeni_resim_hakki": budget.max_new_images(),
                        "onceki_bolum_son_cumleler": prev_part_tail(sp), "sonraki_bolum_zamani": when,
                        "history": [{k: h.get(k) for k in ("hook_type", "structure", "palette", "title")} for h in hist]},
                       ensure_ascii=False)
@@ -218,6 +220,32 @@ def write_script(sp, prev_summary):
         script = edit_flow(run_role("senarist", task + f"\n\nÖnceki taslak reddedildi: {chk.get('reason')}",
                                     timeout=900), sp, prev_summary)
     raise RuntimeError("script failed fact-check twice")
+
+
+def cap_new_images(script, limit):
+    """Keep at most `limit` new paintings (scene 1 and any live scene always stay); the other scenes become
+    close-ups (`reuse`) of the nearest earlier painting, so the budget lasts to the end of the month."""
+    scenes = script["scenes"]
+    new = [i for i, sc in enumerate(scenes) if sc.get("image_prompt") and not sc.get("reuse")]
+    if len(new) <= limit:
+        return
+    must = {0} | {i for i in new if sc_veo(scenes[i])}
+    rest = [i for i in new if i not in must]
+    slots = max(0, limit - len(must))
+    keep = set(must) | {rest[round(k * (len(rest) - 1) / max(slots - 1, 1))] for k in range(slots)} if slots else set(must)
+    close = ("close_in", "close_left", "close_right", "close_rise")
+    for i in new:
+        if i in keep:
+            continue
+        src = max(k for k in keep if k < i) if any(k < i for k in keep) else 0
+        sc = scenes[i]
+        sc.update(reuse=src + 1, image_prompt="", motion=close[i % len(close)])
+        sc.pop("image", None)
+    log(f"yeni resim {len(new)} -> {len(keep)} (bütçe sınırı {limit})")
+
+
+def sc_veo(sc):
+    return bool(sc.get("veo"))
 
 
 def make_images(script, run: Path):
@@ -237,7 +265,7 @@ def make_images(script, run: Path):
             raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
         prompt = f"{STYLE_PREFIX}Palette: {palette}. {SACRED_RULES}\nScene: {sc['image_prompt']}"
         refs = [run / "s1.png"] if i > 0 and (run / "s1.png").exists() else []
-        for attempt in range(3):
+        for attempt in range(2):  # one redraw at most (budget, 7 Dec 2026)
             try:
                 gemini.image(prompt + ("\nKeep the same painting style as the reference image." if refs else ""),
                              out, refs=refs)
@@ -422,6 +450,9 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
     save_json(run / "script.json", script)
     if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
+        from media import budget
+        cap_new_images(script, budget.max_new_images())
+        save_json(run / "script.json", script)
         make_images(script, run)
     make_veo(script, run, part=sp["part"], slot=slot)
     save_json(run / "script.json", script)
@@ -896,7 +927,7 @@ def apply_music(item, music):
     mix.mix(voice, music, out)
     item["music"] = dict(music, embedded=True)
     item.pop("pending_container", None)  # an earlier upload has the old music
-    if item.get("video_asset"):  # the Mac bot remixes too: the cloud must publish the new mix, not the stored old one
+    if CLOUD:
         asset_put(instagram._ig_copy(out, 0), item["video_asset"])
     return out
 

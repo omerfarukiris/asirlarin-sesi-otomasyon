@@ -12,9 +12,9 @@ BUDGET = DATA / "budget.json"
 DEFAULT = {
     "gemini_loaded_usd": 29.5,          # 1500 TRY prepaid on 2026-12-05
     "gemini_loaded_on": "2026-12-05",
-    "horizon_end": "2027-01-05",        # ElevenLabs cycle end; plan the Gemini money over the same window
+    "horizon_end": "2026-12-31",        # owner, 7 Dec 2026: the balance must last to the end of the month
     "videos_per_day": 4.5,          # two series a day (6 Dec 2026)
-    "image_cost_per_video": 0.22,       # 5 paintings + QA retries
+    "image_cost_per_video": 0.16,       # ~4 lite paintings + a retry now and then
     "omni_cost": 0.42,                  # 6 s, 720p
     "reserve_usd": 1.5,                 # keep for redo requests
 }
@@ -57,6 +57,16 @@ def omni_allowed(part=1, today=None, slot="2"):
     c = cfg()
     spare = gemini_left() - c["reserve_usd"] - 7 * c["videos_per_day"] * c["image_cost_per_video"]
     return spare >= c["omni_cost"]
+
+
+def max_new_images(today=None):
+    """New paintings one video may use so the balance lasts to horizon_end (7 Dec 2026: ~4).
+    Every painting costs IMAGE_PRICE_USD, and ~1 in 4 gets redrawn after the QA check."""
+    from config import IMAGE_PRICE_USD
+    c = cfg()
+    money = gemini_left() - c["reserve_usd"]
+    n = int(money / max(videos_left(today), 1) / (IMAGE_PRICE_USD * 1.25))
+    return max(3, min(8, n))
 
 
 def status_lines():

@@ -336,11 +336,22 @@ def read_veo(path, speed=0.92):
     return frames, speed
 
 
+def sharp_upscale(im):
+    """The budget model draws 768x1376; the video is 1080x1920 and the camera zooms in up to ~1.3x.
+    Upscale to ~1.4x the frame with Lanczos and a light unsharp mask, so close-ups stay crisp (free)."""
+    target = int(W * 1.4)
+    if im.width >= target:
+        return im
+    h = round(im.height * target / im.width)
+    big = im.resize((target, h), Image.LANCZOS)
+    return big.filter(ImageFilter.UnsharpMask(radius=2.2, percent=85, threshold=2))
+
+
 class Scene:
     def __init__(self, sc, base: Path):
         self.start, self.end = sc["start"], sc["end"]
         self.motion, self.focus = sc.get("motion", "drift"), sc.get("focus", [0.5, 0.5])
-        self.img = Image.open(base / sc["image"]).convert("RGB")
+        self.img = sharp_upscale(Image.open(base / sc["image"]).convert("RGB"))
         self.veo = None
         if sc.get("veo") and (base / sc["veo"]).exists():
             self.veo, self.speed = read_veo(base / sc["veo"])
