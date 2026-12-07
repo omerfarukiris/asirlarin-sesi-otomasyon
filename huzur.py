@@ -927,7 +927,7 @@ def apply_music(item, music):
     mix.mix(voice, music, out)
     item["music"] = dict(music, embedded=True)
     item.pop("pending_container", None)  # an earlier upload has the old music
-    if CLOUD:
+    if item.get("video_asset"):  # the Mac bot remixes too: the cloud must publish the new mix, not the stored old one
         asset_put(instagram._ig_copy(out, 0), item["video_asset"])
     return out
 

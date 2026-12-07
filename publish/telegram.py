@@ -151,11 +151,16 @@ def poll_once(on_music, on_redo, on_text=None):
 
 def poll_forever(on_music, on_redo, on_text=None, before=None, after=None):
     off = load_json(OFFSET, {"offset": 0})["offset"]
+    last_ok = time.time()
     while True:
         try:
             ups = _api("getUpdates", offset=off, timeout=50, allowed_updates=json.dumps(["callback_query", "message"]))
+            last_ok = time.time()
         except Exception as e:  # network hiccups: back off and retry
             print("poll error:", redact(str(e))[:200], flush=True)
+            if time.time() - last_ok > 180:  # stuck (seen after the Mac sleeps): exit, launchd starts a fresh bot
+                print("telegram 3 dk ulaşılamadı, bot yeniden başlıyor", flush=True)
+                raise SystemExit(1)
             time.sleep(5)
             continue
         if ups and before:
