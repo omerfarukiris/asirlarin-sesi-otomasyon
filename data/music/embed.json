@@ -795,5 +795,59 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Endülüs 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Epik Doğu enstrümantali, ud, ney, davul perküsyon ve yaylılar (sözsüz)",
+  "starts": [
+   0,
+   19,
+   57,
+   77
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "giriş",
+    "not": "Tempolu perküsyon ve ritim girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 57,
+    "tur": "enstrümantal",
+    "not": "Ana ud ve ritm eşliğinde epik anlatım melodisi"
+   },
+   {
+    "bas": 57,
+    "bit": 77,
+    "tur": "enstrümantal",
+    "not": "Dramatik ve coşkulu yükseliş bölümü"
+   },
+   {
+    "bas": 77,
+    "bit": 96,
+    "tur": "enstrümantal",
+    "not": "Sakin ve duygusal ud solosu geçişi"
+   },
+   {
+    "bas": 96,
+    "bit": 115,
+    "tur": "enstrümantal",
+    "not": "Görkemli ve güçlü ana temanın tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Yavaşlayan ve sönümlenen akustik kapanış"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
