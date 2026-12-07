@@ -17,7 +17,9 @@ OFFSET = DATA / "tg_offset.json"
 def _api(method, **kw):
     tok = secrets()["TELEGRAM_BOT_TOKEN"]
     files = kw.pop("files", None)
-    r = requests.post(f"https://api.telegram.org/bot{tok}/{method}", data=kw, files=files, timeout=300)
+    # long polls wait ~50 s; a connection left hanging after the Mac sleeps must fail fast, not block 5 minutes
+    wait = 300 if files else int(kw.get("timeout", 0) or 0) + 20
+    r = requests.post(f"https://api.telegram.org/bot{tok}/{method}", data=kw, files=files, timeout=wait)
     try:
         j = r.json()
     except ValueError:
@@ -154,7 +156,7 @@ def poll_forever(on_music, on_redo, on_text=None, before=None, after=None):
             ups = _api("getUpdates", offset=off, timeout=50, allowed_updates=json.dumps(["callback_query", "message"]))
         except Exception as e:  # network hiccups: back off and retry
             print("poll error:", redact(str(e))[:200], flush=True)
-            time.sleep(15)
+            time.sleep(5)
             continue
         if ups and before:
             try:

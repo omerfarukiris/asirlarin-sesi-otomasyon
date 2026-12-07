@@ -291,3 +291,5 @@ RuntimeError: senarist failed:
 2026-12-06 21:57:30 image 8 QA fail: ['Sol altta ışık saçan, beyaz cübbeli bir insan figürü var. Tarifte yok; kutsal kişi (peygamber/sahabe) gibi algılanıyor ve insan bedeni/silueti olarak çizilmiş, bu kutsal kişi kuralını ihlal ediyor.', 'Ordunun ortasında anlamsız parlayan ışık noktaları var; tarifte yok, dikkati dağıtıyor.']
 2026-12-06 21:57:59 image 11 QA fail: ['Soldaki geminin önünde parlayan, beyaz-ışıklı bir insan silueti (hayalet gibi bir figür) var. Tarifte böyle bir şey yok ve kutsal bir kişinin silueti gibi algılanabilir; kutsal kişi kuralını ihlal ediyor.', 'Sağdaki kalabalıkta bazı figürler yandan görünüyor; yüzleri tam seçilmiyor ama sınırda.']
 2026-12-06 23:24:35 yedek tetikleme (son çalıştırma 4751s önce)
+2026-12-07 11:54:07 bot started
+2026-12-07 11:54:32 yedek tetikleme (son çalıştırma 31303s önce)
