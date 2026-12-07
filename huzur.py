@@ -13,6 +13,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -549,6 +550,28 @@ def get_script(sp, run: Path, force=False):
     return script
 
 
+def restore_images(item_id, run: Path):
+    """A video made before but whose record was lost (8 Dec 2026: a cloud run made 4 videos, then could not
+    save the queue) is made again from its stored pictures (`{id}_gorseller.tar`): no new Gemini images."""
+    if list(run.glob("s*.png")) or shutil.which("gh") is None:
+        return
+    name = f"{item_id}_gorseller.tar"
+    try:
+        r = _gh("download", ASSET_TAG, "-p", name, "-D", str(run), "--clobber", check=False)
+        tar = run / name
+        if r.returncode != 0 or not tar.exists():
+            return
+        import tarfile
+        with tarfile.open(tar) as tf:
+            tf.extractall(run, filter="data")
+        tar.unlink()
+        for f in run.glob("s*_kod.*"):  # code scenes are re-drawn with the current map/card look
+            f.unlink()
+        log(f"görseller yedekten alındı: {name}")
+    except Exception as e:  # noqa: BLE001
+        log(f"görsel yedeği alınamadı ({name}): {e}")
+
+
 def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     from media.render import render
     sp = slot_plan(date, slot)
@@ -556,6 +579,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     run.mkdir(parents=True, exist_ok=True)
     series = load_json(SERIES, {})
     log(f"produce {date} slot{slot}: {sp['series_title']} {sp['part']}/{sp['parts']}")
+    if not item_id:
+        restore_images(f"{date.isoformat()}-{slot}", run)
     script = get_script(sp, run, force=bool(item_id))
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
     prepare_kod(script)

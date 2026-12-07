@@ -51,12 +51,16 @@ def push(msg="durum"):
         # silently reverted newer code that way (7 Dec 2026).
         r = git("pull", "-q", "--rebase", "--autostash", "-X", "theirs")
         if r.returncode != 0:
+            print("rebase olmadı:", (r.stderr or r.stdout)[-600:], flush=True)
+            print(git("status", "-s").stdout[-1500:], flush=True)
             git("rebase", "--abort")
             import time
             time.sleep(5)
             continue
-        if git("push", "-q").returncode == 0:
+        p = git("push", "-q")
+        if p.returncode == 0:
             return True
+        print("push olmadı:", p.stderr[-400:], flush=True)
     return False
 
 
