@@ -959,5 +959,60 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
+  "title": "Ney Dinletisi-Yunus Emre Dizi Müziği (Dinlendiren Ney Sesi) #neysesi #neydinletisi",
+  "mood": "huzun",
+  "heard": "Keman, akordeon, ritim ve vokal mırıltıları içeren hüzünlü ve epik enstrümantal müzik",
+  "starts": [
+   0,
+   24,
+   59,
+   84,
+   120
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 24,
+    "tur": "giriş",
+    "not": "Sakin keman solosu ve atmosferik ritim"
+   },
+   {
+    "bas": 24,
+    "bit": 59,
+    "tur": "enstrümantal",
+    "not": "Akordeon ve keman ile ana temanın sunumu"
+   },
+   {
+    "bas": 59,
+    "bit": 84,
+    "tur": "mırıltı/koro",
+    "not": "Vokal mırıltılarla birleşen duygusal melodi"
+   },
+   {
+    "bas": 84,
+    "bit": 120,
+    "tur": "nakarat",
+    "not": "Yüksek duygu yüküyle çalınan enstrümantal ana tema"
+   },
+   {
+    "bas": 120,
+    "bit": 144,
+    "tur": "enstrümantal",
+    "not": "Hüzünlü keman solosu geçişi"
+   },
+   {
+    "bas": 144,
+    "bit": 183,
+    "tur": "çıkış",
+    "not": "Vokal mırıltılı ve görkemli kapanış"
+   }
+  ],
+  "length": 184,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
