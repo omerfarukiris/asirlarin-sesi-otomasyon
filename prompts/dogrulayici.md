@@ -21,6 +21,7 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - Her ~5–6 sn'ye 1 sahne; en fazla `yeni_resim_hakki` (yoksa 4) sahnede `image_prompt` dolu, diğerleri `reuse` ile önceki bir sahneye bağlı ve `close_*` hareketli.
    - 1. sahne yeni resim; `reuse` hep daha önceki bir sahneyi gösteriyor.
    - Başlık en fazla 22 karakter.
+   - `kod` alanı olan sahne (harita / sayı kartı) varsa: harita noktalarının koordinatlarını, sırasını, adlarını ve yıllarını; sayı kartının sayısını ve alt satırlarını kaynaktan kontrol et. Yanlışsa düzelt, kesin değilse `yil`'i boşalt ya da `kod` alanını tamamen çıkar. `kod` alanını gerekmedikçe silme.
    - Rakamlar anlatımda yazıyla yazılmış.
 5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle. Kaynakların doğruladığını kesin, rivayet ya da tartışmalı olanı "kaynaklara göre" / "rivayete göre" diye ver; tartışmalı gerekçeyi kesin gerçek gibi sunma. Aynı adı taşıyan farklı kişileri karıştırma (ör. 1254'te öldürülen Faris ed-Din Aktay ile 1260'ta çadırda konuşan emîr Aktay farklı kişilerdir).
 6. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" bölümde en fazla 1 kez; daha fazla tartışmalı ayrıntı varsa onu çıkar.

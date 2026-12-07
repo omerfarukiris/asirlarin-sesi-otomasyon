@@ -1,0 +1,13 @@
+{
+  "name": "kodsahne",
+  "private": true,
+  "type": "module",
+  "description": "Kodla çizilen sahneler (harita, sayı kartı) — hyperframes ile videoya çevrilir",
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "gsap": "3.15.0",
+    "hyperframes": "0.10.20",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

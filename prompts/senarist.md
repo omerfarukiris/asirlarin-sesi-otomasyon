@@ -104,6 +104,15 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - Yüz dönmez, yeni kişi eklenmez.
 - Yazı, diyalog ve müzik olmaz.
 
+**`kod`** (kodla çizilen sahne: harita ya da sayı kartı; resim harcamaz):
+- Hikâyede **gerçek bir yolculuk/sefer/göç** varsa (şehirden şehre ordu, hicret, sürgün) **1 sahne** harita olabilir. Hikâyede akılda kalacak **tek bir çarpıcı sayı** varsa (yıl, süre, asker sayısı, mesafe) **1 sahne** sayı kartı olabilir. Zorunlu değil: uygun değilse hiç koyma. Bölüm başına en fazla 1 harita + 1 sayı kartı; 1. sahnede asla.
+- O sahnenin anlatımı haritayı/sayıyı anlatsın ("İstanbul'dan çıkan ordu, Mercidabık'ta Memlüklerle karşılaşıyor."). Sahne `reuse` ile önceki bir resme bağlanır (`image_prompt` boş); klip yapılamazsa o yakın çekim gösterilir.
+- Harita: `{"tur": "harita", "baslik": "YAVUZ'UN SEFERİ", "alt": "1516 – 1517", "noktalar": [{"ad": "İstanbul", "yil": "", "lon": 28.98, "lat": 41.01}, {"ad": "Mercidabık", "yil": "1516", "lon": 37.32, "lat": 36.53}]}`
+  - 2–5 nokta, yolculuk sırasıyla; rota bu sırayla çizilir. Koordinatlar gerçek (ondalık derece; batı boylamı eksi). Birbirine ~1 dereceden yakın iki nokta koyma.
+  - Ad o dönemin Türkçe adı (Konstantiniyye, Kurtuba, Kudüs); `yil` sadece kesin biliniyorsa. `baslik` en fazla 22 karakter.
+- Sayı kartı: `{"tur": "sayi", "ust": "TAHTTA KALDIĞI SÜRE", "sayi": 8, "birim": "YIL", "alt": "1512 – 1520", "alt2": "Yavuz Sultan Selim'in saltanatı"}`
+  - `sayi` rakamla (anlatımda yine yazıyla). Kesin olmayan sayı ("yüz bin kişilik ordu" gibi tartışmalı rakamlar) için sayı kartı kullanma.
+
 **Vurgu ve manşet:** `headline`, `accent` ve `vurgu` alanlarını boş bırak; ayrı bir vurgu editörü (prompts/manset.md) ölçülü vurguyu sonradan ekler. Seslendirmede `[pause]` sadece gerçekten önemli kelimeden önce, bölüm başına en fazla 3 kez.
 
 **`motion` ve `fx`:**
@@ -133,7 +142,9 @@ Akademik ders ya da hızlı biyografi özeti değil.
     {"narration": "[calm] Gırnata'nın kapısında bir sultan, şehrin anahtarlarını uzatıyor...", "image_prompt": "...", "motion": "push_in",
      "focus": [0.6, 0.45], "fx": ["embers", "mist"], "lights": [], "veo": false, "veo_prompt": ""},
     {"narration": "...", "reuse": 1, "image_prompt": "", "motion": "close_in",
-     "focus": [0.7, 0.3], "fx": ["embers"], "lights": [], "veo": false, "veo_prompt": ""}
+     "focus": [0.7, 0.3], "fx": ["embers"], "lights": [], "veo": false, "veo_prompt": ""},
+    {"narration": "...", "reuse": 1, "image_prompt": "", "motion": "close_in", "focus": [0.5, 0.5], "fx": [], "lights": [],
+     "veo": false, "veo_prompt": "", "kod": {"tur": "harita", "baslik": "...", "alt": "...", "noktalar": [{"ad": "...", "yil": "", "lon": 0.0, "lat": 0.0}]}}
   ],
   "caption": "...",
   "sources": ["kaynak adı / url"],

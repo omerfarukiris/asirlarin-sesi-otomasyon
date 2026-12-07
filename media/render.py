@@ -337,6 +337,34 @@ def read_veo(path, speed=0.92):
     return frames, speed
 
 
+class ClipReader:
+    """A code-drawn scene clip (map / number card, media/kod_sahne.py), read frame by frame as the render
+    moves forward (memory stays small); before its start it shows frame 0, after its end it holds the last."""
+
+    def __init__(self, path):
+        self.path, self.p, self.i, self.cur = path, None, -1, None
+
+    def _next(self):
+        if self.p is None:
+            self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(self.path), "-vf",
+                                       f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+                                       "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE,
+                                      stderr=subprocess.DEVNULL)  # closed early when the scene ends: no noise
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) < W * H * 3:
+            return False
+        self.cur = np.frombuffer(b, np.uint8).reshape(H, W, 3).astype(np.float32)
+        self.i += 1
+        return True
+
+    def frame(self, k):
+        while self.i < max(0, k) and self._next():
+            pass
+        if self.cur is None and not self._next():
+            raise RuntimeError(f"clip unreadable: {self.path}")
+        return self.cur
+
+
 def sharp_upscale(im):
     """The budget model draws 768x1376; the video is 1080x1920 and the camera zooms in up to ~1.3x.
     Upscale to ~1.4x the frame with Lanczos and a light unsharp mask, so close-ups stay crisp (free)."""
@@ -356,10 +384,13 @@ class Scene:
         self.veo = None
         if sc.get("veo") and (base / sc["veo"]).exists():
             self.veo, self.speed = read_veo(base / sc["veo"])
+        self.clip = ClipReader(base / sc["clip"]) if sc.get("clip") and (base / sc["clip"]).exists() else None
         self.fx = SceneFX(sc.get("fx"), sc.get("lights"))
         self.seed = sum(map(ord, sc["image"])) % 4
 
     def frame(self, t):
+        if self.clip:  # code-drawn map / number card: real time, no camera moves or particles on top
+            return self.clip.frame(int((t - self.start) * FPS))
         if self.veo:
             vt = 0.2 + (t - self.start) * self.speed
             i = int(vt * FPS)

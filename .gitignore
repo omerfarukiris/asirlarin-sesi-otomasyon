@@ -21,3 +21,4 @@ data/music/cache/
 data/music/ekle/
 runs/**/voice_raw.mp3
 *.tar
+node_modules/

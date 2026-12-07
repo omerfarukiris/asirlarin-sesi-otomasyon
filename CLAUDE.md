@@ -66,3 +66,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 ## Bütçe (7 Ara 2026)
 - Gemini bakiyesi 31 Aralık'a kadar yetmeli: ucuz model (flash-lite) + `render.sharp_upscale` + `budget.max_new_images()` (video başı yeni resim hakkı, şu an ~3).
 - `tools/veri_esitle.py` asla `reset --soft` yapmaz (eski kodlu bulut kopyası yeni kodu geri almıştı).
+
+## Kodla çizilen sahneler (7 Ara 2026, kullanıcı onayı)
+- Senarist uygun bölümde 1 sahneye `kod` yazar: **harita** (2–5 nokta, rota sırayla çizilir) ya da **sayı kartı** (sayı sayarak büyür). Bölüm başına en fazla 1+1, 1. sahnede asla; doğrulayıcı koordinat/yıl/sayıyı kontrol eder.
+- `media/kod_sahne.py` + `media/kodsahne/sahne.mjs` (hyperframes 0.10.20, Apache-2.0; harita verisi world-atlas/Natural Earth). Gemini harcamaz.
+- Akış: `prepare_kod` (sahne `reuse` yakın çekime bağlanır = yedek) → ses zamanlanır → `make_kod_clips` sahne süresinde klip üretir → `render` klibi gerçek zamanlı oynatır (`ClipReader`). Hata olursa sahne yakın çekimle devam eder.
+- Bulutta Node 24; paketler ve hyperframes'in Chrome'u sadece kod sahnesi gerektiğinde kurulur (`kod_sahne.install`).
+- Mevcut senaryolar yeniden yazılmadı (`SCRIPT_RULES` aynı); yalnızca yeni yazılan senaryolar kullanır.

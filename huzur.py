@@ -157,6 +157,7 @@ def edit_flow(script, sp, prev_summary):
                 a["narration"] = b["narration"]
             new = dict(script, summary=new.get("summary", script.get("summary")))
         log(f"flow edit: {'; '.join(out.get('diagnosis', []))[:300]}")
+        keep_kod(script, new)
         return new
     except Exception as e:
         log(f"flow edit skipped: {e}")
@@ -213,6 +214,7 @@ def write_script(sp, prev_summary):
         chk = run_role("dogrulayici", json.dumps(script, ensure_ascii=False),
                        tools=("WebSearch", "WebFetch"), timeout=1500)
         if chk.get("ok"):
+            keep_kod(script, chk["script"])
             script = chk["script"]
             script["_factcheck"] = {"changes": chk.get("changes", []), "sources": chk.get("sources_checked", [])}
             return script
@@ -220,6 +222,65 @@ def write_script(sp, prev_summary):
         script = edit_flow(run_role("senarist", task + f"\n\nÖnceki taslak reddedildi: {chk.get('reason')}",
                                     timeout=900), sp, prev_summary)
     raise RuntimeError("script failed fact-check twice")
+
+
+def keep_kod(old, new):
+    """An editor that returns the script without a scene's `kod` (map / number card) loses it by accident:
+    put it back by scene index when the layout is the same (an editor that rewrote it keeps its own)."""
+    a, b = old.get("scenes") or [], new.get("scenes") or []
+    if len(a) == len(b):
+        for x, y in zip(a, b):
+            if x.get("kod") and "kod" not in y:
+                y["kod"] = x["kod"]
+
+
+def prepare_kod(script):
+    """Code-drawn scenes (7 Dec 2026): at most one map and one number card, never scene 1. Such a scene needs
+    no new painting; its fallback (if the clip cannot be made) is a close-up of the nearest earlier painting."""
+    from media import kod_sahne
+    scenes, seen = script["scenes"], set()
+    for i, sc in enumerate(scenes):
+        kod = sc.get("kod")
+        if not kod:
+            continue
+        if i == 0 or not kod_sahne.valid(kod) or kod.get("tur") in seen:
+            log(f"kod sahnesi {i + 1} atlandı: {str(kod)[:80]}")
+            sc.pop("kod", None)
+            continue
+        seen.add(kod["tur"])
+        if sc.get("image_prompt") or not sc.get("reuse"):
+            src = max((k for k in range(i) if not scenes[k].get("kod") and scenes[k].get("image_prompt")
+                       and not scenes[k].get("reuse")), default=0)
+            sc.update(reuse=src + 1, image_prompt="", motion="close_in", veo=False)
+            sc.pop("image", None)
+
+
+def make_kod_clips(script, sb, run: Path):
+    """Render each code scene's clip to the scene's length (after the voice is timed) and point the storyboard
+    at it. Any failure only logs: the scene then shows its fallback close-up."""
+    kods = [(i, sc["kod"]) for i, sc in enumerate(script["scenes"]) if sc.get("kod")]
+    if not kods:
+        return
+    from media import kod_sahne
+    from media.render import XF
+    changed = False
+    for i, kod in kods:
+        s = sb["scenes"][i]
+        secs = round(s["end"] - s["start"] + 2 * XF + 0.2, 2)
+        out = run / f"s{i + 1}_kod.mp4"
+        spec = run / f"s{i + 1}_kod.json"
+        want = json.dumps({"kod": kod, "sn": secs}, ensure_ascii=False, sort_keys=True)
+        try:
+            if not (out.exists() and spec.exists() and spec.read_text() == want):
+                kod_sahne.make_clip(kod, out, secs)
+                spec.write_text(want)
+            s.update(clip=out.name, headline="")
+            changed = True
+            log(f"kod sahnesi {i + 1}: {kod['tur']} {secs} sn")
+        except Exception as e:  # noqa: BLE001 — a code scene must never stop a video
+            log(f"kod sahnesi {i + 1} yapılamadı, resimle devam: {e}")
+    if changed:
+        save_json(run / "storyboard.json", sb)
 
 
 def cap_new_images(script, limit):
@@ -476,7 +537,7 @@ def get_script(sp, run: Path, force=False):
     script = write_script(sp, prev)
     script["_plan_key"] = key
     script["_kural"] = SCRIPT_RULES
-    for pat in ("s*.png", "s*_veo.mp4", "voice.mp3", "voice.json"):
+    for pat in ("s*.png", "s*_veo.mp4", "s*_kod.*", "voice.mp3", "voice.json"):
         for f in run.glob(pat):
             f.unlink()
     save_json(run / "script.json", script)
@@ -496,6 +557,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     log(f"produce {date} slot{slot}: {sp['series_title']} {sp['part']}/{sp['parts']}")
     script = get_script(sp, run, force=bool(item_id))
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
+    prepare_kod(script)
     save_json(run / "script.json", script)
     if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
         from media import budget
@@ -504,7 +566,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
         make_images(script, run)
     make_veo(script, run, part=sp["part"], slot=slot)
     save_json(run / "script.json", script)
-    build_storyboard(script, run)
+    sb = build_storyboard(script, run)
+    make_kod_clips(script, sb, run)
     video = run / "reel.mp4"
     voice_only = run / "reel_voice.mp4"
     render(run / "storyboard.json", voice_only)
@@ -558,7 +621,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
             import tarfile
             tar = run / f"{item['id']}_gorseller.tar"
             with tarfile.open(tar, "w") as tf:
-                for f in sorted(run.glob("s*.png")) + sorted(run.glob("s*_veo.mp4")) + [run / "script.json"]:
+                for f in (sorted(run.glob("s*.png")) + sorted(run.glob("s*_veo.mp4")) + sorted(run.glob("s*_kod.*"))
+                          + [run / "script.json"]):
                     tf.add(f, arcname=f.name)
             asset_put(tar, tar.name)
             item["images_asset"] = tar.name

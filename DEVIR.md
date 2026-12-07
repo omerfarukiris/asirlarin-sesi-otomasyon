@@ -50,7 +50,7 @@ Bu dosya, uzayan önceki sohbetin özetidir. Kalıcı kurallar `CLAUDE.md` dosya
 
 ## Açık işler
 - [ ] Seride **duyguya göre yükselen müzik** otomatik olsun: 1. bölüm hüzün → son bölüm zafer. `media/mix.py` + `series_music`.
-- [ ] **Kodla çizilen sahneler:** animasyonlu harita (deneme: `scratchpad/harita`) ve büyük sayı kartları ("80+ sene"). Kullanıcı ilgili; bedava görsel çeşitlilik.
+- [x] **Kodla çizilen sahneler** (7 Ara gece, kullanıcı onayladı): harita + sayı kartı akışa bağlandı (hyperframes). Ayrıntı `CLAUDE.md`. İlk bulut üretiminde Telegram önizlemesine ve loga bak ("kod sahnesi"): Node paketleri ve Chrome bulutta ilk kez kurulacak.
 - [ ] Ölçülü **ses efektleri** (Openverse CC0: deniz, rüzgâr, vuş). Lisans kontrolü: sadece CC0 / CC BY.
 - [ ] **YouTube Shorts:**
   - Kanal açık: @asirlarinsesitr.
