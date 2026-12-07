@@ -1014,5 +1014,41 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-vefa-sultan-dizi-muzikleri-zikir",
+  "title": "VEFA SULTAN DİZİ MÜZİKLERİ - ZİKİR",
+  "mood": "destan",
+  "heard": "Ney/duduk ve yaylılarla başlayıp görkemli koro ve orkestra ile yükselen, ud/kanun solo ile biten epik fon müziği",
+  "starts": [
+   0,
+   10,
+   30,
+   60
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 30,
+    "tur": "enstrümantal",
+    "not": "Ney ve yaylı çalgılar ile hüzünlü ve mistik giriş"
+   },
+   {
+    "bas": 30,
+    "bit": 127,
+    "tur": "mırıltı/koro",
+    "not": "Görkemli koro, ritmik davullar ve senfonik yükseliş"
+   },
+   {
+    "bas": 127,
+    "bit": 164,
+    "tur": "enstrümantal",
+    "not": "Geleneksel ud/kanun taksimi ile dingin ve huzurlu çıkış"
+   }
+  ],
+  "length": 165,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
