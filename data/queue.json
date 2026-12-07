@@ -1221,7 +1221,7 @@
   },
   "video_asset": "2026-12-08-1.mp4",
   "images_asset": "2026-12-08-1_gorseller.tar",
-  "tg_message_id": 128,
+  "tg_message_id": 130,
   "music_tried": [
    "u-bars-manco-gulpembe",
    "u-elif-dedim-kurtlar-vadisi",
@@ -1241,43 +1241,49 @@
   "video": "runs/2026-12-08/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nMekke'nin en şık genci, bedenini örtmeye bile yetmeyen bir kumaşla toprağa verildi.\n\nMus'ab bin Umeyr (r.a.), Uhud'da Müslüman ordusunun sancaktarıydı. Okçular tepeyi bırakıp saflar dağılınca sancağı bırakmadı ve şehit düştü. Habbab bin Eret'in anlattığına göre, geride kalan tek örtü başını örtse ayaklarını, ayaklarını örtse başını açıkta bırakıyordu (Buhârî).\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#MusabBinUmeyr #Uhud #Sahabe #İslamTarihi #AsrıSaadet #Şehit #AsırlarınSesi",
   "music": {
-   "audio_id": "u-",
-   "title": "الناس للناس",
+   "audio_id": "u-elif-dedim-kurtlar-vadisi",
+   "title": "Elif Dedim - Kurtlar Vadisi",
    "mood": "huzun",
-   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+   "heard": "Akustik gitar, ney ve duygu yüklü erkek vokal içeren hüzünlü Türk halk müziği icrası.",
    "starts": [
     0,
-    13,
-    37,
-    50
+    33,
+    119,
+    232
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 13,
+     "bit": 33,
      "tur": "giriş",
-     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+     "not": "Akustik gitar ile yumuşak ve sakin enstrümantal başlanğıç"
     },
     {
-     "bas": 13,
-     "bit": 37,
-     "tur": "enstrümantal",
-     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+     "bas": 33,
+     "bit": 119,
+     "tur": "sözlü kıta",
+     "not": "Erkek vokal ilk kıta (Elif dedim...)"
     },
     {
-     "bas": 37,
-     "bit": 50,
+     "bas": 119,
+     "bit": 147,
      "tur": "enstrümantal",
-     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+     "not": "Derin ve duygusal ney solosunun girdiği ara bölüm"
     },
     {
-     "bas": 50,
-     "bit": 102,
-     "tur": "enstrümantal",
-     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+     "bas": 147,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "İkinci vokal kıtası (Elif noktalandı...)"
+    },
+    {
+     "bas": 232,
+     "bit": 295,
+     "tur": "çıkış",
+     "not": "Hüzünlü ney solosu ve gitar ile enstrümantal kapanış"
     }
    ],
-   "length": 102,
+   "length": 295,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
@@ -1325,10 +1331,11 @@
   },
   "video_asset": "2026-12-08-1p2.mp4",
   "images_asset": "2026-12-08-1p2_gorseller.tar",
-  "tg_message_id": 126,
+  "tg_message_id": 129,
   "music_tried": [
    "u-bars-manco-gulpembe",
-   "u-"
+   "u-",
+   "u-elif-dedim-kurtlar-vadisi"
   ]
  },
  {
