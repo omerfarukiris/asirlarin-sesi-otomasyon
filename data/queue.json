@@ -1137,53 +1137,47 @@
   "video": "runs/2026-12-08/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nMekke'nin en şık genci neden ipeği bırakıp yamalı elbiseyi seçti?\n\nMus'ab bin Umeyr, Mekke'nin varlıklı bir ailesinin şımartılan oğluydu. Erkam'ın evinde gizlice Müslüman olunca annesi onu evde hapsetti. Habeşistan'a hicret etti ve döndüğünde eski hayatından geriye hiçbir şey kalmamıştı.\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#asırlarınsesi #islamtarihi #sahabe #musabbinumeyr #asrısaadet #hicret #tarih #reels",
   "music": {
-   "audio_id": "u-elif-dedim-kurtlar-vadisi",
-   "title": "Elif Dedim - Kurtlar Vadisi",
+   "audio_id": "u-",
+   "title": "الناس للناس",
    "mood": "huzun",
-   "heard": "Akustik gitar, ney ve duygu yüklü erkek vokal içeren hüzünlü Türk halk müziği icrası.",
+   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
    "starts": [
     0,
-    33,
-    119,
-    232
+    13,
+    37,
+    50
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 33,
+     "bit": 13,
      "tur": "giriş",
-     "not": "Akustik gitar ile yumuşak ve sakin enstrümantal başlanğıç"
+     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
     },
     {
-     "bas": 33,
-     "bit": 119,
-     "tur": "sözlü kıta",
-     "not": "Erkek vokal ilk kıta (Elif dedim...)"
-    },
-    {
-     "bas": 119,
-     "bit": 147,
+     "bas": 13,
+     "bit": 37,
      "tur": "enstrümantal",
-     "not": "Derin ve duygusal ney solosunun girdiği ara bölüm"
+     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
     },
     {
-     "bas": 147,
-     "bit": 232,
-     "tur": "sözlü kıta",
-     "not": "İkinci vokal kıtası (Elif noktalandı...)"
+     "bas": 37,
+     "bit": 50,
+     "tur": "enstrümantal",
+     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
     },
     {
-     "bas": 232,
-     "bit": 295,
-     "tur": "çıkış",
-     "not": "Hüzünlü ney solosu ve gitar ile enstrümantal kapanış"
+     "bas": 50,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
     }
    ],
-   "length": 295,
+   "length": 102,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
-   "start": 0.0,
+   "start": 37.0,
    "embedded": true
   },
   "state": "sent",
@@ -1227,10 +1221,11 @@
   },
   "video_asset": "2026-12-08-1.mp4",
   "images_asset": "2026-12-08-1_gorseller.tar",
-  "tg_message_id": 127,
+  "tg_message_id": 128,
   "music_tried": [
    "u-bars-manco-gulpembe",
-   "u-elif-dedim-kurtlar-vadisi"
+   "u-elif-dedim-kurtlar-vadisi",
+   "u-"
   ]
  },
  {
