@@ -347,19 +347,25 @@ def record_voice(script, run: Path):
 
 
 def add_headlines(script, run: Path):
-    """Older scripts have no kinetic headlines: let the headline writer fill them in once."""
-    if all(sc.get("headline") for sc in script["scenes"]):
+    """Emphasis editor (prompts/manset.md, 7 Dec 2026): 0-2 gold words per scene and a big headline only on
+    the hook and at most two turning points. Owner: "gereksiz vurgudan uzak dur, yerinde vurgu çok etkili"."""
+    if all("vurgu" in sc for sc in script["scenes"]):
         return
     from agents.llm import run_role
     try:
-        out = run_role("manset", json.dumps({"scenes": [{"narration": sc["narration"]} for sc in script["scenes"]]},
-                                            ensure_ascii=False), timeout=600)
-        for sc, h in zip(script["scenes"], out.get("headlines", [])):
-            sc.setdefault("headline", h.get("headline", ""))
-            sc.setdefault("accent", h.get("accent", "gold"))
+        out = run_role("manset", json.dumps({"scenes": [{"narration": spoken(sc["narration"])}
+                                                        for sc in script["scenes"]]}, ensure_ascii=False), timeout=600)
+        got = out.get("scenes") or out.get("headlines") or []
+        for i, (sc, h) in enumerate(zip(script["scenes"], got)):
+            sc["vurgu"] = [str(v) for v in (h.get("vurgu") or [])][:2]
+            sc["headline"] = h.get("headline", "") or ""
+            sc["accent"] = h.get("accent", "gold")
+        heads = [i for i, sc in enumerate(script["scenes"]) if sc.get("headline")]
+        for i in heads[3:]:  # never more than three big headlines
+            script["scenes"][i]["headline"] = ""
         save_json(run / "script.json", script)
-    except Exception as e:  # a missing headline must never stop a video
-        log(f"headlines failed: {e}")
+    except Exception as e:  # a missing emphasis must never stop a video
+        log(f"vurgu editörü başarısız: {e}")
 
 
 def build_storyboard(script, run: Path):
@@ -375,7 +381,7 @@ def build_storyboard(script, run: Path):
         scenes.append({"image": sc["image"], "veo": sc.get("veo_file"), "start": round(start, 2),
                        "motion": sc.get("motion", "drift"), "focus": sc.get("focus", [0.5, 0.5]),
                        "fx": sc.get("fx", []), "lights": sc.get("lights", []),
-                       "headline": sc.get("headline", ""), "accent": sc.get("accent", "gold"),
+                       "headline": sc.get("headline", ""), "accent": sc.get("accent", "gold"), "vurgu": sc.get("vurgu", []),
                        "trans": sc.get("trans")})
     for a, b in zip(scenes, scenes[1:]):
         a["end"] = b["start"]

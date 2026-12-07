@@ -104,7 +104,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - Yüz dönmez, yeni kişi eklenmez.
 - Yazı, diyalog ve müzik olmaz.
 
-**`headline` ve `accent`** (her sahnede): ekranın üstündeki kinetik manşet, biçim `"ÜST | ALT"`, toplam 2–5 kelime, anlatımdan alınır (ör. "UHUD'DA | ARKADAN VURDU"). ALT vurucu kısımdır ve anlatıcı o kelimeyi söylerken çıkar. `accent`: ölüm/savaş/ihanet anında `"red"`, yoksa `"gold"`.
+**Vurgu ve manşet:** `headline`, `accent` ve `vurgu` alanlarını boş bırak; ayrı bir vurgu editörü (prompts/manset.md) ölçülü vurguyu sonradan ekler. Seslendirmede `[pause]` sadece gerçekten önemli kelimeden önce, bölüm başına en fazla 3 kez.
 
 **`motion` ve `fx`:**
 - Ardışık iki sahnede aynı `motion` kullanılmaz.

@@ -199,7 +199,8 @@ def _wrap(words, maxw):
     return lines
 
 
-def render_sub(words, active):
+def render_sub(words, keys=()):
+    """One phrase, white; only the emphasis editor's key words in gold (no word-by-word karaoke)."""
     im = Image.new("RGBA", (W, 400), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     lines = _wrap(words, 900)
@@ -208,7 +209,7 @@ def render_sub(words, active):
         txt = " ".join(words[i] for i in ln)
         x = (W - FONT.getlength(txt)) / 2
         for i in ln:
-            d.text((x, y), words[i], font=FONT, fill=GOLD if i == active else WHITE, stroke_width=6, stroke_fill=INK)
+            d.text((x, y), words[i], font=FONT, fill=GOLD if i in keys else WHITE, stroke_width=6, stroke_fill=INK)
             x += FONT.getlength(words[i] + " ")
         y += 88
     return np.asarray(im, np.float32)
@@ -380,6 +381,29 @@ class Scene:
         return fr
 
 
+def _norm(s):
+    return s.replace("I", "ı").replace("İ", "i").lower().strip(".,!?;:'\"“”‘’…()")
+
+
+def key_indexes(ph, scenes, off):
+    """Indexes of the phrase's words that are the emphasis editor's gold words. A multi-word key ("yedi bin")
+    lights up only where its words follow each other, so "bin" in "Tarık bin Ziyad" stays white."""
+    keys = set()
+    norm = [_norm(w["w"]) for w in ph]
+    for i, w in enumerate(ph):
+        t = w["s"] + off
+        for sc in scenes:
+            if not (sc["start"] - 0.3 <= t < sc.get("end", 1e9) + 0.3):
+                continue
+            for v in sc.get("vurgu") or []:
+                parts = [p for p in _norm(v).split() if p]
+                if not parts or i + len(parts) > len(ph):
+                    continue
+                if all(len(p) >= 2 and norm[i + k].startswith(p[:5]) for k, p in enumerate(parts)):
+                    keys.update(range(i, i + len(parts)))
+    return keys
+
+
 def render(sb_path, out_path):
     sb_path = Path(sb_path)
     sb = json.loads(sb_path.read_text())
@@ -393,7 +417,8 @@ def render(sb_path, out_path):
     subs = []
     for ph in phrases(words):
         toks = [w["w"] for w in ph]
-        imgs = [render_sub(toks, k) for k in range(len(toks))]
+        keys = key_indexes(ph, sb["scenes"], off)
+        imgs = [render_sub(toks, keys)] * len(toks)
         starts = [w["s"] + off for w in ph]
         subs.append((ph[0]["s"] + off, ph[-1]["e"] + off, starts, imgs))
     card = text_card(sb.get("title", ""), sb.get("badge", ""))
