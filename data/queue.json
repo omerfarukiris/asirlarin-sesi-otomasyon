@@ -900,7 +900,7 @@
    "start": 37.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 94.7,
@@ -940,8 +940,13 @@
   "images_asset": "2026-12-07-2b_gorseller.tar",
   "tg_message_id": 111,
   "yanlis_yayin": "https://www.instagram.com/reel/Dgp0zUQBn_H/",
-  "publish_tries": 2,
-  "retry_after": "2026-12-07T19:55:38.273392+03:00"
+  "pending_container": {
+   "id": "18088845689557701",
+   "at": "2026-12-07T19:27:08.857085+03:00"
+  },
+  "media_id": "17902466703681787",
+  "permalink": "https://www.instagram.com/reel/Dgp2xI6BQDM/",
+  "published_at": "2026-12-07T19:27:48.819872+03:00"
  },
  {
   "id": "2026-12-07-2p2",
@@ -1039,7 +1044,9 @@
   },
   "video_asset": "2026-12-07-2p2.mp4",
   "images_asset": "2026-12-07-2p2_gorseller.tar",
-  "tg_message_id": 112
+  "tg_message_id": 112,
+  "publish_tries": 1,
+  "retry_after": "2026-12-07T20:01:32.814171+03:00"
  },
  {
   "id": "2026-12-07-2p3",

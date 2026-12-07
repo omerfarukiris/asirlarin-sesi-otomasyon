@@ -398,3 +398,14 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 19:25:38 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-07 19:25:38 publish failed (try 2): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
 2026-12-07 19:25:38 series stopped at 2026-12-07-2b (not published)
+2026-12-07 19:26:04 ig: container 18088845593557701: uploading 10 MB (720p tier 0)
+2026-12-07 19:26:42 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 19:26:43 ig: container 18088845689557701: uploading 5 MB (720p tier 1)
+2026-12-07 19:27:08 ig: upload complete, Instagram is processing
+2026-12-07 19:27:49 published 2026-12-07-2b -> https://www.instagram.com/reel/Dgp2xI6BQDM/
+2026-12-07 19:28:24 ig: container 18088845764557701: uploading 10 MB (720p tier 0)
+2026-12-07 19:29:03 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 19:29:16 ig: container 18088845905557701: uploading 7 MB (720p tier 1)
+2026-12-07 19:31:32 notify failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot***/sendMessage (Caused by NameResolutionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to resolve 'api.telegram.org' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-12-07 19:31:32 publish failed (try 1): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v23.0/18088845905557701?fields=video_status&access_token=*** (Caused by NameResolutionError("HTTPSConnection(host='graph.facebook.com', port=443): Failed to resolve 'graph.facebook.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-12-07 19:31:32 series stopped at 2026-12-07-2p2 (not published)
