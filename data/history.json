@@ -73,5 +73,21 @@
   "mood": "umut",
   "music_id": "u-onbesliler-dizi-muzikleri-artovali",
   "media_id": "18109603853455670"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2",
+  "series_id": "alparslan-malazgirt",
+  "part": 1,
+  "title": "KEFENİYLE SAVAŞA ÇIKTI",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "duygusal_an",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "music_id": "u-",
+  "music_start": 37.0,
+  "media_id": "18105553961688246"
  }
 ]

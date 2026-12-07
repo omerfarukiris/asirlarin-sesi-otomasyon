@@ -854,7 +854,7 @@
   "series_id": "alparslan-malazgirt",
   "part": 1,
   "parts": 3,
-  "video": "runs/2026-12-07/slot2/reel.mp4",
+  "video": "runs/2026-12-07/slot2_alparslan/reel_ig0.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nBir sultan neden savaşa kendi kefenini giyerek çıkar?\n26 Ağustos 1071, Cuma. Malazgirt ovasında Alparslan, Romen Diyojen'e barış teklif etti ama reddedildi. İmamı Ebu Nasr el-Buhari'nin tavsiyesiyle savaşı cuma namazı vaktine bıraktı, beyazlar giyip hanut süründü ve dönmek isteyenlere izin verdi.\nSeri: Alparslan ve Malazgirt — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n#Malazgirt #Alparslan #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
   "music": {
    "audio_id": "u-",
@@ -938,7 +938,8 @@
   },
   "video_asset": "2026-12-07-2b.mp4",
   "images_asset": "2026-12-07-2b_gorseller.tar",
-  "tg_message_id": 111
+  "tg_message_id": 111,
+  "yanlis_yayin": "https://www.instagram.com/reel/Dgp0zUQBn_H/"
  },
  {
   "id": "2026-12-07-2p2",
