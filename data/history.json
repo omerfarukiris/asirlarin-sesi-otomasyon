@@ -73,37 +73,5 @@
   "mood": "umut",
   "music_id": "u-onbesliler-dizi-muzikleri-artovali",
   "media_id": "18109603853455670"
- },
- {
-  "date": "2026-12-07",
-  "slot": "1",
-  "series_id": "tarik-endulus",
-  "part": 1,
-  "title": "TARIK'IN DAĞI",
-  "category": "fetih",
-  "era": "Emevi",
-  "hook_type": "tarih_yer",
-  "structure": "karar_ani",
-  "palette": "altin_safak",
-  "mood": "destan",
-  "music_id": "u-feat-sufism-home",
-  "music_start": 0.0,
-  "media_id": "18203774203388721"
- },
- {
-  "date": "2026-12-07",
-  "slot": "1p2",
-  "series_id": "tarik-endulus",
-  "part": 2,
-  "title": "DENİZ ARKANIZDA",
-  "category": "fetih",
-  "era": "Emevi",
-  "hook_type": "alinti",
-  "structure": "kronolojik",
-  "palette": "kizil_savas",
-  "mood": "destan",
-  "music_id": "u-feat-sufism-home",
-  "music_start": 293.0,
-  "media_id": "18121842745815281"
  }
 ]

@@ -1123,5 +1123,485 @@
   "video_asset": "2026-12-07-2p3.mp4",
   "images_asset": "2026-12-07-2p3_gorseller.tar",
   "tg_message_id": 113
+ },
+ {
+  "id": "2026-12-08-1",
+  "date": "2026-12-08",
+  "slot": "1",
+  "publish_at": "2026-12-08 12:00",
+  "slot_label": "08.12 12:00",
+  "title": "Mus'ab bin Umeyr: İpekten Kefene 1/2",
+  "series_id": "musab-kefen",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-08/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nMekke'nin en şık genci neden ipeği bırakıp yamalı elbiseyi seçti?\n\nMus'ab bin Umeyr, Mekke'nin varlıklı bir ailesinin şımartılan oğluydu. Erkam'ın evinde gizlice Müslüman olunca annesi onu evde hapsetti. Habeşistan'a hicret etti ve döndüğünde eski hayatından geriye hiçbir şey kalmamıştı.\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#asırlarınsesi #islamtarihi #sahabe #musabbinumeyr #asrısaadet #hicret #tarih #reels",
+  "music": {
+   "audio_id": "u-bars-manco-gulpembe",
+   "title": "Barış Manço - Gülpembe",
+   "mood": "huzun",
+   "heard": "Duygusal akustik gitar, keman ve erkek vokal",
+   "starts": [
+    0,
+    27,
+    119,
+    200
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 27,
+     "tur": "giriş",
+     "not": "Sakin ve duru akustik gitar arpej girişi"
+    },
+    {
+     "bas": 27,
+     "bit": 48,
+     "tur": "enstrümantal",
+     "not": "Duygusal keman melodisinin eklenişi"
+    },
+    {
+     "bas": 48,
+     "bit": 119,
+     "tur": "sözlü kıta",
+     "not": "Yumuşak erkek vokal ve gitar eşliği"
+    },
+    {
+     "bas": 119,
+     "bit": 200,
+     "tur": "nakarat",
+     "not": "Duygusal nakarat bölümü ve keman eşliği"
+    },
+    {
+     "bas": 200,
+     "bit": 327,
+     "tur": "enstrümantal",
+     "not": "Zengin gitar ritmi üzerine hüzünlü keman solosu"
+    },
+    {
+     "bas": 327,
+     "bit": 353,
+     "tur": "sözlü kıta",
+     "not": "Vokal tekrarı (Güz yağmurlarıyla)"
+    },
+    {
+     "bas": 353,
+     "bit": 505,
+     "tur": "nakarat",
+     "not": "Yüksek duygu yüklü ana nakarat tekrarı"
+    },
+    {
+     "bas": 505,
+     "bit": 511,
+     "tur": "çıkış",
+     "not": "Sönümlenen son akorlar"
+    }
+   ],
+   "length": 311,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 27.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 78.6,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-08",
+   "slot": "1",
+   "series_id": "musab-kefen",
+   "series_title": "Mus'ab bin Umeyr: İpekten Kefene",
+   "part": 1,
+   "parts": 2,
+   "topic": "Mekke: Mekke'nin en şık genci Mus'ab, Müslüman olduğu için annesi tarafından evde hapsediliyor ve bütün servetini geride bırakıyor",
+   "ana_soru": "Mekke'nin en zengin gençlerinden biri neden her şeyini bıraktı?",
+   "beats": "1) Mus'ab'ın kokusu geçtiği sokakta kalan, en pahalı elbiseleri giyen genç olarak bilinmesi → 2) Erkam'ın evinde gizlice Müslüman olması → 3) Osman bin Talha'nın onu namaz kılarken görüp ailesine haber vermesi → 4) Annesinin onu bağlayıp evde hapsetmesi, Mus'ab'ın dönmemesi → 5) Habeşistan'a hicret etmesi ve oradan dönüşü → 6) Yamalı elbisesiyle görülünce sahabenin onun eski hâlini hatırlaması",
+   "baglam": "Mus'ab, Mekke'nin varlıklı bir ailesinin şımartılmış oğluydu. Annesi Hunâs ona en güzel kumaşları, en pahalı kokuları alıyordu. İslam'ı seçmek, bütün bu hayatı kaybetmek demekti.",
+   "quote": "Mus'ab'ı yamalı bir elbiseyle görünce eski bolluğunu hatırlayıp ağlandığı rivayeti (Tirmizî, Kıyâme)",
+   "kesin_rivayet": "Kesin: varlıklı ailesi, Erkam'ın evinde Müslüman olması, Habeşistan hicreti (İbn Sa'd, İbn Hişam). Rivayet: annesiyle geçen konuşmaların ayrıntıları ve yamalı elbise sahnesinin ayrıntıları.",
+   "question": "Her şeyini bırakan bu genci asıl sınav nerede bekliyordu?",
+   "baslangic_ani": "Bir oda, kapı dışarıdan kilitli; içeride ipek elbiseli bir genç, bileklerinde ip",
+   "bitis_ani": "Yamalı elbisesiyle Mekke'ye dönen Mus'ab, sahabe arasında. Açık soru: bu adamın sonu nasıl olacak?",
+   "category": "sahabe",
+   "era": "Asr-ı Saadet",
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "huzun"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "huzun",
+   "title": "İPEKTEN YAMAYA",
+   "summary": "Ana soru: Mekke'nin en zengin gençlerinden biri neden her şeyini bıraktı? Cevap: inancı için. Mus'ab Erkam'ın evinde gizlice Müslüman olur. Osman bin Talha onu namazda görüp ailesine haber verir; annesi dininden dönsün diye onu odaya kapatır, ama Mus'ab dönmez. Habeşistan'a hicret eder, Mekke'ye döndüğünde değişmiştir. Rivayete göre yamalı elbisesiyle Peygamber Efendimizi ağlatır. Açık soru: Onu asıl sınav nerede bekliyordu? Not: Tirmizî'deki yamalı elbise sahnesi mescidde geçer; yeri belirtilmeden, rivayet olarak verildi. Plandaki 'sahabe ağladı' bilgisi kaynağa göre 'Peygamber Efendimiz ağladı' diye düzeltildi. Ellerinin bağlandığı ayrıntısı temel kaynakta olmadığı için çıkarıldı."
+  },
+  "video_asset": "2026-12-08-1.mp4",
+  "images_asset": "2026-12-08-1_gorseller.tar",
+  "tg_message_id": 118
+ },
+ {
+  "id": "2026-12-08-1p2",
+  "date": "2026-12-08",
+  "slot": "1p2",
+  "publish_at": "2026-12-08 12:00",
+  "slot_label": "08.12 12:00",
+  "title": "Mus'ab bin Umeyr: İpekten Kefene 2/2",
+  "series_id": "musab-kefen",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-08/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nMekke'nin en şık genci, bedenini örtmeye bile yetmeyen bir kumaşla toprağa verildi.\n\nMus'ab bin Umeyr (r.a.), Uhud'da Müslüman ordusunun sancaktarıydı. Okçular tepeyi bırakıp saflar dağılınca sancağı bırakmadı ve şehit düştü. Habbab bin Eret'in anlattığına göre, geride kalan tek örtü başını örtse ayaklarını, ayaklarını örtse başını açıkta bırakıyordu (Buhârî).\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#MusabBinUmeyr #Uhud #Sahabe #İslamTarihi #AsrıSaadet #Şehit #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-bars-manco-gulpembe",
+   "title": "Barış Manço - Gülpembe",
+   "mood": "huzun",
+   "heard": "Duygusal akustik gitar, keman ve erkek vokal",
+   "starts": [
+    0,
+    27,
+    119,
+    200
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 27,
+     "tur": "giriş",
+     "not": "Sakin ve duru akustik gitar arpej girişi"
+    },
+    {
+     "bas": 27,
+     "bit": 48,
+     "tur": "enstrümantal",
+     "not": "Duygusal keman melodisinin eklenişi"
+    },
+    {
+     "bas": 48,
+     "bit": 119,
+     "tur": "sözlü kıta",
+     "not": "Yumuşak erkek vokal ve gitar eşliği"
+    },
+    {
+     "bas": 119,
+     "bit": 200,
+     "tur": "nakarat",
+     "not": "Duygusal nakarat bölümü ve keman eşliği"
+    },
+    {
+     "bas": 200,
+     "bit": 327,
+     "tur": "enstrümantal",
+     "not": "Zengin gitar ritmi üzerine hüzünlü keman solosu"
+    },
+    {
+     "bas": 327,
+     "bit": 353,
+     "tur": "sözlü kıta",
+     "not": "Vokal tekrarı (Güz yağmurlarıyla)"
+    },
+    {
+     "bas": 353,
+     "bit": 505,
+     "tur": "nakarat",
+     "not": "Yüksek duygu yüklü ana nakarat tekrarı"
+    },
+    {
+     "bas": 505,
+     "bit": 511,
+     "tur": "çıkış",
+     "not": "Sönümlenen son akorlar"
+    }
+   ],
+   "length": 311,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 200.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 99.3,
+   "lufs": -14.4,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-08",
+   "slot": "1p2",
+   "series_id": "musab-kefen",
+   "series_title": "Mus'ab bin Umeyr: İpekten Kefene",
+   "part": 2,
+   "parts": 2,
+   "topic": "Uhud: Sancağı taşıyan Mus'ab şehit düşüyor; kefeni bedenini örtmeye yetmiyor",
+   "ana_soru": "Mekke'nin en şık genci nasıl bir kefene sarıldı?",
+   "beats": "1) Uhud'da sancağın Mus'ab'a verilmesi → 2) Okçuların yerini bırakmasıyla saflar dağılıyor, Mus'ab sancağı bırakmıyor → 3) Sağ eli kesilince sancağı sol eline alması, o da kesilince kollarıyla göğsüne bastırması → 4) Şehit düşmesi → 5) Defin için tek bir örtü bulunması: başını örtseler ayakları, ayaklarını örtseler başı açılıyor → 6) Başının örtülmesi, ayaklarına izhir otu konması",
+   "baglam": "Hicretten önce Medine'ye ilk öğretmen olarak gönderilen Mus'ab, Uhud'da Müslüman ordusunun sancaktarıydı. Okçular yerini bırakınca savaşın seyri bir anda değişti.",
+   "quote": "Habbab bin Eret anlatıyor: 'Onu saracak bir örtüden başka bir şey bulamadık. Başını örtsek ayakları açılıyordu, ayaklarını örtsek başı.' (Buhârî). Âl-i İmrân 144. ayeti okuduğu rivayeti (İbn Sa'd).",
+   "kesin_rivayet": "Kesin: sancaktar olması, şehadeti, kefen hadisesi (Buhârî, Müslim). Rivayet: ellerinin kesilmesi ve ayeti okuması (İbn Sa'd).",
+   "question": "Senin bırakamadığın şey ne?",
+   "baslangic_ani": "Uhud'un eteği, elinde sancak tutan bir amber ışık; arkada okçu tepesi boşalıyor",
+   "bitis_ani": "Kısa bir örtü ve ayak ucunda izhir otu. Seri burada kapanıyor.",
+   "category": "sahabe",
+   "era": "Asr-ı Saadet",
+   "hook_type": "duygusal_an",
+   "structure": "nesnenin_gozunden",
+   "palette": "kizil_savas",
+   "mood": "huzun"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "duygusal_an",
+   "structure": "nesnenin_gozunden",
+   "palette": "kizil_savas",
+   "mood": "huzun",
+   "title": "KEFENİ YETMEDİ",
+   "summary": "Ana soru: Mekke'nin en şık genci nasıl bir kefene sarıldı? Yıllar sonra Uhud'da sancak Mus'ab'ın elindedir. Okçular ganimet için tepeyi bırakınca Mekke süvarileri arkadan dolanır ve saflar dağılır; Mus'ab sancağı bırakmaz. Rivayetlere göre iki eli de kesilince sancağı kollarıyla göğsüne bastırır, dilindeki söz sonra ayet olarak iner ve bir mızrak darbesiyle şehit düşer. Geriye kalan tek kısa örtü bedenini örtmeye yetmez; Peygamber Efendimizin emriyle başı örtülür, ayaklarına izhir otu konur. Seri ipek–örtü karşıtlığıyla kapanır. Not: Ellerin kesilmesi, ayet ve mızrak ayrıntıları İbn Sa'd'dan; tek bir 'Bundan sonrasını rivayetler anlatıyor' çerçevesiyle verildi. Planın sonundaki 'Senin bırakamadığın şey ne?' sorusu nasihat sayıldığı için kullanılmadı."
+  },
+  "video_asset": "2026-12-08-1p2.mp4",
+  "images_asset": "2026-12-08-1p2_gorseller.tar",
+  "tg_message_id": 119
+ },
+ {
+  "id": "2026-12-08-2",
+  "date": "2026-12-08",
+  "slot": "2",
+  "publish_at": "2026-12-08 20:00",
+  "slot_label": "08.12 20:00",
+  "title": "Selahaddin Kudüs Kapısında 1/3",
+  "series_id": "selahaddin-kudus",
+  "part": 1,
+  "parts": 3,
+  "video": "runs/2026-12-08/slot2/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nSelahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",
+  "music": {
+   "audio_id": "u-feat-sufism-home",
+   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "mood": "destan",
+   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "starts": [
+    0,
+    79,
+    150,
+    293
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 15,
+     "tur": "giriş",
+     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+    },
+    {
+     "bas": 15,
+     "bit": 79,
+     "tur": "sözlü kıta",
+     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+    },
+    {
+     "bas": 79,
+     "bit": 150,
+     "tur": "nakarat",
+     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+    },
+    {
+     "bas": 150,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+    },
+    {
+     "bas": 232,
+     "bit": 293,
+     "tur": "nakarat",
+     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+    },
+    {
+     "bas": 293,
+     "bit": 345,
+     "tur": "mırıltı/koro",
+     "not": "Yoğun ritim ve koro zikir nakaratı"
+    },
+    {
+     "bas": 345,
+     "bit": 367,
+     "tur": "çıkış",
+     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+    }
+   ],
+   "length": 368,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 293.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 78.6,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-08",
+   "slot": "2",
+   "series_id": "selahaddin-kudus",
+   "series_title": "Selahaddin Kudüs Kapısında",
+   "part": 1,
+   "parts": 3,
+   "topic": "Kudüs, Eylül 1187: Surlar yıkılırken Balian, Selahaddin'e 'Teslim almazsan Kubbetü's-Sahra'yı yıkarız' diyor",
+   "ana_soru": "Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı?",
+   "beats": "1) Hıttin'den sonra Selahaddin'in Kudüs'ü kuşatması → 2) Kuzey surlarında gedik açılması, şehrin düşmek üzere olması → 3) Balian'ın Selahaddin'in çadırına gelmesi → 4) Selahaddin'in önce 'kılıçla alacağım' demesi → 5) Balian'ın tehdidi: esirleri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmak → 6) Selahaddin'in emirlerine danışıp teslim yolunu seçmesi",
+   "baglam": "Kudüs 88 yıldır Haçlıların elindeydi. 1099'da şehre girerken halkı katletmişlerdi. Selahaddin şimdi onlara aynısını yapabilirdi.",
+   "quote": "Balian'ın tehdidi İbnü'l-Esîr'in el-Kâmil'inde geçer.",
+   "kesin_rivayet": "Kesin: kuşatma (20 Eylül sonrası), Balian'ın görüşmeye gelmesi, teslim anlaşması (İbnü'l-Esîr, İmâdüddin). Rivayet: konuşmanın kelimesi kelimesine aktarılışı.",
+   "question": "Bir şehri kurtarmak için intikamdan vazgeçer miydin?",
+   "baslangic_ani": "Gece, gedik açılmış bir sur; kapıdan beyaz bayrakla bir atlı çıkıyor",
+   "bitis_ani": "Anlaşmanın şartı konuşuluyor: her kişi için bir fidye. Açık soru: fidye ödeyemeyenlere ne olacak?",
+   "category": "fetih",
+   "era": "Eyyubi",
+   "hook_type": "tarih_yer",
+   "structure": "karar_ani",
+   "palette": "col_oglesi",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "tarih_yer",
+   "structure": "karar_ani",
+   "palette": "col_oglesi",
+   "mood": "destan",
+   "title": "KUBBEYİ YIKARIZ DEDİ",
+   "summary": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması."
+  },
+  "video_asset": "2026-12-08-2.mp4",
+  "images_asset": "2026-12-08-2_gorseller.tar",
+  "tg_message_id": 120
+ },
+ {
+  "id": "2026-12-08-2p3",
+  "date": "2026-12-08",
+  "slot": "2p3",
+  "publish_at": "2026-12-08 20:00",
+  "slot_label": "08.12 20:00",
+  "title": "Selahaddin Kudüs Kapısında 3/3",
+  "series_id": "selahaddin-kudus",
+  "part": 3,
+  "parts": 3,
+  "video": "runs/2026-12-08/slot2p3/reel.mp4",
+  "caption": "◀ Önceki bölümler profilde 👆\n\nGöremeyeceği bir gün için minber yaptıran sultanı tanıyor musunuz?\nNureddin Zengi, Kudüs daha Haçlıların elindeyken Halep'te bu şehir için oymalı bir minber yaptırdı. 1174'te Kudüs'ü göremeden vefat etti. 1187'de şehri alan Selahaddin, minberi Halep'ten getirtip Mescid-i Aksa'ya koydurdu.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #NureddinZengi #Kudüs #MescidiAksa #İslamTarihi #Eyyubiler #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-feat-sufism-home",
+   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "mood": "destan",
+   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "starts": [
+    0,
+    79,
+    150,
+    293
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 15,
+     "tur": "giriş",
+     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+    },
+    {
+     "bas": 15,
+     "bit": 79,
+     "tur": "sözlü kıta",
+     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+    },
+    {
+     "bas": 79,
+     "bit": 150,
+     "tur": "nakarat",
+     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+    },
+    {
+     "bas": 150,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+    },
+    {
+     "bas": 232,
+     "bit": 293,
+     "tur": "nakarat",
+     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+    },
+    {
+     "bas": 293,
+     "bit": 345,
+     "tur": "mırıltı/koro",
+     "not": "Yoğun ritim ve koro zikir nakaratı"
+    },
+    {
+     "bas": 345,
+     "bit": 367,
+     "tur": "çıkış",
+     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+    }
+   ],
+   "length": 368,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 0.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 88.6,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-08",
+   "slot": "2p3",
+   "series_id": "selahaddin-kudus",
+   "series_title": "Selahaddin Kudüs Kapısında",
+   "part": 3,
+   "parts": 3,
+   "topic": "Kudüs: Kubbetü's-Sahra'daki haç indiriliyor, Aksa gül suyuyla yıkanıyor, Nureddin'in yıllar önce yaptırdığı minber Halep'ten getiriliyor",
+   "ana_soru": "Ölmüş bir sultanın minberi Kudüs'e nasıl geldi?",
+   "beats": "1) Kubbe'nin tepesindeki haçın indirilmesi, halkın sesi → 2) Mescid-i Aksa'nın temizlenmesi, gül suyuyla yıkanması → 3) Nureddin Zengi'nin Kudüs alınmadan yıllar önce Halep'te bu gün için minber yaptırması → 4) Nureddin'in Kudüs'ü göremeden ölmesi → 5) Selahaddin'in minberi Halep'ten getirtip Aksa'ya koydurması → 6) 88 yıl sonraki ilk cuma hutbesi",
+   "baglam": "Kudüs'ü almak, Selahaddin'den önce efendisi Nureddin Zengi'nin hayaliydi. Nureddin bu hayali için daha şehir alınmadan bir minber yaptırmıştı.",
+   "quote": "İbnü'l-Esîr minberin Nureddin tarafından Kudüs için yaptırıldığını ve Selahaddin'in onu getirttiğini yazar.",
+   "kesin_rivayet": "Kesin: haçın indirilmesi, Aksa'nın temizlenmesi, Nureddin minberinin getirilmesi (İbnü'l-Esîr, İmâdüddin). Rivayet: gül suyunun miktarı ve ilk hutbenin ayrıntıları.",
+   "question": "Göremeyeceğin bir gün için hazırlık yapar mıydın?",
+   "baslangic_ani": "Kubbenin tepesinde halatlar gerilmiş, büyük haç yavaşça eğiliyor",
+   "bitis_ani": "Aksa'da cedir ağacından oyma minber; ilk cuma. Seri burada kapanıyor.",
+   "category": "fetih",
+   "era": "Eyyubi",
+   "hook_type": "az_bilinen",
+   "structure": "nesnenin_gozunden",
+   "palette": "altin_safak",
+   "mood": "huzur"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "az_bilinen",
+   "structure": "nesnenin_gozunden",
+   "palette": "altin_safak",
+   "mood": "huzur",
+   "title": "NUREDDİN'İN MİNBERİ",
+   "summary": "Ana soru: Ölmüş bir sultanın minberi Kudüs'e nasıl geldi? Şehri yeni alan Selahaddin'in ilk işi Kubbetü's-Sahra'daki haçı indirtmek oluyor. Haçlı döneminde saray ve depo olarak kullanılan Mescid-i Aksa temizletiliyor; rivayete göre gül suyuyla yıkanıyor. Mescitte minber yok. Selahaddin'in efendisi Nureddin Zengi, Kudüs daha Haçlıların elindeyken Halep'te bu şehir için binlerce parçadan çivisiz, oymalı bir ahşap minber yaptırmış, ancak şehir alınmadan on üç yıl önce Şam'da vefat etmiş. Kudüs'te seksen sekiz yıl sonra ilk cuma kılınıyor; hutbeyi kaynaklara göre Şam kadısı İbnü'z-Zeki okuyor. Ardından Selahaddin minberi Halep'ten getirtip Aksa'ya koyduruyor. Seri burada kapanıyor. Not: Gül suyunun miktarı ve ilk hutbenin ayrıntıları rivayet; minberin ilk cumaya yetişip yetişmediği kaynaklarda net olmadığı için ilk hutbe minberden ayrı anlatıldı."
+  },
+  "video_asset": "2026-12-08-2p3.mp4",
+  "images_asset": "2026-12-08-2p3_gorseller.tar",
+  "tg_message_id": 122
  }
 ]
