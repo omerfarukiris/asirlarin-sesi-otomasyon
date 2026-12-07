@@ -54,3 +54,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 
 ## Kuyruk kimlikleri
 - Kimlik `TARİH-SLOT`; aynı kimlik başka tarih/slotta varsa sonuna `b` eklenir (6 Ara'da Kutuz 1 kaydı bu yüzden ezilmişti, geri kuruldu: `2026-12-05-1`).
+
+## YouTube Shorts (7 Ara 2026, yarım kaldı)
+- Kanal açıldı: "Asırların Sesi" @asirlarinsesitr (UCLfr_a-jBDqQcb9ogcKh8WA), kullanıcının Google hesabında.
+- Bekleyen: Google Cloud girişi 2 adımlı doğrulama istiyor; kullanıcı "şimdilik bekle" dedi. Açınca: proje + YouTube Data API v3 + OAuth (yayın durumu "Production", yoksa yenileme anahtarı 7 günde biter) + API denetim başvurusu.
+- Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir (sonradan açılamaz) → onaya kadar yükleme yapma, YouTube kopyalarını sakla, onay gelince sırayla yükle.
+- Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
