@@ -106,6 +106,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 
 **`kod`** (kodla çizilen sahne: harita ya da sayı kartı; resim harcamaz):
 - Hikâyede **gerçek bir yolculuk/sefer/göç** varsa (şehirden şehre ordu, hicret, sürgün) **1 sahne** harita olabilir. Hikâyede akılda kalacak **tek bir çarpıcı sayı** varsa (yıl, süre, asker sayısı, mesafe) **1 sahne** sayı kartı olabilir. Zorunlu değil: uygun değilse hiç koyma. Bölüm başına en fazla 1 harita + 1 sayı kartı; 1. sahnede asla.
+- **Bütçe:** her `kod` sahnesi bir resmin yerini alır: kullandığın her harita/sayı kartı için yeni resim hakkın 1 azalır (en az 2 resim kalır). Resimlerini buna göre planla.
 - O sahnenin anlatımı haritayı/sayıyı anlatsın ("İstanbul'dan çıkan ordu, Mercidabık'ta Memlüklerle karşılaşıyor."). Sahne `reuse` ile önceki bir resme bağlanır (`image_prompt` boş); klip yapılamazsa o yakın çekim gösterilir.
 - Harita: `{"tur": "harita", "baslik": "YAVUZ'UN SEFERİ", "alt": "1516 – 1517", "noktalar": [{"ad": "İstanbul", "yil": "", "lon": 28.98, "lat": 41.01}, {"ad": "Mercidabık", "yil": "1516", "lon": 37.32, "lat": 36.53}]}`
   - 2–5 nokta, yolculuk sırasıyla; rota bu sırayla çizilir. Koordinatlar gerçek (ondalık derece; batı boylamı eksi). Birbirine ~1 dereceden yakın iki nokta koyma.

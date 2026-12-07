@@ -266,7 +266,15 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "MEMLÜK DEVRİ | BİTTİ",
-   "accent": "red"
+   "accent": "red",
+   "kod": {
+    "tur": "sayi",
+    "ust": "Memlük Devleti",
+    "sayi": 267,
+    "birim": "YIL",
+    "alt": "1250 – 1517",
+    "alt2": "Bâbüzüveyle kapısında kapandı"
+   }
   },
   {
    "narration": "[sad] Yavuz bir ülke kazandı, bir sultanı yendi. Yine de o seferden akılda kalan söz bir yas sözü. Çünkü Mısır'ın bedelini, yerine ölen dostu ödedi.",

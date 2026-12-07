@@ -537,6 +537,7 @@ def get_script(sp, run: Path, force=False):
     script = write_script(sp, prev)
     script["_plan_key"] = key
     script["_kural"] = SCRIPT_RULES
+    script["_kod_butce"] = True
     for pat in ("s*.png", "s*_veo.mp4", "s*_kod.*", "voice.mp3", "voice.json"):
         for f in run.glob(pat):
             f.unlink()
@@ -561,7 +562,10 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     save_json(run / "script.json", script)
     if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
         from media import budget
-        cap_new_images(script, budget.max_new_images())
+        limit = budget.max_new_images()
+        if script.get("_kod_butce"):  # new scripts: a map / number card takes one painting's place (7 Dec 2026)
+            limit = max(2, limit - sum(1 for sc in script["scenes"] if sc.get("kod")))
+        cap_new_images(script, limit)
         save_json(run / "script.json", script)
         make_images(script, run)
     make_veo(script, run, part=sp["part"], slot=slot)
