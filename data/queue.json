@@ -1006,7 +1006,7 @@
    "start": 13.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 101.8,
@@ -1049,8 +1049,13 @@
   "tg_message_id": 112,
   "silinen_gonderi": "https://www.instagram.com/reel/Dgp3lKMhZ46/",
   "reset_at": "2026-12-07T19:51:36.947298+03:00",
-  "publish_tries": 1,
-  "retry_after": "2026-12-07T20:41:41.405622+03:00"
+  "pending_container": {
+   "id": "18088851446557701",
+   "at": "2026-12-07T20:18:37.848592+03:00"
+  },
+  "media_id": "18351415525281218",
+  "permalink": "https://www.instagram.com/reel/Dgp8pbUBMKP/",
+  "published_at": "2026-12-07T20:19:18.578615+03:00"
  },
  {
   "id": "2026-12-07-2p3",

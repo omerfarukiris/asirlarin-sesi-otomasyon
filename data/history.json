@@ -137,5 +137,21 @@
   "music_id": "u-",
   "music_start": 37.0,
   "media_id": "18127683526948557"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2p2",
+  "series_id": "alparslan-malazgirt",
+  "part": 2,
+  "title": "KAÇIŞ DEĞİL TUZAKTI",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-",
+  "music_start": 13.0,
+  "media_id": "18351415525281218"
  }
 ]
