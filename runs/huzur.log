@@ -295,3 +295,11 @@ RuntimeError: senarist failed:
 2026-12-07 11:54:32 yedek tetikleme (son çalıştırma 31303s önce)
 2026-12-07 12:00:05 yeni resim 8 -> 3 (bütçe sınırı 3)
 2026-12-07 12:00:09 ig: container 18088788785557701: uploading 12 MB (720p tier 0)
+2026-12-07 12:00:48 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 12:01:01 ig: container 18088788833557701: uploading 8 MB (720p tier 1)
+2026-12-07 12:01:30 ig: upload complete, Instagram is processing
+2026-12-07 12:02:12 published 2026-12-07-1b -> https://www.instagram.com/reel/DgpDw4SBN4f/
+2026-12-07 12:03:50 ig: container 18088789037557701: uploading 13 MB (720p tier 0)
+2026-12-07 12:04:34 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 12:04:45 ig: container 18088789175557701: uploading 9 MB (720p tier 1)
+2026-12-07 12:05:16 ig: upload complete, Instagram is processing
