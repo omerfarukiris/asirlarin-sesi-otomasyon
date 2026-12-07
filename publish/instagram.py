@@ -43,12 +43,22 @@ def _ig_copy(video_path, tier=0):
     kbps = min([1200, 800, 600][tier], int(target_mb * 1000 * 8 / max(dur, 1)) - 100)
     rate = f"{max(kbps, 350)}k"
     out = src.with_name(f"{src.stem}_up{tier}.mp4" if src.name.endswith(("_ig0.mp4", "__yayin.mp4")) else f"{src.stem}_ig{tier}.mp4")
-    if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
+    def _dur(p):
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                     str(p)], capture_output=True, text=True).stdout.strip() or 0)
+    # a copy is reused only if it is complete (7 Dec 2026: an encode stopped halfway left a 14 s file that went out)
+    if out.exists() and (out.stat().st_mtime < src.stat().st_mtime or abs(_dur(out) - dur) > 1.0):
+        out.unlink()
+    if not out.exists():
+        tmp = out.with_name(out.stem + ".part.mp4")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=720:1280",
                         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow",
                         "-crf", "24", "-maxrate", rate, "-bufsize", str(int(rate[:-1]) * 2) + "k",
                         "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
-                        str(out)], check=True)
+                        str(tmp)], check=True)
+        if abs(_dur(tmp) - dur) > 1.0:
+            raise RuntimeError(f"yükleme kopyası eksik: {_dur(tmp):.1f}/{dur:.1f} sn")
+        tmp.replace(out)
     return str(out)
 
 

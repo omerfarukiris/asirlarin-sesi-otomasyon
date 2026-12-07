@@ -691,7 +691,12 @@ def _publish_item(q, item):
                 pend = None
         if not pend:
             m = item.get("music") or {}
-            cid = instagram.start_container(local_video(item), item["caption"],
+            src = local_video(item)
+            want = float((item.get("checks") or {}).get("duration") or 0)
+            from media import mix as _mix
+            if want and abs(_mix.duration(src) - want) > 2:  # never post a cut-off video
+                raise RuntimeError(f"video eksik görünüyor: {_mix.duration(src):.1f}/{want:.1f} sn")
+            cid = instagram.start_container(src, item["caption"],
                                             audio_id=None if m.get("embedded") else m.get("audio_id"),
                                             thumb_offset=item.get("cover_ms"))
             pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
