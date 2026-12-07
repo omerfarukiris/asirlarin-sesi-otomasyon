@@ -353,7 +353,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 14:16:54 image 9 QA fail: ["Kalabalığın içinde ve kapıda yüzleri parlayan, cübbeli insan bedeni şeklinde üç-dört 'ışık figürü' var. Bunlar kutsal kişi (peygamber/sahabe) gibi algılanıyor ve insan silueti olarak çizilmiş; kutsal kişi kuralını çiğniyor. Tarifte de böyle figürler yok.", 'Kapıdaki iki muhafız ve kapı önündeki birkaç kişi kameraya dönük; isimsiz kalabalıkta yüzler seçilebiliyor.', 'Kapının yanındaki duvarda küçük haç benzeri işaretler var; bağlama uymuyor ve gereksiz.']
 2026-12-07 14:17:22 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-07 14:33:34 sent for approval: 2026-12-08-2p2
-2026-12-07 17:02:33 flow edit: Açılış testi geçti: ilk sahnede yer (Ridaniye, Kahire'nin dışı), tehlike (dörtnala gelen atlılar) ve hedef (sultanın çadırı) var; bağlam dördüncü sahnede iki-üç cümleyle veriliyor.; Yazı dili: 'otağ' kitap kelimesi; seslendirmede 'çadır' yapıldı.; Yeni bilgi riski: 'en güvendiği komutan' planda yok;
-2026-12-07 17:03:39 bank: voiced 2026-12-09 slot1 (Yavuz Sultan Selim'in İki Anı 1/2)
-2026-12-07 17:05:40 flow edit: Toplam anlatım yaklaşık 210 kelimeydi, 170 sınırının üstündeydi. Tekrarlar ve yan ayrıntılar kısaltıldı, şimdi yaklaşık 175 kelime.; 'Rivayete göre' iki kez, 'Kaynaklara göre' bir kez geçiyordu. Bölüm planına göre görüşmenin ayrıntıları da rivayet. Yalnızca söz için bir 'Rivayete göre' bırakıldı. 'U
-2026-12-07 17:07:21 bank: voiced 2026-12-09 slot1p2 (Yavuz Sultan Selim'in İki Anı 2/2)
+2026-12-07 15:26:30 bot started
+2026-12-07 16:54:23 bot started
+2026-12-07 16:56:53 yedek tetikleme (son çalıştırma 5487s önce)
+2026-12-07 17:58:27 bot started
+2026-12-07 18:11:24 yedek tetikleme (son çalıştırma 4469s önce)

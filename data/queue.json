@@ -938,7 +938,8 @@
   },
   "video_asset": "2026-12-07-2b.mp4",
   "images_asset": "2026-12-07-2b_gorseller.tar",
-  "tg_message_id": 111
+  "tg_message_id": 111,
+  "retry_after": "2026-12-07T20:25:00+03:00"
  },
  {
   "id": "2026-12-07-2p2",
@@ -1036,7 +1037,8 @@
   },
   "video_asset": "2026-12-07-2p2.mp4",
   "images_asset": "2026-12-07-2p2_gorseller.tar",
-  "tg_message_id": 112
+  "tg_message_id": 112,
+  "retry_after": "2026-12-07T20:25:00+03:00"
  },
  {
   "id": "2026-12-07-2p3",
@@ -1132,7 +1134,8 @@
   },
   "video_asset": "2026-12-07-2p3.mp4",
   "images_asset": "2026-12-07-2p3_gorseller.tar",
-  "tg_message_id": 113
+  "tg_message_id": 113,
+  "retry_after": "2026-12-07T20:25:00+03:00"
  },
  {
   "id": "2026-12-08-1",
