@@ -54,9 +54,9 @@ function harita(spec) {
   // noktalar çok yakınsa haritayı fazla büyütme: kutuyu en az ~5 derece yap
   let lons = pts.map(p => +p.lon), lats = pts.map(p => +p.lat);
   const cx = (Math.min(...lons) + Math.max(...lons)) / 2, cy = (Math.min(...lats) + Math.max(...lats)) / 2;
-  const half = Math.max(2.0, (Math.max(...lons) - Math.min(...lons)) / 2, (Math.max(...lats) - Math.min(...lats)) / 2);
+  const half = Math.max(3.5, 1.25 * Math.max((Math.max(...lons) - Math.min(...lons)) / 2, (Math.max(...lats) - Math.min(...lats)) / 2));
   const box = { type: 'MultiPoint', coordinates: [...pts.map(p => [+p.lon, +p.lat]), [cx - half, cy - half], [cx + half, cy + half]] };
-  const proj = geoMercator().fitExtent([[150, 570], [930, 1100]], box);
+  const proj = geoMercator().fitExtent([[90, 570], [990, 1110]], box);
   const gp = geoPath(proj).digits(0);
   const inView = poly => { const b = geoPath(proj).bounds({ type: 'Polygon', coordinates: poly });
     return b[1][0] > -200 && b[0][0] < W + 200 && b[1][1] > -200 && b[0][1] < H + 200; };
@@ -142,7 +142,7 @@ function harita(spec) {
   .lbl { font-family:${SERIF}; font-weight:700; font-size:50px; fill:#fff; stroke:${INK}; stroke-width:11px; paint-order:stroke; letter-spacing:1px; }
   .yr { font-family:${SERIF}; font-weight:700; font-size:44px; fill:${GOLD}; stroke:${INK}; stroke-width:10px; paint-order:stroke; }
   #head { fill:#fff7dc; filter:url(#blur2); }
-  #vig { position:absolute; inset:0; background: radial-gradient(ellipse 75% 65% at 50% 40%, transparent 55%, rgba(0,0,0,.75) 100%); }
+  #vig { position:absolute; inset:0; background: radial-gradient(ellipse 80% 70% at 50% 42%, transparent 60%, rgba(0,0,0,.45) 100%); }
   #title { position:absolute; top:290px; left:60px; right:60px; text-align:center; font-family:${SERIF}; font-weight:700; }
   #title .t { font-size:66px; color:${GOLD}; letter-spacing:2px; -webkit-text-stroke:3px ${INK}; paint-order:stroke fill; text-shadow:0 6px 24px rgba(0,0,0,.8); }
   #title .s { margin-top:10px; font-size:36px; color:#fff; text-shadow:0 3px 12px #000; }`;
@@ -170,7 +170,7 @@ function harita(spec) {
   const js = `
   const B = ${JSON.stringify(beats)};
   tl.fromTo("#cam", {scale:1.16}, {scale:1.0, duration:${DUR}, ease:"sine.out"}, 0);
-  tl.fromTo("svg", {opacity:0.35}, {opacity:1, duration:0.6, ease:"power2.out"}, 0);
+  tl.fromTo("svg", {opacity:0.85}, {opacity:1, duration:0.5, ease:"power2.out"}, 0);
   tl.fromTo("#title", {scale:1.04}, {scale:1, duration:0.8, ease:"power3.out"}, 0);
   gsap.set(".pt", {opacity:0});
   const head = document.getElementById("head");
