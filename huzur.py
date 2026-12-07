@@ -315,10 +315,52 @@ def spoken(text):
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
+def tr_upper(s):
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
+def tr_lower(s):
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def emphasized_text(script):
+    """Narration as the voice reads it (owner, 7 Dec 2026: "seste vurgu yok"): the emphasis editor's gold words
+    in CAPITALS (eleven_v3 stresses them), and a short '...' pause before the key word of a turning-point scene."""
+    parts = []
+    for i, sc in enumerate(script["scenes"]):
+        t = sc["narration"].strip()
+        for k, v in enumerate(sc.get("vurgu") or []):
+            m = re.search(re.escape(v), t, re.I) or re.search(re.escape(tr_lower(v)), tr_lower(t))
+            if not m:
+                continue
+            a, b = m.span()
+            word = tr_upper(t[a:b])
+            pause = "... " if (k == 0 and i > 0 and sc.get("headline")) else ""
+            t = (t[:a].rstrip().rstrip(",") + "... " + word + t[b:]) if pause and a else (t[:a] + word + t[b:])
+        parts.append(t)
+    return spoken(" ".join(parts))
+
+
+def _plain_words(words, plain_text):
+    """Subtitles show the normal spelling: undo the CAPITALS and the added '...' from emphasized_text."""
+    key = lambda w: tr_lower(w).strip(".,!?;:'\"“”‘’…()")  # noqa: E731
+    orig = {}
+    for tok in plain_text.split():
+        orig.setdefault(key(tok), tok)
+    out = []
+    for w in words:
+        o = orig.get(key(w["w"]))
+        if o and (w["w"] != o) and (w["w"].isupper() or w["w"].endswith("...")):
+            w = dict(w, w=o)
+        out.append(w)
+    return out
+
+
 def record_voice(script, run: Path):
     """Voice for a script; reuses voice.mp3 recorded earlier (voice bank) when the text is unchanged."""
     from media import voice
-    text = spoken(" ".join(sc["narration"].strip() for sc in script["scenes"]))
+    plain = spoken(" ".join(sc["narration"].strip() for sc in script["scenes"]))
+    text = emphasized_text(script)
     import shutil
     vj = load_json(run / "voice.json", None)
     raw = run / "voice_raw.mp3"
@@ -338,7 +380,7 @@ def record_voice(script, run: Path):
         vj.update(tight=True, pace=pace)
         save_json(run / "voice.json", vj)
         return vj["words"]
-    raw_words = voice.tts(text, raw)
+    raw_words = _plain_words(voice.tts(text, raw, stability=0.0), plain)  # 0.0 = "creative": livelier, owner's pick
     shutil.copy(raw, run / "voice.mp3")
     words = voice.tighten(run / "voice.mp3", raw_words)
     save_json(run / "voice.json", {"text": text, "words": words, "raw_words": raw_words, "made": now().isoformat(),
