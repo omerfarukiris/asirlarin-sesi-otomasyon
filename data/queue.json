@@ -939,7 +939,9 @@
   "video_asset": "2026-12-07-2b.mp4",
   "images_asset": "2026-12-07-2b_gorseller.tar",
   "tg_message_id": 111,
-  "yanlis_yayin": "https://www.instagram.com/reel/Dgp0zUQBn_H/"
+  "yanlis_yayin": "https://www.instagram.com/reel/Dgp0zUQBn_H/",
+  "publish_tries": 1,
+  "retry_after": "2026-12-07T19:48:36.706814+03:00"
  },
  {
   "id": "2026-12-07-2p2",
