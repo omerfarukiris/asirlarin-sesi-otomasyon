@@ -681,5 +681,66 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
+  "title": "Zahid Bizi Ta'n Eyleme ⧸ Zikirli (Enstrümantal)",
+  "mood": "huzun",
+  "heard": "Ud, ney, kanun ve oryantal yaylılar ile kadın vokal mırıltı/ağıt içeren hüzünlü ve epik enstrümantal müzik.",
+  "starts": [
+   19,
+   33,
+   63,
+   105,
+   149
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "mırıltı/koro",
+    "not": "Dramatik kadın vokal mırıltısı ve yaylı girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 63,
+    "tur": "enstrümantal",
+    "not": "Ud ve ney baskın ana duygusal melodi ve ritim"
+   },
+   {
+    "bas": 63,
+    "bit": 105,
+    "tur": "enstrümantal",
+    "not": "Yaylılar ve perküsyon eşliğinde derinleşen tema"
+   },
+   {
+    "bas": 105,
+    "bit": 135,
+    "tur": "enstrümantal",
+    "not": "Yumuşak ve duygusal geçüş melodisi"
+   },
+   {
+    "bas": 135,
+    "bit": 149,
+    "tur": "mırıltı/koro",
+    "not": "Yükselen dramatik vokal ağıt bölümü"
+   },
+   {
+    "bas": 149,
+    "bit": 186,
+    "tur": "enstrümantal",
+    "not": "Zirve yapan coşkulu ve hüzünlü ana tema tekrarı"
+   },
+   {
+    "bas": 186,
+    "bit": 202,
+    "tur": "çıkış",
+    "not": "Vokal mırıltısı ile sönümlenen kapanış"
+   }
+  ],
+  "length": 202,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
