@@ -1308,7 +1308,7 @@
    "start": 26.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 99.3,
