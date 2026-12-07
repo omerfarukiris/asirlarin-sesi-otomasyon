@@ -33,7 +33,7 @@ def _ig_copy(video_path, tier=0):
     tier 1 is a lighter fallback."""
     import subprocess
     src = Path(video_path)
-    if tier == 0 and src.name.endswith("_ig0.mp4") and src.stat().st_size <= 10_500_000:
+    if tier == 0 and src.name.endswith(("_ig0.mp4", "__yayin.mp4")) and src.stat().st_size <= 10_500_000:
         return str(src)  # already a small upload copy (cloud: downloaded from storage)
     # Meta's upload server drops files it cannot process in ~30 s: keep the copy near 10 MB however long the
     # video is (82 s at 1200k = 13 MB failed on 7 Dec 2026; the 800k retry passed)
@@ -42,7 +42,7 @@ def _ig_copy(video_path, tier=0):
     target_mb = [10, 7, 5][tier]   # tier 2 (7 Dec 2026): 78 s at 9 MB still dropped once
     kbps = min([1200, 800, 600][tier], int(target_mb * 1000 * 8 / max(dur, 1)) - 100)
     rate = f"{max(kbps, 350)}k"
-    out = src.with_name(f"{src.stem}_up{tier}.mp4" if src.name.endswith("_ig0.mp4") else f"{src.stem}_ig{tier}.mp4")
+    out = src.with_name(f"{src.stem}_up{tier}.mp4" if src.name.endswith(("_ig0.mp4", "__yayin.mp4")) else f"{src.stem}_ig{tier}.mp4")
     if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=720:1280",
                         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow",

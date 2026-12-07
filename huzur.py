@@ -981,18 +981,22 @@ def apply_music(item, music):
 
 
 def local_video(item):
-    """The file to upload: master if present here, else its Instagram copy, else the stored asset."""
+    """The file to upload, always this item's OWN video (7 Dec 2026: a run folder shared by two series held
+    another video's reel_ig0.mp4, and Alparslan 1/3 went out with Hz. Ömer's picture).
+    Order: the stored asset (name = item id) -> this item's own master if its path is recorded."""
     run = RUNS / item["date"] / f"slot{item['slot']}"
-    for p in (Path(item["video"]), ROOT / item["video"], run / "reel.mp4", run / "reel_ig0.mp4"):
-        if p.exists():
-            return str(p)
     if item.get("video_asset"):
-        run.mkdir(parents=True, exist_ok=True)
-        _gh("download", ASSET_TAG, "-p", item["video_asset"], "-D", str(run), "--clobber")
-        got = run / item["video_asset"]
-        dest = run / "reel_ig0.mp4"
-        got.rename(dest)
-        return str(dest)
+        own = run / f"{item['id']}__yayin.mp4"
+        if not own.exists():
+            run.mkdir(parents=True, exist_ok=True)
+            got = run / item["video_asset"]
+            got.unlink(missing_ok=True)
+            _gh("download", ASSET_TAG, "-p", item["video_asset"], "-D", str(run), "--clobber")
+            got.rename(own)
+        return str(own)
+    p = ROOT / item["video"]  # local-only item (no stored asset): its recorded master
+    if p.exists():
+        return str(p)
     raise FileNotFoundError(f"video yok: {item['id']}")
 
 
