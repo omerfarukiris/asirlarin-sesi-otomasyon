@@ -1,0 +1,288 @@
+{
+ "title": "SULTANIN YERİNE ÖLDÜ",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "sondan_basla",
+ "structure": "sondan_basla",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[excited] Ridaniye, Kahire'nin hemen dışı. Toz bulutunun içinden bir avuç atlı dörtnala çıkıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, crimson and burnt-ochre war palette with smoky amber sky. Desert plain outside Cairo in 1517, late afternoon. A small group of Mamluk elite horsemen in mail and plumed helmets gallop out of a huge swirling dust cloud, seen from behind and from a distance, faces not visible, sabres raised. In the middle ground stands a large red-and-gold Ottoman imperial tent (otağ) with tall poles and plain banners without any writing, guarded by janissaries seen from behind. Distant minarets of Cairo on the horizon, cannon smoke drifting. Rich details for close-ups: galloping horse legs and dust, raised sabres, the tent entrance with heavy curtains, a horsetail standard (tuğ) beside the tent, janissary muskets. Low wide camera angle, cinematic depth, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the red imperial tent; dust cloud billowing and rolling forward, horses' manes and banners whipping in hot wind, drifting cannon smoke and embers. No faces turn to camera, no new people, no text, no dialogue, no music.",
+   "headline": "TOZUN İÇİNDEN | ATLILAR",
+   "accent": "red"
+  },
+  {
+   "narration": "Hedefleri tek bir çadır: Osmanlı sultanı Yavuz Selim'in çadırı.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "HEDEF | SULTANIN ÇADIRI",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] O gün orada biri ölecek. Ama ölen, sultan olmayacak.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÖLEN | SULTAN DEĞİL",
+   "accent": "red"
+  },
+  {
+   "narration": "Yıl bin beş yüz on yedi. Yavuz, Memlüklerle hesaplaşmak için çölü aşıp Mısır'a gelmiş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, crimson, rust and sand-gold palette. Wide elevated view of the Ridaniye battlefield near Cairo, 1517. Foreground left: an Ottoman vizier on a dark horse in a tall white turban and red kaftan, seen from behind, face not visible, looking over the plain. Center: a long Mamluk defensive line with dug trenches, earth ramparts and a row of bronze cannons pointing forward, gunners small in the distance. Right: rocky Mokattam hills where Ottoman cavalry columns wind around the flank, small and seen from afar. Cairo minarets and citadel hazy on the horizon. Details for close-ups: the vizier's turban and kaftan, the cannon row, trenches, cavalry columns on the hills. No text, no letters on banners.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÇÖLÜ AŞIP | MISIR'A",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yanında veziriazamı Hadım Sinan Paşa var. Seferin baş komutanlarından biri.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.18,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "VEZİRİAZAM | SİNAN PAŞA",
+   "accent": "gold"
+  },
+  {
+   "narration": "Karşıda Memlük sultanı Tomanbay var. Ridaniye'de hendekler kazdırmış, toplarını sıra sıra dizmiş.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "TOMANBAY'IN | TOPLARI",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yavuz bu hattın üstüne yürümüyor. Ordusunun bir kısmını tepelerden dolaştırıp yandan vuruyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.82,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "TEPELERDEN | YANDAN VURDU",
+   "accent": "red"
+  },
+  {
+   "narration": "Toplar işe yaramıyor. Tomanbay son bir hamle deniyor: hedef sultanın kendisi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SON HAMLE | HEDEF SULTAN",
+   "accent": "red"
+  },
+  {
+   "narration": "En seçkin atlıları Osmanlı merkezine dalıyor. Kılıçlar Osmanlı merkezinde parlıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "MERKEZE | DALDILAR",
+   "accent": "red"
+  },
+  {
+   "narration": "Rivayete göre atlılar Sinan Paşa'yı Yavuz sanıyor. Bütün hücum onun üstüne çöküyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "YAVUZ SANDILAR | SİNAN PAŞA",
+   "accent": "red"
+  },
+  {
+   "narration": "[sad] Veziriazam orada şehit düşüyor. Tomanbay kaçıyor. Memlük ordusu dağılıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, deep crimson and dim amber palette, dusk. Inside a large Ottoman imperial tent after battle: a body lying on a carpet fully covered with a dark green cloth, no face or skin visible; beside it a fallen white vizier's turban, a sheathed curved sword and a broken spear. Standing at the head of the covered body, Sultan Selim seen from behind, face not visible, tall turban and dark red kaftan, head slightly bowed. Through the open tent flap, the battlefield at sunset with scattered smoke and distant fleeing horsemen. Brass oil lamps glowing softly. Details for close-ups: the fallen turban and sword, the sultan's back and hands, the lamps, the tent opening with sunset. No text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "candle",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ],
+    [
+     0.82,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "VEZİRİAZAM | ŞEHİT DÜŞTÜ",
+   "accent": "red"
+  },
+  {
+   "narration": "Akşam zafer haberi geliyor. Ama Sinan Paşa'nın cansız bedeni sultanın önünde.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.68
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ZAFER GELDİ | YAS BAŞLADI",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Yavuz başında duruyor. Mısır'ın kapısı açılmış; peki sultan şimdi ne diyecek? Devamı profilde.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "candle",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.82,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "YAVUZ | NE DİYECEK?",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Atlılar sultanı öldürmeye geldi, ama ölen o değildi.\nRidaniye Savaşı, 22 Ocak 1517'de Kahire'nin dışında oldu. Memlük Sultanı Tomanbay savaşı bitirmek için Osmanlı merkezine baskın yaptı. Osmanlı kroniklerine göre baskıncılar veziriazam Hadım Sinan Paşa'yı Yavuz sandı. Sinan Paşa şehit düştü, savaşı Osmanlılar kazandı.\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#yavuzsultanselim #ridaniye #osmanlıtarihi #hadımsinanpaşa #mısırseferi #islamtarihi #asırlarınsesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Ridâniye Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Sinan Paşa, Hadım\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Tomanbay\" maddesi",
+  "İbn İyâs, Bedâiu'z-zuhûr (Memlük tarafının kaydı)",
+  "Celâlzâde Mustafa, Selimnâme (Osmanlı kroniği; Sinan Paşa'nın Yavuz sanılması rivayeti)"
+ ],
+ "summary": "Ana soru: Ridaniye'de Yavuz'un yerine kim öldü? 1517'de Yavuz Mısır'a geliyor ve Tomanbay'ın toplarla tahkim ettiği hattı tepelerden dolaşıp yandan vuruyor. Topları işe yaramayan Tomanbay'ın seçkin atlıları sultanı hedef alıp Osmanlı merkezine dalıyor. Rivayete göre Yavuz sandıkları veziriazam Hadım Sinan Paşa şehit düşüyor. Tomanbay kaçıyor ve savaş Osmanlı zaferiyle bitiyor, ama sultanın önünde yas başlıyor. Yavuz'un ne diyeceği açık soru olarak kalıyor.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 8: Tomanbay'ın iç düşüncesi ('aklında tek bir hamle kalıyor') kaynakla doğrulanamaz; eyleme çevrildi: 'son bir hamle deniyor: hedef sultanın kendisi'.",
+   "Sahne 9: Hücumun tam olarak sultan çadırının önüne ulaştığı kesin değil; kaynaklar Osmanlı merkezine baskından söz ediyor. 'Kılıçlar sultan çadırının önünde' yerine 'Kılıçlar Osmanlı merkezinde parlıyor' yazıldı.",
+   "Sahne 12: Sinan Paşa'nın naaşının sultanın çadırında yattığına dair kesin kayıt yok; cümle 'Ama Sinan Paşa'nın cansız bedeni sultanın önünde' olarak yumuşatıldı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ridaniye-savasi",
+   "https://islamansiklopedisi.org.tr/sinan-pasa--hadim",
+   "https://islamansiklopedisi.org.tr/tomanbay",
+   "https://www.britannica.com/biography/Selim-I"
+  ]
+ },
+ "_plan_key": "yavuz-hadim-1",
+ "_kural": "2026-12-06-anlatim"
+}

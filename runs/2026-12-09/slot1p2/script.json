@@ -1,0 +1,316 @@
+{
+ "title": "YUSUF'U KAYBETTİK",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "alinti",
+ "structure": "kronolojik",
+ "palette": "col_oglesi",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[sad] Ridaniye'de gece iniyor. Savaş kazanılmış, ama sultanın otağında kimse sevinmiyor.",
+   "image_prompt": "Interior of a large Ottoman imperial campaign tent at night in the Egyptian desert, warm sand and ochre tones of a desert palette with deep shadows, a single tall candle and a brass oil lamp casting golden light, a body lying on a low wooden platform completely covered by a plain white shroud, an Ottoman sultan in a long dark red kaftan and tall white turban standing at the head of the shroud seen from behind, face not visible, a curved sword resting on a carved wooden stand, a folded green cloth and a small Quran stand in the corner, tent flap half open showing a starry desert sky and distant campfires, hand-painted warm 2D storybook illustration, medium wide shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.22,
+     0.4
+    ],
+    [
+     0.78,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ZAFER GECESİ | SESSİZLİK",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yavuz Sultan Selim, örtülü bir naaşın başında ayakta duruyor. Naaş, veziriazamı Hadım Sinan Paşa'nın.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.22,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "NAAŞIN BAŞINDA | YAVUZ",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] Rivayete göre sultan şöyle diyor: \"Mısır'ı aldık, ama Yusuf Sinan'ı kaybettik.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.78,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "MISIR'I ALDIK | SİNAN'I KAYBETTİK",
+   "accent": "gold"
+  },
+  {
+   "narration": "Memlük atlıları, onu sultan sanıp üstüne gitmişti. Yavuz'un yerine o ölmüştü.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.8,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SULTANIN YERİNE | ŞEHİT",
+   "accent": "red"
+  },
+  {
+   "narration": "Üstelik savaş bitmedi. Memlük sultanı Tomanbay meydandan sağ kurtulmuş.",
+   "image_prompt": "Wide view at dusk from sand dunes on the edge of the desert near the Nile, warm sand ochre and dusty orange desert palette, several dark bedouin goat-hair tents with palm trees in the foreground, the wide Nile river glinting in the middle distance, the walled city of Cairo far away with many slender minarets and domes, thick columns of smoke rising from the city streets, a small group of horsemen in Mamluk armor riding away toward the tents seen from behind, faces not visible, a lone camel and a campfire near the tents, hand-painted warm 2D storybook illustration, high wide angle, no text, no letters",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "TOMANBAY | KAÇTI",
+   "accent": "gold"
+  },
+  {
+   "narration": "Birkaç gün sonra gece Kahire'ye dalıyor. Sokaklar, evler, damlar savaş yerine dönüyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.72,
+    0.38
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KAHİRE SOKAKLARI | YANIYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Günlerce sokak sokak çarpışma sürüyor. Sonunda Tomanbay şehirden çekiliyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.65,
+    0.3
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SOKAK SOKAK | SAVAŞ",
+   "accent": "red"
+  },
+  {
+   "narration": "Nil'in öte yakasında yeniden ordu topluyor. Yine yeniliyor ve çöle kaçıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.68
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BİR KEZ DAHA | YENİLDİ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sığınacak yeri kalmayınca bir bedevi şeyhine güveniyor. Şeyh onu Osmanlılara teslim ediyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.2,
+    0.72
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SIĞINDIĞI ŞEYH | ELE VERDİ",
+   "accent": "red"
+  },
+  {
+   "narration": "Son Memlük sultanı, Yavuz'un huzuruna getiriliyor. İki sultan yüz yüze geliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.25,
+    0.38
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.22,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İKİ SULTAN | YÜZ YÜZE",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kaynaklara göre Yavuz onu bağışlamayı düşünüyor. Ama Hayır Bey ve Canbirdi Gazâlî, Tomanbay yaşadıkça direnişin bitmeyeceğini söylüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.78,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "AF MI | İDAM MI",
+   "accent": "red"
+  },
+  {
+   "narration": "[pause] Nisan, bin beş yüz on yedi. Tomanbay, Kahire'nin Bâbüzüveyle kapısına getiriliyor.",
+   "image_prompt": "The massive medieval stone city gate of Cairo, Bab Zuwayla, in hazy late afternoon light, warm sand, ochre and dusty gold desert palette, two tall slender minarets rising above twin rounded stone towers, heavy wooden gate doors with iron studs, a large silent crowd gathered in the street below seen from behind and from far away, faces not visible, women fully covered, Ottoman janissaries in tall white caps standing in a line near the gate seen from behind, pigeons circling the minarets, dust in the air, hand-painted warm 2D storybook illustration, low angle wide shot, no text, no letters, no hanging shown",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KAHİRE | BÂBÜZÜVEYLE",
+   "accent": "gold"
+  },
+  {
+   "narration": "Halkın gözü önünde orada asılıyor. İki yüz altmış yılı aşan Memlük devri, bu kapıda kapanıyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "MEMLÜK DEVRİ | BİTTİ",
+   "accent": "red"
+  },
+  {
+   "narration": "[sad] Yavuz bir ülke kazandı, bir sultanı yendi. Yine de o seferden akılda kalan söz bir yas sözü. Çünkü Mısır'ın bedelini, yerine ölen dostu ödedi.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.2
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ZAFER DEĞİL | YAS",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Mısır'ı alan sultan neden \"kaybettik\" dedi?\n\n1517'de Ridaniye zaferinden sonra Yavuz Sultan Selim, kendi yerine şehit düşen veziriazam Hadım Sinan Paşa için yas tuttu. Kaçan Memlük sultanı Tomanbay bir süre direndi; sonunda bir bedevi şeyhi tarafından ele verildi. Yavuz onu bağışlamayı düşündüyse de Hayır Bey ve Canbirdi Gazâlî'nin ısrarıyla 13 Nisan 1517'de Kahire'nin Bâbüzüveyle kapısında asıldı. Memlük devri böylece sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Osmanlı #Mısır #Tomanbay #Ridaniye #İslamTarihi #Kahire #AsırlarınSesi",
+ "sources": [
+  "İbn İyâs, Bedâyiu'z-zuhûr fî vekāyii'd-duhûr (Tomanbay'ın yakalanışı ve Bâbüzüveyle'de idamı, Nisan 1517)",
+  "TDV İslâm Ansiklopedisi, \"Tomanbay\" maddesi (13 Nisan 1517'de Bâbüzüveyle'de idam) — https://islamansiklopedisi.org.tr/tomanbay",
+  "TDV İslâm Ansiklopedisi, \"Canbirdi Gazâlî\" maddesi (Hayır Bey ile birlikte Yavuz'u Tomanbay'ın idamına ikna etmesi) — https://islamansiklopedisi.org.tr/canbirdi-gazali",
+  "Küre Ansiklopedisi, \"Tomanbay\" (cesareti sebebiyle affedilmesinin beklendiği, idamın Canbirdi ve Hayır Bey'in tavsiyesiyle olduğu) — https://kureansiklopedi.com/tr/detay/tomanbay",
+  "TDV İslâm Ansiklopedisi, \"Sinan Paşa, Hadım\" maddesi (Ridaniye'de şehadeti; Yavuz'un 'Mısır'ı aldık ama Yusuf'u kaybettik' sözü rivayet olarak)",
+  "Hoca Sadeddin Efendi, Tâcü't-tevârih (Mısır seferi)"
+ ],
+ "summary": "Ana soru: Mısır'ı alan sultan neden 'kaybettik' dedi? Ridaniye zaferinin gecesinde Yavuz, kendisi sanılarak öldürülen veziriazam Hadım Sinan Paşa'nın naaşı başında, rivayete göre 'Mısır'ı aldık ama Yusuf Sinan'ı kaybettik' diyor. Kaçan Tomanbay Kahire'de sokak sokak direniyor, Nil'in öte yakasında yine yeniliyor, sığındığı bedevi şeyhi onu teslim ediyor. Yavuz onu bağışlamayı düşünüyor; Hayır Bey ve Canbirdi Gazâlî direnişin bitmeyeceğini söyleyince 13 Nisan 1517'de Bâbüzüveyle'de asılıyor ve Memlük devri bitiyor. Cevap: Mısır'ın bedelini Yavuz'un yerine ölen dostu ödedi. Bu bölüme sığmayan: Vardan çarpışmasının ayrıntıları, şeyhin adı (Hasan bin Mar'î) ve iki sultanın görüşmesine dair rivayet ayrıntıları.",
+ "_factcheck": {
+  "changes": [
+   "10. sahne: 'Yavuz için karar açık' yerine kaynaklardaki gerekçe yazıldı. Yavuz önce bağışlamayı düşünüyor, Hayır Bey ve Canbirdi Gazâlî Tomanbay yaşadıkça direnişin bitmeyeceğini söyleyerek idamı istiyor (TDV Canbirdi Gazâlî, Küre Tomanbay). Başlık 'AF MI | İDAM MI' yapıldı.",
+   "Özet ve açıklama (caption) idam gerekçesine göre güncellendi; kaynaklara Canbirdi Gazâlî maddesi eklendi.",
+   "Kontrol edildi, doğru: Ridaniye'de Hadım Sinan Paşa'nın şehadeti; söz rivayet olarak verilmiş; bedevi şeyhinin ihaneti; 13 Nisan 1517'de Bâbüzüveyle'de idam; 1250–1517 arası 260 yılı aşan Memlük devri.",
+   "Teknik kontrol: 3 yeni resim, 2. bölüm olduğu için veo yok, reuse sahneleri hep önceki sahneye bağlı ve close_* hareketli, başlık 17 karakter, rakamlar yazıyla, 'Geçen bölümde' ve nasihat yok, anlatım ~185 kelime (sınır 190)."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/tomanbay",
+   "https://islamansiklopedisi.org.tr/canbirdi-gazali",
+   "https://kureansiklopedi.com/tr/detay/tomanbay",
+   "https://kureansiklopedi.com/tr/detay/canbirdi-gazali"
+  ]
+ },
+ "_plan_key": "yavuz-hadim-2",
+ "_kural": "2026-12-06-anlatim"
+}
