@@ -705,5 +705,409 @@
   "video_asset": "2026-12-07-1b.mp4",
   "tg_message_id": 103,
   "images_asset": "2026-12-07-1b_gorseller.tar"
+ },
+ {
+  "id": "2026-12-07-1p2",
+  "date": "2026-12-07",
+  "slot": "1p2",
+  "publish_at": "2026-12-07 12:00",
+  "slot_label": "07.12 12:00",
+  "title": "Tarık bin Ziyad: Endülüs'ün Kapısı 2/2",
+  "series_id": "tarik-endulus",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-07/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nGeri dönüş yolu yokken bir komutan askerlerine ne der?\n\nTemmuz 711'de Vadi Lekke'de Tarık bin Ziyad'ın ordusu, Vizigot Kralı Rodrigo'nun çok daha büyük ordusuyla karşılaştı. Rivayete göre Tarık \"Deniz arkanızda, düşman önünüzde\" diyerek askerlerine seslendi ve ilk saldıranın kendisi olacağını söyledi. Vizigot ordusu dağıldı, Rodrigo'dan bir daha haber alınamadı ve başkent Tuleytula (Toledo) direnmeden teslim oldu.\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkBinZiyad #Endülüs #İslamTarihi #Emeviler #Fetih #Toledo #Tarih #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-feat-sufism-home",
+   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "mood": "destan",
+   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "starts": [
+    0,
+    79,
+    150,
+    293
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 15,
+     "tur": "giriş",
+     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+    },
+    {
+     "bas": 15,
+     "bit": 79,
+     "tur": "sözlü kıta",
+     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+    },
+    {
+     "bas": 79,
+     "bit": 150,
+     "tur": "nakarat",
+     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+    },
+    {
+     "bas": 150,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+    },
+    {
+     "bas": 232,
+     "bit": 293,
+     "tur": "nakarat",
+     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+    },
+    {
+     "bas": 293,
+     "bit": 345,
+     "tur": "mırıltı/koro",
+     "not": "Yoğun ritim ve koro zikir nakaratı"
+    },
+    {
+     "bas": 345,
+     "bit": 367,
+     "tur": "çıkış",
+     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+    }
+   ],
+   "length": 368,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 293.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 82.9,
+   "lufs": -14.2,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "1p2",
+   "series_id": "tarik-endulus",
+   "series_title": "Tarık bin Ziyad: Endülüs'ün Kapısı",
+   "part": 2,
+   "parts": 2,
+   "topic": "Vadi Lekke (Temmuz 711): savaştan önce Tarık'ın askerlerine yaptığı konuşma",
+   "beats": "Sahne: ordular karşı karşıya, askerler sayıca çok az. Gerilim: kaçacak yer yok, arkada deniz var. Rivayete göre Tarık askerlerine 'Deniz arkanızda, düşman önünüzde' diye sesleniyor ve Rodrigo'ya ilk kendisinin saldıracağını söylüyor (sebep: askerleri korkudan kurtarmak, önde gidenin kendisi olduğunu göstermek). Savaş günlerce sürüyor, Vizigot ordusu dağılıyor, Rodrigo'dan bir daha haber alınamıyor. Tarık durmuyor, başkent Tuleytula'ya (Toledo) yürüyor. Ders: önde yürüyenin sözü, orduya cesaret olur. Gemilerin yakılması anlatılmayacak (sonradan çıkmış, zayıf bir rivayet).",
+   "quote": "Rivayete göre: 'Ey insanlar, kaçacak yer nerede? Deniz arkanızda, düşman önünüzde.'",
+   "question": "Geri dönüş yolu yokken bir komutan askerlerine ne der?",
+   "baslangic_ani": "Vadi Lekke'de iki ordu karşı karşıya; Tarık atını askerlerinin önüne sürüyor",
+   "bitis_ani": "Tuleytula'nın kapıları açılıyor; Endülüs'te 700 yıl sürecek bir dönem başlıyor",
+   "category": "fetih",
+   "era": "Emevi",
+   "hook_type": "alinti",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "alinti",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "DENİZ ARKANIZDA",
+   "summary": "Ana soru: Geri dönüş yolu yokken Tarık askerlerine ne dedi ve bu sözün ardından ne oldu? Bölüm, önceki bölümün bittiği anla açılıyor: Tarık Vadi Lekke'de atını askerlerinin önüne sürüyor. Rivayete göre 'Deniz arkanızda, düşman önünüzde' diye sesleniyor ve askerleri korkuyu bıraksın diye Rodrigo'ya ilk kendisinin saldıracağını söylüyor. Savaş günlerce sürüyor. Kaynaklara göre taht kavgasında yenilen soylular saflarını bırakıp çekiliyor. Vizigot ordusu dağılıyor ve Rodrigo'dan bir daha haber alınamıyor. Tarık başkent Tuleytula'ya yürüyor; ileri gelenleri kaçmış olan şehir direnmeden kapılarını açıyor. Endülüs'te yaklaşık sekiz yüz yıl sürecek dönem başlıyor. Gemilerin yakılması rivayeti bilerek anlatılmadı. Kesinliği tartışmalı noktalar 'kaynaklara göre' diye verildi."
+  },
+  "video_asset": "2026-12-07-1p2.mp4",
+  "images_asset": "2026-12-07-1p2_gorseller.tar",
+  "tg_message_id": 110
+ },
+ {
+  "id": "2026-12-07-2b",
+  "date": "2026-12-07",
+  "slot": "2",
+  "publish_at": "2026-12-07 20:00",
+  "slot_label": "07.12 20:00",
+  "title": "Alparslan ve Malazgirt 1/3",
+  "series_id": "alparslan-malazgirt",
+  "part": 1,
+  "parts": 3,
+  "video": "runs/2026-12-07/slot2/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBir sultan neden savaşa kendi kefenini giyerek çıkar?\n26 Ağustos 1071, Cuma. Malazgirt ovasında Alparslan, Romen Diyojen'e barış teklif etti ama reddedildi. İmamı Ebu Nasr el-Buhari'nin tavsiyesiyle savaşı cuma namazı vaktine bıraktı, beyazlar giyip hanut süründü ve dönmek isteyenlere izin verdi.\nSeri: Alparslan ve Malazgirt — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n#Malazgirt #Alparslan #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-",
+   "title": "الناس للناس",
+   "mood": "huzun",
+   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+   "starts": [
+    0,
+    13,
+    37,
+    50
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 13,
+     "tur": "giriş",
+     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+    },
+    {
+     "bas": 13,
+     "bit": 37,
+     "tur": "enstrümantal",
+     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+    },
+    {
+     "bas": 37,
+     "bit": 50,
+     "tur": "enstrümantal",
+     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+    },
+    {
+     "bas": 50,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+    }
+   ],
+   "length": 102,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 37.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 94.7,
+   "lufs": -14.0,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "2",
+   "series_id": "alparslan-malazgirt",
+   "series_title": "Alparslan ve Malazgirt",
+   "part": 1,
+   "parts": 3,
+   "topic": "26 Ağustos 1071, Cuma: Alparslan savaştan önce beyaz kefen giyiyor",
+   "beats": "Sahne: Malazgirt ovası, karşıda Romen Diyojen'in çok büyük ordusu. Gerilim: Alparslan barış teklif etti, Diyojen reddetti. Eylem: sultan, imamı Ebu Nasr el-Buhari'nin tavsiyesiyle savaşı Cuma vaktine, minberlerde Müslümanların dua ettiği saate bırakıyor. Beyaz giyiniyor, kokusunu sürünüyor, ordusuna 'Şehit düşersem bu beyaz elbise kefenim olsun' diyor, dönmek isteyenlere izin veriyor (sebep: herkes kendi isteğiyle savaşsın). Ders: sonucu bilmeden sonuna kadar gitmeye karar vermek.",
+   "quote": "'Burada şehit düşersem bu beyaz elbise kefenim olsun.' (İbnü'l-Esir'deki anlatıma göre)",
+   "question": "Bir sultan neden savaşa kendi kefenini giyerek çıkar?",
+   "baslangic_ani": "Ova sessiz; sultan çadırından beyazlar içinde çıkıyor",
+   "bitis_ani": "Sultan atına biniyor; Selçuklu atlıları Bizans ordusunun önünden geri çekilmeye başlıyor",
+   "category": "fetih",
+   "era": "Selçuklu",
+   "hook_type": "duygusal_an",
+   "structure": "karar_ani",
+   "palette": "col_oglesi",
+   "mood": "huzun"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "duygusal_an",
+   "structure": "karar_ani",
+   "palette": "col_oglesi",
+   "mood": "huzun",
+   "title": "KEFENİYLE SAVAŞA ÇIKTI",
+   "summary": "Ana soru: Alparslan Malazgirt'te savaşa neden kendi kefenini giyerek çıktı? Kat kat kalabalık Bizans ordusu karşısında barış teklifi reddedilince sultan, imamının tavsiyesiyle savaşı cuma namazı vaktine bırakıyor. Beyaz giyip hanut sürünüyor, 'Şehit düşersem bu elbise kefenim olsun' diyor, dönmek isteyene izin veriyor ve atının kuyruğunu bağlıyor. Cevap: ölümü göze almış. Bölüm, Selçuklu atlılarının Bizans ordusunun önünden geri çekilmeye başladığı anda 'Ölümü göze alan bir sultan neden geri çekiliyor?' sorusuyla bitiyor."
+  },
+  "video_asset": "2026-12-07-2b.mp4",
+  "images_asset": "2026-12-07-2b_gorseller.tar",
+  "tg_message_id": 111
+ },
+ {
+  "id": "2026-12-07-2p2",
+  "date": "2026-12-07",
+  "slot": "2p2",
+  "publish_at": "2026-12-07 20:00",
+  "slot_label": "07.12 20:00",
+  "title": "Alparslan ve Malazgirt 2/3",
+  "series_id": "alparslan-malazgirt",
+  "part": 2,
+  "parts": 3,
+  "video": "runs/2026-12-07/slot2p2/reel.mp4",
+  "caption": "▶ 3. bölüm profilde 👆\n\nKaçıyor sanılan ordu, bir imparatoru nasıl esir aldı?\nMalazgirt'te Selçuklu atlıları bozkırın eski usulüyle kaçar gibi geri çekilip Bizans ordusunu peşlerinden sürükledi. Akşam Romen Diyojen geri dönmeye karar verince arka saflar bunu kaçış sandı, düzen bozuldu ve yanlardaki atlılar hilal gibi kapandı. Yaralanan imparator esir düştü.\nSeri: Alparslan ve Malazgirt — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Malazgirt #Alparslan #Selçuklu #İslamTarihi #TürkTarihi #RomenDiyojen #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-",
+   "title": "الناس للناس",
+   "mood": "huzun",
+   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+   "starts": [
+    0,
+    13,
+    37,
+    50
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 13,
+     "tur": "giriş",
+     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+    },
+    {
+     "bas": 13,
+     "bit": 37,
+     "tur": "enstrümantal",
+     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+    },
+    {
+     "bas": 37,
+     "bit": 50,
+     "tur": "enstrümantal",
+     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+    },
+    {
+     "bas": 50,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+    }
+   ],
+   "length": 102,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 13.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 101.8,
+   "lufs": -14.4,
+   "problems": [
+    "süre 101.8s"
+   ]
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "2p2",
+   "series_id": "alparslan-malazgirt",
+   "series_title": "Alparslan ve Malazgirt",
+   "part": 2,
+   "parts": 3,
+   "topic": "Selçuklu atlıları kaçıyor gibi geri çekiliyor; bu bir tuzak",
+   "beats": "Sahne: Bizans ordusu, geri çekilen Selçukluların peşine düşüyor. Gerilim: akşam oluyor, Diyojen ordusunu geri döndürmek istiyor, arka saflar bunu kaçış sanıyor ve düzen bozuluyor. Eylem: yanlardaki Selçuklu atlıları hilal gibi kapanıyor (sebep: bozkır savaş usulü, sahte geri çekilme). Diyojen yaralanıp esir düşüyor. Ders: kaçar gibi görünen bazen tuzak kuruyordur. Rakam verilmeyecek, ordu sayıları kaynaklarda tartışmalı.",
+   "quote": "Bizans imparatoru bir Selçuklu askerinin önünde esir",
+   "question": "Kaçtığı sanılan ordu nasıl kazandı?",
+   "baslangic_ani": "Selçuklu atlıları dönüp geri çekiliyor, Bizans saflar halinde peşlerinden geliyor",
+   "bitis_ani": "Toz dağılıyor; esir imparator sultanın çadırına getiriliyor",
+   "category": "fetih",
+   "era": "Selçuklu",
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "KAÇIŞ DEĞİL TUZAKTI",
+   "summary": "Ana soru: Kaçtığı sanılan Selçuklu ordusu Malazgirt'te nasıl kazandı? Selçuklu atlıları bozkır usulüyle geri çekilip Bizans ordusunu gün boyu peşlerinden sürüklüyor. Akşam Diyojen sancağı geri çevirince arka saflar bunu kaçış sanıyor. Kaynaklara göre Diyojen'in tahtta olmasını istemeyen ailenin genç komutanı Andronikos Dukas, yenilgi haberini yayıp askerleriyle çekiliyor. Düzeni bozulan ordu hilal gibi kuşatılıyor; yaralı imparator dövüşmeyi sürdürse de esir düşüyor. Bölüm, ertesi gün esir imparatorun sultanın çadırına getirildiği anda 'Kefenini giyerek savaşa çıkan sultan ona ne yapacak?' sorusuyla bitiyor."
+  },
+  "video_asset": "2026-12-07-2p2.mp4",
+  "images_asset": "2026-12-07-2p2_gorseller.tar",
+  "tg_message_id": 112
+ },
+ {
+  "id": "2026-12-07-2p3",
+  "date": "2026-12-07",
+  "slot": "2p3",
+  "publish_at": "2026-12-07 20:00",
+  "slot_label": "07.12 20:00",
+  "title": "Alparslan ve Malazgirt 3/3",
+  "series_id": "alparslan-malazgirt",
+  "part": 3,
+  "parts": 3,
+  "video": "runs/2026-12-07/slot2p3/reel.mp4",
+  "caption": "◀ Önceki bölümler profilde 👆\n\nKendisine kötülük edeceğini söyleyen esir imparatora sultan ne cevap verdi?\n\nMalazgirt'te esir düşen Bizans imparatoru Romanos Diyojen, Sultan Alparslan'ın çadırına getirildi. İbnü'l-Esir'in anlattığına göre sultan ona, \"Ben senin elinde olsaydım ne yapardın?\" diye sordu. İmparatorun cevabına rağmen Alparslan onu affetti; fidye ve antlaşmayla, şeref kaftanı giydirip askerlerle uğurladı. Bu zaferle Anadolu'nun kapısı Türklere açıldı.\n\nSeri: Alparslan ve Malazgirt — Bölüm 3/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Alparslan #Malazgirt #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-",
+   "title": "الناس للناس",
+   "mood": "huzun",
+   "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+   "starts": [
+    0,
+    13,
+    37,
+    50
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 13,
+     "tur": "giriş",
+     "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+    },
+    {
+     "bas": 13,
+     "bit": 37,
+     "tur": "enstrümantal",
+     "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+    },
+    {
+     "bas": 37,
+     "bit": 50,
+     "tur": "enstrümantal",
+     "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+    },
+    {
+     "bas": 50,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+    }
+   ],
+   "length": 102,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "start": 37.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 95.2,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-07",
+   "slot": "2p3",
+   "series_id": "alparslan-malazgirt",
+   "series_title": "Alparslan ve Malazgirt",
+   "part": 3,
+   "parts": 3,
+   "topic": "Alparslan esir imparatora soruyor: 'Ben senin elinde olsaydım ne yapardın?'",
+   "beats": "Sahne: çadırda imparator sultanın karşısında. Gerilim: Alparslan 'Esir ben olsaydım bana ne yapardın?' diye soruyor; Diyojen kötü davranacağını açıkça söylüyor. Sultan 'Peki sen benden ne bekliyorsun?' diyor; Diyojen öldürülmeyi, teşhir edilmeyi ya da affedilmeyi sayıyor. Eylem: Alparslan affediyor, fidye ve antlaşmayla ona hil'at giydirip askerlerle uğurluyor (sebep: kaynaklara göre bağışlamayı seçmesi, kalıcı barış istemesi). Ders: kazandığın an nasıl davrandığın, kim olduğunu gösterir. Anadolu'nun kapısı açılıyor.",
+   "quote": "'Ben senin elinde olsaydım bana ne yapardın?' (İbnü'l-Esir ve Bizans kaynaklarındaki anlatıma göre)",
+   "question": "Sultan, kendisine kötülük edeceğini söyleyen düşmanına ne yaptı?",
+   "baslangic_ani": "İmparator yere çöktürülüyor; sultan ona bir soru soruyor",
+   "bitis_ani": "Diyojen uğurlanıyor; Anadolu'nun kapısı açılıyor (serinin sonu)",
+   "category": "fetih",
+   "era": "Selçuklu",
+   "hook_type": "soru",
+   "structure": "soru_kancasi",
+   "palette": "teal_gece",
+   "mood": "umut"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "sahne_ortasi",
+   "structure": "tek_an",
+   "palette": "altin_safak",
+   "mood": "umut",
+   "title": "BEN ESİR OLSAYDIM",
+   "summary": "Ana soru: Sultan Alparslan, kendisine kötülük edeceğini açıkça söyleyen esir Bizans imparatoruna ne yaptı? Malazgirt'in ertesi günü yaralı Romanos Diyojen sultanın çadırına getiriliyor ve yere kapanması isteniyor. Sultan, 'Ben senin elinde olsaydım bana ne yapardın?' diye soruyor; İbnü'l-Esir'e göre Diyojen 'Her türlü kötülüğü' diye cevap veriyor. 'Sana ne yapacağımı sanıyorsun?' sorusuna ise üç yol sayıyor: ölüm, teşhir ya da affedilip fidyeyle serbest bırakılma. Alparslan üçüncüsünü seçiyor; tarihçilere göre amacı intikam değil, kalıcı bir antlaşma. Fidye ve barış şartları yazılıyor, esir Müslümanlar serbest kalacak. Bir hafta misafir edilen imparatora şeref kaftanı giydiriliyor ve askerlerle uğurlanıyor. Kılıçla gelen imparator korumalarla evine dönüyor; bu zaferle Anadolu'nun kapısı Türklere açılıyor. (Bu bölüme sığmayan: fidye miktarının ayrıntısı ve Diyojen'in dönüşte tahtını kaybetmesi; ana soruya gerekmediği için anlatılmadı.)"
+  },
+  "video_asset": "2026-12-07-2p3.mp4",
+  "images_asset": "2026-12-07-2p3_gorseller.tar",
+  "tg_message_id": 113
  }
 ]

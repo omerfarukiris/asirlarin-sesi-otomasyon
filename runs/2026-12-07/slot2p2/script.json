@@ -1,0 +1,315 @@
+{
+ "title": "KAÇIŞ DEĞİL TUZAKTI",
+ "badge": "BÖLÜM 2/3",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[excited] Malazgirt ovası. Selçuklu atlıları atlarını çeviriyor ve geri çekiliyor. Bizans ordusu saflar halinde peşlerine düşüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vast dry Anatolian steppe plain near Malazgirt in late afternoon, a group of Seljuk horse archers in light armor and fur-trimmed caps turning their horses and riding away from the viewer across golden grass, seen from behind, faces not visible, raised dust clouds behind the hooves; far in the distance long disciplined lines of Byzantine heavy infantry and cavalry advancing with tall plain crimson banners without any text or symbols; palette of deep crimson, burnt ochre, dusty gold and dark umber, low warm sun, wide cinematic angle from a low hill, rich detail in horses, bows, quivers and banners",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SELÇUKLU ATLILARI | GERİ ÇEKİLİYOR",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Başlarında imparator Romen Diyojen var. Önündeki ordu savaşmıyor, sadece geri çekiliyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a Byzantine emperor on a white armored warhorse seen from behind, face not visible, wearing a gilded lamellar cuirass and a crimson imperial cloak, riding at the front of a huge army; behind him long columns of soldiers stretch far back across the plain toward a distant rear guard on a ridge; ahead on the horizon small Seljuk riders withdrawing in dust; plain crimson banners without any text or symbols; palette of crimson, ochre, gold and umber, late afternoon light, elevated three-quarter rear view",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İMPARATOR DİYOJEN | ÖNDE",
+   "accent": "gold",
+   "image": "s2.png"
+  },
+  {
+   "narration": "Ordunun en arkasında ise genç bir komutan var: Andronikos Dukas. Ailesi, Diyojen'in tahtta olmasını istemiyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.8,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ARKADA | ANDRONİKOS DUKAS",
+   "accent": "red",
+   "image": "s2.png"
+  },
+  {
+   "narration": "Selçukluların bu geri çekilişi, bozkırın eski bir savaş usulü. Atlılar kaçar gibi çekilir, düşmanı peşinden sürükler.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, high bird's-eye view of a wide steppe valley, a thin line of Seljuk horsemen retreating in the center pulling a dense Byzantine army forward, while on both far flanks hidden groups of Seljuk cavalry wait behind low hills and in shallow ravines, all riders tiny and seen from above, faces not visible; long dust trails, crimson and ochre earth, golden dry grass, dark umber shadows, map-like painterly composition, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BOZKIRIN | ESKİ USULÜ",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Düşman yorulup dağılınca yanlardan dönüp onu kuşatırlar.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.15,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "YANLARDAN | KUŞATIRLAR",
+   "accent": "red",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Bizans ordusu bütün gün ilerliyor. Selçuklu okçuları uzaktan ok atıyor, hiç yaklaşmıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "BÜTÜN GÜN | YAKINA GELMİYOR",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Akşam oluyor. Ordugâh çok geride kaldı. Diyojen geri dönmeye karar veriyor, imparatorluk sancağını çeviriyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, dusk over the Malazgirt plain, blood-red setting sun low on the horizon, a Byzantine standard bearer on horseback seen from behind, face not visible, turning a tall plain crimson imperial banner without any text or symbols back toward the rear, the emperor's white horse beside him; long shadows across the grass, tired soldiers in the background, faint campfires very far away on the horizon; palette of deep crimson, dark ochre, smoky gold and violet-umber sky, cinematic wide shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "AKŞAM OLUYOR | SANCAK DÖNÜYOR",
+   "accent": "gold",
+   "image": "s7.png"
+  },
+  {
+   "narration": "Arkadaki saflar sancağın döndüğünü görüyor. Bunu bir kaçış sanıyorlar.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SANCAK DÖNDÜ | KAÇIŞ SANDILAR",
+   "accent": "red",
+   "image": "s7.png"
+  },
+  {
+   "narration": "Kaynaklara göre Dukas, imparatorun yenildiği haberini yayıyor. Kendi askerlerini alıp savaş alanından çekiliyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, Byzantine rear guard cavalry at dusk turning away and riding off the battlefield over a ridge, their commander in a dark crimson cloak on a black horse seen from behind, face not visible, pointing away from the battle; soldiers in the foreground looking back in confusion, faces not visible; dust and long shadows, crimson sky, ochre earth, umber silhouettes, plain banners without any text or symbols",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "DUKAS | SAVAŞI TERK EDİYOR",
+   "accent": "red",
+   "image": "s9.png"
+  },
+  {
+   "narration": "Bizans ordusunun düzeni bozuluyor. Saflar arasında boşluklar açılıyor.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.3,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "DÜZEN | BOZULUYOR",
+   "accent": "red",
+   "image": "s9.png"
+  },
+  {
+   "narration": "Selçukluların beklediği an geliyor. Yanlardaki atlılar dönüyor ve hilal gibi kapanıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, elevated wide view at dusk, two great wings of Seljuk horse archers galloping in from both sides forming a crescent around a disordered Byzantine army in the center, riders small and seen from behind or from a distance, faces not visible, clouds of arrows in the sky, thick dust lit red by the setting sun; palette of crimson, burnt orange, ochre and dark umber, dramatic sweeping composition",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "HİLAL GİBİ | KAPANIYOR",
+   "accent": "red",
+   "image": "s11.png"
+  },
+  {
+   "narration": "Diyojen kaçmıyor. Atı yaralanıyor, kendisi de elinden yaralanıyor. Yine de dövüşmeyi sürdürüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, the Byzantine emperor fighting on foot in the dust beside his fallen wounded white horse, seen from behind, face not visible, gilded armor and torn crimson cloak, sword raised in a bandaged hand; a few loyal guards around him, dark silhouettes of Seljuk riders closing in through the dust, faces not visible; scattered arrows in the ground, crimson dusk light, ochre dust, deep umber shadows",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "DİYOJEN | KAÇMIYOR",
+   "accent": "red",
+   "image": "s12.png"
+  },
+  {
+   "narration": "[pause] Sonunda çember daralıyor. Bizans imparatoru, bir Selçuklu askerinin önünde esir düşüyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İMPARATOR | ESİR DÜŞTÜ",
+   "accent": "red",
+   "image": "s12.png"
+  },
+  {
+   "narration": "Kaçtığı sanılan ordu kaçmıyordu, tuzak kuruyordu. [pause] Toz dağılıyor. Ertesi gün esir imparator, sultanın çadırına getiriliyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, morning after the battle, dust settling over the plain, a large Seljuk felt-and-cloth sultan's tent with its entrance open, two Seljuk guards seen from behind leading a captive in a dusty torn crimson cloak toward the tent, all faces not visible; spears planted in the ground, horses resting, soft hazy light; palette of muted crimson, warm ochre, pale gold and umber",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KAÇIŞ DEĞİL | TUZAKTI",
+   "accent": "gold",
+   "image": "s14.png"
+  },
+  {
+   "narration": "[whispers] Kefenini giyerek savaşa çıkan sultan, ona ne yapacak? Devamı profilde.",
+   "reuse": 14,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SULTAN ONA | NE YAPACAK?",
+   "accent": "gold",
+   "image": "s14.png"
+  }
+ ],
+ "caption": "Kaçıyor sanılan ordu, bir imparatoru nasıl esir aldı?\nMalazgirt'te Selçuklu atlıları bozkırın eski usulüyle kaçar gibi geri çekilip Bizans ordusunu peşlerinden sürükledi. Akşam Romen Diyojen geri dönmeye karar verince arka saflar bunu kaçış sandı, düzen bozuldu ve yanlardaki atlılar hilal gibi kapandı. Yaralanan imparator esir düştü.\nSeri: Alparslan ve Malazgirt — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Malazgirt #Alparslan #Selçuklu #İslamTarihi #TürkTarihi #RomenDiyojen #AsırlarınSesi",
+ "sources": [
+  "Mihail Attaleiates, Historia (Malazgirt savaşının görgü tanığı anlatımı: gün boyu takip, akşam sancağın çevrilmesi, Andronikos Dukas'ın çekilmesi, imparatorun yaralanıp esir düşmesi)",
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh (Malazgirt ve imparatorun esir alınması; Alparslan'ın beyaz giyip 'ölürsem kefenim budur' demesi)",
+  "TDV İslam Ansiklopedisi, 'Malazgirt Savaşı' maddesi — https://islamansiklopedisi.org.tr/malazgirt-savasi",
+  "World History Encyclopedia, 'Battle of Manzikert' — https://www.worldhistory.org/article/1189/battle-of-manzikert/"
+ ],
+ "summary": "Ana soru: Kaçtığı sanılan Selçuklu ordusu Malazgirt'te nasıl kazandı? Selçuklu atlıları bozkır usulüyle geri çekilip Bizans ordusunu gün boyu peşlerinden sürüklüyor. Akşam Diyojen sancağı geri çevirince arka saflar bunu kaçış sanıyor. Kaynaklara göre Diyojen'in tahtta olmasını istemeyen ailenin genç komutanı Andronikos Dukas, yenilgi haberini yayıp askerleriyle çekiliyor. Düzeni bozulan ordu hilal gibi kuşatılıyor; yaralı imparator dövüşmeyi sürdürse de esir düşüyor. Bölüm, ertesi gün esir imparatorun sultanın çadırına getirildiği anda 'Kefenini giyerek savaşa çıkan sultan ona ne yapacak?' sorusuyla bitiyor.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi. Gün boyu takip, akşam imparatorluk sancağının geri çevrilmesi, Andronikos Dukas'ın imparatorun yenildiği söylentisini yayıp birlikleriyle çekilmesi, Diyojen'in atının yaralanması, kendisinin elinden yaralanıp esir düşmesi Attaleiates ve modern kaynaklarla uyumlu. Dukas'ın ihaneti tartışmalı olduğu için 'Kaynaklara göre' ifadesi korundu.",
+   "Teknik kontrol: anlatım yaklaşık 183 kelime (sınır 190), 15 sahnenin 8'inde yeni resim var, reuse'ların hepsi önceki sahnelere bağlı, 2. bölüm olduğu için veo yok, başlık 19 karakter, 'Geçen bölümde' yok, bölüm 'Devamı profilde.' ile bitiyor."
+  ],
+  "sources": [
+   "https://www.worldhistory.org/trans/tr/2-1189/malazgirt-muharebesi/",
+   "https://www.worldhistory.org/article/1189/battle-of-manzikert/",
+   "https://en.wikipedia.org/wiki/Andronikos_Doukas_(cousin_of_Michael_VII)",
+   "https://kureansiklopedi.com/detay/malazgirt-muharebesi-d8b1c",
+   "https://dergipark.org.tr/en/download/article-file/4736828",
+   "https://islamansiklopedisi.org.tr/malazgirt-savasi"
+  ]
+ },
+ "_plan_key": "alparslan-malazgirt-2",
+ "_kural": "2026-12-06-anlatim"
+}

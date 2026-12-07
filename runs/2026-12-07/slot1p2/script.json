@@ -7,8 +7,8 @@
  "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Vadi Lekke. İki ordu karşı karşıya. Tarık atını askerlerinin en önüne sürüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A lone Muslim commander in a dark turban and chainmail on a black horse rides out in front of a long line of soldiers in a wide river valley at dawn, seen from behind, face not visible. Deep crimson sky, smoky red and dark bronze palette, ochre dust in the air. Rows of soldiers with round shields and spears, all seen from behind, faces not visible. Low camera angle behind the troops, the commander's raised hand and fluttering cloak clearly visible. No text, no letters, plain banners.",
+   "narration": "Vadi Lekke'de Tarık, atını askerlerinin önüne sürüyor. Rivayete göre şöyle sesleniyor: \"Ey insanlar, kaçacak yer nerede? Deniz arkanızda, düşman önünüzde.\"",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a commander on a dark horse seen from behind, face not visible, raising his hand before rows of a small army of soldiers with spears and round shields, also seen from behind, faces not visible, a wide river valley in southern Spain at dawn, distant hills, crimson and deep red sky with burnt orange clouds, dust in the air, low camera angle behind the commander, banners without any writing, no text, no letters",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -21,17 +21,17 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "VADİ LEKKE'DE | ÖNE ÇIKTI",
-   "accent": "gold",
+   "headline": "DENİZ ARKANIZDA | DÜŞMAN ÖNÜNÜZDE",
+   "accent": "red",
    "image": "s1.png"
   },
   {
-   "narration": "Karşıda Kral Rodrigo'nun kat kat büyük ordusu. Arkada deniz. Geri dönecek yol yok.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Wide panoramic view across a river valley: on the far side an enormous Visigothic army with countless spears, armored cavalry and plain red banners stretching to the horizon, tiny distant figures with no visible faces. Under a blood-red evening sky, dark bronze and crimson palette, heavy dust clouds. In the foreground edge, the backs of a small group of soldiers, seen from behind, faces not visible. No text, no letters on banners.",
-   "motion": "pan_left",
+   "narration": "Karşılarında Kral Rodrigo'nun çok daha kalabalık ordusu duruyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a vast Visigoth army seen from far away across a river valley, thousands of tiny armored figures, heavy cavalry, tall spears, plain colored banners with no writing, faces not visible, a royal tent with a golden canopy in the center, crimson evening sky, red and dark brown palette, dust rising, wide panoramic shot from a low hill, no text, no letters",
+   "motion": "pan_right",
    "focus": [
-    0.55,
-    0.4
+    0.5,
+    0.5
    ],
    "fx": [
     "dust"
@@ -39,56 +39,37 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ARKADA DENİZ | KAÇIŞ YOK",
+   "headline": "ÇOK DAHA | BÜYÜK ORDU",
    "accent": "red",
    "image": "s2.png"
   },
   {
-   "narration": "Askerlerin gözünde korku var. Tarık bunu görüyor.",
-   "reuse": 1,
+   "narration": "Burası yabancı bir ülke. Yenilen ordu kaçamaz; ya ölür ya esir düşer.",
+   "reuse": 2,
    "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.3,
-    0.7
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "ORDUDA | KORKU",
-   "accent": "gold",
-   "image": "s1.png"
-  },
-  {
-   "narration": "[pause] Rivayete göre sesleniyor: Ey insanlar, kaçacak yer nerede? Deniz arkanızda, düşman önünüzde!",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The Muslim commander in dark turban and chainmail stands up in his stirrups on a black horse, sword raised high toward a crimson sky, addressing his soldiers, seen from behind, face not visible. Behind the soldiers, far in the distance, a dark sea with waves and the rocky coast. Dramatic rim light on the raised blade, crimson and dark bronze palette, swirling dust. Soldiers seen from behind, faces not visible. No text.",
-   "motion": "rise",
+   "motion": "close_in",
    "focus": [
     0.5,
-    0.3
+    0.42
    ],
    "fx": [
-    "embers",
     "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "DENİZ ARKANIZDA | DÜŞMAN ÖNÜNÜZDE",
+   "headline": "KAÇACAK | YER YOK",
    "accent": "red",
-   "image": "s4.png"
+   "image": "s2.png"
   },
   {
-   "narration": "Sonra bir söz daha veriyor: Rodrigo'ya ilk saldıran kendisi olacak.",
-   "reuse": 4,
+   "narration": "Tarık bir söz daha veriyor: Rodrigo'ya ilk saldıran kendisi olacak.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_rise",
    "focus": [
-    0.52,
-    0.22
+    0.5,
+    0.35
    ],
    "fx": [
     "embers"
@@ -97,16 +78,35 @@
    "veo": false,
    "veo_prompt": "",
    "headline": "İLK SALDIRAN | BEN OLACAĞIM",
-   "accent": "red",
-   "image": "s4.png"
+   "accent": "gold",
+   "image": "s1.png"
   },
   {
-   "narration": "Neden mi? Korkan asker, en önde komutanını görünce korkusunu unutur.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The commander on his black horse gallops forward at the very front of the charge, cloak streaming, sword pointed ahead, seen from behind, face not visible. Behind him the whole small army surges forward with shields raised, all seen from behind. Low dynamic angle, kicked-up red dust, crimson sky, dark bronze and scarlet palette. No text.",
+   "narration": "Neden mi? Askerler korkuyu bıraksın, en önde kimin yürüdüğünü görsün.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "EN ÖNDE | KOMUTAN",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "[excited] İki ordu çarpışıyor. Savaş günlerce sürüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a fierce battle in a river valley seen from a distance, cavalry charging, raised swords and spears, shields clashing, all figures small and seen from behind or from far away, faces not visible, thick dust clouds, crimson sky, fiery red and dark umber palette, sparks in the air, dynamic diagonal composition, no text, no letters",
    "motion": "handheld",
    "focus": [
-    0.5,
-    0.4
+    0.55,
+    0.5
    ],
    "fx": [
     "dust",
@@ -115,37 +115,74 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ÖNDE GİDEN | KOMUTAN",
-   "accent": "gold",
+   "headline": "SAVAŞ | GÜNLERCE SÜRÜYOR",
+   "accent": "red",
    "image": "s6.png"
   },
   {
-   "narration": "[excited] Savaş günlerce sürüyor. Sonunda Rodrigo'nun dev ordusu dağılıyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Aftermath of a great battle by a shallow river at sunset: broken spears, dropped round shields, torn plain red banners lying in the water, distant Visigothic cavalry fleeing over the hills as tiny silhouettes. In the foreground on the riverbank, a riderless white horse with an ornate royal saddle stands alone. Smoke and dust, crimson and dark bronze palette. No faces visible, no text.",
-   "motion": "pull_out",
+   "narration": "Rodrigo'nun saflarında ise bir sorun var. Taht kavgasında yenilen soylular da bu ordunun içinde.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a group of Visigoth noblemen on horseback in rich cloaks and helmets, seen from behind, faces not visible, standing apart at the edge of the battlefield, looking toward a distant royal tent with a golden canopy, tension in their posture, crimson and dark red palette, dust in the air, medium wide shot, no text, no letters",
+   "motion": "pan_left",
    "focus": [
-    0.35,
-    0.65
+    0.4,
+    0.5
    ],
    "fx": [
-    "dust",
-    "mist"
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "VİZİGOT ORDUSU | DAĞILDI",
+   "headline": "SAFLARDA | GİZLİ KAVGA",
    "accent": "red",
    "image": "s7.png"
   },
   {
-   "narration": "Kral Rodrigo savaşta ölüyor; kaynaklara göre cesedi bile bulunamıyor.",
+   "narration": "Kaynaklara göre bu soylular, savaşın ortasında saflarını bırakıp çekiliyor.",
    "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SAFLARI | BIRAKTILAR",
+   "accent": "red",
+   "image": "s7.png"
+  },
+  {
+   "narration": "Vizigot ordusu dağılıyor. [pause] Kral Rodrigo'dan bir daha haber alınamıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, the aftermath of a battle at a riverbank at dusk, scattered shields and broken spears on the ground, a riderless white horse with an ornate royal saddle standing alone near the water, a fallen golden crown half in the mud, distant fleeing soldiers seen from far away, faces not visible, smoke and dust, deep crimson and ash grey palette, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KRAL | KAYBOLDU",
+   "accent": "red",
+   "image": "s9.png"
+  },
+  {
+   "narration": "Ona ne olduğu bugün bile kesin bilinmiyor.",
+   "reuse": 9,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.35,
-    0.68
+    0.4,
+    0.65
    ],
    "fx": [
     "mist"
@@ -153,17 +190,17 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "RODRİGO | KAYBOLDU",
-   "accent": "red",
-   "image": "s7.png"
+   "headline": "BUGÜN BİLE | BİLİNMİYOR",
+   "accent": "gold",
+   "image": "s9.png"
   },
   {
-   "narration": "Ama Tarık durmuyor. Hedefi başkent Tuleytula.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A long column of horsemen and foot soldiers winds over rolling dry hills toward a distant fortified city on a rocky hill encircled by a river, seen from behind, faces not visible. The commander on a black horse leads at the front. Late afternoon light, crimson and dark bronze palette with golden haze. No text, plain banners.",
-   "motion": "pan_right",
+   "narration": "Tarık durmuyor. Birliklerini çevredeki şehirlere yolluyor. Kendisi kuzeye, başkent Tuleytula'ya yürüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a long column of cavalry and foot soldiers marching north along a dusty road through rolling Spanish hills, a commander on a dark horse at the front seen from behind, face not visible, plain banners with no writing, warm red sunrise, terracotta and crimson palette, olive trees along the road, wide shot from behind the column, no text, no letters",
+   "motion": "rise",
    "focus": [
-    0.7,
-    0.35
+    0.5,
+    0.4
    ],
    "fx": [
     "dust"
@@ -173,35 +210,54 @@
    "veo_prompt": "",
    "headline": "HEDEF | TULEYTULA",
    "accent": "gold",
-   "image": "s9.png"
+   "image": "s11.png"
   },
   {
-   "narration": "Ve şehrin kapıları açılıyor; başkent savaşmadan düşüyor. Endülüs'te yedi yüz yılı aşkın bir dönem başlıyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The massive wooden gates of a medieval stone city on a hill slowly open, warm golden light spilling out onto the road. The commander on a black horse waits before the gate with his riders, seen from behind, faces not visible. Towers and walls against a deep crimson and gold sunset sky, dark bronze palette. No text.",
+   "narration": "Orası krallığın kalbi; tahtın ve hazinenin şehri.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KRALLIĞIN | KALBİ",
+   "accent": "gold",
+   "image": "s11.png"
+  },
+  {
+   "narration": "Kaynaklara göre şehrin ileri gelenleri çoktan kaçmış. [pause] Tuleytula'nın kapıları direnmeden açılıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, the great stone gates of Toledo opening slowly, a hilltop walled city above a river gorge, towers and old bridge, a commander on horseback with a few riders waiting before the gates seen from behind, faces not visible, golden-red evening light pouring through the open gate, crimson and warm gold palette, wide low angle shot, no text, no letters",
    "motion": "push_in",
    "focus": [
     0.5,
     0.5
    ],
    "fx": [
-    "embers",
-    "mist"
+    "dust",
+    "embers"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "KAPILAR | AÇILDI",
+   "headline": "KAPILAR | AÇILIYOR",
    "accent": "gold",
-   "image": "s10.png"
+   "image": "s13.png"
   },
   {
-   "narration": "[whispers] Önde yürüyenin sözü, arkasındakilere cesaret olur.",
-   "reuse": 10,
+   "narration": "Birkaç ay önce bir kayalığa çıkan komutan, şimdi bir krallığın başkentinde.",
+   "reuse": 13,
    "image_prompt": "",
    "motion": "close_rise",
    "focus": [
     0.5,
-    0.35
+    0.65
    ],
    "fx": [
     "embers"
@@ -209,32 +265,48 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ÖNDEKİNİN SÖZÜ | CESARETTİR",
+   "headline": "KAYALIKTAN | BAŞKENTE",
    "accent": "gold",
-   "image": "s10.png"
+   "image": "s13.png"
+  },
+  {
+   "narration": "[calm] Endülüs'te yaklaşık sekiz yüz yıl sürecek bir dönem başlıyor.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SEKİZ YÜZ YIL | BAŞLIYOR",
+   "accent": "gold",
+   "image": "s13.png"
   }
  ],
- "caption": "Arkada deniz, önde dev bir ordu varken bir komutan askerlerine ne der?\n\nTemmuz 711'de Vadi Lekke'de Tarık bin Ziyad, sayıca çok az olan ordusunun önüne çıktı. Rivayete göre \"Deniz arkanızda, düşman önünüzde\" dedi ve ilk saldırının kendisinden geleceğini söyledi. Vizigot ordusu dağıldı. Kral Rodrigo savaşta öldü; Arap kaynaklarına göre cesedi bile bulunamadı. Tarık başkent Tuleytula'ya (Toledo) yürüdü ve şehir savaşmadan alındı. Böylece Endülüs'te yedi yüz yılı aşkın bir dönem başladı.\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#tarıkbinziyad #endülüs #islamtarihi #vadilekke #fetih #emeviler #tarih #asırlarınsesi",
+ "caption": "Geri dönüş yolu yokken bir komutan askerlerine ne der?\n\nTemmuz 711'de Vadi Lekke'de Tarık bin Ziyad'ın ordusu, Vizigot Kralı Rodrigo'nun çok daha büyük ordusuyla karşılaştı. Rivayete göre Tarık \"Deniz arkanızda, düşman önünüzde\" diyerek askerlerine seslendi ve ilk saldıranın kendisi olacağını söyledi. Vizigot ordusu dağıldı, Rodrigo'dan bir daha haber alınamadı ve başkent Tuleytula (Toledo) direnmeden teslim oldu.\n\nSeri: Tarık bin Ziyad: Endülüs'ün Kapısı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#TarıkBinZiyad #Endülüs #İslamTarihi #Emeviler #Fetih #Toledo #Tarih #AsırlarınSesi",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Târık b. Ziyâd\" maddesi — https://islamansiklopedisi.org.tr/tarik-b-ziyad",
-  "TDV İslâm Ansiklopedisi, \"Endülüs\" maddesi — https://islamansiklopedisi.org.tr/endulus",
-  "el-Makkarî, Nefhu't-tîb (Tarık'ın hutbesi rivayeti; hutbede Rodrigo'ya ilk saldıranın kendisi olacağı sözü de geçer)",
-  "Encyclopaedia Britannica, \"Ṭāriq ibn Ziyād\" / \"Battle of Guadalete\"",
-  "https://en.wikipedia.org/wiki/Battle_of_Guadalete"
+  "Ahbâr Mecmû'a (anonim, 11. yy) — Vadi Lekke savaşı, soyluların çekilmesi, Tuleytula'nın boş bulunması",
+  "el-Makkarî, Nefhu't-Tîb — Tarık'ın hutbesi rivayeti ('Eyyühe'n-nâs, eyne'l-meferr? el-bahru min verâiküm ve'l-adüvvü emâmeküm') ve Rodrigo'ya bizzat saldırma sözü",
+  "TDV İslâm Ansiklopedisi, 'Târık b. Ziyâd' ve 'Endülüs' maddeleri",
+  "Roger Collins, The Arab Conquest of Spain 710–797 (1989)"
  ],
- "summary": "Vadi Lekke'de iki ordu karşı karşıya. Tarık atını askerlerinin önüne sürüyor; arkada deniz var, geri dönecek yol yok. Askerlerin korktuğunu gören Tarık, rivayete göre 'Ey insanlar, kaçacak yer nerede? Deniz arkanızda, düşman önünüzde!' diye sesleniyor. Rodrigo'ya ilk saldıranın kendisi olacağını söylüyor, çünkü korkan asker önde giden komutanını görünce korkusunu unutur. Savaş günlerce sürüyor ve Rodrigo'nun ordusu dağılıyor. Kral savaşta ölüyor; kaynaklara göre cesedi bile bulunamıyor. Tarık durmadan başkent Tuleytula'yı hedefliyor. Şehrin kapıları açılıyor, başkent savaşmadan düşüyor ve Endülüs'te yedi yüz yılı aşkın bir dönem başlıyor.",
+ "summary": "Ana soru: Geri dönüş yolu yokken Tarık askerlerine ne dedi ve bu sözün ardından ne oldu? Bölüm, önceki bölümün bittiği anla açılıyor: Tarık Vadi Lekke'de atını askerlerinin önüne sürüyor. Rivayete göre 'Deniz arkanızda, düşman önünüzde' diye sesleniyor ve askerleri korkuyu bıraksın diye Rodrigo'ya ilk kendisinin saldıracağını söylüyor. Savaş günlerce sürüyor. Kaynaklara göre taht kavgasında yenilen soylular saflarını bırakıp çekiliyor. Vizigot ordusu dağılıyor ve Rodrigo'dan bir daha haber alınamıyor. Tarık başkent Tuleytula'ya yürüyor; ileri gelenleri kaçmış olan şehir direnmeden kapılarını açıyor. Endülüs'te yaklaşık sekiz yüz yıl sürecek dönem başlıyor. Gemilerin yakılması rivayeti bilerek anlatılmadı. Kesinliği tartışmalı noktalar 'kaynaklara göre' diye verildi.",
  "_factcheck": {
   "changes": [
-   "2. sahne: 'uçsuz bucaksız ordusu' abartılı bulundu; 'kat kat büyük ordusu' yapıldı (Arap kaynaklarına göre Tarık'ın askeri yaklaşık 12 bin, Rodrigo'nunki bunun birkaç katı).",
-   "8. sahne: Hıristiyan kaynakları ve modern tarihçiler Rodrigo'nun savaşta öldüğünü söylüyor. Arap rivayetinde ise yalnızca atı ve eğeri bulunuyor, cesedi bulunamıyor. Cümle 'Kral Rodrigo savaşta ölüyor; kaynaklara göre cesedi bile bulunamıyor.' olarak düzeltildi.",
-   "9. sahne: Tarık savaştan sonra Tuleytula'ya 'doğruca' gitmedi; önce İstice (Écija) alındı, Kurtuba'ya da birlik gönderildi. 'Doğruca' çıkarıldı, cümle 'Hedefi başkent Tuleytula.' oldu.",
-   "10. sahne: Tuleytula savaşmadan, büyük ölçüde boşaltılmış hâlde alındı. 'Kapıları açılıyor' ifadesi korundu ve 'şehir savaşmadan düşüyor' eklendi.",
-   "Altyazı: Rodrigo cümlesi anlatıma uyduruldu ve 'doğrudan' vurgusu kaldırıldı."
+   "Sahne 2: 'kat kat büyük ordusu' → 'çok daha kalabalık ordusu'. Ordu sayıları tartışmalı; kronikler 100.000'e 12.000 der, Collins gibi tarihçiler sayıları çok daha düşük ve birbirine yakın verir. Başlık 'ÇOK DAHA | BÜYÜK ORDU' yapıldı.",
+   "Sahne 15: 'yaklaşık yedi yüz yıl' → 'yaklaşık sekiz yüz yıl'. 711'den 1492'ye kadar 781 yıl geçer. Başlık ve özet de buna göre düzeltildi."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Battle_of_Guadalete (al-Makkarî hutbesi, savaşın yaklaşık bir hafta sürmesi, Rodrigo'nun akıbeti)",
-   "https://islamansiklopedisi.org.tr/tarik-b-ziyad (erişim 403 verdi; açılamadı)"
+   "https://en.wikipedia.org/wiki/Battle_of_Guadalete",
+   "https://islamansiklopedisi.org.tr/tarik-b-ziyad (sayfa 403 hatası verdi, açılamadı)"
   ]
  },
- "_plan_key": "tarik-endulus-2"
+ "_plan_key": "tarik-endulus-2",
+ "_kural": "2026-12-06-anlatim"
 }

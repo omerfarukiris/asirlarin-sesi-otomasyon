@@ -1,0 +1,326 @@
+{
+ "title": "BEN ESİR OLSAYDIM",
+ "badge": "BÖLÜM 3/3",
+ "hook_type": "sahne_ortasi",
+ "structure": "tek_an",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "Çadırın kapısı açılıyor. İçeri yaralı bir esir getiriliyor: Bizans imparatoru Romanos Diyojen. Bir gün önce Malazgirt'te ordusunu kaybetti.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, early morning after a battle on the high Anatolian plain, a large Seljuk tent of felt and embroidered cloth glowing in golden dawn light, two guards with spears leading a wounded man in torn imperial armor and a dusty purple cloak toward the tent entrance, all figures seen from behind, faces not visible, dust drifting in low sunlight, distant hills, warm amber, ochre and soft rose palette, low wide angle, no text, no letters, no writing on banners",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ZAFERİN ERTESİ | ESİR İMPARATOR",
+   "accent": "gold",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Önce yere kapanması isteniyor. Karşısında Sultan Alparslan oturuyor. Savaşa kefenini giyerek çıkan sultan.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, interior of a Seljuk sultan's tent, rich carpets and hanging lamps, a sultan in plain white robes seated on a low cushioned throne seen from behind, face not visible, before him a captive man in torn imperial armor kneeling with head bowed, face not visible, emirs standing at the sides in shadow seen from behind, golden lamplight and morning light through the open tent flap, warm amber and gold palette, medium wide shot, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.25
+    ],
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KARŞISINDA | ALPARSLAN",
+   "accent": "gold",
+   "image": "s2.png"
+  },
+  {
+   "narration": "O devirde esir bir hükümdarın kaderi, kazananın elinde. Öldürülebilir, zincire vurulabilir, şehir şehir gezdirilebilir.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "HAYATI | KAZANANIN ELİNDE",
+   "accent": "red",
+   "image": "s1.png"
+  },
+  {
+   "narration": "Sultan ona bir soru soruyor. [pause] \"Ben senin elinde olsaydım, bana ne yapardın?\"",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, over-the-shoulder view from behind a seated sultan in white robes, his hand resting on his knee in the foreground, face not visible, looking down at a captive emperor kneeling on a patterned carpet with head bowed, face not visible, a single brass oil lamp between them, deep amber lamplight and long shadows, warm gold and dark brown palette, intimate composition, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SULTAN | SORUYOR",
+   "accent": "gold",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Diyojen lafı dolandırmıyor. İbnü'l-Esir'e göre cevabı açık: \"Her türlü kötülüğü yapardım.\"",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.62
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "HER TÜRLÜ | KÖTÜLÜK",
+   "accent": "red",
+   "image": "s4.png"
+  },
+  {
+   "narration": "Sultan ikinci soruyu soruyor: \"Peki şimdi sana ne yapacağımı sanıyorsun?\"",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "SANA NE | YAPACAĞIM?",
+   "accent": "gold",
+   "image": "s2.png"
+  },
+  {
+   "narration": "İmparator üç yol sayıyor. \"Ya beni öldürürsün. Ya ülkende teşhir edersin. Ya da, uzak bir ihtimal, affedip fidye alır, beni geri gönderirsin.\"",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close view of a patterned carpet inside a tent, a dented imperial golden helmet and a broken sword lying beside the kneeling legs and chained hands of a captive, no face visible, a brass lamp casting warm light, dust motes in the air, amber, gold and deep crimson palette, low angle detail shot, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÜÇ | YOL",
+   "accent": "gold",
+   "image": "s7.png"
+  },
+  {
+   "narration": "[whispers] Alparslan üçüncüsünü seçiyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ÜÇÜNCÜSÜNÜ | SEÇİYOR",
+   "accent": "gold",
+   "image": "s7.png"
+  },
+  {
+   "narration": "Neden? Tarihçilere göre sultanın derdi intikam değil. Kalıcı bir antlaşma istiyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a low wooden table inside a Seljuk tent, hands of a scribe seen from above writing on a parchment with a reed pen, the writing blurred and unreadable, an ink pot, a wax seal, a small open chest of gold coins beside it, emirs' robes visible at the edges, faces not visible, warm lamplight, gold, ochre and soft blue shadows, top-down angle, no readable text, no letters",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "İNTİKAM DEĞİL | ANTLAŞMA",
+   "accent": "gold",
+   "image": "s9.png"
+  },
+  {
+   "narration": "Fidye ve barış şartları yazılıyor. Esir Müslümanlar da serbest kalacak.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.65
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ESİRLER | SERBEST",
+   "accent": "gold",
+   "image": "s9.png"
+  },
+  {
+   "narration": "İmparator bir hafta sultanın misafiri oluyor. Gidiş günü sırtına hil'at, yani şeref kaftanı giydiriliyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, outside a Seljuk tent at sunrise, servants placing an embroidered robe of honor with gold patterns onto the shoulders of a tall man, all figures seen from behind, faces not visible, saddled horses waiting nearby, soft golden morning light and long shadows, warm gold, cream and turquoise accents, medium shot, no text, no letters",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ŞEREF | KAFTANI",
+   "accent": "gold",
+   "image": "s11.png"
+  },
+  {
+   "narration": "Yanına askerler veriliyor. Sultan onu bir süre kendisi uğurluyor. Kılıçla gelen imparator, korumalarla evine dönüyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a small column of horsemen riding away along a dusty road across the wide Anatolian plateau at golden dawn, a rider in an embroidered robe at the center escorted by Seljuk cavalry, all seen from behind, faces not visible, rolling hills and distant mountains opening toward the west, warm gold sky fading into pale blue, wide landscape shot, no text, no letters on banners",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "KORUMALARLA | EVİNE",
+   "accent": "gold",
+   "image": "s12.png"
+  },
+  {
+   "narration": "Kötülük edeceğini söyleyen düşmanına, sultan kötülük etmiyor. Malazgirt'teki bu zaferle, Anadolu'nun kapısı artık Türklere açık.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "headline": "ANADOLU'NUN | KAPISI",
+   "accent": "gold",
+   "image": "s12.png"
+  }
+ ],
+ "caption": "Kendisine kötülük edeceğini söyleyen esir imparatora sultan ne cevap verdi?\n\nMalazgirt'te esir düşen Bizans imparatoru Romanos Diyojen, Sultan Alparslan'ın çadırına getirildi. İbnü'l-Esir'in anlattığına göre sultan ona, \"Ben senin elinde olsaydım ne yapardın?\" diye sordu. İmparatorun cevabına rağmen Alparslan onu affetti; fidye ve antlaşmayla, şeref kaftanı giydirip askerlerle uğurladı. Bu zaferle Anadolu'nun kapısı Türklere açıldı.\n\nSeri: Alparslan ve Malazgirt — Bölüm 3/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Alparslan #Malazgirt #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
+ "sources": [
+  "İbnü'l-Esir, el-Kâmil fi't-Târîh, 463 h. yılı olayları (Alparslan ile Romanos Diyojen arasındaki konuşma: 'Ben senin elinde olsaydım ne yapardın?' — 'Her türlü kötülüğü'; 'Sana ne yapacağımı sanıyorsun?' — öldürme, ülkede teşhir ya da affedip fidye alma; esir Müslümanların serbest bırakılması şartı; bir hafta misafirlik, hil'at ve askerlerle uğurlama)",
+  "Mikhail Attaleiates, Historia (imparatorun yere kapandırılması, sultanın misafiri olarak kalması ve serbest bırakılması)",
+  "Nikephoros Bryennios, Hyle Historias (Malazgirt sonrası antlaşma)",
+  "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti",
+  "TDV İslâm Ansiklopedisi, 'Alparslan' ve 'Malazgirt Savaşı' maddeleri",
+  "Carole Hillenbrand, Turkish Myth and Muslim Symbol: The Battle of Manzikert (2008)"
+ ],
+ "summary": "Ana soru: Sultan Alparslan, kendisine kötülük edeceğini açıkça söyleyen esir Bizans imparatoruna ne yaptı? Malazgirt'in ertesi günü yaralı Romanos Diyojen sultanın çadırına getiriliyor ve yere kapanması isteniyor. Sultan, 'Ben senin elinde olsaydım bana ne yapardın?' diye soruyor; İbnü'l-Esir'e göre Diyojen 'Her türlü kötülüğü' diye cevap veriyor. 'Sana ne yapacağımı sanıyorsun?' sorusuna ise üç yol sayıyor: ölüm, teşhir ya da affedilip fidyeyle serbest bırakılma. Alparslan üçüncüsünü seçiyor; tarihçilere göre amacı intikam değil, kalıcı bir antlaşma. Fidye ve barış şartları yazılıyor, esir Müslümanlar serbest kalacak. Bir hafta misafir edilen imparatora şeref kaftanı giydiriliyor ve askerlerle uğurlanıyor. Kılıçla gelen imparator korumalarla evine dönüyor; bu zaferle Anadolu'nun kapısı Türklere açılıyor. (Bu bölüme sığmayan: fidye miktarının ayrıntısı ve Diyojen'in dönüşte tahtını kaybetmesi; ana soruya gerekmediği için anlatılmadı.)",
+ "_factcheck": {
+  "changes": [
+   "6. sahne: İbnü'l-Esir'deki ikinci soru 'Sana ne yapacağımı sanıyorsun?' anlamında; uydurma gibi duran 'Benden ne bekliyorsun?' kaynağa uygun hâle getirildi ('Peki şimdi sana ne yapacağımı sanıyorsun?'), başlık da buna göre düzeltildi.",
+   "7. sahne: Üçüncü seçenek İbnü'l-Esir'de 'affedip fidye alman'; eksik kalan 'affedip' eklendi.",
+   "9. sahne: Sultanın kalıcı antlaşma istemesi kaynakta sultanın sözü değil, tarihçilerin yorumu; kesin bilgi gibi durmasın diye 'Tarihçilere göre' eklendi.",
+   "Kontrol edildi, değişiklik gerekmedi: Romanos'un yaralı getirilmesi, sultanın beyaz kefen giyip savaşa çıkması, fidye/antlaşma, Müslüman esirlerin serbest bırakılması, bir hafta misafir kalması, hil'at giydirilmesi ve askerlerle uğurlanması İbnü'l-Esir'in anlatımıyla uyumlu. Yere kapandırma Attaleiates'te geçiyor.",
+   "Teknik kontrol: bölüm 3 olduğu için veo yok; 13 sahnenin 7'si yeni resim, 6'sı önceki sahnelere bağlı (reuse) ve close_* hareketli; başlık 17 karakter; anlatımda rakam yok; yaklaşık 175 kelime; son bölüm olduğu için 'Devamı profilde' gerekmiyor."
+  ],
+  "sources": [
+   "https://serbestiyet.com/yazarlar/alparslan-romen-diyojeni-nasil-karsiladi-3257",
+   "https://britannica.com/biography/Alp-Arslan",
+   "https://www.worldhistory.org/article/1189/battle-of-manzikert/",
+   "https://wikipedia.com/wiki/Romanos_IV",
+   "https://archive.org/download/Book_2359/Carole%20Hillenbrand%20-%20Turkish%20Myth%20and%20Muslim%20Symbol_%20The%20Battle%20of%20Manzikert%20%282008%29.pdf"
+  ]
+ },
+ "_plan_key": "alparslan-malazgirt-3",
+ "_kural": "2026-12-06-anlatim"
+}

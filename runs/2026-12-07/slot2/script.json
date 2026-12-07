@@ -1,291 +1,302 @@
 {
- "title": "KİLİSEDE KILMADI",
- "badge": "BÖLÜM 2/2",
- "hook_type": "soru",
- "structure": "soru_kancasi",
- "palette": "teal_gece",
- "mood": "umut",
+ "title": "KEFENİYLE SAVAŞA ÇIKTI",
+ "badge": "BÖLÜM 1/3",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "huzun",
  "scenes": [
   {
-   "narration": "[calm] Hz. Ömer, devesinin yularını çekerek Kudüs sokaklarına giriyor. Bütün şehir ona bakıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, ancient Jerusalem stone street at early evening, deep teal and night-blue sky with warm amber oil lamps in arched windows, a small glowing amber light orb moving along the street beside a simple camel led by its halter, a distant crowd of townspeople in robes seen from behind, face not visible, limestone walls and domes in the distance, low wide-angle shot, no text, no letters",
+   "narration": "[calm] Malazgirt ovası, bir cuma sabahı. Ova sessiz. Selçuklu sultanı Alparslan çadırından çıkıyor. Baştan aşağı beyazlar giymiş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a Seljuk sultan in a plain flowing white robe and white turban stepping out of a large felt war tent onto a wide silent steppe plain, seen from behind, face not visible, morning sun turning toward noon, palette of sun-bleached ochre, sand gold, dusty terracotta and pale washed sky blue, distant low mountains on the horizon, plain tall banners without any writing moving gently in the wind, a saddled dark horse waiting beside the tent, dust hanging in the air, wide cinematic low angle, no text, no letters",
    "motion": "push_in",
    "focus": [
     0.5,
     0.55
    ],
    "fx": [
-    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle camera push toward the white-robed figure standing in front of the tent, seen from behind, the figure stays still and does not turn, plain banners and the tent fabric ripple softly in the wind, fine dust drifts across the sunlit plain, grass sways lightly, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "headline": "MALAZGİRT | CUMA SABAHI",
+   "accent": "gold"
+  },
+  {
+   "narration": "Karşıda Bizans imparatoru Romen Diyojen'in ordusu var. Sultanın askerinden kat kat kalabalık.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, an enormous Byzantine army spread across the far side of a sunlit plain, seen from a distance, countless spear tips glinting, rows of armored horsemen and infantry with round shields, siege wagons and large tents behind them, faces not visible, plain banners without writing, palette of sun-bleached ochre, sand gold, dusty terracotta and pale sky blue, heat haze over the ground, a small group of Seljuk horsemen in the foreground seen from behind looking toward them, wide panoramic shot, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
     "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "KUDÜS'TE | İLK GECE",
-   "accent": "gold",
-   "image": "s1.png"
+   "image": "s2.png",
+   "headline": "ROMEN DİYOJEN | KAT KAT KALABALIK",
+   "accent": "red"
   },
   {
-   "narration": "Şehrin patriği Sofronyus onu en kutsal kiliselerine götürüyor: Kıyame Kilisesi'ne.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, exterior of a grand old Byzantine church in Jerusalem at dusk, large stone dome and arched doorway, teal night sky with first stars, warm golden lamplight spilling from the open doors, an elderly patriarch in dark robes and tall headdress seen from behind, face not visible, walking toward the doors, a small glowing amber light orb beside him, stone steps in front of the entrance, low angle, no text, no letters",
+   "narration": "Diyojen, Türkleri Anadolu'dan atmak için bu dev orduyla doğu sınırına gelmiş.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.65,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s2.png",
+   "headline": "TÜRKLERİ | ANADOLU'DAN ATMAK",
+   "accent": "red"
+  },
+  {
+   "narration": "Alparslan önce bir elçi gönderiyor. Barış teklif ediyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a lone Seljuk envoy on horseback riding across an empty dusty plain toward a vast Byzantine camp of white tents, seen from behind, face not visible, holding a rolled letter in one hand, long shadow on the ground, palette of sun-bleached ochre, sand gold, dusty terracotta and pale sky blue, plain banners without writing over the camp, wide shot, no text",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "headline": "ALPARSLAN | BARIŞ TEKLİF EDİYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Diyojen reddediyor. Kaynaklara göre barışı ancak sultanın şehri Rey'de konuşacağını söylüyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "headline": "DİYOJEN | REDDEDİYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Artık savaş kaçınılmaz. Sultanın imamı Ebu Nasr el-Buhari ona bir tavsiyede bulunuyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, inside a Seljuk war tent, an elderly scholar in a simple robe and turban sitting on a carpet beside the sultan in white, both seen from behind, faces not visible, an open book and a prayer bead on a low wooden stand, sunlight falling through the tent opening in a warm beam, palette of ochre, sand gold, terracotta and pale blue, a small brass oil lamp, intimate medium shot, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "headline": "SAVAŞ | KAÇINILMAZ",
+   "accent": "red"
+  },
+  {
+   "narration": "Savaşı cuma namazı vaktine bırak, diyor. O saatte bütün minberlerde hatipler zafer için dua edecek.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "headline": "CUMA NAMAZI | VAKTİNE BIRAK",
+   "accent": "gold"
+  },
+  {
+   "narration": "Alparslan kabul ediyor. Namazı ordusuyla kılıyor. Sonra ağlıyor, askerleri de onunla ağlıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, long rows of Seljuk soldiers praying together on an open plain at noon, seen from behind, faces not visible, a figure in white at the front row, spears planted upright in the ground beside them, horses held at the back, bright high sun, palette of sun-bleached ochre, sand gold, terracotta and pale sky blue, plain banners without writing, wide shot from slightly above, no text",
    "motion": "rise",
    "focus": [
     0.5,
     0.4
    ],
    "fx": [
-    "mist"
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "KIYAME | KİLİSESİ",
-   "accent": "gold",
-   "image": "s2.png"
+   "image": "s8.png",
+   "headline": "NAMAZDAN SONRA | AĞLIYOR",
+   "accent": "gold"
   },
   {
-   "narration": "Tam kapıya geldiklerinde namaz vakti giriyor.",
-   "reuse": 2,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.2
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "NAMAZ | VAKTİ",
-   "accent": "gold",
-   "image": "s2.png"
-  },
-  {
-   "narration": "Patrik eliyle içeriyi gösteriyor ve onu burada namaz kılmaya çağırıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of an ancient Byzantine church at night, hundreds of candles and hanging oil lamps, stone columns, mosaics without any writing, deep teal shadows and warm gold candlelight, an elderly patriarch in dark robes seen from behind, face not visible, gesturing with an open hand toward the spacious interior, a small glowing amber light orb waiting at the threshold of the doorway, wide shot, no text, no letters",
-   "motion": "pan_right",
-   "focus": [
-    0.3,
-    0.6
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.6,
-     0.35
-    ],
-    [
-     0.75,
-     0.4
-    ],
-    [
-     0.85,
-     0.3
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "BURADA | KIL",
-   "accent": "gold",
-   "image": "s4.png"
-  },
-  {
-   "narration": "Kapı ardına kadar açık. Peki Kudüs'ü alan halife orada namaz kılacak mı?",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.2,
-    0.62
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.6,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KILACAK | MI?",
-   "accent": "gold",
-   "image": "s4.png"
-  },
-  {
-   "narration": "Hz. Ömer teşekkür ediyor ama kabul etmiyor. Kapının önündeki basamaklara çıkıyor, namazını orada kılıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, stone steps outside the arched doorway of an old Byzantine church at night, a small glowing amber light orb resting low on the steps above a simple woven prayer mat, teal night sky, warm candlelight glowing from inside the church behind, a few townspeople watching from a distance seen from behind, face not visible, calm peaceful atmosphere, medium wide shot, no text, no letters",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.65
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KAPININ | DIŞINDA",
-   "accent": "gold",
-   "image": "s6.png"
-  },
-  {
-   "narration": "Namaz bitince patrik şaşkın. Hz. Ömer sebebini söylüyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, an elderly patriarch in dark robes and tall headdress seen from behind, face not visible, standing on church steps at night facing a small glowing amber light orb, a simple woven prayer mat between them, hanging lanterns, teal and night-blue tones with warm gold light, medium shot, no text, no letters",
-   "motion": "drift",
-   "focus": [
-    0.55,
-    0.5
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.2,
-     0.25
-    ],
-    [
-     0.85,
-     0.25
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "PATRİK | ŞAŞKIN",
-   "accent": "gold",
-   "image": "s7.png"
-  },
-  {
-   "narration": "[pause] Rivayete göre şöyle diyor: \"Burada kılsaydım, benden sonrakiler 'Ömer burada kıldı' deyip burayı mescit yapardı.\"",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.62,
-    0.5
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.85,
-     0.25
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "MESCİT | YAPARLARDI",
-   "accent": "gold",
-   "image": "s7.png"
-  },
-  {
-   "narration": "Yani tek bir namaz yüzünden bile kilisenin onların elinden gitmesini istemiyor.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.55,
-    0.6
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KİLİSE | KORUNDU",
-   "accent": "gold",
-   "image": "s6.png"
-  },
-  {
-   "narration": "Sonra Kudüs halkına yazılı bir söz veriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of a scribe's hands in plain robes rolling a parchment and pressing a red wax seal by the light of an oil lamp, no legible writing visible, wooden table, reed pen and inkwell, deep teal shadows and warm amber lamplight, a small glowing amber light orb softly visible in the background, no text, no letters",
+   "narration": "[pause] Ardından beyaz elbisesine hanut sürünüyor. Hanut, ölünün kefenine sürülen kokudur.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of a man's hands rubbing fragrant oil from a small carved brass flask onto the sleeve of a plain white robe, no face in frame, soft noon light through a tent opening, palette of ochre, sand gold, terracotta and pale blue, a folded sword belt lying on a carpet nearby, detailed intimate shot, no text",
    "motion": "push_in",
    "focus": [
     0.5,
     0.55
    ],
    "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.8,
-     0.3
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KUDÜS'E | SÖZ",
-   "accent": "gold",
-   "image": "s10.png"
-  },
-  {
-   "narration": "Canlarına, mallarına, kiliselerine ve haçlarına kimse dokunmayacak.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, Jerusalem skyline at night, church domes with crosses standing peacefully, townspeople holding small lamps walking home seen from behind, face not visible, teal night sky with stars, warm windows glowing, calm and safe atmosphere, wide panoramic shot, no text, no letters",
-   "motion": "pan_left",
-   "focus": [
-    0.45,
-    0.35
-   ],
-   "fx": [
     "mist"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "DOKUNULMAYACAK | HAÇLAR",
-   "accent": "gold",
-   "image": "s11.png"
+   "image": "s9.png",
+   "headline": "BEYAZ ELBİSE | HANUT SÜRÜNÜYOR",
+   "accent": "gold"
   },
   {
-   "narration": "[whispers] Fetih yıkmak değil, korumaktır.",
-   "reuse": 11,
+   "narration": "[whispers] Ordusuna dönüp diyor ki: Burada şehit düşersem bu beyaz elbise kefenim olsun.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_rise",
    "focus": [
-    0.45,
-    0.3
+    0.5,
+    0.5
    ],
    "fx": [
-    "mist"
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "FETİH | KORUMAKTIR",
-   "accent": "gold",
-   "image": "s11.png"
+   "image": "s1.png",
+   "headline": "BU ELBİSE | KEFENİM OLSUN",
+   "accent": "red"
+  },
+  {
+   "narration": "Bir şey daha söylüyor: Dönmek isteyen dönsün. Burada emreden bir sultan yok. Herkes bu savaşa kendi isteğiyle girecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, the sultan in a plain white robe standing before rows of mounted Seljuk horsemen with bows and spears, all seen from behind, faces not visible, his dark horse standing beside him with its long tail clearly visible, wide sunlit plain, palette of sun-bleached ochre, sand gold, terracotta and pale sky blue, plain banners without writing, medium-wide shot, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s11.png",
+   "headline": "DÖNMEK İSTEYEN | DÖNSÜN",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sonra atının kuyruğunu kendi eliyle bağlıyor. Ölümü göze almış.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s11.png",
+   "headline": "ATININ KUYRUĞU | ÖLÜMÜ GÖZE ALDI",
+   "accent": "red"
+  },
+  {
+   "narration": "Atına biniyor, ordusunun başına geçiyor. [pause] Selçuklu atlıları Bizans ordusunun önünden geri çekilmeye başlıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Seljuk horse archers turning their horses and riding back across a dusty plain away from a huge advancing Byzantine army, all seen from behind or from a distance, faces not visible, a rider in white at the head of the horsemen, clouds of dust rising, glinting spears of the Byzantine lines in the distance, palette of sun-bleached ochre, sand gold, dusty terracotta and pale sky blue, dynamic wide action shot, no text",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "headline": "SELÇUKLU ATLILARI | GERİ ÇEKİLİYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Ölümü göze alan bir sultan neden geri çekiliyor? Devamı profilde.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s13.png",
+   "headline": "NEDEN | GERİ ÇEKİLİYOR?",
+   "accent": "gold"
   }
  ],
- "caption": "Kudüs'ü alan halifeye kilisenin kapısı açıldı, ama o içeride namaz kılmadı. Rivayete göre Hz. Ömer (r.a.), Patrik Sofronyus'un davetine rağmen namazını Kıyame Kilisesi'nin dışında kıldı; burayı sonradan kimse mescide çevirmesin diye. Kudüs halkına verdiği emanname ise canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağını söylüyordu.\n\nSeri: Hz. Ömer Kudüs'te — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #Kudüs #İslamTarihi #Sahabe #KıyameKilisesi #Adalet #AsırlarınSesi",
+ "caption": "Bir sultan neden savaşa kendi kefenini giyerek çıkar?\n26 Ağustos 1071, Cuma. Malazgirt ovasında Alparslan, Romen Diyojen'e barış teklif etti ama reddedildi. İmamı Ebu Nasr el-Buhari'nin tavsiyesiyle savaşı cuma namazı vaktine bıraktı, beyazlar giyip hanut süründü ve dönmek isteyenlere izin verdi.\nSeri: Alparslan ve Malazgirt — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n#Malazgirt #Alparslan #Selçuklu #1071 #İslamTarihi #Anadolu #TürkTarihi #AsırlarınSesi",
  "sources": [
-  "Taberî, Târîhu'r-Rusül ve'l-Mülûk — Kudüs (İlya) halkına verilen emanname (can, mal, kilise ve haçların güvencesi)",
-  "Saîd b. Bitrîk (Eutychius), Nazmü'l-Cevher — Hz. Ömer'in Kıyame Kilisesi dışında, kapı basamaklarında namaz kılması ve 'Ömer burada kıldı' sözü rivayeti",
-  "TDV İslâm Ansiklopedisi, 'Kudüs' ve 'Ömer' maddeleri",
-  "Britannica, 'Church of the Holy Sepulchre', 'Umar I', 'Saint Sophronius'"
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, 463 (1071) yılı olayları — barış teklifi ve 'barış ancak Rey'de' cevabı, Ebu Nasr el-Buhari'nin cuma tavsiyesi, namaz ve ağlama, beyaz elbise, hanut, 'şehit düşersem bu elbise kefenim olsun', 'dönmek isteyen dönsün, burada emreden sultan yok', atın kuyruğunu kendi eliyle bağlaması",
+  "TDV İslâm Ansiklopedisi, 'Malazgirt Savaşı' ve 'Alparslan' maddeleri",
+  "Sıbt İbnü'l-Cevzî, Mir'âtü'z-zamân (Malazgirt anlatımı)",
+  "Türkçe Vikipedi, 'Malazgirt Muharebesi' — 26 Ağustos 1071 Cuma, beyaz elbise, dönmek isteyenlere izin, atın kuyruğunu bağlatma, yanıltıcı geri çekilme"
  ],
- "summary": "Hz. Ömer (r.a.) Kudüs'e girince şehrin patriği Sofronyus onu Kıyame Kilisesi'ne götürüyor; namaz vakti girince içeride kılmaya çağırıyor. Hz. Ömer teşekkür edip kabul etmiyor, kilisenin önündeki basamaklarda kılıyor. Rivayete göre sebebini, içeride kılsaydı sonrakilerin burayı mescide çevireceği diye açıklıyor. Ardından Kudüs halkına canlarına, mallarına, kiliselerine ve haçlarına dokunulmayacağına dair yazılı söz veriyor.",
+ "summary": "Ana soru: Alparslan Malazgirt'te savaşa neden kendi kefenini giyerek çıktı? Kat kat kalabalık Bizans ordusu karşısında barış teklifi reddedilince sultan, imamının tavsiyesiyle savaşı cuma namazı vaktine bırakıyor. Beyaz giyip hanut sürünüyor, 'Şehit düşersem bu elbise kefenim olsun' diyor, dönmek isteyene izin veriyor ve atının kuyruğunu bağlıyor. Cevap: ölümü göze almış. Bölüm, Selçuklu atlılarının Bizans ordusunun önünden geri çekilmeye başladığı anda 'Ölümü göze alan bir sultan neden geri çekiliyor?' sorusuyla bitiyor.",
  "_factcheck": {
   "changes": [
-   "5. sahne: Kaynağa (Saîd b. Bitrîk) göre Hz. Ömer kilisenin avlusuna kadar giriyor; asıl soru içeride namaz kılıp kılmaması. Soru 'içeri girecek mi?' yerine 'orada namaz kılacak mı?' yapıldı.",
-   "6. sahne: 'teşekkür ediyor ama girmiyor' yerine 'teşekkür ediyor ama kabul etmiyor' yazıldı. Basamaklarda namaz kılması rivayetle uyumlu hâle getirildi."
+   "12. sahne: 'Sonucu bilmiyor ama sonuna kadar gidecek.' cümlesi çıkarıldı. Sultanın iç düşüncesi gibi duruyordu ve kaynakta yok. 'Ölümü göze almış.' bölümün sorusunu zaten cevaplıyor. Anlatım ~185 kelimeden ~179'a indi.",
+   "Kalan bilgiler doğru, değişiklik gerekmedi. Kontrol edilenler: 26 Ağustos 1071 Cuma; reddedilen barış teklifi; 'Rey' cevabı (zaten 'Kaynaklara göre' diye verilmiş); Ebu Nasr el-Buhari'nin cuma tavsiyesi; namaz ve ağlama; beyaz elbise, hanut ve kefen sözü; 'dönmek isteyen dönsün' sözü; atın kuyruğunu bağlaması; geri çekilme taktiği (İbnü'l-Esîr ve genel kaynaklarla uyumlu).",
+   "Teknik kontroller tamam: başlık 22 karakter; 8 yeni resim; reuse'lar hep önceki sahneye bağlı ve close_* hareketli; veo yalnızca 1. sahnede; 'Geçen bölümde' yok; sonraki bölüm duyurulmuyor, sonda nasihat yok; rakam yok. Kutsal kişi ve yüz kurallarına aykırı bir görsel tarif yok."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/kudus",
-   "https://islamansiklopedisi.org.tr/omer",
-   "https://www.britannica.com/topic/Church-of-the-Holy-Sepulchre",
-   "https://www.britannica.com/biography/Umar-I",
-   "https://www.britannica.com/biography/Saint-Sophronius"
+   "https://tr.wikipedia.org/wiki/Malazgirt_Muharebesi",
+   "https://islamansiklopedisi.org.tr/malazgirt-savasi (403 hatası verdi, erişilemedi)",
+   "https://www.britannica.com/event/Battle-of-Manzikert (403 hatası verdi, erişilemedi)"
   ]
  },
- "_plan_key": "omer-kudus-2"
+ "_plan_key": "alparslan-malazgirt-1",
+ "_kural": "2026-12-06-anlatim"
 }
