@@ -40,7 +40,7 @@ Bu dosya, uzayan önceki sohbetin özetidir. Kalıcı kurallar `CLAUDE.md` dosya
 8. **Paralel yayın riski:** Bulut ve Mac aynı anda yayınlarsa çift gönderi olur. Mac'ten yayınlarken buluttaki işi o seri için bekletmek gerekir: `retry_after`.
 
 ## Şu anki durum (7 Ara ~20:00)
-- **Alparslan ve Malazgirt:** 1/3 yayında (https://www.instagram.com/reel/Dgp5285PNS8/). 2/3 ve 3/3 Mac'teki sıralı yayıncıyla yükleniyor (`scratchpad/kod/sirali_yayin.py`, 23:45'e kadar). Yeni sohbette önce bunların yayında olduğunu kontrol et: `data/queue.json`.
+- **Alparslan ve Malazgirt:** üçü de yayında (7 Ara 19:55–20:1x): 1/3 https://www.instagram.com/reel/Dgp5285PNS8/ · 2/3 https://www.instagram.com/reel/Dgp8pbUBMKP/ · 3/3 https://www.instagram.com/reel/Dgp8y6rB66l/ (yükselen müzik: hüzün → gerilim → zafer).
 - **8 Aralık:**
   - 12:00 Mus'ab bin Umeyr 1/2–2/2: onaylı (müzik: 1. bölüm الناس للناس, 2. bölüm Onbeşliler).
   - 20:00 Selahaddin 1/3–3/3: onaylı. Kullanıcı Selahaddin'i "pek sevmedi" ama yarın yayınlanmasını istedi.
