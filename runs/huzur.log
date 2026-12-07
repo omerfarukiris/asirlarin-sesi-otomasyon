@@ -346,3 +346,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 13:32:49 image 12 QA fail: ['Ortadaki tepede beyaz cübbeli, ışık saçan bir insan silueti var. Kutsal bir kişi (peygamber ya da sahabe) gibi görünüyor ve insan bedeniyle çizilmiş; bu, kutsal kişi kuralını çiğniyor. Tarifte böyle bir figür de yok.', 'Sağdaki yürüyen grubun başları üzerinde amber ışık topları var. Bu, sahabe ışığının insan bedenleriyle birlikte çizilmesi gibi duruyor ve kafa karıştırıyor. Tarifte de bu yok.', 'Önden ikinci sıradaki deveci yandan görünüyor; tarif arkadan görünüş istiyor. Bu küçük bir sorun.']
 2026-12-07 13:32:57 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-07 14:01:06 sent for approval: 2026-12-08-2p3
+2026-12-07 14:10:14 yedek tetikleme (son çalıştırma 7735s önce)
