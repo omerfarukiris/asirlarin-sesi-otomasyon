@@ -474,3 +474,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 20:19:23 ig: container 18088851521557701: uploading 6 MB (720p tier 0)
 2026-12-07 20:19:59 ig: upload complete, Instagram is processing
 2026-12-07 20:20:39 published 2026-12-07-2p3 -> https://www.instagram.com/reel/Dgp8y6rB66l/
+2026-12-07 21:15:42 publish slot2: nothing approved
