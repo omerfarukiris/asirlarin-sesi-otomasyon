@@ -1117,5 +1117,32 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-keskin-bcak-fon-muzigi",
+  "title": "Keskin bıçak fon müziği",
+  "mood": "destan",
+  "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+  "starts": [
+   0
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 25,
+    "tur": "enstrümantal",
+    "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+   },
+   {
+    "bas": 25,
+    "bit": 51,
+    "tur": "mırıltı/koro",
+    "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+   }
+  ],
+  "length": 51,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
