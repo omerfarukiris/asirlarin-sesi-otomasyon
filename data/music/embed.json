@@ -849,5 +849,115 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-gamzedeyim-deva-bulmam-ud",
+  "title": "Gamzedeyim Deva Bulmam - Ud",
+  "mood": "destan",
+  "heard": "Solo flamenko/akustik gitar, vokal yok, oryantal ve hüzünlü makamsal ezgiler",
+  "starts": [
+   0,
+   15,
+   48,
+   85,
+   120,
+   160
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Serbest ritmli akustik gitar girişi"
+   },
+   {
+    "bas": 15,
+    "bit": 48,
+    "tur": "enstrümantal",
+    "not": "Ritmik ana ezgi teması"
+   },
+   {
+    "bas": 48,
+    "bit": 85,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve hüzünlü melodik açılım"
+   },
+   {
+    "bas": 85,
+    "bit": 120,
+    "tur": "enstrümantal",
+    "not": "Ritmik vuruşlar ve hareketli solo bölümü"
+   },
+   {
+    "bas": 120,
+    "bit": 160,
+    "tur": "enstrümantal",
+    "not": "Yoğun ve destansı gitar solosu"
+   },
+   {
+    "bas": 160,
+    "bit": 200,
+    "tur": "enstrümantal",
+    "not": "Ana temanın varyasyonlu tekrarı"
+   },
+   {
+    "bas": 200,
+    "bit": 227,
+    "tur": "çıkış",
+    "not": "Yavaşlayan bitiş ve sönümlenme"
+   }
+  ],
+  "length": 228,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
+ },
+ {
+  "audio_id": "u-yedi-guzel-adam-ozlem-enstrumantal",
+  "title": "Yedi Güzel Adam - Özlem - Enstrümantal",
+  "mood": "huzun",
+  "heard": "Tamamen enstrümantal; akustik gitar, mandolin/bağlama tarzı mızraplı çalgı ve hafif ritim sazlar. Vokal veya mırıltı bulunmuyor.",
+  "starts": [
+   0,
+   15,
+   41,
+   77
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Yavaş ve duygusal akustik mızraplı solo ezgi"
+   },
+   {
+    "bas": 15,
+    "bit": 41,
+    "tur": "enstrümantal",
+    "not": "Ritmik gitar akor eşliği ile duygusal tema"
+   },
+   {
+    "bas": 41,
+    "bit": 77,
+    "tur": "enstrümantal",
+    "not": "Hafif perküsyon katılımı ile tempolu geleneksel hikaye anlatım ritmi"
+   },
+   {
+    "bas": 77,
+    "bit": 120,
+    "tur": "nakarat",
+    "not": "Duygu yoğunluğu yüksek, coşkulu ana melodi tekrarı"
+   },
+   {
+    "bas": 120,
+    "bit": 144,
+    "tur": "çıkış",
+    "not": "Melodi sakinleşir ve akustik akorla karar kılar"
+   }
+  ],
+  "length": 145,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
