@@ -500,3 +500,5 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-08 01:38:19 reusing existing script
 2026-12-08 01:38:19 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-08 01:59:02 sent for approval: 2026-12-09-2p2
+2026-12-08 02:50:17 approved (sohbet): 2026-12-09-1
+2026-12-08 02:50:17 approved (sohbet): 2026-12-09-1p2

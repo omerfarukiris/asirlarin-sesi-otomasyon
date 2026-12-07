@@ -1869,7 +1869,7 @@
    "start": 6.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 79.6,
@@ -1910,7 +1910,8 @@
   },
   "video_asset": "2026-12-09-1.mp4",
   "images_asset": "2026-12-09-1_gorseller.tar",
-  "tg_message_id": 170
+  "tg_message_id": 170,
+  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)"
  },
  {
   "id": "2026-12-09-1p2",
@@ -1993,7 +1994,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 98.0,
@@ -2034,7 +2035,8 @@
   },
   "video_asset": "2026-12-09-1p2.mp4",
   "images_asset": "2026-12-09-1p2_gorseller.tar",
-  "tg_message_id": 171
+  "tg_message_id": 171,
+  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)"
  },
  {
   "id": "2026-12-09-2",
