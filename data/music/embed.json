@@ -632,5 +632,54 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
+  "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
+  "mood": "huzun",
+  "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
+  "starts": [
+   0,
+   32,
+   102,
+   164,
+   205
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 32,
+    "tur": "giriş",
+    "not": "Yavaş, derin ve duygusal Ney taksimi"
+   },
+   {
+    "bas": 32,
+    "bit": 102,
+    "tur": "enstrümantal",
+    "not": "Hüzünlü ve huzur verici Ney melodisi"
+   },
+   {
+    "bas": 102,
+    "bit": 164,
+    "tur": "enstrümantal",
+    "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
+   },
+   {
+    "bas": 164,
+    "bit": 225,
+    "tur": "mırıltı/koro",
+    "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
+   },
+   {
+    "bas": 225,
+    "bit": 282,
+    "tur": "çıkış",
+    "not": "Tempolu enstrümantal ve ritmik final"
+   }
+  ],
+  "length": 282,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
