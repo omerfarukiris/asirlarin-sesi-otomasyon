@@ -444,3 +444,9 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-07 19:54:19 ig: upload complete, Instagram is processing
 2026-12-07 19:55:01 published 2026-12-07-2b -> https://www.instagram.com/reel/Dgp5285PNS8/
 2026-12-07 19:55:21 ig: container 18088848980557701: uploading 6 MB (720p tier 0)
+2026-12-07 19:55:59 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 19:56:10 ig: container 18088849100557701: uploading 6 MB (720p tier 1)
+2026-12-07 19:56:48 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 19:57:00 ig: container 18088849229557701: uploading 6 MB (720p tier 2)
+2026-12-07 19:57:39 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-07 19:57:39 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
