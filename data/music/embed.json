@@ -742,5 +742,58 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+  "starts": [
+   6,
+   39,
+   56
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Derin vokal mırıltı/drone girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 39,
+    "tur": "enstrümantal",
+    "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+   },
+   {
+    "bas": 39,
+    "bit": 56,
+    "tur": "enstrümantal",
+    "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+   },
+   {
+    "bas": 56,
+    "bit": 110,
+    "tur": "enstrümantal",
+    "not": "Keman ve udun coşkulu ve tempolu uyumu"
+   },
+   {
+    "bas": 110,
+    "bit": 128,
+    "tur": "enstrümantal",
+    "not": "Ana temanın güçlendirilmiş tekrarı"
+   },
+   {
+    "bas": 128,
+    "bit": 154,
+    "tur": "çıkış",
+    "not": "Yükselen tempo ile görkemli kapanış"
+   }
+  ],
+  "length": 115,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
