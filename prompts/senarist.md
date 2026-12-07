@@ -80,7 +80,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 ### Sahneler
 - Sahne sayısı süreye göre: yaklaşık **her 5–6 saniyeye 1 sahne** (50 sn → 9, 70 sn → 12, 90 sn → 15). **Hikâyedeki her eylem** (mektup uzatılıyor, attan iniyor, miğfer düşüyor) **kendi yeni resmini alır**; yakın çekimler (`reuse`) sadece konuşma ve geçiş anlarında kullanılır. Her sahnenin `narration` alanı hikâyenin 1–2 cümlesidir; sahne sınırı cümle sınırına denk gelir.
 - Sahnelerin anlatımları art arda okunduğunda tam metni oluşturur.
-- **Bütçe kuralı: sahnelerin yaklaşık yarısı ile üçte ikisi yeni resimdir** (en fazla 8) (`image_prompt` dolu). Diğer sahneler önceki bir resmin
+- **Bütçe kuralı: en fazla `yeni_resim_hakki` kadar sahne yeni resimdir** (`image_prompt` dolu; görevde verilir, şu sıralar ~4). Bu yüzden her yeni resmi zengin tarif et: içinde birden çok yakın çekime uygun ayrıntı olsun (kişi, nesne, yapı, manzara). Diğer sahneler önceki bir resmin
   **yakın çekimidir**:
   - `"reuse": n` yaz (n = daha önceki bir sahnenin numarası, 1'den başlar) ve `image_prompt` alanını boş bırak.
   - `motion` olarak `close_in`, `close_left`, `close_right` ya da `close_rise` kullan.
