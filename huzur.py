@@ -1398,6 +1398,32 @@ def redo(item_id):
     save_json(QUEUE, q)
 
 
+def kod_test():
+    """Code scenes work here (cloud: Node, hyperframes, Chrome)? Renders one map and one number card to a temp
+    folder; prints the result and exits 1 on failure (no Telegram alarm: nothing is published)."""
+    import tempfile
+    import time
+    from media import kod_sahne
+    samples = [{"tur": "harita", "baslik": "Deneme", "alt": "1516 – 1517",
+                "noktalar": [{"ad": "İstanbul", "yil": "", "lon": 28.98, "lat": 41.01},
+                             {"ad": "Mercidabık", "yil": "1516", "lon": 37.32, "lat": 36.53},
+                             {"ad": "Kahire", "yil": "1517", "lon": 31.24, "lat": 30.04}]},
+               {"tur": "sayi", "ust": "Deneme", "sayi": 1453, "birim": "", "alt": "29 Mayıs"}]
+    ok = True
+    with tempfile.TemporaryDirectory() as tmp:
+        for k in samples:
+            t0 = time.time()
+            try:
+                out = kod_sahne.make_clip(k, Path(tmp) / f"{k['tur']}.mp4", 6)
+                msg = f"kodtest {k['tur']}: tamam, {kod_sahne._duration(out):.1f} sn klip, {time.time() - t0:.0f} sn sürdü"
+            except Exception as e:  # noqa: BLE001
+                ok, msg = False, f"kodtest {k['tur']}: HATA {e}"
+            log(msg)
+            print(msg)
+    if not ok:
+        sys.exit(1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd")
@@ -1424,6 +1450,7 @@ def main():
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
+        "kodtest": kod_test,
     }
     if a.cmd not in cmds:
         ap.error("bilinmeyen komut")
