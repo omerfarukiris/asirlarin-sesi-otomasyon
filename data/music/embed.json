@@ -1050,5 +1050,72 @@
   "source": "kullanıcı",
   "priority": true,
   "approved": true
+ },
+ {
+  "audio_id": "u-maula-the-protector-rex-al-amin-copyrigh",
+  "title": "Maula-The-Protector ｜ Rex Al-Amin — Copyright Free Music",
+  "mood": "destan",
+  "heard": "Bağlama, solo keman, etnik koro/mırıltı vokalleri ve ritmik modern vuruşlardan oluşan epik ve duygusal enstrümantal",
+  "starts": [
+   6,
+   30,
+   53,
+   83,
+   106
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Kısa bağlama melodi girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 30,
+    "tur": "enstrümantal",
+    "not": "Ritim ve ana bağlama teması"
+   },
+   {
+    "bas": 30,
+    "bit": 53,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve hüzünlü solo keman melodisi"
+   },
+   {
+    "bas": 53,
+    "bit": 83,
+    "tur": "mırıltı/koro",
+    "not": "Yükselen etnik vokal ve koro teması"
+   },
+   {
+    "bas": 83,
+    "bit": 106,
+    "tur": "nakarat",
+    "not": "Epik ve coşkulu vokal-keman zirve bölümü"
+   },
+   {
+    "bas": 106,
+    "bit": 136,
+    "tur": "enstrümantal",
+    "not": "Görkemli solo keman ve tempolu ritim"
+   },
+   {
+    "bas": 136,
+    "bit": 157,
+    "tur": "mırıltı/koro",
+    "not": "Bağlama ve fon koro vokalleri"
+   },
+   {
+    "bas": 157,
+    "bit": 174,
+    "tur": "çıkış",
+    "not": "Keman ve ritmin sönümlenerek bitişi"
+   }
+  ],
+  "length": 175,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true
  }
 ]
