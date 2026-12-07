@@ -153,5 +153,21 @@
   "music_id": "u-",
   "music_start": 13.0,
   "media_id": "18351415525281218"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2p3",
+  "series_id": "alparslan-malazgirt",
+  "part": 3,
+  "title": "BEN ESİR OLSAYDIM",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "sahne_ortasi",
+  "structure": "tek_an",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 39.0,
+  "media_id": "17912179644333817"
  }
 ]
