@@ -73,3 +73,8 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Akış: `prepare_kod` (sahne `reuse` yakın çekime bağlanır = yedek) → ses zamanlanır → `make_kod_clips` sahne süresinde klip üretir → `render` klibi gerçek zamanlı oynatır (`ClipReader`). Hata olursa sahne yakın çekimle devam eder.
 - Bulutta Node 24; paketler ve hyperframes'in Chrome'u sadece kod sahnesi gerektiğinde kurulur (`kod_sahne.install`).
 - Mevcut senaryolar yeniden yazılmadı (`SCRIPT_RULES` aynı); yalnızca yeni yazılan senaryolar kullanır.
+
+## Tekrar üretim YASAK (8 Ara 2026, kullanıcı: "bir daha kesinlikle istemiyorum")
+- Yavuz bölümleri bulutta 3 kez üretilip Telegram'a gönderildi (kuyruk kaydı yazılamayınca "eksik" sanıldı).
+- Koruma kodda: video başına en fazla 2 üretim denemesi, sonra tek Telegram uyarısı; kimlik başına üretim kilidi (bulut/Mac aynı anda üretmez); video asset'i varsa yeniden üretme, kaydı asset'ten onar; ikinci önizleme yalnız kullanıcı "yeniden üret/müziği değiştir" derse.
+- Bu korumaları gevşetme; üretim akışını değiştirince zorla hata denemesiyle döngü olmadığını doğrula.
