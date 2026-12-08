@@ -562,4 +562,14 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-08 20:45:44 produce 2026-12-08 slot2p2: Yavuz Sultan Selim'in İki Anı 2/2
 2026-12-08 20:48:01 flow edit: Ana soru 'kendisini öldürmeye çalışan sultan' diyor ama bölümde Tomanbay'ın Ridaniye'de Yavuz'u hedef aldığı hiç söylenmiyor; önceki bölüm özetinden tek cümleyle eklendi.; 2. sahnede 'halkın bir kısmı hâlâ onun yanında' bilgisi planda da önceki özette de yok; çıkarıldı.; 4. sahnede 'Günlerce süren ç
 2026-12-08 20:49:23 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+<<<<<<< Updated upstream
 2026-12-08 21:23:55 publish slot2: nothing approved
+=======
+2026-12-08 21:57:28 bot started
+>>>>>>> Stashed changes
+2026-12-08 22:13:48 ig: container 18089011259557701: uploading 6 MB (720p tier 0)
+2026-12-08 22:14:15 bot started
+2026-12-08 22:14:27 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-08 22:14:35 ig: container 18089011316557701: uploading 4 MB (720p tier 1)
+2026-12-08 22:15:04 ig: upload complete, Instagram is processing
+2026-12-08 22:15:53 published 2026-12-09-1p2 -> https://www.instagram.com/reel/Dgsuxm4TIDn/

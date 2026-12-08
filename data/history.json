@@ -233,5 +233,21 @@
   "music_id": "540038253374475",
   "music_start": 0.0,
   "media_id": "18183995278454040"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2p2",
+  "series_id": "yavuz-hadim",
+  "part": 2,
+  "title": "AFFETMEDİ",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "karar_ani",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "music_id": "540038253374475",
+  "music_start": 89.8,
+  "media_id": "17979127230170414"
  }
 ]

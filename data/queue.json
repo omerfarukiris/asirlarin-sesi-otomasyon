@@ -1932,7 +1932,7 @@
    "start": 89.8,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 89.9,
@@ -1974,7 +1974,14 @@
   "video_asset": "2026-12-09-1p2.mp4",
   "images_asset": "2026-12-09-1p2_gorseller.tar",
   "reset_at": "2026-12-08T21:09:09.946622+03:00",
-  "tg_message_id": 183
+  "tg_message_id": 183,
+  "pending_container": {
+   "id": "18089011316557701",
+   "at": "2026-12-08T22:15:04.297867+03:00"
+  },
+  "media_id": "17979127230170414",
+  "permalink": "https://www.instagram.com/reel/Dgsuxm4TIDn/",
+  "published_at": "2026-12-08T22:15:53.062703+03:00"
  },
  {
   "id": "2026-12-09-2",
