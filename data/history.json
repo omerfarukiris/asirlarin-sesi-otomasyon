@@ -185,5 +185,21 @@
   "music_id": "u-",
   "music_start": 37.0,
   "media_id": "18009529517794514"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1p2",
+  "series_id": "musab-kefen",
+  "part": 2,
+  "title": "KEFENİ YETMEDİ",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "duygusal_an",
+  "structure": "nesnenin_gozunden",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "music_id": "u-onbesliler-dizi-muzikleri-artovali",
+  "music_start": 26.0,
+  "media_id": "18651120217007101"
  }
 ]

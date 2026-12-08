@@ -1383,7 +1383,7 @@
    "start": 26.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 99.3,
@@ -1432,7 +1432,14 @@
    "u-onbesliler-dizi-muzikleri-artovali"
   ],
   "publish_tries": 2,
-  "retry_after": "2026-12-08T13:26:39.591786+03:00"
+  "retry_after": "",
+  "pending_container": {
+   "id": "18088944776557701",
+   "at": "2026-12-08T13:01:42.036807+03:00"
+  },
+  "media_id": "18651120217007101",
+  "permalink": "https://www.instagram.com/reel/DgrvcK2M1o6/",
+  "published_at": "2026-12-08T13:02:31.130026+03:00"
  },
  {
   "id": "2026-12-08-2",
