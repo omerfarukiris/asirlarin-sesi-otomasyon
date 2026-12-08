@@ -1909,122 +1909,67 @@
   "series_id": "yavuz-hadim",
   "part": 2,
   "parts": 2,
-  "video": "runs/2026-12-09/slot1p2/reel.mp4",
-  "caption": "◀ Önceki bölüm profilde 👆\n\nMısır'ı alan sultan neden \"kaybettik\" dedi?\n\n1517'de Ridaniye zaferinden sonra Yavuz Sultan Selim, kendi yerine şehit düşen veziriazam Hadım Sinan Paşa için yas tuttu. Kaçan Memlük sultanı Tomanbay bir süre direndi; sonunda bir bedevi şeyhi tarafından ele verildi. Yavuz onu bağışlamayı düşündüyse de Hayır Bey ve Canbirdi Gazâlî'nin ısrarıyla 13 Nisan 1517'de Kahire'nin Bâbüzüveyle kapısında asıldı. Memlük devri böylece sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Osmanlı #Mısır #Tomanbay #Ridaniye #İslamTarihi #Kahire #AsırlarınSesi",
+  "video": "runs/2026-12-08/slot2p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nKendisine saygı duyduğu bir sultanı neden affetmedi?\n\nRidaniye'den sonra kaçan Memlük sultanı Tomanbay, Kahire'ye gece baskını yaptı, sonra Nil'in ötesinde yeniden savaştı. Sığındığı bedevi şeyhi onu Osmanlılara teslim etti. Nisan 1517'de Kahire'nin Bâbüzzüveyle kapısında asıldı ve 267 yıllık Memlük devri sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Tomanbay #Memlükler #OsmanlıTarihi #Kahire #MısırSeferi #İslamTarihi #AsırlarınSesi",
   "music": {
-   "audio_id": "u-maula-the-protector-rex-al-amin-copyrigh",
-   "title": "Maula-The-Protector ｜ Rex Al-Amin — Copyright Free Music",
+   "audio_id": "540038253374475",
+   "title": "Laconia – Adam Griffith",
    "mood": "destan",
-   "heard": "Bağlama, solo keman, etnik koro/mırıltı vokalleri ve ritmik modern vuruşlardan oluşan epik ve duygusal enstrümantal",
+   "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
    "starts": [
-    6,
-    30,
-    53,
-    83,
-    106
+    0
    ],
-   "sections": [
-    {
-     "bas": 0,
-     "bit": 6,
-     "tur": "giriş",
-     "not": "Kısa bağlama melodi girişi"
-    },
-    {
-     "bas": 6,
-     "bit": 30,
-     "tur": "enstrümantal",
-     "not": "Ritim ve ana bağlama teması"
-    },
-    {
-     "bas": 30,
-     "bit": 53,
-     "tur": "enstrümantal",
-     "not": "Duygusal ve hüzünlü solo keman melodisi"
-    },
-    {
-     "bas": 53,
-     "bit": 83,
-     "tur": "mırıltı/koro",
-     "not": "Yükselen etnik vokal ve koro teması"
-    },
-    {
-     "bas": 83,
-     "bit": 106,
-     "tur": "nakarat",
-     "not": "Epik ve coşkulu vokal-keman zirve bölümü"
-    },
-    {
-     "bas": 106,
-     "bit": 136,
-     "tur": "enstrümantal",
-     "not": "Görkemli solo keman ve tempolu ritim"
-    },
-    {
-     "bas": 136,
-     "bit": 157,
-     "tur": "mırıltı/koro",
-     "not": "Bağlama ve fon koro vokalleri"
-    },
-    {
-     "bas": 157,
-     "bit": 174,
-     "tur": "çıkış",
-     "not": "Keman ve ritmin sönümlenerek bitişi"
-    }
-   ],
-   "length": 175,
-   "source": "kullanıcı",
-   "priority": true,
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
    "approved": true,
-   "start": 0.0,
+   "priority": true,
+   "onay_at": "2026-12-08T20:15:00+03:00",
+   "start": 89.8,
    "embedded": true
   },
-  "state": "held",
+  "state": "sent",
   "test": false,
   "checks": {
-   "duration": 98.0,
-   "lufs": -14.5,
+   "duration": 89.9,
+   "lufs": -14.4,
    "problems": []
   },
   "plan": {
-   "date": "2026-12-09",
-   "slot": "1p2",
+   "date": "2026-12-08",
+   "slot": "2p2",
    "series_id": "yavuz-hadim",
    "series_title": "Yavuz Sultan Selim'in İki Anı",
    "part": 2,
    "parts": 2,
-   "topic": "Kahire: Yavuz zaferin ardından Sinan Paşa için yas tutuyor; kaçan Tomanbay sonunda yakalanıp Bâbüzzüveyle'de asılıyor",
-   "ana_soru": "Mısır'ı alan sultan neden 'kaybettim' dedi?",
-   "beats": "1) Yavuz'un Sinan Paşa'nın naaşı başında durması → 2) Rivayet edilen sözü → 3) Tomanbay'ın kaçıp direnişi sürdürmesi, Kahire'de sokak savaşları → 4) Tomanbay'ın bir bedevi şeyhi tarafından ele verilmesi → 5) Yavuz'un onunla görüşmesi → 6) Tomanbay'ın Bâbüzzüveyle'de asılması, Memlük devrinin bitişi",
-   "baglam": "Ridaniye kazanılmıştı ama savaş bitmemişti. Tomanbay kaçmış, Kahire sokaklarında direniyordu.",
-   "quote": "Rivayete göre Yavuz: 'Mısır'ı aldık ama Yusuf Sinan'ı kaybettik.'",
+   "topic": "Ridaniye'den sonra: kaçan Tomanbay Kahire'yi geri almaya çalışıyor, ihanetle yakalanıyor ve Bâbüzzüveyle'de asılıyor; 267 yıllık Memlük devri bitiyor",
+   "ana_soru": "Yavuz, kendisini öldürmeye çalışan sultanı neden affetmedi?",
+   "beats": "TEK ÇİZGİDE, ZAMAN SIRASIYLA anlat; 1. bölümü tekrar ETME (Ridaniye'yi en fazla tek cümleyle an), geri dönüş YOK. 1) Açılış: Ridaniye kaybedilmiş ama Tomanbay pes etmemiş; birkaç gün sonra gece Kahire'ye dalıyor → 2) Sokak sokak, dam dam çarpışma; Osmanlı şehri geri alıyor, Tomanbay Nil'in ötesine çekiliyor → 3) Yeniden ordu topluyor, yine yeniliyor, çöle kaçıyor → 4) Sığındığı bedevi şeyhi onu Osmanlılara teslim ediyor → 5) İki sultan yüz yüze: Yavuz onun cesaretine saygı duyuyor, bağışlamayı düşünüyor → 6) Hayır Bey ve Canbirdi Gazâlî: 'O yaşadıkça Mısır'da direniş bitmez' → 7) Nisan 1517, Bâbüzzüveyle kapısı: Tomanbay halkın önünde asılıyor → 8) Kapanış: 267 yıllık Memlük devri bu kapıda kapanıyor; zaferin bedeli ve bir sultanın zor kararı (nasihat yok)",
+   "baglam": "Ridaniye'de (22 Ocak 1517) Memlük ordusu yenilmiş ama Tomanbay kaçmıştı. Hayır Bey ve Canbirdi Gazâlî, Osmanlı'ya geçmiş eski Memlük beyleriydi.",
+   "quote": "",
    "kesin_rivayet": "Kesin: Tomanbay'ın yakalanması ve Bâbüzzüveyle'de asılması (Nisan 1517, İbn İyâs). Rivayet: Yavuz'un sözü ve iki sultanın görüşmesinin ayrıntıları.",
-   "question": "Senin için hangi kazanç, bir dostu kaybetmeye değer?",
-   "baslangic_ani": "Gece otağı, mum ışığında örtülü bir naaş, başında ayakta duran bir sultan arkadan görünüyor",
-   "bitis_ani": "Kahire kapısında son Memlük sultanı. Seri burada kapanıyor.",
+   "question": "Bir hükümdar düşmanına saygı duyup yine de onu affetmeyebilir mi?",
+   "baslangic_ani": "Gece, Kahire'nin dar sokakları; meşaleler, damlarda okçular",
+   "bitis_ani": "Bâbüzzüveyle kapısı, kalabalık; kapının üstünde sallanan ip, Memlük devrinin sonu",
    "category": "padisah",
    "era": "Osmanlı",
-   "hook_type": "alinti",
+   "hook_type": "karar_ani",
    "structure": "kronolojik",
    "palette": "col_oglesi",
    "mood": "huzun"
   },
   "cover_ms": 150,
   "script_meta": {
-   "hook_type": "alinti",
+   "hook_type": "karar_ani",
    "structure": "kronolojik",
    "palette": "col_oglesi",
    "mood": "huzun",
-   "title": "YUSUF'U KAYBETTİK",
-   "summary": "Ana soru: Mısır'ı alan sultan neden 'kaybettik' dedi? Ridaniye zaferinin gecesinde Yavuz, kendisi sanılarak öldürülen veziriazam Hadım Sinan Paşa'nın naaşı başında, rivayete göre 'Mısır'ı aldık ama Yusuf Sinan'ı kaybettik' diyor. Kaçan Tomanbay Kahire'de sokak sokak direniyor, Nil'in öte yakasında yine yeniliyor, sığındığı bedevi şeyhi onu teslim ediyor. Yavuz onu bağışlamayı düşünüyor; Hayır Bey ve Canbirdi Gazâlî direnişin bitmeyeceğini söyleyince 13 Nisan 1517'de Bâbüzüveyle'de asılıyor ve Memlük devri bitiyor. Cevap: Mısır'ın bedelini Yavuz'un yerine ölen dostu ödedi. Bu bölüme sığmayan: Vardan çarpışmasının ayrıntıları, şeyhin adı (Hasan bin Mar'î) ve iki sultanın görüşmesine dair rivayet ayrıntıları."
+   "title": "AFFETMEDİ",
+   "summary": "Ana soru: Yavuz, kendisini öldürmeye çalışan sultanı neden affetmedi? Ridaniye'de atlılarını Yavuz'un üstüne süren Tomanbay, gece Kahire'ye dalıyor; sokak sokak çarpışmadan sonra şehir yeniden Osmanlı'nın oluyor. Nil'in ötesinde bir kez daha yenilen Tomanbay çölde sığındığı bedevi şeyhince Osmanlılara teslim ediliyor. Rivayete göre Yavuz onun cesaretine hayran kalıp bağışlamayı düşünüyor, ama Hayır Bey ve Canbirdi Gazâlî 'o yaşadıkça direniş bitmez' diye uyarıyor. Nisan 1517'de Tomanbay, kalabalıktan üç kez Fâtiha isteyip Bâbüzzüveyle kapısında asılıyor; 267 yıllık Memlük devri kapanıyor. Cevap: Yavuz saygı duydu ama Tomanbay yaşadıkça Mısır'da savaş bitmeyecekti."
   },
   "video_asset": "2026-12-09-1p2.mp4",
   "images_asset": "2026-12-09-1p2_gorseller.tar",
-  "tg_message_id": 171,
-  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)",
-  "reset_at": "2026-12-08T20:21:57.034868+03:00",
-  "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı"
+  "reset_at": "2026-12-08T21:09:09.946622+03:00",
+  "tg_message_id": 183
  },
  {
   "id": "2026-12-09-2",

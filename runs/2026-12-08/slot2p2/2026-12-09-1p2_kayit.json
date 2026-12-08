@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-09-1p2",
+ "date": "2026-12-08",
+ "slot": "2p2",
+ "publish_at": "2026-12-08 20:00",
+ "slot_label": "08.12 20:00",
+ "title": "Yavuz Sultan Selim'in İki Anı 2/2",
+ "series_id": "yavuz-hadim",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-08/slot2p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nKendisine saygı duyduğu bir sultanı neden affetmedi?\n\nRidaniye'den sonra kaçan Memlük sultanı Tomanbay, Kahire'ye gece baskını yaptı, sonra Nil'in ötesinde yeniden savaştı. Sığındığı bedevi şeyhi onu Osmanlılara teslim etti. Nisan 1517'de Kahire'nin Bâbüzzüveyle kapısında asıldı ve 267 yıllık Memlük devri sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Tomanbay #Memlükler #OsmanlıTarihi #Kahire #MısırSeferi #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "540038253374475",
+  "title": "Laconia – Adam Griffith",
+  "mood": "destan",
+  "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "start": 89.8,
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 89.9,
+  "lufs": -14.4,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "2p2",
+  "series_id": "yavuz-hadim",
+  "series_title": "Yavuz Sultan Selim'in İki Anı",
+  "part": 2,
+  "parts": 2,
+  "topic": "Ridaniye'den sonra: kaçan Tomanbay Kahire'yi geri almaya çalışıyor, ihanetle yakalanıyor ve Bâbüzzüveyle'de asılıyor; 267 yıllık Memlük devri bitiyor",
+  "ana_soru": "Yavuz, kendisini öldürmeye çalışan sultanı neden affetmedi?",
+  "beats": "TEK ÇİZGİDE, ZAMAN SIRASIYLA anlat; 1. bölümü tekrar ETME (Ridaniye'yi en fazla tek cümleyle an), geri dönüş YOK. 1) Açılış: Ridaniye kaybedilmiş ama Tomanbay pes etmemiş; birkaç gün sonra gece Kahire'ye dalıyor → 2) Sokak sokak, dam dam çarpışma; Osmanlı şehri geri alıyor, Tomanbay Nil'in ötesine çekiliyor → 3) Yeniden ordu topluyor, yine yeniliyor, çöle kaçıyor → 4) Sığındığı bedevi şeyhi onu Osmanlılara teslim ediyor → 5) İki sultan yüz yüze: Yavuz onun cesaretine saygı duyuyor, bağışlamayı düşünüyor → 6) Hayır Bey ve Canbirdi Gazâlî: 'O yaşadıkça Mısır'da direniş bitmez' → 7) Nisan 1517, Bâbüzzüveyle kapısı: Tomanbay halkın önünde asılıyor → 8) Kapanış: 267 yıllık Memlük devri bu kapıda kapanıyor; zaferin bedeli ve bir sultanın zor kararı (nasihat yok)",
+  "baglam": "Ridaniye'de (22 Ocak 1517) Memlük ordusu yenilmiş ama Tomanbay kaçmıştı. Hayır Bey ve Canbirdi Gazâlî, Osmanlı'ya geçmiş eski Memlük beyleriydi.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: Tomanbay'ın yakalanması ve Bâbüzzüveyle'de asılması (Nisan 1517, İbn İyâs). Rivayet: Yavuz'un sözü ve iki sultanın görüşmesinin ayrıntıları.",
+  "question": "Bir hükümdar düşmanına saygı duyup yine de onu affetmeyebilir mi?",
+  "baslangic_ani": "Gece, Kahire'nin dar sokakları; meşaleler, damlarda okçular",
+  "bitis_ani": "Bâbüzzüveyle kapısı, kalabalık; kapının üstünde sallanan ip, Memlük devrinin sonu",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "karar_ani",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "karar_ani",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "title": "AFFETMEDİ",
+  "summary": "Ana soru: Yavuz, kendisini öldürmeye çalışan sultanı neden affetmedi? Ridaniye'de atlılarını Yavuz'un üstüne süren Tomanbay, gece Kahire'ye dalıyor; sokak sokak çarpışmadan sonra şehir yeniden Osmanlı'nın oluyor. Nil'in ötesinde bir kez daha yenilen Tomanbay çölde sığındığı bedevi şeyhince Osmanlılara teslim ediliyor. Rivayete göre Yavuz onun cesaretine hayran kalıp bağışlamayı düşünüyor, ama Hayır Bey ve Canbirdi Gazâlî 'o yaşadıkça direniş bitmez' diye uyarıyor. Nisan 1517'de Tomanbay, kalabalıktan üç kez Fâtiha isteyip Bâbüzzüveyle kapısında asılıyor; 267 yıllık Memlük devri kapanıyor. Cevap: Yavuz saygı duydu ama Tomanbay yaşadıkça Mısır'da savaş bitmeyecekti."
+ },
+ "video_asset": "2026-12-09-1p2.mp4",
+ "images_asset": "2026-12-09-1p2_gorseller.tar",
+ "reset_at": "2026-12-08T21:09:09.946622+03:00",
+ "tg_message_id": 183
+}

@@ -559,6 +559,6 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-08 20:20:16 ig: container 18088997018557701: uploading 3 MB (720p tier 2)
 2026-12-08 20:23:23 produce 2026-12-08 slot2: Yavuz Sultan Selim'in İki Anı 1/2
 2026-12-08 20:25:42 flow edit: "Rivayete göre" iki kez geçiyordu (Sinan Paşa'nın sultan sanılması ve Yavuz'un sözü); kural gereği bir kez kaldı.; "Mısır'ı aldık, ama Yusuf'u kaybettik" sözü bölüm planında yok. Bu söz hem rivayet hem de "Sinan Paşa'nın asıl adı Yusuf'tu" açıklamasına muhtaç. Dinleyici "Yusuf kim?" diye takılıyor v
-2026-12-08 20:54:52 ig: container 18089001293557701: uploading 6 MB (720p tier 0)
-2026-12-08 20:55:25 ig: upload complete, Instagram is processing
-2026-12-08 20:56:15 published 2026-12-09-1 -> https://www.instagram.com/reel/DgslpwXvEnl/
+2026-12-08 20:45:44 produce 2026-12-08 slot2p2: Yavuz Sultan Selim'in İki Anı 2/2
+2026-12-08 20:48:01 flow edit: Ana soru 'kendisini öldürmeye çalışan sultan' diyor ama bölümde Tomanbay'ın Ridaniye'de Yavuz'u hedef aldığı hiç söylenmiyor; önceki bölüm özetinden tek cümleyle eklendi.; 2. sahnede 'halkın bir kısmı hâlâ onun yanında' bilgisi planda da önceki özette de yok; çıkarıldı.; 4. sahnede 'Günlerce süren ç
+2026-12-08 20:49:23 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)

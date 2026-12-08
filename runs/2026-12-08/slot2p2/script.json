@@ -1,191 +1,86 @@
 {
- "title": "PARASI OLMAYANLAR",
- "badge": "BÖLÜM 2/3",
- "hook_type": "sasirtici_rakam",
+ "title": "AFFETMEDİ",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "karar_ani",
  "structure": "kronolojik",
- "palette": "teal_gece",
- "mood": "umut",
+ "palette": "col_oglesi",
+ "mood": "huzun",
  "scenes": [
   {
-   "narration": "[calm] On dinar. Kudüs'te bir erkeğin özgürlüğü bu kadar ediyor. Kapının önünde uzun bir kuyruk var. İçinde, elinde boş bir kese tutan yaşlı bir adam.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, dusk at the great stone gate of medieval Jerusalem, a long winding queue of people in simple robes and cloaks waiting before the gate, in the foreground an old man seen from behind, face not visible, holding an empty cloth coin purse hanging limp from his hand, teal night palette with deep blue shadows and soft torchlight amber accents on the walls, wide shot at eye level, no text, no writing",
+   "narration": "[calm] Kahire, gece. Ridaniye'de yenilen Memlük sultanı Tomanbay şehre geri dalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, night in medieval Cairo, narrow winding street between tall mudbrick houses with wooden mashrabiya balconies, flaming torches casting orange light, a Mamluk cavalry leader in a plumed helmet and dark cloak on a black horse seen from behind, face not visible, riding into the street with a few horsemen, archers crouching on flat rooftops with bows drawn, scattered stones and arrows on the ground, distant minaret silhouettes against a deep blue night sky, desert-noon palette accents of sand ochre and burnt orange in the torchlight, low angle wide shot, no text",
    "motion": "push_in",
    "focus": [
     0.45,
-    0.62
+    0.55
    ],
    "fx": [
-    "dust",
-    "mist"
+    "embers",
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "ÖZGÜRLÜĞÜN FİYATI | ON DİNAR",
-   "accent": "gold",
-   "image": "s1.png"
+   "image": "s1.png",
+   "vurgu": [
+    "Tomanbay"
+   ],
+   "headline": "KAHİRE | SON DİRENİŞ",
+   "accent": "red"
   },
   {
-   "narration": "Kadına beş dinar, çocuğa iki. Kapıdaki görevliler parayı tek tek sayıyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a low wooden table beside a city gate at night, scribes seen from behind, faces not visible, counting gold dinar coins into small piles, an open ledger with blank pages, oil lamps casting warm pools of light, teal night palette with deep blue stone and golden coin highlights, medium shot from slightly above, no text, no writing",
-   "motion": "pan_right",
-   "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.4
-    ],
-    [
-     0.72,
-     0.38
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KADINA BEŞ | ÇOCUĞA İKİ",
-   "accent": "gold",
-   "image": "s2.png"
-  },
-  {
-   "narration": "Selahaddin'le yapılan anlaşma açık. Fidyesini ödeyen şehirden çıkıyor. Ödeyemeyen esir sayılıyor.",
-   "reuse": 2,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.4
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "ÖDEYEMEYEN | ESİR",
-   "accent": "red",
-   "image": "s2.png"
-  },
-  {
-   "narration": "Şehirde on binlerce insan var. Binlercesinin cebinde tek bir dinar bile yok.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a crowded narrow street of medieval Jerusalem at night, a large crowd of poor people in worn robes seen from behind, faces not visible, sitting against stone walls with bundles and empty hands, fully covered women among them, teal night palette with cold blue light and a few dim lanterns, high wide angle looking down the street, no text, no writing",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [
-    [
-     0.2,
-     0.3
-    ],
-    [
-     0.8,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "BİNLERCESİNDE | TEK DİNAR YOK",
-   "accent": "gold",
-   "image": "s4.png"
-  },
-  {
-   "narration": "Selahaddin'in kardeşi Âdil bu kalabalığı görüyor. Ağabeyinin çadırına gidiyor ve ondan bin esir istiyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, interior of a large Ayyubid command tent at night, two commanders in turbans and mail seen from behind, faces not visible, one standing before the other who sits on a low cushion, a curved sword resting on a carpet, brass lamp glowing between them, teal night palette with warm amber lamp light, medium wide shot, no text, no writing",
-   "motion": "drift",
-   "focus": [
-    0.55,
-    0.5
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.5,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "ÂDİL İSTİYOR | BİN ESİR",
-   "accent": "gold",
-   "image": "s5.png"
-  },
-  {
-   "narration": "Selahaddin kabul ediyor. Âdil o bin kişiyi tek kuruş almadan serbest bırakıyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.6,
-    0.45
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.5,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "TEK KURUŞ | ALMADAN",
-   "accent": "gold",
-   "image": "s5.png"
-  },
-  {
-   "narration": "[pause] Sonra Selahaddin kendisi emir veriyor: Yaşlılar ve yoksullar fidyesiz çıkabilir.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, elderly people and poor families walking slowly out through an open city gate at night, seen from behind, faces not visible, an old man leaning on a wooden staff, fully covered women holding children's hands, the road beyond lit by pale moonlight, teal night palette with silver-blue light and soft amber from gate torches, low angle wide shot, no text, no writing",
-   "motion": "rise",
-   "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "dust",
-    "mist"
-   ],
-   "lights": [
-    [
-     0.15,
-     0.3
-    ],
-    [
-     0.85,
-     0.3
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "YAŞLILAR VE YOKSULLAR | FİDYESİZ",
-   "accent": "gold",
-   "image": "s7.png"
-  },
-  {
-   "narration": "Böyle kaç kişinin kurtulduğu tartışmalı. Yine de kapıdan çıkanların arasında boş keseli yaşlılar var.",
-   "reuse": 7,
+   "narration": "Ordusu dağılmış, yine de pes etmiyor. Ridaniye'de atlılarını Yavuz'un üstüne süren de oydu.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
-    0.35,
-    0.6
+    0.42,
+    0.58
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "pes etmiyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sokaklar karışıyor. Damlardan oklar, taşlar yağıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.7,
+    0.25
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "oklar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Osmanlı askerleri sokak sokak, dam dam ilerliyor. Sonunda şehir yeniden onların.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.75
    ],
    "fx": [
     "dust"
@@ -193,138 +88,20 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "BOŞ KESELİLER | ÇIKIYOR",
-   "accent": "gold",
-   "image": "s7.png"
+   "image": "s1.png",
+   "vurgu": [
+    "dam dam"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Müslümanların şehre girdiği gün de anlamlı. Receb'in yirmi yedisi, yani Miraç gecesi.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, Ayyubid horsemen and soldiers with plain banners entering the gate of Jerusalem under a starry night sky, seen from behind, faces not visible, the city rooftops and distant domes glowing softly ahead, crescent moon above, teal night palette with deep blue sky and warm gold torchlight, wide shot from behind the riders, no text, no writing on banners",
-   "motion": "push_in",
-   "focus": [
-    0.5,
-    0.4
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [
-    [
-     0.4,
-     0.5
-    ],
-    [
-     0.6,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "ŞEHRE GİRİŞ | MİRAÇ GECESİ",
-   "accent": "gold",
-   "image": "s9.png"
-  },
-  {
-   "narration": "Şehrin en büyük din adamı, Kudüs patriği de çıkıyor. Kiliselerin hazinesini arabalara yüklemiş.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a line of ox carts leaving a city gate at night loaded with gold vessels, chests and silver candlesticks, a tall robed clergyman walking beside the carts seen from behind, face not visible, guards with torches, teal night palette with gleaming gold treasure highlights, medium wide side angle, no text, no writing",
-   "motion": "pan_left",
-   "focus": [
-    0.45,
-    0.55
-   ],
-   "fx": [
-    "dust",
-    "embers"
-   ],
-   "lights": [
-    [
-     0.25,
-     0.35
-    ],
-    [
-     0.7,
-     0.4
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "PATRİK ÇIKIYOR | HAZİNEYLE",
-   "accent": "gold",
-   "image": "s10.png"
-  },
-  {
-   "narration": "Yanındakiler itiraz ediyor. Bu servetle esirler kurtulabilir.",
-   "reuse": 10,
+   "narration": "Tomanbay Nil'in öbür yakasına geçiyor, yeniden asker topluyor.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.55,
-    0.5
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [
-    [
-     0.7,
-     0.4
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "BU SERVETLE | ESİRLER KURTULUR",
-   "accent": "red",
-   "image": "s10.png"
-  },
-  {
-   "narration": "[pause] Aktarılana göre Selahaddin tek cümle söylüyor: \"Antlaşmayı bozmayız.\" Arabalar yoluna devam ediyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.45,
-    0.55
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.5,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "SELAHADDİN: | ANTLAŞMAYI BOZMAYIZ",
-   "accent": "gold",
-   "image": "s5.png"
-  },
-  {
-   "narration": "Şehir yavaş yavaş boşalıyor. Kubbetü's-Sahra'nın tepesinde ise hâlâ kocaman bir haç duruyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, the Dome of the Rock at dawn seen from an empty stone courtyard, a large metal cross standing on top of the golden dome, empty streets around, a few distant figures leaving seen from behind, teal palette shifting from night blue to pale dawn light catching the dome, low angle wide shot, no text, no writing",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "headline": "KUBBENİN TEPESİNDE | HÂLÂ HAÇ",
-   "accent": "gold",
-   "image": "s13.png"
-  },
-  {
-   "narration": "[whispers] Selahaddin şehirde ilk iş ne yapacak? Devamı profilde.",
-   "reuse": 13,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
+    0.8,
     0.2
    ],
    "fx": [
@@ -333,37 +110,242 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "headline": "İLK NE | YAPILACAK?",
-   "accent": "gold",
-   "image": "s13.png"
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bir kez daha savaşıyor, yine yeniliyor. Bu kez çöle kaçıp bir bedevi şeyhine sığınıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, Egyptian desert at late afternoon near the edge of the Nile valley, a line of date palms on the horizon, a cluster of dark Bedouin goat-hair tents, a Bedouin sheikh in robes and headscarf seen from the side, face shadowed, standing at a tent entrance, a defeated Mamluk sultan in a torn dark cloak with iron chains on his wrists seen from behind, face not visible, Ottoman horsemen with tall white caps and red banners without any writing arriving over a dune, camels resting, long shadows, sand ochre, pale gold and terracotta desert-noon palette, wide shot, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "bedevi şeyhine"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Şeyh onu saklamıyor. Osmanlılara teslim ediyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "teslim"
+   ],
+   "headline": "ŞEYH | TESLİM EDİYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Zincirli Tomanbay, Yavuz'un huzuruna getiriliyor. İki sultan ilk kez yüz yüze.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "yüz yüze"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre Yavuz onun cesaretine hayran kalıyor. Onu bağışlamayı bile düşünüyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "cesaretine"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yanında iki eski Memlük beyi var: Hayır Bey ve Canbirdi Gazâlî. Artık Osmanlı'nın adamları.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.8,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kaynaklara göre Yavuz'u uyarıyorlar: Tomanbay yaşadıkça Mısır'da direniş bitmez. Yavuz kararını veriyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "direniş"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Bin beş yüz on yedi, nisan. Kahire'nin Bâbüzzüveyle kapısının önü halkla dolu.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, the massive stone gate of Bab Zuwayla in medieval Cairo at midday, two round towers and twin slender minarets rising above the gate, harsh noon sunlight, a large crowd of townspeople seen from behind, faces not visible, women fully veiled, Ottoman janissaries in tall white caps lining the square, a single empty rope hanging from the gate arch, pigeons over the minarets, dust in the air, sand ochre, pale gold, terracotta and washed blue sky desert-noon palette, low angle wide shot, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "Bâbüzzüveyle"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Tomanbay kalabalıktan, kendisi için üç kez Fâtiha istiyor. Sonra bu kapıda asılıyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "asılıyor"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "[sad] İki yüz altmış yedi yıllık Memlük devri bu kapıda kapanıyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "kapanıyor"
+   ],
+   "headline": "267 YIL | KAPANIYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Yavuz, kendisini öldürmeye gelen bu sultanın cesaretine saygı duydu. Ama Tomanbay yaşadıkça Mısır'da savaş bitmeyecekti.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.35,
+    0.75
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
- "caption": "Kudüs'te fidyesini ödeyemeyen binlerce insanın kaderi tek bir kararla değişti.\nAnlaşmaya göre her erkek on, her kadın beş, her çocuk iki dinar ödeyecekti. Parası olmayanlar için önce Âdil bin esiri, sonra Selahaddin yaşlıları ve yoksulları serbest bıraktı. Hazinesini götüren patriğe ise antlaşma gereği dokunulmadı.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #SelahaddinEyyubi #Kudüs #İslamTarihi #Eyyubiler #Haçlılar #Tarih #AsırlarınSesi",
+ "caption": "Kendisine saygı duyduğu bir sultanı neden affetmedi?\n\nRidaniye'den sonra kaçan Memlük sultanı Tomanbay, Kahire'ye gece baskını yaptı, sonra Nil'in ötesinde yeniden savaştı. Sığındığı bedevi şeyhi onu Osmanlılara teslim etti. Nisan 1517'de Kahire'nin Bâbüzzüveyle kapısında asıldı ve 267 yıllık Memlük devri sona erdi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Tomanbay #Memlükler #OsmanlıTarihi #Kahire #MısırSeferi #İslamTarihi #AsırlarınSesi",
  "sources": [
-  "İmâdüddin el-İsfahânî, el-Feth el-kussî fi'l-feth el-kudsî (fidye miktarları, patriğin hazinesi, çevresindekilerin itirazı)",
-  "İbnü'l-Esîr, el-Kâmil fi't-târîh (teslim şartları ve fidye: erkeğe 10, kadına 5, çocuğa 2 dinar; patrik için Selahaddin'in 'Ona ihanet etmem' sözü, anlatımda 'Antlaşmayı bozmayız' diye aktarıldı)",
-  "Bahâeddin İbn Şeddâd, en-Nevâdirü's-sultâniyye (giriş günü 27 Receb 583 / 2 Ekim 1187)",
-  "Ernoul Vakayinamesi (Âdil'in bin esir istemesi; Selahaddin'in yaşlıları fidyesiz bırakması)",
-  "TDV İslâm Ansiklopedisi, 'Selâhaddîn-i Eyyûbî' ve 'Kudüs' maddeleri"
+  "İbn İyâs, Bedâiʿu'z-zuhûr fî vekâiʿi'd-duhûr (Tomanbay'ın yakalanışı ve Bâbüzzüveyle'de asılması, Fâtiha isteği)",
+  "TDV İslâm Ansiklopedisi, 'Tomanbay' maddesi (21 Rebîülevvel 923 / 13 Nisan 1517, Bâbüzzüveyle'de idam)",
+  "TDV İslâm Ansiklopedisi, 'Ridâniye Savaşı', 'Hayır Bey' ve 'Canbirdi Gazâlî' maddeleri",
+  "Feridun Emecen, Yavuz Sultan Selim (2016)"
  ],
- "summary": "Ana soru: Parası olmayanlar şehirden nasıl çıktı? Selahaddin'le yapılan anlaşmaya göre fidye erkeğe on, kadına beş, çocuğa iki dinar. Ödeyemeyen esir sayılıyor ve binlerce yoksulun parası yok. Âdil kalabalığı görünce ağabeyinden bin esir istiyor ve onları karşılıksız salıyor. Selahaddin de yaşlıları ve yoksulları fidyesiz bırakıyor (kurtulanların sayısı tartışmalı). Şehre Receb'in yirmi yedisinde, Miraç gecesi giriliyor. Kudüs patriği kiliselerin hazinesiyle çıkıyor; çevresindekiler itiraz edince Selahaddin'in 'Antlaşmayı bozmayız' dediği aktarılıyor. Şehir boşalırken Kubbetü's-Sahra'nın tepesinde hâlâ haç duruyor. Açık soru: Selahaddin şehirde ilk iş ne yapacak?",
+ "summary": "Ana soru: Yavuz, kendisini öldürmeye çalışan sultanı neden affetmedi? Ridaniye'de atlılarını Yavuz'un üstüne süren Tomanbay, gece Kahire'ye dalıyor; sokak sokak çarpışmadan sonra şehir yeniden Osmanlı'nın oluyor. Nil'in ötesinde bir kez daha yenilen Tomanbay çölde sığındığı bedevi şeyhince Osmanlılara teslim ediliyor. Rivayete göre Yavuz onun cesaretine hayran kalıp bağışlamayı düşünüyor, ama Hayır Bey ve Canbirdi Gazâlî 'o yaşadıkça direniş bitmez' diye uyarıyor. Nisan 1517'de Tomanbay, kalabalıktan üç kez Fâtiha isteyip Bâbüzzüveyle kapısında asılıyor; 267 yıllık Memlük devri kapanıyor. Cevap: Yavuz saygı duydu ama Tomanbay yaşadıkça Mısır'da savaş bitmeyecekti.",
  "_factcheck": {
   "changes": [
-   "Sahne 11: 'Komutanlar itiraz ediyor' → 'Yanındakiler itiraz ediyor'. Kaynaklarda (İmâdüddin, İbnü'l-Esîr) itiraz eden yalnız komutanlar değil, Selahaddin'in çevresindekiler; İmâdüddin de bunların arasında.",
-   "Sahne 11: 'yüzlerce esir' çıkarıldı. Sayıyı doğrulayan bir kaynak yok, cümle 'esirler kurtulabilir' oldu.",
-   "sources: 'Antlaşmayı bozmayız' sözünün kaynağına İbnü'l-Esîr de eklendi. Onun aktardığı biçim 'Ona ihanet etmem' (lâ ağdiru bihi); anlatımdaki 'Aktarılana göre' ifadesi bu yüzden korundu.",
-   "sources: Yaşlıların fidyesiz bırakılmasının kaynağına Ernoul Vakayinamesi eklendi. Çocuk fidyesi kaynaklarda iki dinar (İbnü'l-Esîr) ya da bir dinar olarak geçiyor; anlatımdaki 'iki' İbnü'l-Esîr'e uyuyor.",
-   "Kontrol: Erkeğe on, kadına beş, çocuğa iki dinar; Âdil'in bin esir isteyip karşılıksız salması (Ernoul); şehre 27 Receb 583 / 2 Ekim 1187'de, Miraç gecesinde girilmesi; patriğin hazineyle çıkması; Kubbetü's-Sahra'daki haç ve Âdil'in Selahaddin'in küçük kardeşi olması doğrulandı. Görsel kuralları, sahne/reuse yapısı, veo yokluğu, başlık uzunluğu ve kelime sayısı (~178) uygun."
+   "11. sahnede 'Anlatılana göre' ifadesi 'Kaynaklara göre' yapıldı. Böylece bölümde ikinci bir rivayet kalıbı olmuyor. Hayır Bey ile Canbirdi Gazâlî'nin idam için ısrar etmesi kaynaklarda geçen bir bilgi."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/selahaddin-i-eyyubi",
-   "https://sourcebooks.web.fordham.edu/source/1187saladin.asp",
-   "https://www.worldhistory.org/trans/tr/2-1553/selahaddin-eyyubinin-kudus-fethi-1187/",
-   "https://kureansiklopedi.com/tr/detay/selahaddin-i-eyyubi-4d7d1",
-   "https://www.Britannica.Com/event/Crusades/The-Crusader-states-to-1187",
-   "https://www.Wikipedia.org/wiki/Siege_of_Jerusalem_(1187)"
+   "https://islamansiklopedisi.org.tr/tomanbay",
+   "https://islamansiklopedisi.org.tr/canbirdi-gazali",
+   "https://en.wikipedia.com/wiki/Tuman_bay_II",
+   "https://kureansiklopedi.com/tr/detay/tomanbay"
   ]
  },
- "_plan_key": "selahaddin-kudus-2",
- "_kural": "2026-12-06-anlatim"
+ "_plan_key": "yavuz-hadim-2",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
 }
