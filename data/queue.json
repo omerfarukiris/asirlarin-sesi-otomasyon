@@ -2035,7 +2035,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "held",
   "test": false,
   "checks": {
    "duration": 98.0,
@@ -2078,7 +2078,7 @@
   "images_asset": "2026-12-09-1p2_gorseller.tar",
   "tg_message_id": 171,
   "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)",
-  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "reset_at": "2026-12-08T20:21:57.034868+03:00",
   "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı"
  },
  {
