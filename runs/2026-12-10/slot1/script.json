@@ -19,7 +19,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow gentle push-in toward the kneeling scholar seen from behind. Lantern flames flicker softly, thin mist drifts across the stone floor, palm leaves sway slightly in the night wind. The guard's shadow stays still. No face turns, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Very slow gentle push-in toward the kneeling scholar seen from behind. Lantern flames flicker softly, thin mist drifts across the stone floor, palm leaves sway slightly in the night wind. The guard's shadow stays still. No face turns, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "vurgu": [
+    "kırbaç"
+   ],
+   "headline": "KÛFE'Lİ ÂLİM | KIRBAÇ ALTINDA",
+   "accent": "red"
   },
   {
    "narration": "Tek kelimeyle kurtulabilir. O kelimeyi söylemiyor. [pause] Neden?",
@@ -35,7 +41,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "söylemiyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu adam Ebu Hanife. Kûfe çarşısında ipek kumaş satıyor.",
@@ -55,7 +67,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Ebu Hanife"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Aynı zamanda şehrin en çok danışılan âlimi. İnsanlar sorularını ona getiriyor.",
@@ -76,7 +94,11 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Irak'ın valisi o yıllarda Emevîlerin adamı İbn Hübeyre. Halkın güvendiği âlimleri yanında istiyor.",
@@ -100,7 +122,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "İbn Hübeyre"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Çünkü âlimin imzası, valinin kararını halkın gözünde haklı gösterir. Görevi alan, valinin her kararına ortak olur.",
@@ -114,7 +142,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "ortak"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "İbn Hübeyre âlimleri topluyor, her birine bir görev veriyor. Bazıları kabul ediyor.",
@@ -135,7 +169,11 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ebu Hanife'ye ise mührünü teklif ediyor. Valinin hiçbir emri, onun mührü olmadan çıkmayacak.",
@@ -149,7 +187,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "mührünü"
+   ],
+   "headline": "TEKLİF | VALİNİN MÜHRÜ",
+   "accent": "gold"
   },
   {
    "narration": "Ebu Hanife reddediyor. Vali yemin ediyor: kabul etmezse dövülecek. Arkadaşları yalvarıyor: Kendine yazık etme.",
@@ -163,7 +207,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "reddediyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Rivayete göre cevabı şu: Bir caminin kapılarını saymamı istese, onu bile yapmam. Ya bir adamın ölüm emrini yazar da ben mühürlersem?",
@@ -179,7 +229,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "ölüm emrini"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[sad] Kırbaç günlerce sürüyor. Her gün aynı teklif, her gün aynı cevap.",
@@ -195,7 +251,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "günlerce"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sonunda vali geri adım atıyor. Ebu Hanife serbest kalıyor, Kûfe'den ayrılıp Mekke'ye gidiyor.",
@@ -211,7 +273,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "serbest"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Mührü almadı, karşılığında sırtını verdi. [whispers] Peki yeni bir halife aynı teklifle gelirse? Devamı profilde.",
@@ -227,7 +295,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "sırtını"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Tek bir 'evet' onu kırbaçtan kurtaracaktı; neden söylemedi?\n\nİmam Ebu Hanife, Kûfe'de ipek kumaş ticaretiyle geçinen büyük bir âlimdi. Emevîlerin Irak valisi İbn Hübeyre ona mühür görevini teklif etti; kabul etseydi valinin her emri onun mührüyle çıkacaktı. Rivayete göre reddettiği için günlerce kırbaçlandı, serbest kalınca Mekke'ye gitti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İmamıAzam #İslamTarihi #Emeviler #Kûfe #Âlimler #AsırlarınSesi",

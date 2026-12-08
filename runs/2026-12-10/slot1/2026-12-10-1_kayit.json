@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-10-1",
+ "date": "2026-12-10",
+ "slot": "1",
+ "publish_at": "2026-12-10 12:00",
+ "slot_label": "10.12 12:00",
+ "title": "İmam Ebu Hanife'nin Hayır'ı 1/2",
+ "series_id": "ebu-hanife-kadilik",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-10/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nTek bir 'evet' onu kırbaçtan kurtaracaktı; neden söylemedi?\n\nİmam Ebu Hanife, Kûfe'de ipek kumaş ticaretiyle geçinen büyük bir âlimdi. Emevîlerin Irak valisi İbn Hübeyre ona mühür görevini teklif etti; kabul etseydi valinin her emri onun mührüyle çıkacaktı. Rivayete göre reddettiği için günlerce kırbaçlandı, serbest kalınca Mekke'ye gitti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İmamıAzam #İslamTarihi #Emeviler #Kûfe #Âlimler #AsırlarınSesi",
+ "music": {
+  "audio_id": "948449740176870",
+  "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+  "mood": "huzun",
+  "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
+  "source": "ig_audio katalog (titiz seçim)",
+  "approved": true,
+  "n": 1,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 88.3,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-10",
+  "slot": "1",
+  "series_id": "ebu-hanife-kadilik",
+  "series_title": "İmam Ebu Hanife'nin Hayır'ı",
+  "part": 1,
+  "parts": 2,
+  "topic": "Kûfe: Emevî valisi İbn Hübeyre, Ebu Hanife'ye görev teklif ediyor; kabul etmeyince kırbaçlatıyor",
+  "ana_soru": "Ebu Hanife bir görev için neden kırbaç yemeyi seçti?",
+  "beats": "1) Ebu Hanife'nin Kûfe'de kumaş tüccarı ve âlim olarak tanınması → 2) Irak valisi İbn Hübeyre'nin âlimleri yanına çağırıp görev dağıtması → 3) Ebu Hanife'nin mühürdarlık ya da beytülmal görevini reddetmesi → 4) Valinin yemin edip kırbaçlatması → 5) Ebu Hanife'nin günler boyunca dövülmesine rağmen kabul etmemesi → 6) Serbest kalıp Mekke'ye gitmesi",
+  "baglam": "Valiler, halkın güvendiği âlimleri kendi kararlarının altına imza koysunlar diye yanlarına almak isterdi. Görevi kabul etmek, valinin her hükmüne ortak olmak demekti.",
+  "quote": "",
+  "kesin_rivayet": "Rivayet: kırbaç olayı ve ayrıntıları (Hatîb el-Bağdâdî, Târîhu Bağdâd; Zehebî). Kırbaç sayısı kaynaklarda farklıdır, rakam verilmez.",
+  "question": "Hayır demenin bedeli ne kadar ağır olabilir?",
+  "baslangic_ani": "Bir avlu, sırtı izleyiciye dönük, yere çömelmiş yaşlıca bir âlim; elinde kırbaç tutan bir gölge",
+  "bitis_ani": "Ebu Hanife Kûfe'den uzaklaşıyor. Açık soru: yeni halife de aynı teklifi yapınca ne olacak?",
+  "category": "alim",
+  "era": "Emevi",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzun",
+  "title": "MÜHRÜ VERMEDİ",
+  "summary": "Ana soru: Ebu Hanife bir görev için neden kırbaç yemeyi seçti? Bölüm Irak'ta valinin avlusunda kırbaçlanan bir âlimle açılıyor; bu âlim, Kûfe çarşısında ipek satan ve şehrin en çok danışılan âlimi olan Ebu Hanife. Emevîlerin Irak valisi İbn Hübeyre, âlimin imzası kararlarını halkın gözünde haklı göstersin diye ona mühür görevini teklif ediyor. Ebu Hanife, valinin vereceği bir ölüm emrine mühür basmamak için reddediyor (rivayet: 'caminin kapılarını saymamı istese onu bile yapmam'). Günlerce kırbaçlanıyor, sonunda vali geri adım atıyor; Ebu Hanife serbest kalıp Kûfe'den Mekke'ye gidiyor. Açık soru: yeni bir halife aynı teklifle gelirse ne olacak? Kırbaç sayısı ve olayın geçtiği şehir kaynaklarda farklı olduğu için verilmedi."
+ },
+ "video_asset": "2026-12-10-1.mp4",
+ "images_asset": "2026-12-10-1_gorseller.tar",
+ "tg_message_id": 187
+}
