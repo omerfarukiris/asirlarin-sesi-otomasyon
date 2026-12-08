@@ -57,17 +57,16 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 ## Kuyruk kimlikleri
 - Kimlik `TARİH-SLOT`; aynı kimlik başka tarih/slotta varsa sonuna `b` eklenir (6 Ara'da Kutuz 1 kaydı bu yüzden ezilmişti, geri kuruldu: `2026-12-05-1`).
 
-## YouTube Shorts (7 Ara 2026, yarım kaldı)
-- Kanal açıldı: "Asırların Sesi" @asirlarinsesitr (UCLfr_a-jBDqQcb9ogcKh8WA), kullanıcının Google hesabında.
-- 8 Ara 2026 kurulum:
-  - Kanal profil resmi `assets/profil/profil_final.png` yapıldı.
-  - Google Cloud projesi "asirlarin-sesi-youtube" (neon-griffin-517110-d5), **huzurnotlari@gmail.com** hesabında (kullanıcının hesabı Cloud'da hâlâ 2SV engelli). YouTube Data API v3 açık.
-  - OAuth: External, Testing; test kullanıcısı kanal sahibi hesap. Masaüstü istemci "huzur-otomasyon" → `~/.config/huzur-notlar/youtube_client.json` (yazdırma).
-  - Bekleyen:
-    1. "Production"a almak için Branding'de **ana sayfa + gizlilik politikası URL'si** şart (yoksa yenileme anahtarı 7 günde biter).
-    2. Kanal sahibinin "İzin ver"i.
-    3. API denetim başvurusu.
-- Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
+## YouTube Shorts (8 Ara 2026, kullanıcı: "Huzur Notları kanalına bağla")
+- **Kullanılan kanal:** huzurnotlari@gmail.com hesabındaki eski "Huzur Notları" kanalı (UCPu3uFZBsY1gCwrn4kXntrQ, @HuzurNotlari).
+  - 8 Ara'da adı "Asırların Sesi", profil resmi `assets/profil/profil_final.png` yapıldı.
+  - Diğer hesaptaki boş "Asırların Sesi" kanalı (UCLfr_a-jBDqQcb9ogcKh8WA, @asirlarinsesitr) KULLANILMIYOR.
+- **Google Cloud:**
+  - Proje "asirlarin-sesi-youtube" (neon-griffin-517110-d5), huzurnotlari hesabında. YouTube Data API v3 açık.
+  - OAuth: External, **In production** (yenileme anahtarı 7 günde düşmez).
+  - Ana sayfa ve gizlilik sayfası: https://omerfarukiris.github.io/asirlarin-sesi/ (herkese açık depo omerfarukiris/asirlarin-sesi).
+- **Anahtarlar:** `~/.config/huzur-notlar/youtube_client.json` + `youtube_token.json` (yenileme anahtarı; ASLA yazdırma). Yeniden izin: `python tools/youtube_yetki.py`, Huzur Notları hesabı seçilir.
+- **Bekleyen:** YouTube API denetim başvurusu. Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
 - Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
 
 ## Bütçe (7 Ara 2026)
