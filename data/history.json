@@ -169,5 +169,21 @@
   "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
   "music_start": 39.0,
   "media_id": "17912179644333817"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "1",
+  "series_id": "musab-kefen",
+  "part": 1,
+  "title": "İPEKTEN YAMAYA",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "huzun",
+  "music_id": "u-",
+  "music_start": 37.0,
+  "media_id": "18009529517794514"
  }
 ]

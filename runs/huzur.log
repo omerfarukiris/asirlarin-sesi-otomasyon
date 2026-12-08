@@ -507,3 +507,15 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-08 08:15:34 bank: voiced 2026-12-10 slot1 (İmam Ebu Hanife'nin Hayır'ı 1/2)
 2026-12-08 08:17:36 flow edit: Ses etiketi sayısı 5'ti (calm, pause, pause, sad, whispers); 11. sahnedeki [pause] çıkarıldı, en fazla 4 kuralına uyuldu.; 12. sahnede 'halife yemin ediyor, âlim de yemin ediyor' cümlesi neye yemin edildiğini söylemiyordu; yeminlerin konusu (kabul ettirmek / kabul etmemek) açıkça yazıldı.; 6–7. sahn
 2026-12-08 08:18:47 bank: voiced 2026-12-10 slot1p2 (İmam Ebu Hanife'nin Hayır'ı 2/2)
+2026-12-08 12:02:15 ig: container 18088939871557701: uploading 6 MB (720p tier 0)
+2026-12-08 12:02:43 ig: upload complete, Instagram is processing
+2026-12-08 12:03:25 published 2026-12-08-1 -> https://www.instagram.com/reel/DgrosvYgMxf/
+2026-12-08 12:04:53 ig: container 18088940003557701: uploading 6 MB (720p tier 0)
+2026-12-08 12:05:31 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-08 12:06:35 ig: container 18088940156557701: uploading 6 MB (720p tier 1)
+2026-12-08 12:07:13 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-08 12:08:17 ig: container 18088940213557701: uploading 6 MB (720p tier 2)
+2026-12-08 12:08:55 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-08 12:08:56 notify failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-08 12:08:56 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
+2026-12-08 12:08:56 series stopped at 2026-12-08-1p2 (not published)
