@@ -41,7 +41,10 @@ def _ig_copy(video_path, tier=0):
                                 str(src)], capture_output=True, text=True).stdout.strip() or 60)
     target_mb = [6, 4.5, 3.5][tier]   # 7 Dec 2026 evening: only uploads under ~30 s passed (slow uplink)
     kbps = min([1200, 800, 600][tier], int(target_mb * 1000 * 8 / max(dur, 1)) - 100)
-    rate = f"{max(kbps, 350)}k"
+    # 8 Dec 2026: at 99 s the 128k audio alone was ~1.6 MB, so every tier came out ~6 MB and all failed.
+    # Lighter tiers now cut the audio too and allow a lower video floor.
+    abr = ["128k", "96k", "64k"][tier]
+    rate = f"{max(kbps, [350, 300, 220][tier])}k"
     out = src.with_name(f"{src.stem}_up{tier}.mp4" if src.name.endswith(("_ig0.mp4", "__yayin.mp4")) else f"{src.stem}_ig{tier}.mp4")
     def _dur(p):
         return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
@@ -54,7 +57,7 @@ def _ig_copy(video_path, tier=0):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=720:1280",
                         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow",
                         "-crf", "24", "-maxrate", rate, "-bufsize", str(int(rate[:-1]) * 2) + "k",
-                        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
+                        "-c:a", "aac", "-b:a", abr, "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
                         str(tmp)], check=True)
         if abs(_dur(tmp) - dur) > 1.0:
             raise RuntimeError(f"yükleme kopyası eksik: {_dur(tmp):.1f}/{dur:.1f} sn")
