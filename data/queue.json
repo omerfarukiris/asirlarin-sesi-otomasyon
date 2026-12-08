@@ -1944,7 +1944,9 @@
   "tg_message_id": 170,
   "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)",
   "reset_at": "2026-12-08T11:29:52.939256+03:00",
-  "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı"
+  "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı",
+  "publish_tries": 1,
+  "retry_after": "2026-12-08T20:40:07.074039+03:00"
  },
  {
   "id": "2026-12-09-1p2",
