@@ -816,13 +816,20 @@ def publish_slot(slot: str, date: dt.date | None = None):
         fh.close()
 
 
+def yayin_bekliyor(i):
+    """A series the owner wants to confirm in chat before it goes out (state "yayin_sor": [series_id]),
+    unless this video was cleared ("yayin_izin": [id]). 8 Dec 2026: the remade Yavuz series."""
+    st = load_json(STATE, {})
+    return i.get("series_id") in st.get("yayin_sor", []) and i["id"] not in st.get("yayin_izin", [])
+
+
 def _publish_slot(slot: str, date: dt.date | None = None):
     from publish import instagram
     date = date or now().date()
     q = load_json(QUEUE, [])
     key = lambda i: (i["date"], slot_time(i["slot"]), i["slot"])  # noqa: E731
     here = (date.isoformat(), slot_time(slot))
-    due = sorted((i for i in q if not i.get("test") and i["state"] == "approved"
+    due = sorted((i for i in q if not i.get("test") and i["state"] == "approved" and not yayin_bekliyor(i)
                   and key(i)[:2] <= here
                   and i.get("retry_after", "") <= now().isoformat()), key=key)
     own = next((i for i in q if i["date"] == date.isoformat() and block(i["slot"]) == block(slot)
@@ -1359,7 +1366,7 @@ def tick():
     # 1b) late approvals: approved after its time passed -> publish now (10:00-22:30, 2h gap between posts)
     last_pub = max((i.get("published_at", "") for i in load_json(QUEUE, [])), default="")
     gap_ok = not last_pub or (t - dt.datetime.fromisoformat(last_pub)).total_seconds() > 7200
-    late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test")
+    late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test") and not yayin_bekliyor(i)
             and i.get("retry_after", "") <= t.isoformat()
             and f"{i['date']} {slot_time(i['slot'])}" <= t.strftime("%Y-%m-%d %H:%M")]
     # a series cut short by a failed upload continues at once (8 Dec 2026: Mus'ab 2/2 waited 2 h for the gap)
