@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-09-2p2",
+ "date": "2026-12-09",
+ "slot": "2p2",
+ "publish_at": "2026-12-09 20:00",
+ "slot_label": "09.12 20:00",
+ "title": "Abdullah bin Huzâfe ve Bizans Kralı 2/2",
+ "series_id": "huzafe-kazan",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-09/slot2p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nKaynayan bir kazanın önünde ağlayan bir esir, Bizans kralını nasıl yendi?\n\nHz. Ömer döneminde Bizans'a esir düşen sahabi Abdullah bin Huzâfe, ölüm tehdidi karşısında dininden dönmedi. Rivayete göre kral, sonunda başını öpmesi karşılığında onu serbest bırakmayı teklif etti; Abdullah bütün Müslüman esirlerin de bırakılmasını şart koştu. Medine'de Hz. Ömer de onun başını öptü.\n\nSeri: Abdullah bin Huzâfe ve Bizans Kralı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #abdullahbinhuzafe #hzömer #bizans #tarih #asırlarınsesi #reels",
+ "music": {
+  "audio_id": "u-gamzedeyim-deva-bulmam-ud",
+  "title": "Gamzedeyim Deva Bulmam - Ud",
+  "mood": "destan",
+  "heard": "Solo flamenko/akustik gitar, vokal yok, oryantal ve hüzünlü makamsal ezgiler",
+  "starts": [
+   0,
+   15,
+   48,
+   85,
+   120,
+   160
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Serbest ritmli akustik gitar girişi"
+   },
+   {
+    "bas": 15,
+    "bit": 48,
+    "tur": "enstrümantal",
+    "not": "Ritmik ana ezgi teması"
+   },
+   {
+    "bas": 48,
+    "bit": 85,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve hüzünlü melodik açılım"
+   },
+   {
+    "bas": 85,
+    "bit": 120,
+    "tur": "enstrümantal",
+    "not": "Ritmik vuruşlar ve hareketli solo bölümü"
+   },
+   {
+    "bas": 120,
+    "bit": 160,
+    "tur": "enstrümantal",
+    "not": "Yoğun ve destansı gitar solosu"
+   },
+   {
+    "bas": 160,
+    "bit": 200,
+    "tur": "enstrümantal",
+    "not": "Ana temanın varyasyonlu tekrarı"
+   },
+   {
+    "bas": 200,
+    "bit": 227,
+    "tur": "çıkış",
+    "not": "Yavaşlayan bitiş ve sönümlenme"
+   }
+  ],
+  "length": 228,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 0.0,
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 88.3,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-09",
+  "slot": "2p2",
+  "series_id": "huzafe-kazan",
+  "series_title": "Abdullah bin Huzâfe ve Bizans Kralı",
+  "part": 2,
+  "parts": 2,
+  "topic": "Kaynayan kazan: Abdullah ağlıyor, kral onu kırıldı sanıyor; cevap bütün esirlerin serbest kalmasını sağlıyor",
+  "ana_soru": "Abdullah kazanın önünde neden ağladı?",
+  "beats": "1) Kazanın kaynatılması, bir esirin içine atılması → 2) Abdullah'ın götürülürken ağlaması → 3) Kralın onu geri çağırıp dininden döndüğünü sanması → 4) Abdullah'ın cevabı: 'Bir canım var, keşke saçlarım kadar canım olsa da hepsi Allah yolunda gitse' → 5) Kralın 'başımı öp, seni bırakayım' teklifi; Abdullah'ın 'bütün esirleri de bırakırsan' şartı → 6) Medine'de Hz. Ömer'in onun başını öpmesi",
+  "baglam": "Kral, ölümle korkutamadığı bu adamı ya kıracak ya da ondan bir şey isteyecekti.",
+  "quote": "Hz. Ömer: 'Her Müslümana düşen, Abdullah bin Huzâfe'nin başını öpmektir. Önce ben öpüyorum.' (İbn Asâkir)",
+  "kesin_rivayet": "Hikâyenin tamamı rivayettir (İbn Asâkir, İbn Hacer, İsâbe); 'rivayete göre' denerek anlatılır. Esirin kazana atılması sahnesi gösterilmez, sadece ima edilir.",
+  "question": "Başkaları için kendi gururundan vazgeçer miydin?",
+  "baslangic_ani": "Buharı tavana vuran bir bakır kazan; yanında amber ışık",
+  "bitis_ani": "Medine, kapıdan giren esirler; iki amber ışık yan yana. Seri burada kapanıyor.",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "duygusal_an",
+  "structure": "soru_kancasi",
+  "palette": "kizil_savas",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "duygusal_an",
+  "structure": "soru_kancasi",
+  "palette": "kizil_savas",
+  "mood": "umut",
+  "title": "SAÇLARIM KADAR CANIM",
+  "summary": "Ana soru: Abdullah kazanın önünde neden ağladı? Rivayete göre kral, Abdullah'ın gözü önünde bir Müslüman esiri kaynayan kazana attırıyor. Sıra Abdullah'a geldiğinde Abdullah ağlıyor. Kral onu kırıldı sanıp geri çağırıyor ve neden ağladığını soruyor. Abdullah ölümden korktuğu için değil, Allah yolunda verecek tek canı olduğu için ağladığını söylüyor. Kralın 'başımı öp, seni bırakayım' teklifini bütün Müslüman esirlerin de bırakılması şartıyla kabul ediyor; seksen esir onunla birlikte serbest kalıyor. Medine'de Hz. Ömer onun başını öpüyor. Seri burada kapanıyor."
+ },
+ "video_asset": "2026-12-09-2p2.mp4",
+ "images_asset": "2026-12-09-2p2_gorseller.tar",
+ "tg_message_id": 173
+}

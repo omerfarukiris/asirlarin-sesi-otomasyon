@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-08-1",
+ "date": "2026-12-08",
+ "slot": "1",
+ "publish_at": "2026-12-08 12:00",
+ "slot_label": "08.12 12:00",
+ "title": "Mus'ab bin Umeyr: İpekten Kefene 1/2",
+ "series_id": "musab-kefen",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-08/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nMekke'nin en şık genci neden ipeği bırakıp yamalı elbiseyi seçti?\n\nMus'ab bin Umeyr, Mekke'nin varlıklı bir ailesinin şımartılan oğluydu. Erkam'ın evinde gizlice Müslüman olunca annesi onu evde hapsetti. Habeşistan'a hicret etti ve döndüğünde eski hayatından geriye hiçbir şey kalmamıştı.\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#asırlarınsesi #islamtarihi #sahabe #musabbinumeyr #asrısaadet #hicret #tarih #reels",
+ "music": {
+  "audio_id": "u-",
+  "title": "الناس للناس",
+  "mood": "huzun",
+  "heard": "Oryantal ve sinematik enstrümantal; akustik gitar, ud, yaylılar ve orta tempolu perküsyon içeriyor, vokal bulunmuyor.",
+  "starts": [
+   0,
+   13,
+   37,
+   50
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 13,
+    "tur": "giriş",
+    "not": "Sakin ve atmosferik akustik telli çalgı girişi"
+   },
+   {
+    "bas": 13,
+    "bit": 37,
+    "tur": "enstrümantal",
+    "not": "Perküsyon ritmi ve yaylıların katılımıyla tempoda yükseliş"
+   },
+   {
+    "bas": 37,
+    "bit": 50,
+    "tur": "enstrümantal",
+    "not": "Daha dingin ve duygusal solo enstrüman geçişi"
+   },
+   {
+    "bas": 50,
+    "bit": 102,
+    "tur": "enstrümantal",
+    "not": "Tam kadro coşkulu ve hüzünlü ana melodi tekrarı"
+   }
+  ],
+  "length": 102,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 37.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 78.6,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "1",
+  "series_id": "musab-kefen",
+  "series_title": "Mus'ab bin Umeyr: İpekten Kefene",
+  "part": 1,
+  "parts": 2,
+  "topic": "Mekke: Mekke'nin en şık genci Mus'ab, Müslüman olduğu için annesi tarafından evde hapsediliyor ve bütün servetini geride bırakıyor",
+  "ana_soru": "Mekke'nin en zengin gençlerinden biri neden her şeyini bıraktı?",
+  "beats": "1) Mus'ab'ın kokusu geçtiği sokakta kalan, en pahalı elbiseleri giyen genç olarak bilinmesi → 2) Erkam'ın evinde gizlice Müslüman olması → 3) Osman bin Talha'nın onu namaz kılarken görüp ailesine haber vermesi → 4) Annesinin onu bağlayıp evde hapsetmesi, Mus'ab'ın dönmemesi → 5) Habeşistan'a hicret etmesi ve oradan dönüşü → 6) Yamalı elbisesiyle görülünce sahabenin onun eski hâlini hatırlaması",
+  "baglam": "Mus'ab, Mekke'nin varlıklı bir ailesinin şımartılmış oğluydu. Annesi Hunâs ona en güzel kumaşları, en pahalı kokuları alıyordu. İslam'ı seçmek, bütün bu hayatı kaybetmek demekti.",
+  "quote": "Mus'ab'ı yamalı bir elbiseyle görünce eski bolluğunu hatırlayıp ağlandığı rivayeti (Tirmizî, Kıyâme)",
+  "kesin_rivayet": "Kesin: varlıklı ailesi, Erkam'ın evinde Müslüman olması, Habeşistan hicreti (İbn Sa'd, İbn Hişam). Rivayet: annesiyle geçen konuşmaların ayrıntıları ve yamalı elbise sahnesinin ayrıntıları.",
+  "question": "Her şeyini bırakan bu genci asıl sınav nerede bekliyordu?",
+  "baslangic_ani": "Bir oda, kapı dışarıdan kilitli; içeride ipek elbiseli bir genç, bileklerinde ip",
+  "bitis_ani": "Yamalı elbisesiyle Mekke'ye dönen Mus'ab, sahabe arasında. Açık soru: bu adamın sonu nasıl olacak?",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "huzun",
+  "title": "İPEKTEN YAMAYA",
+  "summary": "Ana soru: Mekke'nin en zengin gençlerinden biri neden her şeyini bıraktı? Cevap: inancı için. Mus'ab Erkam'ın evinde gizlice Müslüman olur. Osman bin Talha onu namazda görüp ailesine haber verir; annesi dininden dönsün diye onu odaya kapatır, ama Mus'ab dönmez. Habeşistan'a hicret eder, Mekke'ye döndüğünde değişmiştir. Rivayete göre yamalı elbisesiyle Peygamber Efendimizi ağlatır. Açık soru: Onu asıl sınav nerede bekliyordu? Not: Tirmizî'deki yamalı elbise sahnesi mescidde geçer; yeri belirtilmeden, rivayet olarak verildi. Plandaki 'sahabe ağladı' bilgisi kaynağa göre 'Peygamber Efendimiz ağladı' diye düzeltildi. Ellerinin bağlandığı ayrıntısı temel kaynakta olmadığı için çıkarıldı."
+ },
+ "video_asset": "2026-12-08-1.mp4",
+ "images_asset": "2026-12-08-1_gorseller.tar",
+ "tg_message_id": 130,
+ "music_tried": [
+  "u-bars-manco-gulpembe",
+  "u-elif-dedim-kurtlar-vadisi",
+  "u-"
+ ],
+ "publish_tries": 3,
+ "retry_after": "2026-12-07T19:35:22.990153+03:00"
+}

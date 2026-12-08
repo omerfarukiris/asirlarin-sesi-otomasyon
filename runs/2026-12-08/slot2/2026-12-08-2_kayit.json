@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-08-2",
+ "date": "2026-12-08",
+ "slot": "2",
+ "publish_at": "2026-12-08 20:00",
+ "slot_label": "08.12 20:00",
+ "title": "Selahaddin Kudüs Kapısında 1/3",
+ "series_id": "selahaddin-kudus",
+ "part": 1,
+ "parts": 3,
+ "video": "runs/2026-12-08/slot2/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nSelahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",
+ "music": {
+  "audio_id": "u-saad-bagdade",
+  "title": "Saad Bagdade",
+  "mood": "destan",
+  "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
+  "starts": [
+   0,
+   18,
+   37,
+   75
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 18,
+    "tur": "giriş",
+    "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
+   },
+   {
+    "bas": 18,
+    "bit": 37,
+    "tur": "nakarat",
+    "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
+   },
+   {
+    "bas": 37,
+    "bit": 57,
+    "tur": "sözlü kıta",
+    "not": "Erkek solo vokal kıta okuması"
+   },
+   {
+    "bas": 57,
+    "bit": 115,
+    "tur": "nakarat",
+    "not": "Koro zikir ve nakarat tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 133,
+    "tur": "mırıltı/koro",
+    "not": "İkinci döngü coşkulu koro girişi"
+   },
+   {
+    "bas": 133,
+    "bit": 152,
+    "tur": "nakarat",
+    "not": "Ritmik ana nakarat tekrarı"
+   },
+   {
+    "bas": 152,
+    "bit": 171,
+    "tur": "sözlü kıta",
+    "not": "Solo vokal ikinci kıta"
+   },
+   {
+    "bas": 171,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Genel koro ve bitiş zikri"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 0.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 78.6,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "2",
+  "series_id": "selahaddin-kudus",
+  "series_title": "Selahaddin Kudüs Kapısında",
+  "part": 1,
+  "parts": 3,
+  "topic": "Kudüs, Eylül 1187: Surlar yıkılırken Balian, Selahaddin'e 'Teslim almazsan Kubbetü's-Sahra'yı yıkarız' diyor",
+  "ana_soru": "Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı?",
+  "beats": "1) Hıttin'den sonra Selahaddin'in Kudüs'ü kuşatması → 2) Kuzey surlarında gedik açılması, şehrin düşmek üzere olması → 3) Balian'ın Selahaddin'in çadırına gelmesi → 4) Selahaddin'in önce 'kılıçla alacağım' demesi → 5) Balian'ın tehdidi: esirleri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmak → 6) Selahaddin'in emirlerine danışıp teslim yolunu seçmesi",
+  "baglam": "Kudüs 88 yıldır Haçlıların elindeydi. 1099'da şehre girerken halkı katletmişlerdi. Selahaddin şimdi onlara aynısını yapabilirdi.",
+  "quote": "Balian'ın tehdidi İbnü'l-Esîr'in el-Kâmil'inde geçer.",
+  "kesin_rivayet": "Kesin: kuşatma (20 Eylül sonrası), Balian'ın görüşmeye gelmesi, teslim anlaşması (İbnü'l-Esîr, İmâdüddin). Rivayet: konuşmanın kelimesi kelimesine aktarılışı.",
+  "question": "Bir şehri kurtarmak için intikamdan vazgeçer miydin?",
+  "baslangic_ani": "Gece, gedik açılmış bir sur; kapıdan beyaz bayrakla bir atlı çıkıyor",
+  "bitis_ani": "Anlaşmanın şartı konuşuluyor: her kişi için bir fidye. Açık soru: fidye ödeyemeyenlere ne olacak?",
+  "category": "fetih",
+  "era": "Eyyubi",
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "title": "KUBBEYİ YIKARIZ DEDİ",
+  "summary": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması."
+ },
+ "video_asset": "2026-12-08-2.mp4",
+ "images_asset": "2026-12-08-2_gorseller.tar",
+ "tg_message_id": 125,
+ "music_tried": [
+  "u-feat-sufism-home",
+  "u-saad-bagdade"
+ ]
+}

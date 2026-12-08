@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-08-2p2",
+ "date": "2026-12-08",
+ "slot": "2p2",
+ "publish_at": "2026-12-08 20:00",
+ "slot_label": "08.12 20:00",
+ "title": "Selahaddin Kudüs Kapısında 2/3",
+ "series_id": "selahaddin-kudus",
+ "part": 2,
+ "parts": 3,
+ "video": "runs/2026-12-08/slot2p2/reel.mp4",
+ "caption": "▶ 3. bölüm profilde 👆\n\nKudüs'te fidyesini ödeyemeyen binlerce insanın kaderi tek bir kararla değişti.\nAnlaşmaya göre her erkek on, her kadın beş, her çocuk iki dinar ödeyecekti. Parası olmayanlar için önce Âdil bin esiri, sonra Selahaddin yaşlıları ve yoksulları serbest bıraktı. Hazinesini götüren patriğe ise antlaşma gereği dokunulmadı.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #SelahaddinEyyubi #Kudüs #İslamTarihi #Eyyubiler #Haçlılar #Tarih #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-saad-bagdade",
+  "title": "Saad Bagdade",
+  "mood": "destan",
+  "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
+  "starts": [
+   0,
+   18,
+   37,
+   75
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 18,
+    "tur": "giriş",
+    "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
+   },
+   {
+    "bas": 18,
+    "bit": 37,
+    "tur": "nakarat",
+    "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
+   },
+   {
+    "bas": 37,
+    "bit": 57,
+    "tur": "sözlü kıta",
+    "not": "Erkek solo vokal kıta okuması"
+   },
+   {
+    "bas": 57,
+    "bit": 115,
+    "tur": "nakarat",
+    "not": "Koro zikir ve nakarat tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 133,
+    "tur": "mırıltı/koro",
+    "not": "İkinci döngü coşkulu koro girişi"
+   },
+   {
+    "bas": 133,
+    "bit": 152,
+    "tur": "nakarat",
+    "not": "Ritmik ana nakarat tekrarı"
+   },
+   {
+    "bas": 152,
+    "bit": 171,
+    "tur": "sözlü kıta",
+    "not": "Solo vokal ikinci kıta"
+   },
+   {
+    "bas": 171,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Genel koro ve bitiş zikri"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 18.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 87.5,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "2p2",
+  "series_id": "selahaddin-kudus",
+  "series_title": "Selahaddin Kudüs Kapısında",
+  "part": 2,
+  "parts": 3,
+  "topic": "Kudüs, 2 Ekim 1187: Fidye ödeyemeyen binlerce kişi, Selahaddin ve kardeşi Âdil'in kararıyla serbest bırakılıyor",
+  "ana_soru": "Parası olmayanlar şehirden nasıl çıktı?",
+  "beats": "1) Fidyenin belirlenmesi (erkeğe 10, kadına 5, çocuğa 2 dinar) → 2) Binlerce yoksulun ödeyememesi → 3) Âdil'in ağabeyinden bin esir istemesi ve onları serbest bırakması → 4) Selahaddin'in yaşlıları ve yoksulları serbest bırakması → 5) Şehre 27 Receb'de, Miraç gecesine denk gelen günde girilmesi → 6) Patriğin hazineyi yüklenip çıkması ve Selahaddin'in buna izin vermesi",
+  "baglam": "Anlaşmaya göre fidyesini ödeyen şehirden çıkabilecek, ödeyemeyen esir sayılacaktı. Şehirde on binlerce insan vardı.",
+  "quote": "Patriğin servetini götürmesine izin verirken 'Antlaşmayı bozmayız' dediği aktarılır (İmâdüddin, Bahâeddin İbn Şeddâd).",
+  "kesin_rivayet": "Kesin: fidye miktarları ve giriş tarihi (2 Ekim 1187 / 27 Receb 583). Rivayet ve tartışmalı: serbest bırakılanların kesin sayısı.",
+  "question": "Hiçbir şey borçlu olmadığın birine merhamet eder miydin?",
+  "baslangic_ani": "Kapının önünde uzun bir kuyruk; elinde boş bir kese tutan yaşlı bir adam",
+  "bitis_ani": "Şehir boşalıyor; Kubbetü's-Sahra'nın tepesinde hâlâ büyük bir haç duruyor. Açık soru: ilk ne yapılacak?",
+  "category": "fetih",
+  "era": "Eyyubi",
+  "hook_type": "sasirtici_rakam",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "sasirtici_rakam",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "umut",
+  "title": "PARASI OLMAYANLAR",
+  "summary": "Ana soru: Parası olmayanlar şehirden nasıl çıktı? Selahaddin'le yapılan anlaşmaya göre fidye erkeğe on, kadına beş, çocuğa iki dinar. Ödeyemeyen esir sayılıyor ve binlerce yoksulun parası yok. Âdil kalabalığı görünce ağabeyinden bin esir istiyor ve onları karşılıksız salıyor. Selahaddin de yaşlıları ve yoksulları fidyesiz bırakıyor (kurtulanların sayısı tartışmalı). Şehre Receb'in yirmi yedisinde, Miraç gecesi giriliyor. Kudüs patriği kiliselerin hazinesiyle çıkıyor; çevresindekiler itiraz edince Selahaddin'in 'Antlaşmayı bozmayız' dediği aktarılıyor. Şehir boşalırken Kubbetü's-Sahra'nın tepesinde hâlâ haç duruyor. Açık soru: Selahaddin şehirde ilk iş ne yapacak?"
+ },
+ "video_asset": "2026-12-08-2p2.mp4",
+ "images_asset": "2026-12-08-2p2_gorseller.tar",
+ "tg_message_id": 134
+}

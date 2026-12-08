@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-09-1",
+ "date": "2026-12-09",
+ "slot": "1",
+ "publish_at": "2026-12-09 12:00",
+ "slot_label": "09.12 12:00",
+ "title": "Yavuz Sultan Selim'in İki Anı 1/2",
+ "series_id": "yavuz-hadim",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-09/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nAtlılar sultanı öldürmeye geldi, ama ölen o değildi.\nRidaniye Savaşı, 22 Ocak 1517'de Kahire'nin dışında oldu. Memlük Sultanı Tomanbay savaşı bitirmek için Osmanlı merkezine baskın yaptı. Osmanlı kroniklerine göre baskıncılar veziriazam Hadım Sinan Paşa'yı Yavuz sandı. Sinan Paşa şehit düştü, savaşı Osmanlılar kazandı.\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#yavuzsultanselim #ridaniye #osmanlıtarihi #hadımsinanpaşa #mısırseferi #islamtarihi #asırlarınsesi",
+ "music": {
+  "audio_id": "u-maula-the-protector-rex-al-amin-copyrigh",
+  "title": "Maula-The-Protector ｜ Rex Al-Amin — Copyright Free Music",
+  "mood": "destan",
+  "heard": "Bağlama, solo keman, etnik koro/mırıltı vokalleri ve ritmik modern vuruşlardan oluşan epik ve duygusal enstrümantal",
+  "starts": [
+   6,
+   30,
+   53,
+   83,
+   106
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Kısa bağlama melodi girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 30,
+    "tur": "enstrümantal",
+    "not": "Ritim ve ana bağlama teması"
+   },
+   {
+    "bas": 30,
+    "bit": 53,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve hüzünlü solo keman melodisi"
+   },
+   {
+    "bas": 53,
+    "bit": 83,
+    "tur": "mırıltı/koro",
+    "not": "Yükselen etnik vokal ve koro teması"
+   },
+   {
+    "bas": 83,
+    "bit": 106,
+    "tur": "nakarat",
+    "not": "Epik ve coşkulu vokal-keman zirve bölümü"
+   },
+   {
+    "bas": 106,
+    "bit": 136,
+    "tur": "enstrümantal",
+    "not": "Görkemli solo keman ve tempolu ritim"
+   },
+   {
+    "bas": 136,
+    "bit": 157,
+    "tur": "mırıltı/koro",
+    "not": "Bağlama ve fon koro vokalleri"
+   },
+   {
+    "bas": 157,
+    "bit": 174,
+    "tur": "çıkış",
+    "not": "Keman ve ritmin sönümlenerek bitişi"
+   }
+  ],
+  "length": 175,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 6.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 79.6,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-09",
+  "slot": "1",
+  "series_id": "yavuz-hadim",
+  "series_title": "Yavuz Sultan Selim'in İki Anı",
+  "part": 1,
+  "parts": 2,
+  "topic": "Ridaniye, 22 Ocak 1517: Tomanbay'ın seçkin atlıları Yavuz'un çadırına dalıyor, onu sandıkları Hadım Sinan Paşa'yı öldürüyor",
+  "ana_soru": "Ridaniye'de Yavuz'un yerine kim öldü?",
+  "beats": "1) Memlük ordusunun Ridaniye'de toplarla tahkim edilmiş hattı → 2) Yavuz'un hattı dolaşıp yandan saldırması → 3) Tomanbay'ın seçkin atlılarla doğrudan sultanı hedefleyen baskını → 4) Atlıların Hadım Sinan Paşa'yı Yavuz sanması → 5) Sinan Paşa'nın şehit düşmesi → 6) Savaşın Osmanlı zaferiyle bitmesi ama otağda yasın başlaması",
+  "baglam": "Hadım Sinan Paşa, Yavuz'un veziriazamıydı ve Mısır seferinin baş komutanlarındandı. Memlük Sultanı Tomanbay, savaşı tek bir hamleyle, sultanı öldürerek bitirmek istiyordu.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: Ridaniye Savaşı (22 Ocak 1517) ve Sinan Paşa'nın şehit düşmesi. Rivayet: Sinan Paşa'nın Yavuz sanılarak hedef alınması (Osmanlı kroniklerinde geçer).",
+  "question": "Zafer kazanılmışken Yavuz neden sevinmedi?",
+  "baslangic_ani": "Toz bulutunun içinden sultan çadırına doğru dörtnala gelen atlılar",
+  "bitis_ani": "Zafer haberi geliyor ama otağda Sinan Paşa'nın cansız bedeni yatıyor. Açık soru: Yavuz ne diyecek?",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "sondan_basla",
+  "structure": "sondan_basla",
+  "palette": "kizil_savas",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "sondan_basla",
+  "structure": "sondan_basla",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "title": "SULTANIN YERİNE ÖLDÜ",
+  "summary": "Ana soru: Ridaniye'de Yavuz'un yerine kim öldü? 1517'de Yavuz Mısır'a geliyor ve Tomanbay'ın toplarla tahkim ettiği hattı tepelerden dolaşıp yandan vuruyor. Topları işe yaramayan Tomanbay'ın seçkin atlıları sultanı hedef alıp Osmanlı merkezine dalıyor. Rivayete göre Yavuz sandıkları veziriazam Hadım Sinan Paşa şehit düşüyor. Tomanbay kaçıyor ve savaş Osmanlı zaferiyle bitiyor, ama sultanın önünde yas başlıyor. Yavuz'un ne diyeceği açık soru olarak kalıyor."
+ },
+ "video_asset": "2026-12-09-1.mp4",
+ "images_asset": "2026-12-09-1_gorseller.tar",
+ "tg_message_id": 170,
+ "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)"
+}

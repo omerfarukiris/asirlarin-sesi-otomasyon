@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-08-1p2",
+ "date": "2026-12-08",
+ "slot": "1p2",
+ "publish_at": "2026-12-08 12:00",
+ "slot_label": "08.12 12:00",
+ "title": "Mus'ab bin Umeyr: İpekten Kefene 2/2",
+ "series_id": "musab-kefen",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-08/slot1p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nMekke'nin en şık genci, bedenini örtmeye bile yetmeyen bir kumaşla toprağa verildi.\n\nMus'ab bin Umeyr (r.a.), Uhud'da Müslüman ordusunun sancaktarıydı. Okçular tepeyi bırakıp saflar dağılınca sancağı bırakmadı ve şehit düştü. Habbab bin Eret'in anlattığına göre, geride kalan tek örtü başını örtse ayaklarını, ayaklarını örtse başını açıkta bırakıyordu (Buhârî).\n\nSeri: Mus'ab bin Umeyr: İpekten Kefene — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#MusabBinUmeyr #Uhud #Sahabe #İslamTarihi #AsrıSaadet #Şehit #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
+  "title": "ONBEŞLİLER DİZİ MÜZİKLERİ - ARTOVALI",
+  "mood": "destan",
+  "heard": "Orta Doğu epik fon müziği - Ud, Ney, Kanun, Ritim ve Etnik Vokal (Mevval)",
+  "starts": [
+   0,
+   26,
+   60,
+   95
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 8,
+    "tur": "giriş",
+    "not": "Epik ritmik davul girişi"
+   },
+   {
+    "bas": 8,
+    "bit": 26,
+    "tur": "mırıltı/koro",
+    "not": "Ney ve Ud eşliğinde etkileyici doğu vokali"
+   },
+   {
+    "bas": 26,
+    "bit": 60,
+    "tur": "enstrümantal",
+    "not": "Ud ve Kanun melodi teması, orta tempo dramatik ritim"
+   },
+   {
+    "bas": 60,
+    "bit": 95,
+    "tur": "enstrümantal",
+    "not": "Coşkulu yaylılar ve ney melodisi, yükselen epik hava"
+   },
+   {
+    "bas": 95,
+    "bit": 117,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve dingin solo Ud ve Ney bölümü"
+   },
+   {
+    "bas": 117,
+    "bit": 135,
+    "tur": "mırıltı/koro",
+    "not": "Yüksek duygu yüküyle etnik vokal zirvesi"
+   },
+   {
+    "bas": 135,
+    "bit": 153,
+    "tur": "enstrümantal",
+    "not": "Coşkulu ana temanın tekrarı"
+   },
+   {
+    "bas": 153,
+    "bit": 157,
+    "tur": "çıkış",
+    "not": "Vuruş ile sonlanış"
+   }
+  ],
+  "length": 157,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 26.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 99.3,
+  "lufs": -14.4,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "1p2",
+  "series_id": "musab-kefen",
+  "series_title": "Mus'ab bin Umeyr: İpekten Kefene",
+  "part": 2,
+  "parts": 2,
+  "topic": "Uhud: Sancağı taşıyan Mus'ab şehit düşüyor; kefeni bedenini örtmeye yetmiyor",
+  "ana_soru": "Mekke'nin en şık genci nasıl bir kefene sarıldı?",
+  "beats": "1) Uhud'da sancağın Mus'ab'a verilmesi → 2) Okçuların yerini bırakmasıyla saflar dağılıyor, Mus'ab sancağı bırakmıyor → 3) Sağ eli kesilince sancağı sol eline alması, o da kesilince kollarıyla göğsüne bastırması → 4) Şehit düşmesi → 5) Defin için tek bir örtü bulunması: başını örtseler ayakları, ayaklarını örtseler başı açılıyor → 6) Başının örtülmesi, ayaklarına izhir otu konması",
+  "baglam": "Hicretten önce Medine'ye ilk öğretmen olarak gönderilen Mus'ab, Uhud'da Müslüman ordusunun sancaktarıydı. Okçular yerini bırakınca savaşın seyri bir anda değişti.",
+  "quote": "Habbab bin Eret anlatıyor: 'Onu saracak bir örtüden başka bir şey bulamadık. Başını örtsek ayakları açılıyordu, ayaklarını örtsek başı.' (Buhârî). Âl-i İmrân 144. ayeti okuduğu rivayeti (İbn Sa'd).",
+  "kesin_rivayet": "Kesin: sancaktar olması, şehadeti, kefen hadisesi (Buhârî, Müslim). Rivayet: ellerinin kesilmesi ve ayeti okuması (İbn Sa'd).",
+  "question": "Senin bırakamadığın şey ne?",
+  "baslangic_ani": "Uhud'un eteği, elinde sancak tutan bir amber ışık; arkada okçu tepesi boşalıyor",
+  "bitis_ani": "Kısa bir örtü ve ayak ucunda izhir otu. Seri burada kapanıyor.",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "duygusal_an",
+  "structure": "nesnenin_gozunden",
+  "palette": "kizil_savas",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "duygusal_an",
+  "structure": "nesnenin_gozunden",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "title": "KEFENİ YETMEDİ",
+  "summary": "Ana soru: Mekke'nin en şık genci nasıl bir kefene sarıldı? Yıllar sonra Uhud'da sancak Mus'ab'ın elindedir. Okçular ganimet için tepeyi bırakınca Mekke süvarileri arkadan dolanır ve saflar dağılır; Mus'ab sancağı bırakmaz. Rivayetlere göre iki eli de kesilince sancağı kollarıyla göğsüne bastırır, dilindeki söz sonra ayet olarak iner ve bir mızrak darbesiyle şehit düşer. Geriye kalan tek kısa örtü bedenini örtmeye yetmez; Peygamber Efendimizin emriyle başı örtülür, ayaklarına izhir otu konur. Seri ipek–örtü karşıtlığıyla kapanır. Not: Ellerin kesilmesi, ayet ve mızrak ayrıntıları İbn Sa'd'dan; tek bir 'Bundan sonrasını rivayetler anlatıyor' çerçevesiyle verildi. Planın sonundaki 'Senin bırakamadığın şey ne?' sorusu nasihat sayıldığı için kullanılmadı."
+ },
+ "video_asset": "2026-12-08-1p2.mp4",
+ "images_asset": "2026-12-08-1p2_gorseller.tar",
+ "tg_message_id": 132,
+ "music_tried": [
+  "u-bars-manco-gulpembe",
+  "u-",
+  "u-elif-dedim-kurtlar-vadisi",
+  "u-onbesliler-dizi-muzikleri-artovali"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-08-2p3",
+ "date": "2026-12-08",
+ "slot": "2p3",
+ "publish_at": "2026-12-08 20:00",
+ "slot_label": "08.12 20:00",
+ "title": "Selahaddin Kudüs Kapısında 3/3",
+ "series_id": "selahaddin-kudus",
+ "part": 3,
+ "parts": 3,
+ "video": "runs/2026-12-08/slot2p3/reel.mp4",
+ "caption": "◀ Önceki bölümler profilde 👆\n\nGöremeyeceği bir gün için minber yaptıran sultanı tanıyor musunuz?\nNureddin Zengi, Kudüs daha Haçlıların elindeyken Halep'te bu şehir için oymalı bir minber yaptırdı. 1174'te Kudüs'ü göremeden vefat etti. 1187'de şehri alan Selahaddin, minberi Halep'ten getirtip Mescid-i Aksa'ya koydurdu.\nSeri: Selahaddin Kudüs Kapısında — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#Selahaddin #NureddinZengi #Kudüs #MescidiAksa #İslamTarihi #Eyyubiler #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-feat-sufism-home",
+  "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+  "mood": "destan",
+  "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+  "starts": [
+   0,
+   79,
+   150,
+   293
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+   },
+   {
+    "bas": 15,
+    "bit": 79,
+    "tur": "sözlü kıta",
+    "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+   },
+   {
+    "bas": 79,
+    "bit": 150,
+    "tur": "nakarat",
+    "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+   },
+   {
+    "bas": 150,
+    "bit": 232,
+    "tur": "sözlü kıta",
+    "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+   },
+   {
+    "bas": 232,
+    "bit": 293,
+    "tur": "nakarat",
+    "not": "Vokal ve koro etkileşimli tempolu bölüm"
+   },
+   {
+    "bas": 293,
+    "bit": 345,
+    "tur": "mırıltı/koro",
+    "not": "Yoğun ritim ve koro zikir nakaratı"
+   },
+   {
+    "bas": 345,
+    "bit": 367,
+    "tur": "çıkış",
+    "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+   }
+  ],
+  "length": 368,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 0.0,
+  "embedded": true
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 88.6,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "2p3",
+  "series_id": "selahaddin-kudus",
+  "series_title": "Selahaddin Kudüs Kapısında",
+  "part": 3,
+  "parts": 3,
+  "topic": "Kudüs: Kubbetü's-Sahra'daki haç indiriliyor, Aksa gül suyuyla yıkanıyor, Nureddin'in yıllar önce yaptırdığı minber Halep'ten getiriliyor",
+  "ana_soru": "Ölmüş bir sultanın minberi Kudüs'e nasıl geldi?",
+  "beats": "1) Kubbe'nin tepesindeki haçın indirilmesi, halkın sesi → 2) Mescid-i Aksa'nın temizlenmesi, gül suyuyla yıkanması → 3) Nureddin Zengi'nin Kudüs alınmadan yıllar önce Halep'te bu gün için minber yaptırması → 4) Nureddin'in Kudüs'ü göremeden ölmesi → 5) Selahaddin'in minberi Halep'ten getirtip Aksa'ya koydurması → 6) 88 yıl sonraki ilk cuma hutbesi",
+  "baglam": "Kudüs'ü almak, Selahaddin'den önce efendisi Nureddin Zengi'nin hayaliydi. Nureddin bu hayali için daha şehir alınmadan bir minber yaptırmıştı.",
+  "quote": "İbnü'l-Esîr minberin Nureddin tarafından Kudüs için yaptırıldığını ve Selahaddin'in onu getirttiğini yazar.",
+  "kesin_rivayet": "Kesin: haçın indirilmesi, Aksa'nın temizlenmesi, Nureddin minberinin getirilmesi (İbnü'l-Esîr, İmâdüddin). Rivayet: gül suyunun miktarı ve ilk hutbenin ayrıntıları.",
+  "question": "Göremeyeceğin bir gün için hazırlık yapar mıydın?",
+  "baslangic_ani": "Kubbenin tepesinde halatlar gerilmiş, büyük haç yavaşça eğiliyor",
+  "bitis_ani": "Aksa'da cedir ağacından oyma minber; ilk cuma. Seri burada kapanıyor.",
+  "category": "fetih",
+  "era": "Eyyubi",
+  "hook_type": "az_bilinen",
+  "structure": "nesnenin_gozunden",
+  "palette": "altin_safak",
+  "mood": "huzur"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "az_bilinen",
+  "structure": "nesnenin_gozunden",
+  "palette": "altin_safak",
+  "mood": "huzur",
+  "title": "NUREDDİN'İN MİNBERİ",
+  "summary": "Ana soru: Ölmüş bir sultanın minberi Kudüs'e nasıl geldi? Şehri yeni alan Selahaddin'in ilk işi Kubbetü's-Sahra'daki haçı indirtmek oluyor. Haçlı döneminde saray ve depo olarak kullanılan Mescid-i Aksa temizletiliyor; rivayete göre gül suyuyla yıkanıyor. Mescitte minber yok. Selahaddin'in efendisi Nureddin Zengi, Kudüs daha Haçlıların elindeyken Halep'te bu şehir için binlerce parçadan çivisiz, oymalı bir ahşap minber yaptırmış, ancak şehir alınmadan on üç yıl önce Şam'da vefat etmiş. Kudüs'te seksen sekiz yıl sonra ilk cuma kılınıyor; hutbeyi kaynaklara göre Şam kadısı İbnü'z-Zeki okuyor. Ardından Selahaddin minberi Halep'ten getirtip Aksa'ya koyduruyor. Seri burada kapanıyor. Not: Gül suyunun miktarı ve ilk hutbenin ayrıntıları rivayet; minberin ilk cumaya yetişip yetişmediği kaynaklarda net olmadığı için ilk hutbe minberden ayrı anlatıldı."
+ },
+ "video_asset": "2026-12-08-2p3.mp4",
+ "images_asset": "2026-12-08-2p3_gorseller.tar",
+ "tg_message_id": 122
+}

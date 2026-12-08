@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-09-2",
+ "date": "2026-12-09",
+ "slot": "2",
+ "publish_at": "2026-12-09 20:00",
+ "slot_label": "09.12 20:00",
+ "title": "Abdullah bin Huzâfe ve Bizans Kralı 1/2",
+ "series_id": "huzafe-kazan",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-09/slot2/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nZincirli bir esire bir krallığın yarısı neden teklif edilir?\nAbdullah bin Huzâfe (r.a.), Peygamber Efendimiz'in (s.a.v.) mektubunu İran kisrâsına götüren elçiydi. Hz. Ömer döneminde Bizans'a esir düştü. Rivayete göre kral, dinini bırakması karşılığında ona mülkünün yarısını teklif etti.\nSeri: Abdullah bin Huzâfe ve Bizans Kralı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#islamtarihi #sahabe #abdullahbinhuzafe #hzömer #bizans #asırlarınsesi #tarih #kıssa",
+ "music": {
+  "audio_id": "u-gamzedeyim-deva-bulmam-ud",
+  "title": "Gamzedeyim Deva Bulmam - Ud",
+  "mood": "destan",
+  "heard": "Solo flamenko/akustik gitar, vokal yok, oryantal ve hüzünlü makamsal ezgiler",
+  "starts": [
+   0,
+   15,
+   48,
+   85,
+   120,
+   160
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 15,
+    "tur": "giriş",
+    "not": "Serbest ritmli akustik gitar girişi"
+   },
+   {
+    "bas": 15,
+    "bit": 48,
+    "tur": "enstrümantal",
+    "not": "Ritmik ana ezgi teması"
+   },
+   {
+    "bas": 48,
+    "bit": 85,
+    "tur": "enstrümantal",
+    "not": "Duygusal ve hüzünlü melodik açılım"
+   },
+   {
+    "bas": 85,
+    "bit": 120,
+    "tur": "enstrümantal",
+    "not": "Ritmik vuruşlar ve hareketli solo bölümü"
+   },
+   {
+    "bas": 120,
+    "bit": 160,
+    "tur": "enstrümantal",
+    "not": "Yoğun ve destansı gitar solosu"
+   },
+   {
+    "bas": 160,
+    "bit": 200,
+    "tur": "enstrümantal",
+    "not": "Ana temanın varyasyonlu tekrarı"
+   },
+   {
+    "bas": 200,
+    "bit": 227,
+    "tur": "çıkış",
+    "not": "Yavaşlayan bitiş ve sönümlenme"
+   }
+  ],
+  "length": 228,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "start": 120.0,
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 81.7,
+  "lufs": -14.5,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-09",
+  "slot": "2",
+  "series_id": "huzafe-kazan",
+  "series_title": "Abdullah bin Huzâfe ve Bizans Kralı",
+  "part": 1,
+  "parts": 2,
+  "topic": "Bizans sarayı: Esir düşen sahabi Abdullah bin Huzâfe'ye kral, dinini bırakması karşılığında mülkünün yarısını teklif ediyor",
+  "ana_soru": "Bir esire krallığın yarısı neden teklif edildi?",
+  "beats": "1) Hz. Ömer döneminde Bizans'la savaşta bir grup Müslümanın esir düşmesi → 2) Abdullah'ın krala getirilmesi → 3) Kralın 'Hristiyan ol, mülkümün yarısı senin' teklifi → 4) Abdullah'ın 'Bütün mülkünü ve Arapların bütün mülkünü versen bir an bile dönmem' cevabı → 5) Kralın onu öldürmekle tehdit etmesi → 6) Abdullah'ın yerinden kıpırdamaması; kralın daha korkunç bir şey hazırlatması",
+  "baglam": "Abdullah bin Huzâfe, yıllar önce Peygamber Efendimiz'in mektubunu İran kisrâsına götüren elçiydi. Şimdi Bizans'ın elinde bir esirdi.",
+  "quote": "'Bütün mülkünü versen dinimden göz açıp kapayıncaya kadar bile dönmem.' (Beyhakî, İbn Asâkir)",
+  "kesin_rivayet": "Kesin: Abdullah bin Huzâfe'nin sahabi ve elçi olması. Rivayet: esaret ve kralla geçen konuşmanın tamamı (İbn Asâkir, İsâbe).",
+  "question": "Kral bu adamı nasıl kırmaya çalışacak?",
+  "baslangic_ani": "Taht salonu, altın sütunlar; ortada zincirli küçük bir amber ışık",
+  "bitis_ani": "Kral bir emir veriyor: büyük bir kazan kaynatılsın. Açık soru: kazan kimin için?",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan",
+  "title": "KRALLIĞIN YARISI",
+  "summary": "Ana soru: Bir esire krallığın yarısı neden teklif edildi? Hz. Ömer döneminde Bizans'a esir düşen Abdullah bin Huzâfe'nin sahabi olduğunu öğrenen kral, onu dininden döndürmeyi büyük bir zafer sayıyor ve Hristiyan olursa onu mülküne ortak etmeyi teklif ediyor. Abdullah reddediyor; ölüm tehdidi ve yanına atılan oklar karşısında da geri adım atmıyor. Bölüm, kralın büyük bir bakır kazanın kaynatılmasını emretmesiyle ve 'Bu su kimin için?' sorusuyla bitiyor."
+ },
+ "video_asset": "2026-12-09-2.mp4",
+ "images_asset": "2026-12-09-2_gorseller.tar",
+ "tg_message_id": 172
+}
