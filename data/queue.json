@@ -1981,7 +1981,12 @@
   },
   "media_id": "17979127230170414",
   "permalink": "https://www.instagram.com/reel/Dgsuxm4TIDn/",
-  "published_at": "2026-12-08T22:15:53.062703+03:00"
+  "published_at": "2026-12-08T22:15:53.062703+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-08T22:59:59.095406+03:00"
+  }
  },
  {
   "id": "2026-12-09-2",
