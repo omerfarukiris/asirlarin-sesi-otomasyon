@@ -589,3 +589,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 01:03:39 image 1 QA fail: ['Ön plandaki ateş başında oturan askerlerden en soldaki ile en sağdaki yandan görünüyor; yüz profilleri (burun, sakal) seçilebiliyor. İsimsiz kalabalıkta yüz görünmemeli.', 'Kutsal kişi, yazı, logo, bozuk uzuv yok. Otağ, kamp, yanan kale ve top ateşi tarife uygun, stil A (sıcak, elle boyanmış 2D) uygun.']
 2026-12-09 01:03:51 image 5 QA fail: ['Bayraklar bugünkü Türk bayrağı (ay-yıldız) olarak çizilmiş. Bu 16. yüzyıl için yanlış (anakronizm).', "Aynı ay-yıldızlı bayraklar Macar savunucuların tuttuğu kalenin surlarında da dalgalanıyor. Bu durumda kale Osmanlı'nın elindeymiş gibi görünüyor.", 'Ön plandaki ateşin başında oturan isimsiz askerin yüzü yandan seçilebiliyor. Kural, isimsiz kalabalıkta yüzün görünmemesini istiyor.']
 2026-12-09 01:27:59 sent for approval: 2026-12-10-2
+2026-12-09 01:28:02 produce 2026-12-10 slot2p2: Kanuni'nin Son Seferi 2/2
+2026-12-09 01:29:57 flow edit: Toplam yaklaşık 183 kelime, hedef aralığın (100–170) üstündeydi. Cümleler kısaltıldı, yaklaşık 164 kelimeye inildi.; 1. sahne önceki bölümün son anının (otağın perdesinin kapanması) devamı; açılış testi geçiyor. Yer, tehlike ve kişi ilk 5–8 sn'de kuruluyor. Yalnızca sadeleştirildi.; 3. sahne 'O zama
+2026-12-09 01:30:54 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-09 01:34:04 kod sahnesi 10: harita 6.37 sn
+2026-12-09 02:00:06 sent for approval: 2026-12-10-2p2

@@ -2438,5 +2438,76 @@
   "video_asset": "2026-12-10-2.mp4",
   "images_asset": "2026-12-10-2_gorseller.tar",
   "tg_message_id": 189
+ },
+ {
+  "id": "2026-12-10-2p2",
+  "date": "2026-12-10",
+  "slot": "2p2",
+  "publish_at": "2026-12-10 20:00",
+  "slot_label": "10.12 20:00",
+  "title": "Kanuni'nin Son Seferi 2/2",
+  "series_id": "kanuni-zigetvar",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-10/slot2p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nKoca bir ordu, haftalarca ölü bir sultanın ardından yürüdü.\nKanuni Sultan Süleyman 1566'da Zigetvar önünde vefat etti. Veziriazam Sokullu Mehmed Paşa, yeni padişah II. Selim tahta oturana kadar ölümü gizledi; emirler sultan adına yazıldı, kale onun adıyla alındı. Haber ancak Belgrad yakınında açıklandı.\nSeri: Kanuni'nin Son Seferi — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#kanunisultansüleyman #sokullumehmedpaşa #zigetvar #osmanlıtarihi #islamtarihi #asırlarınsesi #tarih",
+  "music": {
+   "audio_id": "315821023972649",
+   "title": "Empire – Sam Marshall",
+   "mood": "huzun",
+   "heard": "Ney/duduk solo, ney üflemesi, yaylı grubu, atmosferik ped ve piyano",
+   "source": "ig_audio katalog",
+   "approved": true,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-08T20:15:00+03:00",
+   "embedded": true,
+   "start": 77.6
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 91.8,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-10",
+   "slot": "2p2",
+   "series_id": "kanuni-zigetvar",
+   "series_title": "Kanuni'nin Son Seferi",
+   "part": 2,
+   "parts": 2,
+   "topic": "Sokullu, Kanuni'nin ölümünü haftalarca gizliyor; ordu Zigetvar'ı alıyor, yeni padişah Selim yola çıkıyor",
+   "ana_soru": "Bir sultanın ölümü haftalarca nasıl saklandı?",
+   "beats": "1) Sokullu'nun sadece birkaç kişiye sırrı söylemesi → 2) Sultan adına emirler ve zafer fermanları yazılması → 3) Kalenin düşmesi; ordunun sultanı hayatta sanması → 4) Şehzade Selim'e gizlice haber gönderilmesi → 5) Selim'in Kütahya'dan İstanbul'a, oradan Belgrad'a gelmesi → 6) Belgrad yakınında ölümün açıklanması ve ordunun yas tutması",
+   "baglam": "Padişahın ölümü duyulursa askerin isyan edip etmeyeceği belli değildi. Yeni padişah tahta oturmadan önce haberi kimse duymamalıydı.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: ölümün yeni padişah gelene kadar gizlenmesi (Peçevî, Selânikî). Kaynaklarda farklı olan gizleme süresi kesin rakamla verilmez ('haftalarca' denir). Rivayet: sultanın arabada oturur gibi taşınması.",
+   "question": "Bir sırrı herkes için tutmak zorunda kalsaydın, ne kadar dayanırdın?",
+   "baslangic_ani": "Kapalı bir otağın önünde nöbet, içeride tek bir mum",
+   "bitis_ani": "Belgrad yakınında ordu ölüm haberini duyuyor. Seri burada kapanıyor.",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "az_bilinen",
+   "structure": "az_bilinen_detay",
+   "palette": "teal_gece",
+   "mood": "huzun"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "az_bilinen",
+   "structure": "az_bilinen_detay",
+   "palette": "teal_gece",
+   "mood": "huzun",
+   "title": "SULTANIN SIRRI",
+   "summary": "Ana soru: Bir sultanın ölümü haftalarca nasıl saklandı? Kanuni otağında ölü yatarken ordu hiçbir şey bilmiyor. Sokullu sırrı birkaç kişiyle paylaşıyor, kâtip Feridun Bey sultan adına fermanlar yazıyor ve Zigetvar sultanın adıyla alınıyor. Gizli bir ulakla haber alan Selim, İstanbul'da tahta oturup Belgrad'a, ordunun yoluna çıkıyor. Ölüm ancak Belgrad yakınında açıklanıyor ve ordu yasa bürünüyor. Gizleme süresi kaynaklarda farklı olduğu için 'haftalarca' denildi. Sultanın arabada oturur gibi taşınması rivayet olarak verildi."
+  },
+  "video_asset": "2026-12-10-2p2.mp4",
+  "images_asset": "2026-12-10-2p2_gorseller.tar",
+  "tg_message_id": 190
  }
 ]

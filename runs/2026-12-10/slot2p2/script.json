@@ -1,0 +1,383 @@
+{
+ "title": "SULTANIN SIRRI",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "az_bilinen",
+ "structure": "az_bilinen_detay",
+ "palette": "teal_gece",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[whispers] Zigetvar önünde kapalı bir otağ. Kapıda nöbetçiler, içeride tek bir mum.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, night Ottoman army camp in 1566 outside a Hungarian fortress. A large closed imperial tent in the center glowing faintly from a single candle inside, its curtains shut. Two guards with spears stand at the entrance, seen from behind, faces not visible. In the foreground an elderly vizier in a dark fur-trimmed robe and white turban stands seen from behind, face not visible, holding a rolled scroll in his hand. On the far horizon the walls of Szigetvar fortress with small fires and smoke. Rows of smaller tents and campfires fading into mist. Teal night palette, deep blue-green shadows, soft amber candle glow, low wide angle, no text, no letters, no writing on flags.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "mum"
+   ],
+   "headline": "1566 | SULTANIN SIRRI",
+   "accent": "gold"
+  },
+  {
+   "narration": "İçeride Kanuni Sultan Süleyman yatıyor. Ölmüş. Dışarıdaki koca ordu ise hiçbir şey bilmiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Ölmüş."
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Asker padişaha bağlı. Padişah ölürse, yenisi gelene kadar ordunun ne yapacağını kimse bilemez.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.42,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Veziriazam Sokullu Mehmed Paşa, sırrı sadece birkaç kişiye söylüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.7
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "sırrı"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kâtip Feridun Bey, sultan adına fermanlar yazıyor. Emirler otağdan çıkıyor, sanki sultan hâlâ hükmediyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.28,
+    0.75
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "fermanlar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Çok geçmeden Zigetvar kalesi düşüyor. Zafer haberi sultanın adıyla her yere gidiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.75,
+    0.25
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "düşüyor."
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Askerler bu zaferi sultanlarıyla birlikte kazandıklarına inanıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şimdi asıl mesele taht. Tahtın tek varisi Şehzade Selim, çok uzakta, Kütahya'da.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, dusk on a long dirt road through autumn Balkan hills in 1566. A long Ottoman army column marches away into the distance, soldiers seen from behind, faces not visible. In the middle of the column a closed, curtained imperial carriage pulled by horses, its curtains fully drawn. Beside the road a lone courier on a fast horse gallops away on a side path, seen from behind, face not visible, a leather message pouch at his side. In the far distance a wide river and the faint silhouette of a city fortress. Teal dusk palette, cold blue-green sky with a thin amber band on the horizon, wide high angle, no text, no letters, no writing on flags.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "taht."
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sokullu, Kütahya'ya gizlice bir ulak yolluyor. Haberi Selim'den başka kimse duymayacak.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.8,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "gizlice"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Selim önce İstanbul'a gidip tahta oturuyor. Sonra Belgrad'a, ordunun yoluna çıkıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "SELİM'İN YOLU",
+    "alt": "1566",
+    "noktalar": [
+     {
+      "ad": "Kütahya",
+      "yil": "",
+      "lon": 29.98,
+      "lat": 39.42
+     },
+     {
+      "ad": "İstanbul",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Belgrad",
+      "yil": "",
+      "lon": 20.46,
+      "lat": 44.82
+     }
+    ]
+   },
+   "image": "s8.png",
+   "vurgu": [
+    "tahta"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Ordu da geri dönüyor. Sultanın arabası kapalı. Rivayete göre Kanuni, içinde oturur gibi taşınıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.48,
+    0.58
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sır haftalarca tutuluyor. Belgrad yakınında vakit geliyor. [pause] Sultanın öldüğü açıklanıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "öldüğü"
+   ],
+   "headline": "SIR | AÇIKLANIYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Koca ordu yasa bürünüyor. Askerler, haftalardır ölü bir sultanın ardından yürüdüklerini o an anlıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "ölü bir sultanın"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[sad] Kırk altı yıl hükmeden sultan, [pause] son yolculuğunu bir sır olarak yapıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "fx": [
+    "candle",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "sır"
+   ],
+   "headline": "46 YIL | SON YOLCULUK",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Koca bir ordu, haftalarca ölü bir sultanın ardından yürüdü.\nKanuni Sultan Süleyman 1566'da Zigetvar önünde vefat etti. Veziriazam Sokullu Mehmed Paşa, yeni padişah II. Selim tahta oturana kadar ölümü gizledi; emirler sultan adına yazıldı, kale onun adıyla alındı. Haber ancak Belgrad yakınında açıklandı.\nSeri: Kanuni'nin Son Seferi — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#kanunisultansüleyman #sokullumehmedpaşa #zigetvar #osmanlıtarihi #islamtarihi #asırlarınsesi #tarih",
+ "sources": [
+  "Peçevî İbrahim Efendi, Peçevî Tarihi (Kanuni'nin vefatı ve ölümün gizlenmesi)",
+  "Selânikî Mustafa Efendi, Tarih-i Selânikî (Zigetvar seferi, II. Selim'in cülusu)",
+  "TDV İslam Ansiklopedisi, 'Süleyman I' ve 'Sokullu Mehmed Paşa' maddeleri",
+  "TDV İslam Ansiklopedisi, 'Feridun Ahmed Bey' maddesi"
+ ],
+ "summary": "Ana soru: Bir sultanın ölümü haftalarca nasıl saklandı? Kanuni otağında ölü yatarken ordu hiçbir şey bilmiyor. Sokullu sırrı birkaç kişiyle paylaşıyor, kâtip Feridun Bey sultan adına fermanlar yazıyor ve Zigetvar sultanın adıyla alınıyor. Gizli bir ulakla haber alan Selim, İstanbul'da tahta oturup Belgrad'a, ordunun yoluna çıkıyor. Ölüm ancak Belgrad yakınında açıklanıyor ve ordu yasa bürünüyor. Gizleme süresi kaynaklarda farklı olduğu için 'haftalarca' denildi. Sultanın arabada oturur gibi taşınması rivayet olarak verildi.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi: Kanuni'nin Zigetvar önünde ölümü (Eylül 1566), kalenin hemen ardından düşmesi, Sokullu'nun ölümü gizlemesi, Feridun Bey'in sultan adına ferman yazması, Kütahya'daki Şehzade Selim'e gizli ulak gönderilmesi, Selim'in İstanbul'da tahta oturup Belgrad'a gelmesi ve ölümün Belgrad yakınında açıklanması kaynaklarla uyumlu.",
+   "Kırk altı yıllık saltanat (1520–1566) doğru; Bayezid 1561'de öldürüldüğü için Selim'in tek varis olması doğru.",
+   "Gizleme süresi kaynaklarda 40 ile 48 gün arasında veriliyor; 'haftalarca' ifadesi doğru ve yerinde.",
+   "Cesedin arabada oturur gibi taşınması rivayet olarak işaretlenmiş; 'rivayete göre' bölümde yalnızca 1 kez geçiyor.",
+   "Harita koordinatları (Kütahya 39.42/29.98, İstanbul 41.01/28.98, Belgrad 44.82/20.46) ve sırası doğru.",
+   "Teknik kontroller tamam: yaklaşık 170 kelime, ilk cümle 5 kelime, 2 yeni resim (1. sahne yeni), bölüm 2 olduğu için veo yok, başlık 14 karakter, rakamlar yazıyla, son bölümde 'Devamı profilde' veya nasihat cümlesi yok, image_prompt'larda yüz görünmüyor."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/suleyman-i",
+   "https://islamansiklopedisi.org.tr/sokullu-mehmed-pasa",
+   "https://islamansiklopedisi.org.tr/feridun-ahmed-bey",
+   "https://islamansiklopedisi.org.tr/selim-ii",
+   "https://islamansiklopedisi.org.tr/zigetvar",
+   "https://www.britannica.com/biography/Suleyman-the-Magnificent"
+  ]
+ },
+ "_plan_key": "kanuni-zigetvar-2",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}
