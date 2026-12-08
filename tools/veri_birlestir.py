@@ -6,6 +6,7 @@ Each dir holds copies of data/*.json (and data/music/embed.json). Rules:
   on a tie keep OURS. Videos only one side knows are kept.
 - tg_offset: the larger offset (never re-handle a Telegram button).
 - state / series / bank: union, OURS wins on the same key.
+- uretim: per video, the newer record wins; attempts = the larger count.
 - spend: per month and kind, the larger number.
 - plan: the newest plan (made_at), then the one that reaches further.
 - music library: union by track; a track blocked (approved: false) on either side stays blocked.
@@ -50,6 +51,16 @@ def merge(ours, theirs):
         m = dict(load(theirs, name, {}))
         m.update(load(ours, name, {}))
         out[name] = m
+
+    # production attempts/lock per video: the newer record wins, the attempt count never goes down
+    u1, u2 = load(ours, "uretim.json", {}), load(theirs, "uretim.json", {})
+    ur = {}
+    for k in set(u1) | set(u2):
+        a, b = u1.get(k, {}), u2.get(k, {})
+        r = dict(a if a.get("guncel", "") >= b.get("guncel", "") else b)
+        r["deneme"] = max(a.get("deneme", 0), b.get("deneme", 0))
+        ur[k] = r
+    out["uretim.json"] = ur
 
     s1, s2 = load(ours, "spend.json", {}), load(theirs, "spend.json", {})
     spend = {}

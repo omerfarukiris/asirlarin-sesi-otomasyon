@@ -663,22 +663,145 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     return item
 
 
+# ------------------------------------------------------------------ re-production guard (8 Dec 2026)
+# A cloud run made the 9 Dec videos, could not save the queue, and every later run made them again and sent
+# new previews (Yavuz 3 times). Rules: at most MAX_DENEME automatic attempts per video, then one Telegram alarm
+# and stop; one producer per video at a time (cloud or Mac); a stored video whose record was lost is repaired
+# from its stored record, never re-made; a second preview only when the owner asked (redo / music).
+URETIM = DATA / "uretim.json"
+MAX_DENEME = 2
+KILIT_SAAT = 3
+
+
+def _veri(cmd):
+    """Share the attempt counter / lock with the other side (cloud <-> Mac) right away."""
+    if os.environ.get("HUZUR_NO_SYNC"):
+        return
+    try:
+        from tools import veri_esitle
+        veri_esitle.pull() if cmd == "pull" else veri_esitle.push("üretim kaydı")
+    except Exception as e:  # noqa: BLE001
+        log(f"üretim kaydı eşitlenemedi ({cmd}): {e}")
+
+
+def _uretim_yaz(item_id, **kw):
+    u = load_json(URETIM, {})
+    r = dict(u.get(item_id, {}), **kw, guncel=now().isoformat())
+    u[item_id] = {k: v for k, v in r.items() if v is not None}
+    save_json(URETIM, u)
+    return u[item_id]
+
+
+def _assets():
+    if shutil.which("gh") is None:
+        return set()
+    r = _gh("view", ASSET_TAG, "--json", "assets", "-q", ".assets[].name", check=False)
+    return set(r.stdout.split()) if r.returncode == 0 else set()
+
+
+def kayit_sakla(item):
+    """A copy of the queue record next to the video asset: a lost queue is repaired from it."""
+    if not CLOUD:
+        return
+    try:
+        p = RUNS / item["date"] / f"slot{item['slot']}" / f"{item['id']}_kayit.json"
+        save_json(p, item)
+        asset_put(p, p.name)
+    except Exception as e:  # noqa: BLE001
+        log(f"kayıt saklanamadı {item['id']}: {e}")
+
+
+def kayit_onar(item_id, have=None):
+    """The video exists as an asset but the queue lost its record: put the stored record back (no new video,
+    no new preview). Returns the item, or None if there is no stored record (then a person must look)."""
+    import tempfile
+    have = _assets() if have is None else have
+    name = f"{item_id}_kayit.json"
+    if name not in have:
+        return None
+    with tempfile.TemporaryDirectory() as t:
+        if _gh("download", ASSET_TAG, "-p", name, "-D", t, "--clobber", check=False).returncode != 0:
+            return None
+        item = json.loads((Path(t) / name).read_text())
+    if item.get("state") in ("approved", "published"):  # the copy may be older than a publish: never post twice
+        item["state"] = "held"
+        notify(f"🛠 {item_id} kaydı yedekten onarıldı ve bekletildi (çift yayın olmasın). Elle kontrol edilmeli.")
+    q = load_json(QUEUE, [])
+    if not any(i["id"] == item_id for i in q):
+        q.append(item)
+        save_json(QUEUE, q)
+    log(f"kayıt asset'ten onarıldı: {item_id} ({item.get('state')})")
+    return item
+
+
+def uretim_engeli(item_id, elle=False):
+    """Why this video must not be made now (None = may be made). No side effects."""
+    r = load_json(URETIM, {}).get(item_id, {})
+    at = r.get("uretiliyor_at")
+    if at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=KILIT_SAAT):
+        return f"başka bir yerde üretiliyor ({at[:16]})"
+    if not elle and r.get("deneme", 0) >= MAX_DENEME:
+        return f"deneme sınırı doldu ({r['deneme']}/{MAX_DENEME})"
+    return None
+
+
+def uretim_baslat(item_id, elle=False):
+    """Take the lock and count the attempt (shared with the other side first). None = go; else the reason."""
+    _veri("pull")
+    neden = uretim_engeli(item_id, elle)
+    if neden:
+        log(f"üretim atlandı {item_id}: {neden}")
+        return neden
+    r = load_json(URETIM, {}).get(item_id, {})
+    _uretim_yaz(item_id, deneme=r.get("deneme", 0) + 1, uretiliyor_at=now().isoformat(), uyari=None if elle else r.get("uyari"))
+    _veri("push")
+    return None
+
+
+def uretim_bitti(item_id, ok, hata=""):
+    r = _uretim_yaz(item_id, uretiliyor_at=None, bitti_at=now().isoformat() if ok else None)
+    if ok:
+        return
+    if r.get("deneme", 0) >= MAX_DENEME and not r.get("uyari"):
+        _uretim_yaz(item_id, uyari=now().isoformat())
+        notify(f"🛑 {item_id} üretilemedi ({r['deneme']} deneme), elle bakılmalı. Kendiliğinden bir daha "
+               f"denenmeyecek.\nSon hata: {redact(hata)[:250]}")
+    elif r.get("deneme", 0) < MAX_DENEME:
+        notify(f"⚠️ {item_id} üretilemedi (deneme {r.get('deneme', 0)}/{MAX_DENEME}): {redact(hata)[:250]}\n"
+               "Bir sonraki çalışmada bir kez daha denenecek.")
+
+
 def produce(date: dt.date, slots=("1", "2"), test=False):
     from publish import telegram
     for slot in slots:
+        iid = f"{date.isoformat()}-{slot}"
+        if not test and uretim_baslat(iid):
+            continue
         try:
             item = produce_one(date, slot, test=test)
-            item = telegram.send_for_approval(item)
+            prev = load_json(URETIM, {}).get(item["id"], {}).get("onizleme_msg")
+            if prev and not test:  # a preview already went out: no second one unless the owner asks
+                item["tg_message_id"], item["state"] = prev, "sent"
+                log(f"önizleme zaten gönderilmişti, yenisi gönderilmedi: {item['id']}")
+            else:
+                item = telegram.send_for_approval(item)
+                if not test:
+                    _uretim_yaz(item["id"], onizleme_msg=item["tg_message_id"])
             q = load_json(QUEUE, [])
             for i, x in enumerate(q):
                 if x["id"] == item["id"]:
                     q[i] = item
             save_json(QUEUE, q)
+            kayit_sakla(item)
             log(f"sent for approval: {item['id']}")
+            if not test:
+                uretim_bitti(iid, True)
         except Exception as e:
             log(f"produce slot{slot} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
-            notify(f"⚠️ {date:%d.%m} {slot_time(slot)} videosu üretilemedi: {redact(str(e))[:300]}\n"
-                   "Bir sonraki denemede tekrar denenecek.")
+            if test:
+                notify(f"⚠️ test videosu üretilemedi: {redact(str(e))[:300]}")
+            else:
+                uretim_bitti(iid, False, str(e))
 
 
 # ------------------------------------------------------------------ publishing
@@ -1123,15 +1246,23 @@ def _produce_missing(date):
     if True:  # kept indentation
         missing = [s for s in planned_slots(date.isoformat()) if not any(
             i["date"] == date.isoformat() and i["slot"] == s and not i.get("test") for i in load_json(QUEUE, []))]
-        if missing and shutil.which("gh"):
-            # a video already stored as an asset but missing from the queue = its record was lost: never re-make
-            # it on every hourly run (8 Dec 2026: Yavuz was made 3 times); a person decides (redo / produce-due)
-            r = _gh("view", ASSET_TAG, "--json", "assets", "-q", ".assets[].name", check=False)
-            have = set(r.stdout.split()) if r.returncode == 0 else set()
-            made = [s for s in missing if f"{date.isoformat()}-{s}.mp4" in have]
-            if made:
-                log(f"produce {date}: {made} zaten üretilmiş (asset var) ama kuyrukta yok, yeniden üretilmiyor")
-                missing = [s for s in missing if s not in made]
+        if missing:
+            # never re-make a stored video (repair its record) or one that hit the attempt limit / is being made
+            have = _assets()
+            _veri("pull")
+            for s in list(missing):
+                iid = f"{date.isoformat()}-{s}"
+                if f"{iid}.mp4" in have:
+                    missing.remove(s)
+                    if not kayit_onar(iid, have):
+                        r = load_json(URETIM, {}).get(iid, {})
+                        if not r.get("uyari"):
+                            _uretim_yaz(iid, uyari=now().isoformat())
+                            notify(f"🛑 {iid}: video var ama kuyruk kaydı yok. Yeniden üretilmiyor, elle bakılmalı.")
+                        log(f"produce {date}: {iid} asset var, kayıt yok; yeniden üretilmiyor")
+                elif uretim_engeli(iid):
+                    missing.remove(s)
+                    log(f"produce {date}: {iid} atlandı: {uretim_engeli(iid)}")
         if missing:
             notify(f"🎬 {date:%d.%m} videoları üretiliyor ({len(missing)} adet)…")
             produce(date, tuple(missing))
@@ -1427,8 +1558,17 @@ def redo(item_id):
     q = load_json(QUEUE, [])
     item = next(i for i in q if i["id"] == item_id)
     date = dt.date.fromisoformat(item["date"])
-    new = produce_one(date, item["slot"], test=item.get("test", False), item_id=item_id)
-    new = telegram.send_for_approval(new)
+    if uretim_baslat(item_id, elle=True):  # being made elsewhere right now
+        return
+    try:
+        new = produce_one(date, item["slot"], test=item.get("test", False), item_id=item_id)
+    except Exception as e:
+        uretim_bitti(item_id, False, str(e))
+        raise
+    new = telegram.send_for_approval(new)  # the owner asked for it: a new preview is expected
+    _uretim_yaz(item_id, onizleme_msg=new["tg_message_id"])
+    uretim_bitti(item_id, True)
+    kayit_sakla(new)
     q = load_json(QUEUE, [])
     for i, x in enumerate(q):
         if x["id"] == item_id:

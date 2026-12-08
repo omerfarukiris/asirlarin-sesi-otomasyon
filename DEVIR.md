@@ -37,6 +37,15 @@ Bu dosya, uzayan önceki sohbetin özetidir. Kalıcı kurallar `CLAUDE.md` dosya
    - Zaman aşımı 70 sn yapıldı.
    - Bekçi eklendi: 3 dk ulaşamazsa çıkar, launchd yeniden başlatır.
 7. **GitHub zamanlayıcısı güvenilmez.** Yayın saatlerinde Mac'teki yedek tetikleyiciye (`com.huzurnotlar.bulutyedek`, saatte bir) güveniliyor. Kritik yayınlarda saatinde elle tetiklemek gerekebilir.
+9. **Aynı video tekrar tekrar üretildi (8 Ara gece, Yavuz 3 kez, kullanıcı: "bir daha kesinlikle istemiyorum"):**
+   - Sebep: bulut işi kayıt adımında "Committer identity unknown" hatasıyla kuyruğu kaydedemedi. Ayrıca kuyrukta bekleyen iş, tetiklendiği andaki eski kopyayı kullandı. Her saatlik çalışma videoyu "yok" sanıp yeniden üretti ve yeni önizleme gönderdi. Kullanıcının 23:52'deki onayı "bulunamadı" sayıldı.
+   - Kalıcı koruma (`huzur.py` → `uretim_*`, `data/uretim.json`):
+     - Her video kendiliğinden en fazla **2 kez** denenir. Sonra Telegram'a bir kez "elle bakılmalı" uyarısı gider ve durur.
+     - `uretiliyor_at` kilidi (3 saat) bulut ve Mac'in aynı anda üretmesini engeller. Kilit hemen depoya gönderilir.
+     - Video asset'i varsa yeniden üretilmez. Kayıt `{id}_kayit.json` asset'inden onarılır; onaylı/yayınlı kayıt "held" olarak geri gelir.
+     - Bir öğeye ikinci önizleme sadece kullanıcı "yeniden yap" ya da "müziği değiştir" derse gider.
+     - İş akışı `ref: main` ile en güncel kopyayı çeker. `veri_esitle` her git çağrısında kimlik verir.
+   - Elle yeniden üretim (`redo`) sayaca takılmaz ama kilide uyar.
 8. **Paralel yayın riski:** Bulut ve Mac aynı anda yayınlarsa çift gönderi olur. Mac'ten yayınlarken buluttaki işi o seri için bekletmek gerekir: `retry_after`.
 
 ## Şu anki durum (7 Ara ~20:00)
