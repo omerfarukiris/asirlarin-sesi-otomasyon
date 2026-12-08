@@ -2254,7 +2254,7 @@
    "onay_at": "2026-12-08T20:15:00+03:00",
    "embedded": true
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 88.3,
@@ -2326,7 +2326,7 @@
    "embedded": true,
    "start": 88.3
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 77.5,
