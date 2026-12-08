@@ -18,7 +18,7 @@ from config import DATA, ROOT, load_json
 EMBED = DATA / "music" / "embed.json"
 CACHE = DATA / "music" / "cache"
 TAG = "muzik"
-OWN_SHARE = 1.0      # only the owner's songs (6 Dec 2026: the catalog's foreign tracks were rejected)
+OWN_SHARE = 1.0      # priority tracks only (8 Dec 2026: the owner picked 22 catalog tracks; own songs are the fallback)
 BED_LUFS = -30        # rivals: music ~15 dB under the voice (voice ends up ~-16 LUFS)
 
 

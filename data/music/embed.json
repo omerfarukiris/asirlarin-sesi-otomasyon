@@ -5,11 +5,13 @@
   "mood": "huzur",
   "heard": "Koro mırıltısı (vokal drone), yaylı çalgılar ve ambiyans pedi",
   "source": "ig_audio katalog",
-  "approved": false,
+  "approved": true,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "2331915213559269",
@@ -17,12 +19,14 @@
   "mood": "huzun",
   "heard": "keman, bağlama, yaylılar",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 4,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "2327166300652782",
@@ -30,12 +34,14 @@
   "mood": "destan",
   "heard": "ney, darbuka, bendir, ud, yaylılar",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 2,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "658899457775904",
@@ -43,12 +49,14 @@
   "mood": "huzun",
   "heard": "keman, yaylılar, bağlama / ud",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 6,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "315821023972649",
@@ -56,11 +64,13 @@
   "mood": "huzun",
   "heard": "Ney/duduk solo, ney üflemesi, yaylı grubu, atmosferik ped ve piyano",
   "source": "ig_audio katalog",
-  "approved": false,
+  "approved": true,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "2173805929555185",
@@ -68,12 +78,14 @@
   "mood": "huzur",
   "heard": "ney, bendir, kanun, kudüm, vokaliz",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 11,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "2326751167583028",
@@ -81,11 +93,13 @@
   "mood": "huzun",
   "heard": "Ney, kanun/ud, yaylı çalgılar, koro mırıltısı (vokalizasyon)",
   "source": "ig_audio katalog",
-  "approved": false,
+  "approved": true,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "1091586699039129",
@@ -105,12 +119,14 @@
   "mood": "huzun",
   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 1,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "1941675846329817",
@@ -142,11 +158,13 @@
   "mood": "huzur",
   "heard": "Ney, ritim sazlar (bendir), vokal mırıltı/melizma, yaylı/pad altyapı",
   "source": "ig_audio katalog",
-  "approved": false,
+  "approved": true,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "u-saad-bagdade",
@@ -211,7 +229,7 @@
   ],
   "length": 149,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -277,7 +295,7 @@
   ],
   "length": 157,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -337,7 +355,7 @@
   ],
   "length": 368,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -385,7 +403,7 @@
   ],
   "length": 295,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -451,7 +469,7 @@
   ],
   "length": 311,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": false,
   "blocked": "kullanıcı çıkardı (7 Ara 2026)"
  },
@@ -506,7 +524,7 @@
   ],
   "length": 206,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": false,
   "blocked": {
    "by": "kullanıcı",
@@ -532,12 +550,14 @@
   "mood": "huzur",
   "heard": "ney, keman (yaylılar), bendir, def, darbuka",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": false,
+  "approved": true,
   "n": 5,
   "blocked": {
    "by": "kullanıcı",
    "reason": "yabancı katalog müziği istenmiyor"
-  }
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  },
  {
   "audio_id": "1887807918199300",
@@ -630,7 +650,7 @@
   ],
   "length": 102,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -679,7 +699,7 @@
   ],
   "length": 282,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -740,7 +760,7 @@
   ],
   "length": 202,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -793,7 +813,7 @@
   ],
   "length": 115,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -847,7 +867,7 @@
   ],
   "length": 149,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -909,7 +929,7 @@
   ],
   "length": 228,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -957,7 +977,7 @@
   ],
   "length": 145,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -1012,7 +1032,7 @@
   ],
   "length": 184,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -1048,7 +1068,7 @@
   ],
   "length": 165,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -1115,7 +1135,7 @@
   ],
   "length": 175,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
  },
  {
@@ -1142,7 +1162,175 @@
   ],
   "length": 51,
   "source": "kullanıcı",
-  "priority": true,
+  "priority": false,
   "approved": true
+ },
+ {
+  "audio_id": "1017089285370465",
+  "title": "Maghreb – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "Ud, Bağlama / Saz, Keman, Bendir / Def, Akustik Gitar, Bas",
+  "starts": [
+   91
+  ],
+  "length": 276,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "633129632447362",
+  "title": "Inner Light – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, kemanlar, kanun, erbani, darbuka, synth bas",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "2536578916631704",
+  "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "540038253374475",
+  "title": "Laconia – Adam Griffith",
+  "mood": "destan",
+  "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "1124892139286271",
+  "title": "Cathedrals Of Light – Azam Ali",
+  "mood": "destan",
+  "heard": "ud, keman, kanun, ney, darbuka, bendir, ambient synth pad",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "471120923650418",
+  "title": "Battle Of Jagrane – Scott Dugdale",
+  "mood": "destan",
+  "heard": "Yaylı Orkestra, Pirinç Üflemeliler (Brass/Horn), Epik Vurmalılar (Davul/Kudüm), Koro, Etnik Üflemeliler (Ney/Flüt)",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "177772883630310",
+  "title": "Great Victory Will Be Ours – Charlie Peacock",
+  "mood": "destan",
+  "heard": "Piyano, Yaylı Çalgılar (Strings), Orkestral Vurmalılar / Epik Drumlar, Ney / Etnik Üflemeli, Bas",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "928233038274848",
+  "title": "The Last Pharaoh – Symphonic Planet",
+  "mood": "destan",
+  "heard": "keman ailesi (yaylı çalgılar), piyano, ney, senfonik vurmalılar, sentetizör pad",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "718752731950127",
+  "title": "Warrior – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "1150396202794066",
+  "title": "Divine Victory – Symphonic Planet",
+  "mood": "destan",
+  "heard": "Kanun, Ud, Duduk, Keman / Yaylı Grubu, Piyano, Senfonik Perküsyon, Akustik Gitar",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "1255021938307940",
+  "title": "Aurora – Azam Ali, Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "Ney, Kanun, Ud, Yaylılar, Bendir, Kudüm, Elektro Gitar, Sentezleyici (Synth)",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
+ },
+ {
+  "audio_id": "420496875230273",
+  "title": "Cencen Kizi – Mike Block",
+  "mood": "destan",
+  "heard": "ud, kudüm, def, ritim sazlar, ambient pad",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00"
  }
 ]

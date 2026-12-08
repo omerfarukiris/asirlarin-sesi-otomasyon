@@ -77,8 +77,11 @@ def merge(ours, theirs):
     lib = {m["audio_id"]: m for m in e2}
     for m in e1:
         o = lib.get(m["audio_id"])
+        # a track blocked on the other side stays blocked, unless this side re-approved it later on purpose
+        # ("onay_at", 8 Dec 2026: the owner picked catalog tracks that were switched off on 6 Dec)
+        reok = m.get("approved") is True and m.get("onay_at", "") > ((o or {}).get("blocked") or {}).get("at", "")
         lib[m["audio_id"]] = dict(m, approved=False, blocked=o.get("blocked")) \
-            if o is not None and o.get("approved") is False else m
+            if o is not None and o.get("approved") is False and not reok else m
     out["embed.json"] = list(lib.values())
     return out
 
