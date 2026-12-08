@@ -2296,5 +2296,77 @@
   "video_asset": "2026-12-10-1.mp4",
   "images_asset": "2026-12-10-1_gorseller.tar",
   "tg_message_id": 187
+ },
+ {
+  "id": "2026-12-10-1p2",
+  "date": "2026-12-10",
+  "slot": "1p2",
+  "publish_at": "2026-12-10 12:00",
+  "slot_label": "10.12 12:00",
+  "title": "İmam Ebu Hanife'nin Hayır'ı 2/2",
+  "series_id": "ebu-hanife-kadilik",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-10/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nBir halife ona makam teklif etti. Verdiği tek cümlelik cevap onu zindana götürdü.\n\nAbbasi halifesi Mansur, yeni başkenti Bağdat'ta İmam Ebu Hanife'yi kadı yapmak istedi. Ebu Hanife layık olmadığını söyleyerek reddetti. Mansur ona yalancı deyince verdiği cevap Târîhu Bağdâd'da geçer. Kaynakların çoğuna göre 150/767'de hapiste vefat etti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İslamTarihi #Abbasiler #Bağdat #Âlimler #Hanefi #TarihHikayeleri #AsırlarınSesi",
+  "music": {
+   "audio_id": "948449740176870",
+   "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+   "mood": "huzun",
+   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 1,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-08T20:15:00+03:00",
+   "embedded": true,
+   "start": 88.3
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 77.5,
+   "lufs": -14.5,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-10",
+   "slot": "1p2",
+   "series_id": "ebu-hanife-kadilik",
+   "series_title": "İmam Ebu Hanife'nin Hayır'ı",
+   "part": 2,
+   "parts": 2,
+   "topic": "Bağdat: Halife Mansur, Ebu Hanife'yi baş kadı yapmak istiyor; Ebu Hanife'nin cevabı onu zindana götürüyor",
+   "ana_soru": "Ebu Hanife halifeye hangi cevabı verdi?",
+   "beats": "1) Abbasilerin iktidara gelmesi ve Mansur'un Bağdat'ı kurması → 2) Ebu Hanife'nin Bağdat'a çağrılması → 3) Baş kadılık teklifi → 4) Ebu Hanife'nin 'Ben buna layık değilim' demesi; Mansur'un 'Yalan söylüyorsun' cevabı → 5) Ebu Hanife'nin 'Yalancıysam zaten kadı olamam' sözü → 6) Hapsedilmesi ve 767'de orada vefat etmesi",
+   "baglam": "Emevîler gitmiş, Abbasiler gelmişti. Halife Mansur yeni başkenti Bağdat için en büyük âlimin adını istiyordu.",
+   "quote": "'Eğer doğru söylüyorsam layık değilim. Yalan söylüyorsam, yalancı birini kadı yapmak sana yakışmaz.' (Târîhu Bağdâd)",
+   "kesin_rivayet": "Kesin: Mansur döneminde hapsedilmesi ve 150/767'de vefatı. Rivayet: konuşmanın tam metni ve hapisteki muamele; zehirlendiği rivayeti tartışmalıdır, kesin gibi verilmez.",
+   "question": "Senin sözünü satın alabilecek bir teklif var mı?",
+   "baslangic_ani": "Bağdat sarayı; uzun bir halının ucunda ayakta duran bir âlim, arkadan görünüyor",
+   "bitis_ani": "Zindanın küçük penceresinden düşen ışık. Seri burada kapanıyor.",
+   "category": "alim",
+   "era": "Abbasi",
+   "hook_type": "alinti",
+   "structure": "vasiyet_mektup",
+   "palette": "karli_mavi",
+   "mood": "huzur"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "alinti",
+   "structure": "vasiyet_mektup",
+   "palette": "karli_mavi",
+   "mood": "huzur",
+   "title": "HALİFEYE DE HAYIR",
+   "summary": "Ana soru: Ebu Hanife halifeye hangi cevabı verdi? Bölüm, Bağdat sarayında halifenin 'evet' beklediği yaşlı bir âlimle açılıyor: yıllar önce valinin kırbacına boyun eğmeyen Ebu Hanife. Emevîler yıkılmış, Abbasi halifesi Mansur Dicle kıyısında Bağdat'ı kuruyor ve mahkemesine halkın en güvendiği âlimi istiyor. Ebu Hanife'ye kadılığı teklif ediyor. Ebu Hanife 'layık değilim' diyor; Mansur 'yalan söylüyorsun' deyince 'yalancıyı kadı yapmak sana yakışmaz' cevabını veriyor. Rivayete göre halife kabul ettireceğine, âlim kabul etmeyeceğine yemin ediyor. Ebu Hanife zindana atılıyor ve kaynakların çoğuna göre 767'de orada vefat ediyor. Seri, valiye ve halifeye verilen iki 'Hayır'ı yan yana koyarak kapanıyor. 'Baş kadı' unvanı o dönemde henüz kullanılmadığı için 'kadılık' dendi. Zehirlenme rivayeti tartışmalı olduğu için verilmedi; hapisteki muamele kaynaklarda farklı anlatıldığı için ayrıntıya girilmedi."
+  },
+  "video_asset": "2026-12-10-1p2.mp4",
+  "images_asset": "2026-12-10-1p2_gorseller.tar",
+  "tg_message_id": 188
  }
 ]

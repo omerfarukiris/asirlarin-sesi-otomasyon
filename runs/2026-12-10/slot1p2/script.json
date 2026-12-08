@@ -29,7 +29,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "âlim"
+   ],
+   "headline": "BAĞDAT | HALİFENİN SARAYI",
+   "accent": "gold"
   },
   {
    "narration": "Halife ondan tek bir kelime bekliyor: Evet.",
@@ -54,7 +60,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Evet"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu âlim, Kûfe'nin ipek tüccarı Ebu Hanife. Yıllar önce bir valinin kırbacına bile boyun eğmemişti.",
@@ -70,7 +82,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kırbacına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O günden bu yana çok şey değişti. Emevîler yıkıldı, yerine Abbasiler geldi.",
@@ -86,7 +104,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Halife Mansur, Dicle kıyısında yepyeni bir başkent kuruyor.",
@@ -102,7 +124,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "başkent"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu şehrin mahkemesine, halkın en çok güvendiği âlimi oturtmak istiyor.",
@@ -118,7 +146,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "güvendiği"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ebu Hanife'yi Bağdat'a çağırıyor ve ona kadılığı teklif ediyor.",
@@ -143,7 +177,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kadılığı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Cevap kısa geliyor: [pause] Ben buna layık değilim.",
@@ -159,7 +199,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "layık değilim"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Mansur öfkeleniyor. \"Yalan söylüyorsun\" diyor.",
@@ -184,7 +230,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Yalan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ebu Hanife sakin: \"Eğer doğru söylüyorsam, layık değilim.\"",
@@ -200,7 +252,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "\"Yalan söylüyorsam, yalancı birini kadı yapmak sana yakışmaz.\"",
@@ -221,7 +277,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yalancı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Rivayete göre halife, teklifi kabul ettireceğine yemin ediyor. Âlim de kabul etmeyeceğine yemin ediyor.",
@@ -237,7 +299,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yemin"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[sad] Ebu Hanife zindana atılıyor. Yedi yüz altmış yedi yılında, kaynakların çoğuna göre orada vefat ediyor.",
@@ -252,7 +320,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "zindana"
+   ],
+   "headline": "767 | ZİNDANDA VEFAT",
+   "accent": "red"
   },
   {
    "narration": "Bir valinin teklifini reddetmişti. Şimdi bir halifenin makamını reddediyor.",
@@ -268,7 +342,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[whispers] Bir vali, bir halife. İki teklif. Cevap ikisinde de aynı: Hayır.",
@@ -284,7 +362,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "Hayır"
+   ],
+   "headline": "İKİ TEKLİF | TEK CEVAP",
+   "accent": "gold"
   }
  ],
  "caption": "Bir halife ona makam teklif etti. Verdiği tek cümlelik cevap onu zindana götürdü.\n\nAbbasi halifesi Mansur, yeni başkenti Bağdat'ta İmam Ebu Hanife'yi kadı yapmak istedi. Ebu Hanife layık olmadığını söyleyerek reddetti. Mansur ona yalancı deyince verdiği cevap Târîhu Bağdâd'da geçer. Kaynakların çoğuna göre 150/767'de hapiste vefat etti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İslamTarihi #Abbasiler #Bağdat #Âlimler #Hanefi #TarihHikayeleri #AsırlarınSesi",

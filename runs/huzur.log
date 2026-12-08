@@ -579,3 +579,7 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 00:11:28 image 3 QA fail: ['Görselde iki dikey beyaz-altın ışık sütunu var: biri cami kapısında, biri sokağın sonunda. Kanalda bu simge yalnızca peygamberi göstermek için kullanılıyor (`light_column`). Ebu Hanife sahnesinde izleyiciye yanlış bir anlam verebilir.', "Tüccarın yüzü tam arkadan görünmüyor; sakallı yan profili seçiliyor. Tarifte 'face not visible' isteniyor. Ebu Hanife sahabe olmadığı için kural ihlali değil, ama tarife tam uymuyor.", 'Diğer maddeler uygun: kalabalık ve öğrenciler küçük, yüzleri seçilmiyor. Bozukluk ya da okunur yazı yok. Sıcak, elle boyanmış 2D stil, ipek kumaşlar, terazi, kandil, cami ve hasır üstündeki ders halkası tarife uygun.']
 2026-12-09 00:11:50 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-09 00:36:51 sent for approval: 2026-12-10-1
+2026-12-09 00:36:54 produce 2026-12-10 slot1p2: İmam Ebu Hanife'nin Hayır'ı 2/2
+2026-12-09 00:36:54 reusing existing script
+2026-12-09 00:37:16 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-09 01:00:46 sent for approval: 2026-12-10-1p2
