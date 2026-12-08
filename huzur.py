@@ -1569,6 +1569,10 @@ def redo(item_id):
     except Exception as e:
         uretim_bitti(item_id, False, str(e))
         raise
+    # a redo is a deliberate reset: the new record must beat the old one (even "published") when data merges
+    new["reset_at"] = now().isoformat()
+    if item.get("state") == "published":
+        new["onceki_yayin"] = item.get("permalink")  # the old post stays online until the owner deletes it
     new = telegram.send_for_approval(new)  # the owner asked for it: a new preview is expected
     _uretim_yaz(item_id, onizleme_msg=new["tg_message_id"])
     uretim_bitti(item_id, True)
