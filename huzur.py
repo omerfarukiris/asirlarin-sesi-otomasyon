@@ -1362,7 +1362,11 @@ def tick():
     late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test")
             and i.get("retry_after", "") <= t.isoformat()
             and f"{i['date']} {slot_time(i['slot'])}" <= t.strftime("%Y-%m-%d %H:%M")]
-    if late and gap_ok and "10:00" <= t.strftime("%H:%M") <= "22:30":
+    # a series cut short by a failed upload continues at once (8 Dec 2026: Mus'ab 2/2 waited 2 h for the gap)
+    q_all = load_json(QUEUE, [])
+    cont = late and any(j.get("series_id") == late[0].get("series_id") and j["state"] == "published"
+                        for j in q_all if late[0].get("series_id"))
+    if late and (gap_ok or cont) and "10:00" <= t.strftime("%H:%M") <= "22:30":
         publish_slot(late[0]["slot"], dt.date.fromisoformat(late[0]["date"]))
 
     if CLOUD and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):  # writing needs Claude: wait for the key
