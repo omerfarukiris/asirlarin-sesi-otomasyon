@@ -217,5 +217,21 @@
   "music_id": "u-maula-the-protector-rex-al-amin-copyrigh",
   "music_start": 6.0,
   "media_id": "18240766732320890"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2",
+  "series_id": "yavuz-hadim",
+  "part": 1,
+  "title": "RİDANİYE'DEKİ TUZAK",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "540038253374475",
+  "music_start": 0.0,
+  "media_id": "18183995278454040"
  }
 ]
