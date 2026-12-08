@@ -1501,7 +1501,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "rejected",
   "test": false,
   "checks": {
    "duration": 78.6,
@@ -1546,7 +1546,9 @@
   "music_tried": [
    "u-feat-sufism-home",
    "u-saad-bagdade"
-  ]
+  ],
+  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "iptal_notu": "kullanıcı beğenmedi, yayınlanmayacak (8 Ara)"
  },
  {
   "id": "2026-12-08-2p3",
@@ -1622,7 +1624,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "rejected",
   "test": false,
   "checks": {
    "duration": 88.6,
@@ -1663,7 +1665,9 @@
   },
   "video_asset": "2026-12-08-2p3.mp4",
   "images_asset": "2026-12-08-2p3_gorseller.tar",
-  "tg_message_id": 122
+  "tg_message_id": 122,
+  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "iptal_notu": "kullanıcı beğenmedi, yayınlanmayacak (8 Ara)"
  },
  {
   "id": "2026-12-08-2p2",
@@ -1745,7 +1749,7 @@
    "start": 18.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "rejected",
   "test": false,
   "checks": {
    "duration": 87.5,
@@ -1786,14 +1790,16 @@
   },
   "video_asset": "2026-12-08-2p2.mp4",
   "images_asset": "2026-12-08-2p2_gorseller.tar",
-  "tg_message_id": 134
+  "tg_message_id": 134,
+  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "iptal_notu": "kullanıcı beğenmedi, yayınlanmayacak (8 Ara)"
  },
  {
   "id": "2026-12-09-1",
-  "date": "2026-12-09",
-  "slot": "1",
-  "publish_at": "2026-12-09 12:00",
-  "slot_label": "09.12 12:00",
+  "date": "2026-12-08",
+  "slot": "2",
+  "publish_at": "2026-12-08 20:00",
+  "slot_label": "08.12 20:00",
   "title": "Yavuz Sultan Selim'in İki Anı 1/2",
   "series_id": "yavuz-hadim",
   "part": 1,
@@ -1911,14 +1917,16 @@
   "video_asset": "2026-12-09-1.mp4",
   "images_asset": "2026-12-09-1_gorseller.tar",
   "tg_message_id": 170,
-  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)"
+  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)",
+  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı"
  },
  {
   "id": "2026-12-09-1p2",
-  "date": "2026-12-09",
-  "slot": "1p2",
-  "publish_at": "2026-12-09 12:00",
-  "slot_label": "09.12 12:00",
+  "date": "2026-12-08",
+  "slot": "2p2",
+  "publish_at": "2026-12-08 20:00",
+  "slot_label": "08.12 20:00",
   "title": "Yavuz Sultan Selim'in İki Anı 2/2",
   "series_id": "yavuz-hadim",
   "part": 2,
@@ -2036,7 +2044,9 @@
   "video_asset": "2026-12-09-1p2.mp4",
   "images_asset": "2026-12-09-1p2_gorseller.tar",
   "tg_message_id": 171,
-  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)"
+  "approved_via": "sohbet (Telegram onayı 23:52'de kayıp kuyruk yüzünden işlenmemişti)",
+  "reset_at": "2026-12-08T11:29:52.939256+03:00",
+  "tasima_notu": "Selahaddin yerine 8 Ara 20:00'ye alındı"
  },
  {
   "id": "2026-12-09-2",
