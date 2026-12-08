@@ -1,14 +1,14 @@
 {
- "title": "KUBBEYİ YIKARIZ DEDİ",
- "badge": "BÖLÜM 1/3",
+ "title": "RİDANİYE'DEKİ TUZAK",
+ "badge": "BÖLÜM 1/2",
  "hook_type": "tarih_yer",
- "structure": "karar_ani",
- "palette": "col_oglesi",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
  "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Kudüs, bin yüz seksen yedi. Selahaddin'in ordusu kuzey surunda koca bir gedik açıyor. Şehir düşmek üzere.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The northern stone walls of medieval Jerusalem under a hazy late-afternoon sun, a large jagged breach collapsing in the wall, stones tumbling, thick ochre dust rising, tiny silhouettes of soldiers far away seen from behind, faces not visible. Palette: sun-bleached sand, ochre, burnt sienna, pale washed-out blue sky. Low wide angle from outside the walls, epic scale. No text, no letters, no writing on banners.",
+   "narration": "[calm] Ocak, bin beş yüz on yedi. Kahire'nin kapısında, Ridaniye ovasında iki ordu karşı karşıya.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Interior of a grand Mamluk war tent at dawn, deep crimson and burnt orange fabric walls, brass oil lamps glowing. A Mamluk sultan in a tall turban and dark red kaftan leans over a wooden table with a blank parchment map without any writing, his hand resting on the map, seen from behind, face not visible. A curved sword and a round steel helmet lie beside the map. Through the wide open tent flap: a dusty plain with long freshly dug trenches and a row of bronze cannons pointing outward, Mamluk cavalry tents, and far on the horizon the minarets and domes of Cairo under a smoky red sky. Kizil savas palette: crimson, ember orange, dark bronze, smoky brown. Medium-wide shot from behind the sultan, cinematic depth, no text, no letters.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -19,237 +19,44 @@
     "embers"
    ],
    "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the breached stone wall; dust drifting slowly from the collapsed stones, faint smoke rising and bending in the wind, small embers floating. No faces turning, no new people, no text, no dialogue, no music.",
+   "veo": false,
+   "veo_prompt": "",
    "image": "s1.png",
-   "veo_file": "s1_veo.mp4",
-   "headline": "KUDÜS 1187 | GEDİK AÇILDI",
+   "vurgu": [
+    "Ridaniye"
+   ],
+   "headline": "1517 | RİDANİYE OVASI",
    "accent": "red"
   },
   {
-   "narration": "Kapıdan tek bir atlı çıkıyor. Şehri savunan Haçlı komutanı Balian.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A lone armored crusader knight on horseback riding out of a great arched stone gate of Jerusalem, seen from behind, face not visible, long cloak, a plain undecorated pennant on his lance, dusty road stretching toward a distant camp of many tents on a hill. Palette: sand, ochre, faded terracotta, pale blue sky. Medium-wide shot from behind the rider, the gate arch framing him. No text, no letters, no symbols on banners.",
-   "motion": "pan_right",
-   "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "TEK BİR ATLI | BALIAN",
-   "accent": "gold"
-  },
-  {
-   "narration": "Doğruca Müslüman ordusunun sultanı Selahaddin'in çadırına gidiyor.",
-   "reuse": 2,
+   "narration": "Memlük sultanı Tomanbay'ın asıl hedefi belli: Osmanlı sultanını öldürmek. Sultanı düşen ordu dağılır, savaş bir anda biter.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.55,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s2.png",
-   "headline": "DOĞRUCA | SELAHADDİN'İN ÇADIRINA",
-   "accent": "gold"
-  },
-  {
-   "narration": "Bu şehir seksen sekiz yıldır Haçlıların elinde. İlk girdiklerinde halkı kılıçtan geçirmişlerdi.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Panoramic view of medieval Jerusalem with the golden Dome of the Rock at its center, the sky heavy with dark smoke clouds as if remembering a past tragedy, empty silent streets, no people visible. Palette: muted ochre and sand stone, dusty gold dome, smoky grey-brown sky with a pale blue gap. Wide establishing shot from a hill. No text, no letters.",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "headline": "88 YIL | KILIÇTAN GEÇİRDİLER",
-   "accent": "red"
-  },
-  {
-   "narration": "Selahaddin birkaç ay önce Hıttin'de Haçlı ordusunu dağıtmış. Şimdi o katliamın hesabını sorabilecek güçte.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A vast Ayyubid army camp on a hillside facing the walls of Jerusalem: hundreds of tents, horses, plain unmarked banners fluttering, siege engines (mangonels) in the foreground, soldiers seen from far away and from behind, faces not visible. Palette: sand, ochre, warm white tents, pale blue sky with bright midday haze. High wide angle. No text, no letters, no writing on banners.",
-   "motion": "pan_left",
-   "focus": [
-    0.4,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s5.png",
-   "headline": "HITTİN'DE | ORDU DAĞILDI",
-   "accent": "red"
-  },
-  {
-   "narration": "Balian şehri teslim etmeyi teklif ediyor. Karşılığında halkın canının bağışlanmasını istiyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Inside a large sultan's tent with sunlit canvas walls and carpets: a crusader knight standing with helmet under his arm, seen from behind, face not visible; across from him a seated sultan in a white turban and robes, seen from behind over his shoulder, face not visible; guards at the tent entrance seen from behind. A low table with a sword lying on it. Palette: warm sand canvas glow, ochre, deep red carpet, pale blue light at the entrance. Over-the-shoulder medium shot. No text, no letters.",
-   "motion": "drift",
-   "focus": [
     0.45,
-    0.5
+    0.6
    ],
    "fx": [
-    "dust"
+    "embers"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "TESLİM TEKLİFİ | CANLAR BAĞIŞLANSIN",
+   "image": "s1.png",
+   "vurgu": [
+    "öldürmek"
+   ],
+   "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Selahaddin reddediyor. Rivayete göre cevabı şu: \"Siz bu şehri nasıl aldıysanız, ben de öyle alacağım.\"",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.7,
-    0.45
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "SELAHADDİN | REDDEDİYOR",
-   "accent": "red"
-  },
-  {
-   "narration": "[pause] Balian son kozunu oynuyor.",
-   "reuse": 6,
+   "narration": "Birkaç ay önce Mercidabık'ta Memlük sultanı Kansu Gavri ölmüş. Yerine geçen Tomanbay teslim olmayı reddediyor.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
     0.3,
-    0.5
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "headline": "BALIAN | SON KOZ",
-   "accent": "red"
-  },
-  {
-   "narration": "Ellerindeki binlerce Müslüman esiri öldüreceklerini söylüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. The Dome of the Rock and the Al-Aqsa Mosque standing on the Temple Mount esplanade at golden hour, completely empty courtyard, long shadows, a faint ominous haze of smoke drifting in from the city walls behind. Palette: golden dome, sand-colored stone, ochre shadows, pale blue sky fading warm. Medium-wide shot at eye level. No people, no text, no letters.",
-   "motion": "handheld",
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "fx": [
-    "mist",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s9.png",
-   "headline": "BİNLERCE ESİR | ÖLDÜRÜLECEK",
-   "accent": "red"
-  },
-  {
-   "narration": "Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkacaklar. Sonra son nefeslerine kadar savaşacaklar.",
-   "reuse": 9,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.45,
-    0.35
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s9.png",
-   "headline": "MESCİD-İ AKSA | YIKILACAK",
-   "accent": "red"
-  },
-  {
-   "narration": "Selahaddin komutanlarını topluyor ve onlara danışıyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. A council inside the sultan's tent: a circle of Ayyubid emirs in turbans and robes sitting on carpets, all seen from behind or in shadow, faces not visible; the sultan in a white turban at the far side seen from behind; oil lamps glowing, a map of the city drawn as simple lines on a low table with no letters. Palette: warm amber lamp glow, ochre canvas, deep red carpets, sand tones. Medium-high angle. No text, no letters.",
-   "motion": "rise",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.35
-    ],
-    [
-     0.7,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s11.png",
-   "headline": "SELAHADDİN | DANIŞIYOR",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kılıçla girerlerse esirler ölecek, mescidler yıkılacak. Karar çıkıyor: Şehir kılıçla değil, anlaşmayla alınacak.",
-   "reuse": 11,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.35
-    ],
-    [
-     0.7,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s11.png",
-   "headline": "KILIÇLA DEĞİL | ANLAŞMAYLA",
-   "accent": "gold"
-  },
-  {
-   "narration": "Şart şu: Şehirdeki herkes, özgürlüğü için bir fidye ödeyecek.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. At the open gate of Jerusalem, a long line of townspeople waiting, seen from behind, faces not visible, women fully covered; in the foreground a wooden table with a scale, a pile of gold coins and a ledger with no readable writing, a clerk's hand counting coins. Palette: sand, ochre, gold coins glinting, pale blue sky. Low angle from behind the table looking toward the crowd and gate. No text, no letters.",
-   "motion": "pan_right",
-   "focus": [
-    0.4,
     0.65
    ],
    "fx": [
@@ -258,15 +65,216 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s13.png",
-   "headline": "HERKES | FİDYE ÖDEYECEK",
+   "image": "s1.png",
+   "vurgu": [
+    "reddediyor"
+   ],
+   "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "[whispers] Peki o fidyeyi ödeyemeyenlere ne olacak? Devamı profilde.",
-   "reuse": 13,
+   "narration": "Yavuz Sultan Selim ise ordusuyla Sina çölünü aşıp gelmiş. Yanında en güvendiği adam var: veziriazam Hadım Sinan Paşa.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. On a rocky ridge of reddish desert hills above a wide plain, two Ottoman commanders on horseback seen from behind, faces not visible: one Ottoman sultan with a very tall white turban and a dark crimson kaftan on a grey horse, beside him a vizier with a white turban and green kaftan on a brown horse. Behind them long columns of Ottoman janissaries with white felt caps and cavalry with plain red banners without any writing winding down a narrow path between the hills. Far below on the plain: Mamluk trenches and a line of bronze cannons all facing the open road, not the hills. Dust clouds, smoky red evening sky. Kizil savas palette: crimson, ember orange, ochre, dark bronze. Wide high-angle shot from behind the riders, no text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Sina çölünü"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Çölü ordunun önünde ilk geçen de o.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.52,
+    0.38
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Tomanbay ovaya derin hendekler kazdırıyor. Arkasına toplarını diziyor. Osmanlı ordusu düz yoldan gelirse topların önüne düşecek.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_rise",
+   "focus": [
+    0.62,
+    0.35
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "hendekler"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yavuz bu tuzağı haber alıyor. Ordusunun bir kısmını Mukattam tepelerinin arkasından dolaştırıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "tuzağı"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Osmanlı askerleri Memlükleri yandan vuruyor. Ovaya dönük toplar boşa ateş ediyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.7,
+    0.75
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "boşa"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Tomanbay son kozunu oynuyor. Seçkin atlılarıyla doğrudan Osmanlı otağına dalıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration. Sunset battlefield before a grand Ottoman imperial pavilion of red and gold fabric with plain banners without any writing. A wave of elite Mamluk horsemen in crimson and steel armor with raised curved swords gallops toward the pavilion through thick dust, seen from behind and from a distance, faces not visible. In front of the pavilion an Ottoman vizier in a white turban and green kaftan on a brown horse turns to face them, seen from behind, face not visible, surrounded by a few guards. Broken spears, a fallen shield and drifting smoke in the foreground. Low blood-red sun, long shadows. Kizil savas palette: crimson, ember orange, gold, dark bronze. Dynamic wide shot, no text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the red and gold pavilion. Thick dust drifts across the frame, banners and pavilion fabric ripple in the wind, smoke curls slowly, embers float in the sunset light. Figures keep their pose and stay seen from behind, no faces turn, no new people appear. No text, no dialogue, no music.",
+   "image": "s9.png",
+   "veo_file": "s9_veo.mp4",
+   "vurgu": [
+    "otağına"
+   ],
+   "headline": "OTAĞA | BASKIN",
+   "accent": "red"
+  },
+  {
+   "narration": "Rivayete göre atlılar orada gördükleri veziri sultan sanıyor. Hadım Sinan Paşa oracıkta şehit düşüyor.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "şehit"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Memlük ordusu dağılıyor. Tomanbay canını kurtarıp kaçıyor.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "kaçıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[sad] Gün batarken zafer Yavuz'un. Ama kılıçlar sultanı değil, onun en güvendiği adamı buldu.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "en güvendiği"
+   ],
+   "headline": "ZAFERİN | BEDELİ",
+   "accent": "red"
+  },
+  {
+   "narration": "Tomanbay ise hâlâ serbest. Kaçan sultan şimdi ne yapacak? Devamı profilde.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.6,
     0.4
@@ -277,33 +285,35 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s13.png",
-   "headline": "ÖDEYEMEYENLER | NE OLACAK?",
-   "accent": "red"
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
- "caption": "Selahaddin kılıçla alabileceği Kudüs'ü neden pazarlıkla aldı?\n\nEylül 1187'de Selahaddin Eyyubi'nin ordusu Kudüs surlarında gedik açtı. Şehrin savunmasını yöneten İbelinli Balian görüşmeye geldi. İbnü'l-Esîr'e göre, teslim teklifi reddedilince Balian esirleri öldürüp Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit etti. Selahaddin komutanlarına danıştı ve fidye karşılığında teslimi kabul etti.\n\nSeri: Selahaddin Kudüs Kapısında — Bölüm 1/3\n\nYapay zekâ ile görselleştirilmiştir.\n\n#selahaddineyyubi #kudüs #mescidiaksa #islamtarihi #haçlıseferleri #kubbetüssahra #tarih",
+ "caption": "Tomanbay'ın tek bir hedefi vardı: Osmanlı sultanı. Peki kılıçlar neden başka birini buldu?\n\n22 Ocak 1517'de Kahire önlerindeki Ridaniye'de Yavuz Sultan Selim, Memlük sultanı Tomanbay'ın hendek ve toplarla kurduğu hattı yandan dolaşarak aştı. Savaşın sonunda Memlük seçkin atlıları Osmanlı otağına saldırdı. Veziriazam Hadım Sinan Paşa, rivayete göre sultan sanılarak şehit edildi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Ridaniye #HadımSinanPaşa #OsmanlıTarihi #Memlükler #İslamTarihi #Tomanbay #AsırlarınSesi",
  "sources": [
-  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, 583 yılı olayları (Balian'ın görüşmesi ve tehdidi, Selahaddin'in cevabı, fidye şartı)",
-  "İmâdüddin el-İsfahânî, el-Feth el-Kussî fi'l-Feth el-Kudsî",
-  "Bahâeddin İbn Şeddâd, en-Nevâdirü's-Sultâniyye",
-  "TDV İslâm Ansiklopedisi, 'Selâhaddîn-i Eyyûbî' ve 'Kudüs' maddeleri"
+  "TDV İslâm Ansiklopedisi, \"Ridâniye Savaşı\" maddesi (Feridun Emecen)",
+  "TDV İslâm Ansiklopedisi, \"Sinan Paşa, Hadım\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Selim I\" ve \"Tomanbay\" maddeleri",
+  "Feridun Emecen, Yavuz Sultan Selim (Yitik Hazine Yayınları)",
+  "Rivayet: \"Mısır'ı aldık ama Yusuf'u kaybettik\" sözü Osmanlı kroniklerine dayanan anlatımlarda Yavuz'a atfedilir (Hoca Sadeddin, Tâcü't-Tevârîh)"
  ],
- "summary": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması.",
+ "summary": "Ana soru: Tomanbay'ın Yavuz'u öldürme planı neden boşa çıktı ve bedelini kim ödedi? Ocak 1517'de Kahire önündeki Ridaniye'de Tomanbay, Osmanlı sultanını öldürüp savaşı bir anda bitirmek istiyor; hendek kazdırıp toplarını diziyor. Yavuz tuzağı haber alıyor, ordusunun bir kısmını Mukattam tepelerinin arkasından dolaştırıp Memlükleri yandan vuruyor; toplar boşa dönüyor. Tomanbay seçkin atlılarıyla otağa dalıyor. Rivayete göre atlılar veziriazam Hadım Sinan Paşa'yı sultan sanıyor ve Sinan Paşa şehit düşüyor. Memlük ordusu dağılıyor; zafer Yavuz'un ama bedelini en güvendiği adam ödüyor. Tomanbay kaçıp kurtuluyor ve hâlâ serbest.",
  "_factcheck": {
   "changes": [
-   "Düzeltme gerekmedi: 1187 kuzey sur gediği, Balian'ın görüşmesi, 1099'dan 1187'ye seksen sekiz yıl, Hıttin'in birkaç ay önce (4 Temmuz 1187) olması, Selahaddin'in 1099 katliamına gönderme yapan cevabı, Balian'ın beş bin kadar Müslüman esiri öldürüp Kubbetü's-Sahra ile Mescid-i Aksa'yı yıkma tehdidi, komutanlara danışma ve fidye şartı İbnü'l-Esîr'in anlatımıyla ve ikincil kaynaklarla uyumlu.",
-   "Teknik kontrol geçti: yaklaşık 147 kelime, ilk cümle 4 kelime, anlatımda tek tarih (yazıyla), başlık 20 karakter, sadece 1. sahnede veo var ve sahne yeni resimli, 8 yeni resim var, bütün reuse'lar önceki sahneleri gösteriyor ve close_* hareketli, 'Rivayete göre' 1 kez geçiyor, sonda genel nasihat yok.",
-   "Kutsal kişi ve görsel kuralları geçti: sahabe ya da peygamber çizilmiyor, kalabalık ve kişiler arkadan ve yüzsüz, kadınlar tam örtülü."
+   "2. sahne: 'tek bir planı var' yerine 'asıl hedefi belli' yazıldı. Tomanbay hendek ve top hattı da kurmuştu; 'tek plan' ifadesi 6. sahneyle çelişiyordu.",
+   "Kontrol edildi, değişiklik gerekmedi: Ridaniye Savaşı 22 Ocak 1517'de yapıldı ve Mercidabık'tan (Ağustos 1516) birkaç ay sonra. Tomanbay Mukattam'dan Nil'e uzanan derin bir hendek kazdırdı ve toplar yerleştirdi. Osmanlı ordusu Mukattam tarafından dolaşıp Memlükleri yandan vurdu. Hadım Sinan Paşa savaşta öldü; Tomanbay'ın onu Selim sandığı bilgisi bir rivayet ve anlatımda 'rivayete göre' ile verilmiş. Tomanbay kaçarak kurtuldu.",
+   "Teknik kontrol tamam: 3 yeni resim (1, 4, 9); veo yalnız 9. sahnede ve bu sahnenin resmi yeni; reuse'lar hep önceki sahnelere bağlı ve close_* hareketli; başlık 19 karakter; rakamlar yazıyla; anlatım yaklaşık 169 kelime; 'rivayete göre' bir kez geçiyor; sonda nasihat yok, sonraki bölüm duyurulmuyor."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1187)",
-   "https://sourcebooks.web.fordham.edu/med/salahdin.asp",
-   "https://www.Britannica.Com/event/Crusades/The-Crusader-states-to-1187",
-   "https://www.depts.ttu.edu/history/AffiliatedPrograms/jhowe/syllabi/battle_of_hattin_its_after.php",
-   "https://historyhit.com/?p=1204"
+   "https://islamansiklopedisi.org.tr/ridaniye-savasi",
+   "https://islamansiklopedisi.org.tr/tomanbay",
+   "https://kureansiklopedi.com/tr/detay/ridaniye-savasi",
+   "https://kureansiklopedi.com/tr/detay/tomanbay"
   ]
  },
- "_plan_key": "selahaddin-kudus-1",
- "_kural": "2026-12-06-anlatim"
+ "_plan_key": "yavuz-hadim-1",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
 }

@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-09-1",
+ "date": "2026-12-08",
+ "slot": "2",
+ "publish_at": "2026-12-08 20:00",
+ "slot_label": "08.12 20:00",
+ "title": "Yavuz Sultan Selim'in İki Anı 1/2",
+ "series_id": "yavuz-hadim",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-08/slot2/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nTomanbay'ın tek bir hedefi vardı: Osmanlı sultanı. Peki kılıçlar neden başka birini buldu?\n\n22 Ocak 1517'de Kahire önlerindeki Ridaniye'de Yavuz Sultan Selim, Memlük sultanı Tomanbay'ın hendek ve toplarla kurduğu hattı yandan dolaşarak aştı. Savaşın sonunda Memlük seçkin atlıları Osmanlı otağına saldırdı. Veziriazam Hadım Sinan Paşa, rivayete göre sultan sanılarak şehit edildi.\n\nSeri: Yavuz Sultan Selim'in İki Anı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Ridaniye #HadımSinanPaşa #OsmanlıTarihi #Memlükler #İslamTarihi #Tomanbay #AsırlarınSesi",
+ "music": {
+  "audio_id": "540038253374475",
+  "title": "Laconia – Adam Griffith",
+  "mood": "destan",
+  "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "start": 0.0,
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 89.8,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-08",
+  "slot": "2",
+  "series_id": "yavuz-hadim",
+  "series_title": "Yavuz Sultan Selim'in İki Anı",
+  "part": 1,
+  "parts": 2,
+  "topic": "Ridaniye, 22 Ocak 1517: Tomanbay savaşı sultanı öldürerek bitirmek istiyor; seçkin atlıları Yavuz'u ararken veziriazam Hadım Sinan Paşa'yı öldürüyor",
+  "ana_soru": "Tomanbay'ın Yavuz'u öldürme planı neden boşa çıktı ve bedelini kim ödedi?",
+  "beats": "TEK ÇİZGİDE, ZAMAN SIRASIYLA anlat; geri dönüş (flashback) ve ileri atlama YOK. 1) Açılış: Ocak 1517, Kahire'nin kapısında iki ordu; Tomanbay'ın tek planı: Osmanlı sultanını öldürüp savaşı bir anda bitirmek (somut, merak uyandıran tek cümle) → 2) Kısa bağlam (2 cümle): Mercidabık'ta Kansu Gavri ölmüş, yeni sultan Tomanbay teslim olmamış; Yavuz çölü aşıp gelmiş → 3) Tomanbay Ridaniye'de hendek ve toplarla hat kuruyor, Yavuz'u bu hattın önüne çekmeyi bekliyor → 4) Yavuz tuzağı fark ediyor, ordunun bir kısmını tepelerden dolaştırıp yandan vuruyor; toplar boşa dönüyor → 5) Tomanbay son kozunu oynuyor: seçkin atlılarıyla doğrudan sultan çadırına hücum → 6) Rivayete göre atlılar Sinan Paşa'yı Yavuz sanıyor; Sinan Paşa şehit düşüyor → 7) Memlük ordusu dağılıyor, Tomanbay kaçıyor → 8) Kapanış: zafer kazanıldı ama sultanın en güvendiği adam onun yerine öldü; Tomanbay hâlâ serbest (sonraki bölüm duyurulmaz, açık soru yeter)",
+  "baglam": "Mercidabık'ta (1516) Memlük sultanı Kansu Gavri ölmüş, yerine Tomanbay geçmişti. Hadım Sinan Paşa Yavuz'un veziriazamı ve seferin baş komutanlarındandı.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: Ridaniye Savaşı (22 Ocak 1517) ve Sinan Paşa'nın şehit düşmesi. Rivayet: Sinan Paşa'nın Yavuz sanılarak hedef alınması (Osmanlı kroniklerinde geçer).",
+  "question": "Bir savaşı kazanmak, bir dostu kaybetmeye değer mi?",
+  "baslangic_ani": "Ridaniye ovası, ufukta iki ordu; Memlük çadırında Tomanbay haritanın üstüne eğilmiş, parmağı Osmanlı sultanının çadırında",
+  "bitis_ani": "Gün batımı, dağılan Memlük ordusu; Osmanlı otağında örtülü bir naaş, ayakta duran sultan",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "title": "RİDANİYE'DEKİ TUZAK",
+  "summary": "Ana soru: Tomanbay'ın Yavuz'u öldürme planı neden boşa çıktı ve bedelini kim ödedi? Ocak 1517'de Kahire önündeki Ridaniye'de Tomanbay, Osmanlı sultanını öldürüp savaşı bir anda bitirmek istiyor; hendek kazdırıp toplarını diziyor. Yavuz tuzağı haber alıyor, ordusunun bir kısmını Mukattam tepelerinin arkasından dolaştırıp Memlükleri yandan vuruyor; toplar boşa dönüyor. Tomanbay seçkin atlılarıyla otağa dalıyor. Rivayete göre atlılar veziriazam Hadım Sinan Paşa'yı sultan sanıyor ve Sinan Paşa şehit düşüyor. Memlük ordusu dağılıyor; zafer Yavuz'un ama bedelini en güvendiği adam ödüyor. Tomanbay kaçıp kurtuluyor ve hâlâ serbest."
+ },
+ "video_asset": "2026-12-09-1.mp4",
+ "images_asset": "2026-12-09-1_gorseller.tar",
+ "reset_at": "2026-12-08T20:43:49.228867+03:00",
+ "onceki_yayin": "https://www.instagram.com/reel/DgshHU_qVa8/",
+ "tg_message_id": 181
+}
