@@ -502,3 +502,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-08 01:59:02 sent for approval: 2026-12-09-2p2
 2026-12-08 02:50:17 approved (sohbet): 2026-12-09-1
 2026-12-08 02:50:17 approved (sohbet): 2026-12-09-1p2
+2026-12-08 08:12:27 analytics: 5 videos
+2026-12-08 08:14:20 flow edit: Açılış testi geçti: ilk cümlede yer (Kûfe'de bir avlu), tehlike (kırbaç) ve kişi (âlim) var; ana soru ikinci sahnede soruluyor.; Ses etiketi sayısı 5 (calm, pause, pause, sad, whispers); sınır 4. 10. sahnedeki [pause] çıkarıldı.; Toplam yaklaşık 178 kelimeydi, hedef 100–170. Tekrarlar kısaltılarak y
+2026-12-08 08:15:34 bank: voiced 2026-12-10 slot1 (İmam Ebu Hanife'nin Hayır'ı 1/2)
+2026-12-08 08:17:36 flow edit: Ses etiketi sayısı 5'ti (calm, pause, pause, sad, whispers); 11. sahnedeki [pause] çıkarıldı, en fazla 4 kuralına uyuldu.; 12. sahnede 'halife yemin ediyor, âlim de yemin ediyor' cümlesi neye yemin edildiğini söylemiyordu; yeminlerin konusu (kabul ettirmek / kabul etmemek) açıkça yazıldı.; 6–7. sahn
+2026-12-08 08:18:47 bank: voiced 2026-12-10 slot1p2 (İmam Ebu Hanife'nin Hayır'ı 2/2)

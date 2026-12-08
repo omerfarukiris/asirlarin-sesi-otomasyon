@@ -1,0 +1,253 @@
+{
+ "title": "MÜHRÜ VERMEDİ",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "soru",
+ "structure": "karar_ani",
+ "palette": "teal_gece",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] Irak'ta, valinin taş avlusu. Yere çömelmiş bir âlimin sırtına kırbaç iniyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, night, deep teal and muted turquoise palette with soft lantern amber accents. A stone courtyard of an early Islamic governor's palace in Iraq, 8th century. In the center, a middle-aged scholar in a simple dark robe and white turban kneels on the stone floor, seen from behind, face not visible, shoulders slightly bowed. Beside him the long shadow of a guard holding a leather whip falls across the stones; the guard himself is only a dark silhouette at the edge, seen from behind, face not visible. Two hanging oil lanterns on a pointed archway, heavy wooden door, palm tree tops above the wall. In the background an open gate reveals a moonlit desert road with a lone camel. Thin mist on the ground. No text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push-in toward the kneeling scholar seen from behind. Lantern flames flicker softly, thin mist drifts across the stone floor, palm leaves sway slightly in the night wind. The guard's shadow stays still. No face turns, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Tek kelimeyle kurtulabilir. O kelimeyi söylemiyor. [pause] Neden?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu adam Ebu Hanife. Kûfe çarşısında ipek kumaş satıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, early evening, teal and soft turquoise palette with warm amber lamp light. A busy covered bazaar street in 8th century Kufa. In front, a cloth merchant's shop with neatly stacked bolts of silk and fine fabric in deep green, indigo and cream, a brass scale and a small oil lamp on the counter. A scholar-merchant in a dark robe and white turban stands at the shop, seen from behind, face not visible. Further down the street, the arched entrance of a mosque with a minaret; inside, a small circle of students sitting on a reed mat around a teacher's empty cushion, all seen from behind, faces not visible. Distant crowd only as small figures from behind. No text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Aynı zamanda şehrin en çok danışılan âlimi. İnsanlar sorularını ona getiriyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Irak'ın valisi o yıllarda Emevîlerin adamı İbn Hübeyre. Halkın güvendiği âlimleri yanında istiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, night interior, deep teal and dark turquoise palette with gold lamp highlights. The grand audience hall of an Umayyad governor in Iraq, 8th century. The governor sits on a raised cushioned platform at the far end, seen from behind and slightly to the side, face not visible, in rich embroidered robes. Before him a row of scholars in white turbans sit on carpets, all seen from behind, faces not visible. On a low wooden table in the foreground: a large signet ring on a velvet cloth, a stick of red sealing wax, rolled parchment decrees, and an iron-bound treasury chest. Tall columns, hanging bronze lamps, guards with spears standing far in the shadows. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.25
+    ],
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çünkü âlimin imzası, valinin kararını halkın gözünde haklı gösterir. Görevi alan, valinin her kararına ortak olur.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.75
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İbn Hübeyre âlimleri topluyor, her birine bir görev veriyor. Bazıları kabul ediyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebu Hanife'ye ise mührünü teklif ediyor. Valinin hiçbir emri, onun mührü olmadan çıkmayacak.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.82
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebu Hanife reddediyor. Vali yemin ediyor: kabul etmezse dövülecek. Arkadaşları yalvarıyor: Kendine yazık etme.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre cevabı şu: Bir caminin kapılarını saymamı istese, onu bile yapmam. Ya bir adamın ölüm emrini yazar da ben mühürlersem?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Kırbaç günlerce sürüyor. Her gün aynı teklif, her gün aynı cevap.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.62,
+    0.62
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonunda vali geri adım atıyor. Ebu Hanife serbest kalıyor, Kûfe'den ayrılıp Mekke'ye gidiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mührü almadı, karşılığında sırtını verdi. [whispers] Peki yeni bir halife aynı teklifle gelirse? Devamı profilde.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Tek bir 'evet' onu kırbaçtan kurtaracaktı; neden söylemedi?\n\nİmam Ebu Hanife, Kûfe'de ipek kumaş ticaretiyle geçinen büyük bir âlimdi. Emevîlerin Irak valisi İbn Hübeyre ona mühür görevini teklif etti; kabul etseydi valinin her emri onun mührüyle çıkacaktı. Rivayete göre reddettiği için günlerce kırbaçlandı, serbest kalınca Mekke'ye gitti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İmamıAzam #İslamTarihi #Emeviler #Kûfe #Âlimler #AsırlarınSesi",
+ "sources": [
+  "Hatîb el-Bağdâdî, Târîhu Bağdâd, Ebu Hanife maddesi (İbn Hübeyre'nin mühür teklifi, yemini, kırbaç olayı, Vâsıt camisinin kapıları sözü)",
+  "Zehebî, Siyeru A'lâmi'n-nübelâ, Ebu Hanife maddesi",
+  "TDV İslâm Ansiklopedisi, 'Ebû Hanîfe' maddesi"
+ ],
+ "summary": "Ana soru: Ebu Hanife bir görev için neden kırbaç yemeyi seçti? Bölüm Irak'ta valinin avlusunda kırbaçlanan bir âlimle açılıyor; bu âlim, Kûfe çarşısında ipek satan ve şehrin en çok danışılan âlimi olan Ebu Hanife. Emevîlerin Irak valisi İbn Hübeyre, âlimin imzası kararlarını halkın gözünde haklı göstersin diye ona mühür görevini teklif ediyor. Ebu Hanife, valinin vereceği bir ölüm emrine mühür basmamak için reddediyor (rivayet: 'caminin kapılarını saymamı istese onu bile yapmam'). Günlerce kırbaçlanıyor, sonunda vali geri adım atıyor; Ebu Hanife serbest kalıp Kûfe'den Mekke'ye gidiyor. Açık soru: yeni bir halife aynı teklifle gelirse ne olacak? Kırbaç sayısı ve olayın geçtiği şehir kaynaklarda farklı olduğu için verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: Kırbaç olayının yeri kaynaklarda kesin değil (İbn Hübeyre Vâsıt'ta otururdu, sözdeki cami de Vâsıt camisi), bu yüzden 'Kûfe'de taş bir avlu' yerine 'Irak'ta, valinin taş avlusu' yazıldı.",
+   "Kalan bilgiler kaynaklarla uyumlu: hazz (ipek kumaş) ticareti, İbn Hübeyre'nin âlimlere görev dağıtması, mühür teklifi, yemin, arkadaşlarının yalvarması, Vâsıt camisinin kapıları sözü (rivayet olarak işaretli), günlerce kırbaç, Mekke'ye gitmesi. Başka değişiklik yapılmadı."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abu_Hanifa",
+   "https://islamansiklopedisi.org.tr/ebu-hanife (erişim 403; Târîhu Bağdâd ve Siyer rivayetleri bilinen metinle karşılaştırıldı)"
+  ]
+ },
+ "_plan_key": "ebu-hanife-kadilik-1",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}

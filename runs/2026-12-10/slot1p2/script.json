@@ -1,0 +1,313 @@
+{
+ "title": "HALİFEYE DE HAYIR",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "alinti",
+ "structure": "vasiyet_mektup",
+ "palette": "karli_mavi",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Bağdat. Halifenin sarayı. Uzun bir halının ucunda yaşlı bir âlim duruyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, grand Abbasid palace hall in 8th century Baghdad, a very long deep blue carpet stretching toward a raised dais, at the near end an elderly Muslim scholar in a white turban and dark plain robe standing still, seen from behind, face not visible; at the far end on the dais a seated caliph figure small in the distance, in shadow, face not visible; tall pale stone columns, arched windows with cold winter light, hanging brass oil lamps with small warm flames, two guards with spears seen from behind far away; icy blue, silver and pale white palette with soft amber lamp accents, low wide-angle view from behind the scholar, quiet solemn atmosphere, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.2
+    ],
+    [
+     0.7,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halife ondan tek bir kelime bekliyor: Evet.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.2
+    ],
+    [
+     0.7,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu âlim, Kûfe'nin ipek tüccarı Ebu Hanife. Yıllar önce bir valinin kırbacına bile boyun eğmemişti.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O günden bu yana çok şey değişti. Emevîler yıkıldı, yerine Abbasiler geldi.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, the round city of Baghdad being built on the bank of the Tigris river in the 8th century, huge circular mud-brick walls rising with wooden scaffolding, stacks of fired bricks in the foreground, tiny distant workers seen from behind with no faces visible, wooden river boats carrying bricks on the calm Tigris, a green dome planned at the center still unfinished, cold early morning with thin mist over the water, icy blue, silver and pale white palette with a faint pale golden sunrise, high wide aerial view, no text, no letters, no flags with writing",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halife Mansur, Dicle kıyısında yepyeni bir başkent kuruyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu şehrin mahkemesine, halkın en çok güvendiği âlimi oturtmak istiyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.65,
+    0.7
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebu Hanife'yi Bağdat'a çağırıyor ve ona kadılığı teklif ediyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.2
+    ],
+    [
+     0.7,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Cevap kısa geliyor: [pause] Ben buna layık değilim.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mansur öfkeleniyor. \"Yalan söylüyorsun\" diyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.28
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.2
+    ],
+    [
+     0.7,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebu Hanife sakin: \"Eğer doğru söylüyorsam, layık değilim.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "\"Yalan söylüyorsam, yalancı birini kadı yapmak sana yakışmaz.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre halife, teklifi kabul ettireceğine yemin ediyor. Âlim de kabul etmeyeceğine yemin ediyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Ebu Hanife zindana atılıyor. Yedi yüz altmış yedi yılında, kaynakların çoğuna göre orada vefat ediyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a small bare stone prison cell in 8th century Baghdad, one narrow high barred window letting a single soft beam of pale light fall to the floor, an elderly scholar in a white turban sitting on a reed mat facing the window, seen from behind, face not visible, a small closed book and a string of prayer beads beside him, a clay water jug and a tiny unlit oil lamp in the corner, cold icy blue and grey palette with the light beam in pale silver-white, quiet peaceful mood, low side angle, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir valinin teklifini reddetmişti. Şimdi bir halifenin makamını reddediyor.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[whispers] Bir vali, bir halife. İki teklif. Cevap ikisinde de aynı: Hayır.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir halife ona makam teklif etti. Verdiği tek cümlelik cevap onu zindana götürdü.\n\nAbbasi halifesi Mansur, yeni başkenti Bağdat'ta İmam Ebu Hanife'yi kadı yapmak istedi. Ebu Hanife layık olmadığını söyleyerek reddetti. Mansur ona yalancı deyince verdiği cevap Târîhu Bağdâd'da geçer. Kaynakların çoğuna göre 150/767'de hapiste vefat etti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İslamTarihi #Abbasiler #Bağdat #Âlimler #Hanefi #TarihHikayeleri #AsırlarınSesi",
+ "sources": [
+  "Hatîb el-Bağdâdî, Târîhu Bağdâd, Ebû Hanîfe biyografisi (kadılık teklifi ve 'Eğer doğru söylüyorsam layık değilim; yalan söylüyorsam yalancıyı kadı yapmak sana yakışmaz' sözü, karşılıklı yemin rivayeti)",
+  "TDV İslâm Ansiklopedisi, 'Ebû Hanîfe' maddesi (İbn Hübeyre'nin teklifini reddedip dövülmesi, Mansur döneminde hapsedilmesi, 150/767'de Bağdat'ta vefatı)",
+  "TDV İslâm Ansiklopedisi, 'Mansur, Ebû Ca'fer' ve 'Bağdat' maddeleri (Bağdat'ın Mansur tarafından kuruluşu)"
+ ],
+ "summary": "Ana soru: Ebu Hanife halifeye hangi cevabı verdi? Bölüm, Bağdat sarayında halifenin 'evet' beklediği yaşlı bir âlimle açılıyor: yıllar önce valinin kırbacına boyun eğmeyen Ebu Hanife. Emevîler yıkılmış, Abbasi halifesi Mansur Dicle kıyısında Bağdat'ı kuruyor ve mahkemesine halkın en güvendiği âlimi istiyor. Ebu Hanife'ye kadılığı teklif ediyor. Ebu Hanife 'layık değilim' diyor; Mansur 'yalan söylüyorsun' deyince 'yalancıyı kadı yapmak sana yakışmaz' cevabını veriyor. Rivayete göre halife kabul ettireceğine, âlim kabul etmeyeceğine yemin ediyor. Ebu Hanife zindana atılıyor ve kaynakların çoğuna göre 767'de orada vefat ediyor. Seri, valiye ve halifeye verilen iki 'Hayır'ı yan yana koyarak kapanıyor. 'Baş kadı' unvanı o dönemde henüz kullanılmadığı için 'kadılık' dendi. Zehirlenme rivayeti tartışmalı olduğu için verilmedi; hapisteki muamele kaynaklarda farklı anlatıldığı için ayrıntıya girilmedi.",
+ "_factcheck": {
+  "changes": [
+   "5. sahne: 'Yeni halife Mansur' → 'Halife Mansur' (Mansur 754'te halife oldu; Bağdat 762'de kurulmaya başlandı, o sırada 'yeni halife' değildi)",
+   "14. sahne: 'Bir valinin mührünü reddetmişti' → 'Bir valinin teklifini reddetmişti' (İbn Hübeyre'nin teklifi kaynaklarda kadılık/mühür/hazine olarak farklı anlatılıyor; kesin olmayan ayrıntı genelleştirildi)",
+   "15. sahne: 'İki hükümdar' → 'Bir vali, bir halife' (vali hükümdar değil)"
+  ],
+  "sources": [
+   "https://www.islamveihsan.com/imam-ebu-hanife-kadilik-teklifini-neden-kabul-etmedi.html",
+   "https://www.milligazete.com.tr/boyun-egmediler",
+   "https://dergipark.org.tr/tr/download/article-file/1074281",
+   "https://islamansiklopedisi.org.tr/ebu-hanife"
+  ]
+ },
+ "_plan_key": "ebu-hanife-kadilik-2",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}
