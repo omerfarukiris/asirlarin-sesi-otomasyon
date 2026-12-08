@@ -185,5 +185,54 @@
   "parts": 2,
   "done": 0,
   "summaries": {}
+ },
+ "osman-rume-kuyusu": {
+  "id": "osman-rume-kuyusu",
+  "title": "Hz. Osman ve Rume Kuyusu",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "biruni-dunya": {
+  "id": "biruni-dunya",
+  "title": "Biruni Dünyayı Ölçüyor",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "murad-varna": {
+  "id": "murad-varna",
+  "title": "II. Murad Tahta Dönüyor",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "talas-751": {
+  "id": "talas-751",
+  "title": "Talas: İki İmparatorluğun Karşılaştığı Nehir",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "nesibe-uhud": {
+  "id": "nesibe-uhud",
+  "title": "Nesibe Hatun Uhud'da",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "ulugbey-rasathane": {
+  "id": "ulugbey-rasathane",
+  "title": "Uluğ Bey'in Gökyüzü",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "kosova-1389": {
+  "id": "kosova-1389",
+  "title": "Kosova: Zaferin Bedeli",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
  }
 }
