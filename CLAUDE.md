@@ -66,7 +66,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - OAuth: External, **In production** (yenileme anahtarı 7 günde düşmez).
   - Ana sayfa ve gizlilik sayfası: https://omerfarukiris.github.io/asirlarin-sesi/ (herkese açık depo omerfarukiris/asirlarin-sesi).
 - **Anahtarlar:** `~/.config/huzur-notlar/youtube_client.json` + `youtube_token.json` (yenileme anahtarı; ASLA yazdırma). Yeniden izin: `python tools/youtube_yetki.py`, Huzur Notları hesabı seçilir.
-- **Bekleyen:** YouTube API denetim başvurusu. Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
+- **Denetim başvurusu 8 Ara 2026'da gönderildi** (yanıt huzurnotlari@gmail.com'a gelir; belgeler `docs/youtube_denetim/`). Yükleme modülü `publish/youtube.py` hazır ama otomasyona BAĞLI DEĞİL; onay gelince bağlanacak. Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
 - Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
 
 ## Bütçe (7 Ara 2026)
