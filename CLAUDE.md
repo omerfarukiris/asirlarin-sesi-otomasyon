@@ -78,3 +78,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Yavuz bölümleri bulutta 3 kez üretilip Telegram'a gönderildi (kuyruk kaydı yazılamayınca "eksik" sanıldı).
 - Koruma kodda: video başına en fazla 2 üretim denemesi, sonra tek Telegram uyarısı; kimlik başına üretim kilidi (bulut/Mac aynı anda üretmez); video asset'i varsa yeniden üretme, kaydı asset'ten onar; ikinci önizleme yalnız kullanıcı "yeniden üret/müziği değiştir" derse.
 - Bu korumaları gevşetme; üretim akışını değiştirince zorla hata denemesiyle döngü olmadığını doğrula.
+- Kodun yeri:
+  - `huzur.py` → `uretim_baslat` / `uretim_bitti` / `uretim_engeli` / `kayit_onar` / `kayit_sakla`.
+  - Sayaç ve kilit `data/uretim.json` dosyasında. Birleştirmede sayaç asla düşmez.
+  - Kayıt yedeği `{id}_kayit.json` asset'i.
+- Yedekten onarılan kayıt onaylı ya da yayınlanmışsa `held` olur; çift yayın olmasın diye elle kontrol edilir.
+- Elle `redo` sayaca takılmaz, ama kilide uyar.
+- Kullanıcının Telegram onayı kaybolmuş olabilir: `tg_offset` commit'lerine bak. Onayı sohbette verirse kuyruğa işle.
