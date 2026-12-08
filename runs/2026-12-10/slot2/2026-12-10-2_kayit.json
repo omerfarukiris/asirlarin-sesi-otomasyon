@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-10-2",
+ "date": "2026-12-10",
+ "slot": "2",
+ "publish_at": "2026-12-10 20:00",
+ "slot_label": "10.12 20:00",
+ "title": "Kanuni'nin Son Seferi 1/2",
+ "series_id": "kanuni-zigetvar",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-10/slot2/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nZafere günler kala sultan öldü, ama ordu bunu duymadı.\nKanuni Sultan Süleyman, 1566'da on üçüncü seferi için çıktığı Zigetvar kuşatmasında, kale düşmeden bir iki gün önce otağında vefat etti. Veziriazam Sokullu Mehmed Paşa, ordu dağılmasın diye bu haberi gizlemeye karar verdi.\nSeri: Kanuni'nin Son Seferi — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#kanuni #kanunisultansüleyman #zigetvar #sokullumehmedpaşa #osmanlı #osmanlıtarihi #islamtarihi #tarih",
+ "music": {
+  "audio_id": "315821023972649",
+  "title": "Empire – Sam Marshall",
+  "mood": "huzun",
+  "heard": "Ney/duduk solo, ney üflemesi, yaylı grubu, atmosferik ped ve piyano",
+  "source": "ig_audio katalog",
+  "approved": true,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  },
+  "priority": true,
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "embedded": true
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 77.6,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-10",
+  "slot": "2",
+  "series_id": "kanuni-zigetvar",
+  "series_title": "Kanuni'nin Son Seferi",
+  "part": 1,
+  "parts": 2,
+  "topic": "Zigetvar, Eylül 1566: 72 yaşındaki Kanuni kalenin düşmesine günler kala çadırında vefat ediyor",
+  "ana_soru": "Kanuni son seferinde neyi göremedi?",
+  "beats": "1) Yaşlı ve hasta sultanın 13. seferine çıkması → 2) Zigetvar kalesinin ve komutanı Zrinyi'nin direnişi → 3) Kuşatmanın uzaması, sultanın hastalığının ağırlaşması → 4) 6/7 Eylül gecesi Kanuni'nin otağında vefatı → 5) Sokullu Mehmed Paşa'nın haberi duyması → 6) Sokullu'nun ilk kararı: kimse bilmeyecek",
+  "baglam": "Kanuni 46 yıldır tahttaydı. Ordu sultanın varlığıyla savaşırdı; kuşatmanın ortasında ölüm haberi her şeyi dağıtabilirdi.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: 1566 Zigetvar seferi, Kanuni'nin kale düşmeden vefatı (6/7 Eylül), kalenin 8 Eylül'de düşmesi, Sokullu'nun ölümü gizlemesi (Peçevî, Selânikî). Rivayet: otaktaki son anların ayrıntıları.",
+  "question": "Sokullu bir sultanın ölümünü koca bir ordudan nasıl saklayacak?",
+  "baslangic_ani": "Gece, sefer otağı; mum alevi titriyor, kale yönünden top sesleri",
+  "bitis_ani": "Sokullu otağın perdesini kapatıyor. Açık soru: sırrı kimler bilecek?",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "title": "KİMSE BİLMEYECEK",
+  "summary": "Ana soru: Kanuni son seferinde neyi göremedi? 1566'da Osmanlı ordusu Zigetvar kalesini kuşatıyor. Kırk altı yıldır tahtta olan yaşlı ve hasta Kanuni, on üçüncü seferinde. Komutan Zrinyi teslim olmuyor, kuşatma bir aydır sürüyor. Sultanın hastalığı ağırlaşıyor ve kale düşmeden bir iki gün önce otağında vefat ediyor; beklediği zaferi göremiyor. Veziriazam Sokullu Mehmed Paşa, haber yayılırsa ordunun dağılacağını bildiği için ölümü gizlemeye karar veriyor ve otağın perdesini kapatıyor. Bölüm, sırrın koca bir ordudan nasıl saklanacağı sorusuyla bitiyor."
+ },
+ "video_asset": "2026-12-10-2.mp4",
+ "images_asset": "2026-12-10-2_gorseller.tar",
+ "tg_message_id": 189
+}
