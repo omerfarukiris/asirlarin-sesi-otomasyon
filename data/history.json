@@ -201,5 +201,21 @@
   "music_id": "u-onbesliler-dizi-muzikleri-artovali",
   "music_start": 26.0,
   "media_id": "18651120217007101"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2",
+  "series_id": "yavuz-hadim",
+  "part": 1,
+  "title": "SULTANIN YERİNE ÖLDÜ",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "sondan_basla",
+  "structure": "sondan_basla",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-maula-the-protector-rex-al-amin-copyrigh",
+  "music_start": 6.0,
+  "media_id": "18240766732320890"
  }
 ]
