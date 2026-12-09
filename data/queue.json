@@ -2568,7 +2568,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 92.5,
@@ -2611,7 +2611,13 @@
   "images_asset": "2026-12-09-2b_gorseller.tar",
   "tg_message_id": 195,
   "publish_tries": 2,
-  "retry_after": "2026-12-09T21:40:54.733168+03:00"
+  "pending_container": {
+   "id": "18089183183557701",
+   "at": "2026-12-09T21:46:50.882863+03:00"
+  },
+  "media_id": "18105684527530622",
+  "permalink": "https://www.instagram.com/reel/DgvQV2ZOALz/",
+  "published_at": "2026-12-09T21:47:37.691775+03:00"
  },
  {
   "id": "2026-12-09-2p2b",
@@ -2641,7 +2647,7 @@
    "start": 92.5,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 80.2,
@@ -2682,6 +2688,13 @@
   },
   "video_asset": "2026-12-09-2p2b.mp4",
   "images_asset": "2026-12-09-2p2b_gorseller.tar",
-  "tg_message_id": 196
+  "tg_message_id": 196,
+  "pending_container": {
+   "id": "18089183501557701",
+   "at": "2026-12-09T21:48:33.092069+03:00"
+  },
+  "media_id": "17981306112152578",
+  "permalink": "https://www.instagram.com/reel/DgvQh4EgeSN/",
+  "published_at": "2026-12-09T21:49:21.110390+03:00"
  }
 ]

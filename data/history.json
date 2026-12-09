@@ -281,5 +281,37 @@
   "music_id": "u-gamzedeyim-deva-bulmam-ud",
   "music_start": 0.0,
   "media_id": "18078871295775492"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2",
+  "series_id": "fatih-halic-gemiler",
+  "part": 1,
+  "title": "ZİNCİRİ AŞAMADILAR",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "sahne_ortasi",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "2536578916631704",
+  "music_start": 0.0,
+  "media_id": "18105684527530622"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2p2",
+  "series_id": "fatih-halic-gemiler",
+  "part": 2,
+  "title": "GEMİLER KARADAN YÜRÜDÜ",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "destan",
+  "music_id": "2536578916631704",
+  "music_start": 92.5,
+  "media_id": "17981306112152578"
  }
 ]
