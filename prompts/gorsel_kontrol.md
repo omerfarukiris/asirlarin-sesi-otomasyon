@@ -3,7 +3,9 @@
 Sana bir sahnenin görsel dosyası (Read ile aç) ve o sahnenin tarifi verilir. Görseli şu kurallara göre denetle:
 
 1. **Kutsal kişi kuralı**
-   - Peygamber, sahabe ya da melek bir insan bedeni, yüzü veya silueti olarak çizilmiş olmamalı.
+   - Peygamber ya da melek hiçbir şekilde (beden, siluet, el, gölge) çizilmiş olmamalı; yalnızca ışık (nur).
+   - Erkek sahabe figür olabilir ama **yüzü görünmemeli** (arkadan, uzak, gölgede, yüzü dönük). Yüz seçiliyorsa ok=false.
+   - Kadın sahabe, ehl-i beyt kadınları, Hz. Meryem, peygamber hanımları beden olarak çizilmiş olmamalı; yalnızca amber ışık.
    - İsimsiz kalabalıkta yüz seçilmemeli.
    - Kadınlar tam örtülü olmalı.
 2. **Bozukluk yok**

@@ -91,3 +91,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Yedekten onarılan kayıt onaylı ya da yayınlanmışsa `held` olur; çift yayın olmasın diye elle kontrol edilir.
 - Elle `redo` sayaca takılmaz, ama kilide uyar.
 - Kullanıcının Telegram onayı kaybolmuş olabilir: `tg_offset` commit'lerine bak. Onayı sohbette verirse kuyruğa işle.
+
+## Kutsal kişi tasviri (9 Ara 2026, kullanıcı kararı; sadece bundan sonraki videolar)
+- Peygamberler ve melekler: yalnızca nur (`light_column`); beden, siluet, el, gölge yok. Hz. Muhammed (s.a.v.) için eski kural sürer: yalnızca sembol.
+- Erkek sahabe: saygın stilize figür olabilir, **yüzü asla görünmez** (arkadan, uzak siluet, gölge, el/nesne yakın planı).
+- Kadın sahabe, ehl-i beyt kadınları, Hz. Meryem, peygamber hanımları/kızları: yalnızca amber ışık.
+- Kodun yeri: `config.SACRED_RULES`, `prompts/_ortak.md`, `gorsel_kontrol.md`, `dogrulayici.md`. Yayınlanmış videolara dokunulmaz.

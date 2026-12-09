@@ -93,7 +93,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - Somut olsun: mekân, zaman, ışık, palet renkleri, kamera açısı.
 - Yazı, harf, bayrak üzerinde yazı olmaz.
 - Işık kuralına tam uy.
-- Yüzü görünmemesi gereken kişiler için şunu ekle: "seen from behind, face not visible".
+- Yüzü görünmemesi gereken kişiler (erkek sahabe, isimsiz kalabalık) için şunu ekle: "seen from behind, face not visible".
 
 **`veo`** (canlı sahne):
 - **Sadece bölüm 1'de** tam **1 sahne** `veo: true` olur; bu sahne yeni resim olmalı (reuse değil). Genelde kanca ya da doruk sahnesidir.

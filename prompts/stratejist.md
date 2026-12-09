@@ -17,7 +17,7 @@ Görevin `dates` listesindeki günleri planlamak. **Her gün 2 seri** yayınlan�
 - **Kategori karışımı** (planlanan günler boyunca)
   - En az 2 fetih ya da savaş serisi.
   - 1 padişah ya da devlet adamı.
-  - 1 sahabe (ışık kuralıyla).
+  - 1 sahabe (yüzü görünmeden çizilir; peygamber yalnızca nur).
   - 1 âlim, mimar ya da şehir.
   - Varsa "tarihte bugün" konusu, tarihine denk gelecek şekilde yerleştirilir.
 - **Çeşitlilik**

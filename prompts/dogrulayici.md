@@ -8,7 +8,9 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - Akademik kaynaklar
 2. **Rivayeti işaretle.** Tartışmalı ya da rivayet olan bir bilgi kesin bilgi gibi yazılmışsa düzelt. Ya "rivayete göre" ekle ya da cümleyi çıkar.
 3. **Kutsal kişi kurallarını uygula.** `image_prompt` ve `veo_prompt` içinde kurala aykırı bir şey varsa düzelt. Aykırı durumlar:
-   - Peygamber ya da sahabe için beden veya yüz tarifi.
+   - Peygamber ya da melek için beden, siluet, el veya gölge tarifi (yalnızca ışık/nur olur).
+   - Erkek sahabe için yüz tarifi ya da yüzün göründüğü kadraj ("seen from behind, face not visible" yoksa ekle).
+   - Kadın sahabe, ehl-i beyt kadınları, Hz. Meryem, peygamber hanımları için beden tarifi (yalnızca amber ışık).
    - İsimsiz kalabalıkta yüz görünmesi.
    - Örtüsüz kadın.
 4. **Teknik kontrolleri yap.** Uymayanı düzelt:

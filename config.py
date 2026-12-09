@@ -43,9 +43,12 @@ STYLE_PREFIX = (
 )
 SACRED_RULES = (
     "Never depict any prophet, angel, or the Prophet Muhammad in any form; represent a prophet only as a "
-    "column of soft white-gold light. Great companions (sahabe), ehl-i beyt, Hz. Meryem and the Prophet's wives "
-    "appear only as a smaller warm amber light, never as a body or face. Crowds are distant or seen from behind "
-    "with no faces; women are fully covered. Named Muslim heroes who are not sahabe may be shown stylized."
+    "column of soft white-gold light (nur), never a body, silhouette, hand or shadow. Male companions (sahabe) "
+    "may be painted as dignified stylized figures but their FACE IS NEVER VISIBLE: seen from behind, distant "
+    "silhouette, face turned away or hidden in deep shadow / under a turban cloth, or a close-up of hands and "
+    "objects. Women of the sahabe, ehl-i beyt women, Hz. Meryem and the Prophet's wives and daughters appear only "
+    "as a smaller warm amber light, never as a body. Crowds are distant or seen from behind with no faces; women "
+    "are fully covered. Named Muslim heroes who are not sahabe may be shown stylized."
 )
 
 

@@ -15,7 +15,11 @@
 - **Peygamberler, melekler, Hz. Muhammed (s.a.v.):** Hiçbir şekilde çizilmez. Beden, siluet, el, gölge, arkadan görünüş yoktur.
 - **Bir peygamber sahnede gerekiyorsa:** Yalnızca beyaz-altın ışık sütunu konur (fx `light_column`).
 - **Hz. Muhammed (s.a.v.):** Işık da konmaz; yalnızca sembol kullanılır (uzaktan Kâbe, Medine, deve izi, mağara girişi).
-- **Sahabe, ehl-i beyt, Hz. Meryem, peygamber hanımları:** Yalnızca küçük amber ışık olarak gösterilir (fx `amber_light`). Yanlarında kendilerine ait bir nesne bulunabilir.
+- **Erkek sahabe (ehl-i beytin erkekleri dahil)** — 9 Ara 2026, kullanıcı kararı:
+  - Saygın, stilize bir figür olarak çizilebilir; **yüzü asla görünmez**.
+  - Kadrajlar: arkadan, uzak siluet, yüzü öbür yana dönük ya da derin gölgede/sarık örtüsü altında, el ve nesne yakın planı.
+  - Küçük düşürücü, gülünç ya da zayıf bir an çizilmez.
+- **Kadın sahabe, ehl-i beytin kadınları, Hz. Meryem, peygamber hanımları ve kızları:** Yalnızca küçük amber ışık olarak gösterilir (fx `amber_light`). Yanlarında kendilerine ait bir nesne bulunabilir.
 - **Peygamber kıssaları:** Şimdilik yapılmaz.
 
 ### 3. Diğer insanlar
@@ -64,7 +68,7 @@ Sıcak, elle boyanmış 2D masal resmi (A stili).
 - `rain`: yağmur
 - `candle`: mum titremesi (yeri `lights` ile verilir)
 - `light_column`: peygamber ışığı
-- `amber_light`: sahabe ışığı
+- `amber_light`: kadın sahabe / ehl-i beyt kadınları ışığı
 
 ## Dil
 Tüm açıklamaları, notları, hata ve kontrol mesajlarını **Türkçe** yaz (yalnızca image_prompt ve veo_prompt İngilizce kalır).
