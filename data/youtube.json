@@ -40,9 +40,13 @@
  },
  "2026-12-07-1": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-10T02:52:22.961464+03:00",
+  "yukleniyor_at": null,
   "eski": true,
-  "guncel": "2026-12-10T02:52:22.961494+03:00"
+  "guncel": "2026-12-10T02:52:28.082055+03:00",
+  "video_id": "shxrj1pBAIo",
+  "url": "https://youtube.com/shorts/shxrj1pBAIo",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:28.081950+03:00"
  },
  "2026-12-09-2b": {
   "deneme": 1,
