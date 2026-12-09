@@ -660,3 +660,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 22:06:19 youtube 2026-12-06-2 -> https://youtube.com/shorts/DLpgSO1HXww
 2026-12-09 22:06:34 youtube 2026-12-05-1 -> https://youtube.com/shorts/aCZ0drC1V84
 2026-12-09 22:06:51 youtube 2026-12-06-1 -> https://youtube.com/shorts/vwvGChbZZFg
+2026-12-09 23:30:57 analytics: 14 videos
