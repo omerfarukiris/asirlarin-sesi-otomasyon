@@ -594,3 +594,7 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 01:30:54 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-09 01:34:04 kod sahnesi 10: harita 6.37 sn
 2026-12-09 02:00:06 sent for approval: 2026-12-10-2p2
+2026-12-09 07:09:48 flow edit: Açılış testi geçiyor: ilk sahnede yer (Asvan), kişi (İbnü'l-Heysem) ve çelişki (verilen söz imkânsız) var; 3. sahne tehlikeyi (korkulan hükümdar) ekliyor.; Zaman sıçraması: 4. sahnede Asvan'dan sözün verildiği ana dönülüyor ama bu söylenmiyor. 'Her şey tek bir cümleyle başladı' diye açık bir geçiş e
+2026-12-09 07:11:11 bank: voiced 2026-12-11 slot1 (İbnü'l-Heysem ve Nil'in Sırrı 1/2)
+2026-12-09 07:13:18 flow edit: Açılış: 'Karanlık bir oda' somut ama tehlike yok; 'dışarı çıkması yasak' bilgisi (göz altı, planda var) ikinci sahneye eklendi, yer olarak Kahire verildi.; Bağlaç testi: 'Peki' (2. sahne) ve 'Ama' (4. sahne) birlikte iki kez geçiyor; ikisi de çıkarıldı, bağlantı anlamla kuruldu.; Zincir testi: 3. sa
+2026-12-09 07:14:40 bank: voiced 2026-12-11 slot1p2 (İbnü'l-Heysem ve Nil'in Sırrı 2/2)

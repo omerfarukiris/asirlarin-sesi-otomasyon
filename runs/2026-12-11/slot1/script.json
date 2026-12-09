@@ -1,0 +1,246 @@
+{
+ "title": "NİL'E VERİLEN SÖZ",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Asvan. Nil, kara kayaların arasından köpürerek akıyor. Kıyıda Basralı bir âlim duruyor: İbnü'l-Heysem.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, the first cataract of the Nile at Aswan in the 11th century, harsh bright noon sun, huge dark granite boulders splitting the river into white foaming rapids, a lone medieval Muslim scholar in a dark brown robe and white turban standing on a flat rock at the water's edge, seen from behind, face not visible, beside him on the rock a leather bag, rolled scrolls and a brass measuring instrument, palm trees and sand-colored cliffs in the distance, palette of ochre, sand gold, pale turquoise water and deep blue sky, wide shot, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the scholar standing on the rock, white rapids rushing and foaming between the granite boulders, fine water spray drifting in the air, his robe moving slightly in the wind, palm leaves swaying in the distance, the figure stays facing away, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Bu nehri düzene sokacağına söz vermişti. Şimdi suya bakıyor ve bunun imkânsız olduğunu görüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Üstelik bu sözü, çağının en korkulan hükümdarlarından birine vermişti.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Her şey tek bir cümleyle başladı. Mısır'ın bütün hayatı Nil'e bağlı. Nehir az taşarsa kıtlık oluyor, çok taşarsa tarlalar su altında kalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, medieval Fatimid Cairo at bright midday, a grand palace gate of carved sandstone with pointed arches and slender minarets behind, a caliph in white robes and a large white turban on a grey horse seen from behind, face not visible, surrounded by guards with spears seen from behind, a crowd seen from a distance with faces not visible, a scholar in a dark brown robe holding scrolls walking toward the caliph seen from behind, green fields and the Nile shimmering beyond the city walls, palm trees, palette of ochre, sand gold, terracotta and deep blue sky, wide shot, no text, no writing on banners",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kahire'de Fâtımî halifesi Hâkim hüküm sürüyor. Emrini bir günde değiştiren, gözünden düşeni cezalandıran biri.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre İbnü'l-Heysem, Basra'da şöyle diyor: \"Mısır'da olsam, Nil'i taşarken de çekilirken de işe yarar hâle getirirdim.\"",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.72
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu söz Kahire'ye ulaşıyor. Hâkim, âlimi hemen Mısır'a çağırıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halife onu karşılamak için bizzat şehrin dışına çıkıyor. Ondan beklediği şey çok büyük.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.65,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İbnü'l-Heysem yanına ustalardan bir ekip alıyor. Nil boyunca güneye, Asvan'a doğru iniyorlar.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a wooden sailing boat with a large white triangular sail traveling south on the Nile in the 11th century, bright noon light, a scholar in a dark brown robe and white turban standing at the bow seen from behind, face not visible, craftsmen with measuring rods, ropes and stone tools sitting on deck seen from behind, on the riverbank colossal ancient Egyptian temple columns and giant carved stone blocks half covered in sand, palm trees and desert hills, palette of ochre, sand gold, pale turquoise water and deep blue sky, wide shot, no text, no hieroglyph writing visible",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kıyıda eski Mısırlıların yapılarını görüyor. Dev taşlar, kusursuz ölçüler.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.78,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Anlatılana göre aklından şu geçiyor: Bu iş mümkün olsaydı, bunları yapanlar çoktan yapardı.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Asvan'daki çağlayanlara varınca şüphesi kesinleşiyor. Bu nehri o günün imkânlarıyla düzenlemek mümkün değil.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Kahire'ye dönmek zorunda. Eli boş, Hâkim'in huzuruna çıkıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Halifeye \"yapamam\" diyen bir âlim, canını nasıl kurtaracak? Devamı profilde.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Tek bir cümle, bir âlimi Mısır'ın en korkulan halifesinin karşısına çıkardı.\nİbnü'l-Heysem, Nil'in taşkınlarını düzenleyebileceğini söyleyince Fâtımî halifesi Hâkim onu Kahire'ye çağırdı. İbnü'l-Kıftî'nin aktardığına göre âlim, ekibiyle Asvan'a kadar indi ve planın o günün imkânlarıyla uygulanamayacağını gördü. Şimdi bunu halifeye söylemesi gerekiyordu.\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#İbnülHeysem #İslamTarihi #Fâtımîler #Nil #Kahire #İslamÂlimleri #TarihHikâyeleri",
+ "sources": [
+  "İbnü'l-Kıftî, Târîhu'l-Hukemâ (İbnü'l-Heysem maddesi: Nil sözü, Hâkim'in onu çağırıp karşılaması, Asvan/Cenâdil yolculuğu, eski yapıları görüp işin mümkün olmadığını düşünmesi)",
+  "TDV İslâm Ansiklopedisi, 'İbnü'l-Heysem' maddesi",
+  "TDV İslâm Ansiklopedisi, 'Hâkim-Biemrillâh' maddesi"
+ ],
+ "summary": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Bölüm, Asvan çağlayanlarında planının imkânsız olduğunu gören İbnü'l-Heysem'le açılıyor, sonra başa dönüyor. Rivayete göre Basra'da 'Mısır'da olsam Nil'i işe yarar hâle getirirdim' diyor. Söz, emirlerini bir günde değiştiren Fâtımî halifesi Hâkim'e ulaşıyor; halife onu Mısır'a çağırıp şehir dışında karşılıyor. Âlim ekibiyle Nil boyunca güneye iniyor. Eski Mısır yapılarını görünce bu iş mümkün olsaydı onları yapanların çoktan yapacağını düşünüyor. Asvan'da şüphesi kesinleşiyor ve eli boş Hâkim'in huzuruna çıkıyor. Bölüm, canını nasıl kurtaracağı sorusuyla bitiyor.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi. Basra doğumu, Nil sözü, Hâkim'in onu çağırıp şehir dışında karşılaması, ustalardan ekiple Asvan'a inişi, eski Mısır yapılarını görüp işin mümkün olmadığını düşünmesi ve Asvan çağlayanlarında bundan emin olması İbnü'l-Kıftî'nin anlatımına ve TDV'ye uyuyor.",
+   "Teknik kontrol tamam: anlatım yaklaşık 176 kelime, ilk cümle kısa ve somut, rakam yok, başlık 17 karakter, 3 sahnede yeni resim var (1, 4, 9), tek veo yeni resimli 1. sahnede, reuse hep daha önceki bir sahneyi gösteriyor, 'Rivayete göre' bir kez geçiyor, sonraki bölüm duyurulmuyor ve sonda nasihat yok."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ibnul-heysem",
+   "https://kureansiklopedi.com/detay/ibnul-heysem-2"
+  ]
+ },
+ "_plan_key": "heysem-nil-1",
+ "_kural": "2026-12-06-anlatim",
+ "_kod_butce": true
+}

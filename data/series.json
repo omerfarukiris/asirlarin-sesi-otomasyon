@@ -181,7 +181,11 @@
   "title": "İbnü'l-Heysem ve Nil'in Sırrı",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Bölüm, Asvan çağlayanlarında planının imkânsız olduğunu gören İbnü'l-Heysem'le açılıyor, sonra başa dönüyor. Rivayete göre Basra'da 'Mısır'da olsam Nil'i işe yarar hâle getirirdim' diyor. Söz, emirlerini bir günde değiştiren Fâtımî halifesi Hâkim'e ulaşıyor; halife onu Mısır'a çağırıp şehir dışında karşılıyor. Âlim ekibiyle Nil boyunca güneye iniyor. Eski Mısır yapılarını görünce bu iş mümkün olsaydı onları yapanların çoktan yapacağını düşünüyor. Asvan'da şüphesi kesinleşiyor ve eli boş Hâkim'in huzuruna çıkıyor. Bölüm, canını nasıl kurtaracağı sorusuyla bitiyor.",
+   "2": "Ana soru: Bir âlim zorla tutulduğu odayı nasıl bir laboratuvara çevirdi? Bölüm, Kahire'de dışarı çıkması yasak olan İbnü'l-Heysem'in, küçük bir delikten ışık giren karanlık odasıyla açılıyor, sonra Asvan dönüşüne geri gidiyor. Hâkim onu cezalandırmayıp sarayda bir göreve getiriyor; emirlerini bir günde değiştiren halifeden korkan âlim, rivayete göre deli taklidi yapıyor. Onu deli sanan Hâkim malına el koyup evine kapatıyor. Bu yıllarda ne yaptığı bilinmiyor; ünlü deneyi, delikten giren ışığın dışarıdaki görüntüyü duvara ters yansıtması karanlık bir odada geçiyor. Hâkim 1021'de kaybolunca âlim aklının yerinde olduğunu gösteriyor, malı geri veriliyor ve görmenin ışığın göze girmesiyle olduğunu anlatan Kitâbü'l-Menâzır ortaya çıkıyor. Kitabın göz altındayken yazıldığı söylenmedi. Seri burada kapanıyor."
+  }
  },
  "ukbe-okyanus": {
   "id": "ukbe-okyanus",
