@@ -146,13 +146,14 @@
   "id": "selahaddin-kudus",
   "title": "Selahaddin Kudüs Kapısında",
   "parts": 3,
-  "done": 0,
+  "done": 3,
   "summaries": {},
   "drafts": {
    "1": "Ana soru: Selahaddin kılıçla alabileceği şehri neden pazarlıkla aldı? Selahaddin'in ordusu kuzey surunda gedik açınca şehri savunan Balian, Selahaddin'in çadırına geliyor ve halkın canı karşılığında teslim teklif ediyor. Selahaddin, Haçlıların 1099'da şehre girerken halkı kılıçtan geçirdiğini hatırlatıp şehri onlar gibi kılıçla alacağını söylüyor (sözün aktarılışı rivayet). Balian, binlerce Müslüman esiri öldürmek, Kubbetü's-Sahra'yı ve Mescid-i Aksa'yı yıkmakla tehdit ediyor. Selahaddin komutanlarına danışıyor; esirleri ve mescidleri korumak için şehri anlaşmayla almaya karar veriyor. Şart: herkes özgürlüğü için fidye ödeyecek. Açık soru: fidyeyi ödeyemeyenlere ne olacak? Bu bölüme sığmayan: kuşatmanın batıdan kuzeye kaydırılması.",
    "2": "Ana soru: Parası olmayanlar şehirden nasıl çıktı? Selahaddin'le yapılan anlaşmaya göre fidye erkeğe on, kadına beş, çocuğa iki dinar. Ödeyemeyen esir sayılıyor ve binlerce yoksulun parası yok. Âdil kalabalığı görünce ağabeyinden bin esir istiyor ve onları karşılıksız salıyor. Selahaddin de yaşlıları ve yoksulları fidyesiz bırakıyor (kurtulanların sayısı tartışmalı). Şehre Receb'in yirmi yedisinde, Miraç gecesi giriliyor. Kudüs patriği kiliselerin hazinesiyle çıkıyor; çevresindekiler itiraz edince Selahaddin'in 'Antlaşmayı bozmayız' dediği aktarılıyor. Şehir boşalırken Kubbetü's-Sahra'nın tepesinde hâlâ haç duruyor. Açık soru: Selahaddin şehirde ilk iş ne yapacak?",
    "3": "Ana soru: Ölmüş bir sultanın minberi Kudüs'e nasıl geldi? Şehri yeni alan Selahaddin'in ilk işi Kubbetü's-Sahra'daki haçı indirtmek oluyor. Haçlı döneminde saray ve depo olarak kullanılan Mescid-i Aksa temizletiliyor; rivayete göre gül suyuyla yıkanıyor. Mescitte minber yok. Selahaddin'in efendisi Nureddin Zengi, Kudüs daha Haçlıların elindeyken Halep'te bu şehir için binlerce parçadan çivisiz, oymalı bir ahşap minber yaptırmış, ancak şehir alınmadan on üç yıl önce Şam'da vefat etmiş. Kudüs'te seksen sekiz yıl sonra ilk cuma kılınıyor; hutbeyi kaynaklara göre Şam kadısı İbnü'z-Zeki okuyor. Ardından Selahaddin minberi Halep'ten getirtip Aksa'ya koyduruyor. Seri burada kapanıyor. Not: Gül suyunun miktarı ve ilk hutbenin ayrıntıları rivayet; minberin ilk cumaya yetişip yetişmediği kaynaklarda net olmadığı için ilk hutbe minberden ayrı anlatıldı."
-  }
+  },
+  "iptal": "kullanıcı beğenmedi (8-9 Ara 2026); tekrar planlanmaz"
  },
  "kanuni-zigetvar": {
   "id": "kanuni-zigetvar",
@@ -242,6 +243,13 @@
  "kosova-1389": {
   "id": "kosova-1389",
   "title": "Kosova: Zaferin Bedeli",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "barbaros-preveze": {
+  "id": "barbaros-preveze",
+  "title": "Barbaros ve Preveze",
   "parts": 2,
   "done": 0,
   "summaries": {}

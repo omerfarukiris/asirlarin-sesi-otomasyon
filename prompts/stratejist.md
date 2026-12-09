@@ -8,6 +8,7 @@ Görevin `dates` listesindeki günleri planlamak. **Her gün 2 seri** yayınlan�
 - **`topic_pool`**: konu havuzu.
 - **`calendar`**: yaklaşan "tarihte bugün" tarihleri.
 - **`open_series`**: bitmemiş seriler.
+- **`rejected_never_plan_again`**: kullanıcının beğenmediği, iptal edilen seriler. Bu kişilerin/olayların hiçbirini yeniden planlama, başka adla da olsa.
 
 ## Kurallar
 - **Seri yapısı**

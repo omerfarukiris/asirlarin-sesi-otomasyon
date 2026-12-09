@@ -65,7 +65,8 @@ def plan_week(start: dt.date | None = None, quiet=False):
     for s in existing:
         planned_part[s["series_id"]] = max(planned_part.get(s["series_id"], 0), s["part"])
     open_series = [dict(s, next_part=planned_part.get(s["id"], s["done"]) + 1) for s in series.values()
-                   if planned_part.get(s["id"], s["done"]) < s["parts"]]
+                   if planned_part.get(s["id"], s["done"]) < s["parts"] and not s.get("iptal")]
+    rejected = [s["title"] for s in series.values() if s.get("iptal")]  # owner disliked: never plan again
     upcoming = sorted({s["series_title"] for s in existing if s["date"] >= now().date().isoformat()})
     task = json.dumps({
         "start_date": start.isoformat(),
@@ -73,6 +74,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
         "insights": load_json(INSIGHTS, {}).get("summary", []),
         "history": hist, "open_series": open_series,
         "already_planned_not_published": upcoming,
+        "rejected_never_plan_again": rejected,
         "topic_pool": (DATA / "konu_havuzu.md").read_text()[:12000],
         "calendar": "2 Ocak 1492 Gırnata; 18 Mart 1915 Çanakkale; 29 Nisan 1916 Kut; 29 Mayıs 1453 İstanbul; "
                     "26 Ağustos 1071 Malazgirt / 1922 Büyük Taarruz; 16 Eylül 1890 Ertuğrul Fırkateyni",
