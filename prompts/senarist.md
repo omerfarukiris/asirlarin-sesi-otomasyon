@@ -35,13 +35,13 @@ Akademik ders ya da hızlı biyografi özeti değil.
    - **Merak cümlesi:** girişin sonunda bölümün ana sorusuna işaret eden tek cümle. "Ama bu sefer bir şey farklıydı." gibi boş kalıplar yasak; somut bir merak kur.
    Giriş sakin ve akıcıdır, telgraf gibi kesik değil. Biyografi listesi yasak (köle oldu → satıldı → asker oldu → sultan oldu). İlk cümle yine de merak uyandıran bir görüntü olsun; sıradan bir tarih bilgisi ("1453 yılında Osmanlılar…") değil.
 3. **Olaya geçiş:** Girişten sonra olay zinciri başlar. Ayrı bir "bağlam" bloğu ekleme; bağlam girişin içinde verilmiştir.
-4. **Olay zinciri:** 4–6 halka. Her halkada sırasıyla şunlar olur:
+4. **Olay zinciri:** 3–5 halka (az olay, her biri daha uzun anlatılır). Her halkada sırasıyla şunlar olur:
    - **Neden:** ne oldu / ne istendi
    - **Karar:** kim ne yapmaya karar verdi ve neden
    - **Karşılık:** öteki taraf ne yaptı
    - **Sonuç:** bundan ne çıktı
    Bir halka bir sonrakinin sebebidir. Önemli bir kararı ya da eylemi nedeni söylenmeden geçme. Hikâyede kimse "bir anda" ortaya çıkmaz: Sonucu değiştiren kişi daha önce tanıtılır, ilişkisi ve niyeti hissettirilir.
-5. **Nefes:** Dönüm noktalarında acele etme. Bir anı 2–3 cümleyle canlandır (ne görülüyor, ne söyleniyor). Önemli sahneden önce `[pause]` koy. Bir halkayı tek cümlede geçip sonrakine koşma.
+5. **Nefes:** Hiçbir yerde acele etme; bir olaydan ötekine geçmeden önce izleyiciye o anı yaşat. Dönüm noktalarında özellikle. Bir anı 2–3 cümleyle canlandır (ne görülüyor, ne söyleniyor). Önemli sahneden önce `[pause]` koy. Bir halkayı tek cümlede geçip sonrakine koşma.
 6. **Kapanış:** Bölümün ana sorusu cevaplanır. Sonra iki seçenekten biri gelir:
    - Hikâyenin kendi sonucuyla kurulan bir karşıtlık ya da başlangıca dönüş: "Kudüs'ü aldı… ama kendine bir ev bile almadı."
    - Serinin sonraki bölümü varsa tek bir açık soru.
@@ -87,7 +87,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - Rakamları **yazıyla** yaz ("bin dört yüz elli üç"). İstisna: `title` alanında rakam kullanılabilir.
 
 ### Sahneler
-- Sahne sayısı süreye göre: yaklaşık **her 5–6 saniyeye 1 sahne** (50 sn → 9, 70 sn → 12, 90 sn → 15). **Hikâyedeki her eylem** (mektup uzatılıyor, attan iniyor, miğfer düşüyor) **kendi yeni resmini alır**; yakın çekimler (`reuse`) sadece konuşma ve geçiş anlarında kullanılır. Her sahnenin `narration` alanı hikâyenin 1–2 cümlesidir; sahne sınırı cümle sınırına denk gelir.
+- **Sahne sayısı (9 Ara 2026, kullanıcı: "çok hızlı, bir anda her şey değişiyor"):** yaklaşık **her 8–10 saniyeye 1 sahne** (60 sn → 7, 75 sn → 8, 90 sn → 10). Her sahnenin `narration` alanı hikâyenin **2–3 cümlesidir** ve tek bir anı anlatır; izleyici o resmin içinde biraz kalır. Sahne sınırı cümle sınırına denk gelir. Önemli eylemler kendi resmini alır; ara anlar yakın çekimle (`reuse`) anlatılır.
 - Sahnelerin anlatımları art arda okunduğunda tam metni oluşturur.
 - **Bütçe kuralı: en fazla `yeni_resim_hakki` kadar sahne yeni resimdir** (`image_prompt` dolu; görevde verilir, şu sıralar ~4). Bu yüzden her yeni resmi zengin tarif et: içinde birden çok yakın çekime uygun ayrıntı olsun (kişi, nesne, yapı, manzara). Diğer sahneler önceki bir resmin
   **yakın çekimidir**:

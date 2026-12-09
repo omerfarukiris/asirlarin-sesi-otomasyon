@@ -33,10 +33,24 @@ PROMPT = (
     "olarak kullanılacak (her videoda ~40-70 sn'lik bir kısmı). Şarkının TAMAMINI dikkatle dinle. Sadece JSON döndür:\n"
     '{"mood":"huzun|huzur|destan","tarz":"kısa tarif (çalgılar, vokal var mı)",'
     '"bolumler":[{"bas":saniye,"bit":saniye,"tur":"giriş|enstrümantal|mırıltı/koro|nakarat|sözlü kıta|çıkış","not":"kısa"}],'
-    '"baslangiclar":[saniye,...]}\n'
+    '"baslangiclar":[saniye,...],"sozlu":true|false,"diller":["..."],"dini_icerik":"yok|islami|hristiyan|diger",'
+    '"kilise_havasi":true|false}\n'
+    "sozlu: anlaşılır kelimeli şarkı sözü var mı (sözsüz mırıltı/vokaliz = false). kilise_havasi: Latince/Gregoryen "
+    "koro, hymn, org, Amen/Hallelujah/Ave gibi kilise müziğini çağrıştıran bir şey var mı.\n"
     "baslangiclar: fon için en iyi 3-5 başlangıç noktası; önce sözsüz/enstrümantal ya da mırıltılı kısımlar, "
     "sonra duygusal nakarat. Her başlangıçtan sonra en az 45 sn müzik kalmalı. Saniyeleri tam sayı yaz."
 )
+
+
+def soz_yasak(a):
+    """Why a track must not be used (None = fine): church/Christian character, or lyrics that are neither
+    Turkish nor Islamic (owner, 9 Dec 2026: "kesinlikle koyma")."""
+    if a.get("kilise_havasi") or a.get("dini_icerik") in ("hristiyan", "diger"):
+        return "kilise/Hristiyan havası"
+    diller = {d.lower() for d in a.get("diller") or []}
+    if a.get("sozlu") and not diller <= {"türkçe", "turkish", "tr"} and a.get("dini_icerik") != "islami":
+        return "yabancı dilde söz: " + ", ".join(sorted(diller))
+    return None
 
 
 def slug(name):
@@ -128,11 +142,16 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  analiz olmadı ({e}); varsayılan başlangıç kullanılacak")
             a = {"mood": "huzun", "tarz": "", "bolumler": [], "baslangiclar": [int(min(10, max(0, length - 60)))]}
+        # 9 Dec 2026, owner: never Christian/church music or lyrics in a foreign language under an Islamic story
+        yasak = soz_yasak(a)
+        if yasak:
+            print(f"  ✗ kullanılmayacak: {yasak}")
         upload(mp3)
         lib = [m for m in lib if m["audio_id"] != sid]
         lib.append({"audio_id": sid, "title": title, "mood": a["mood"], "heard": a.get("tarz", ""),
                     "starts": a["baslangiclar"], "sections": a.get("bolumler", []), "length": round(length),
-                    "source": "kullanıcı", "priority": True, "approved": True})
+                    "source": "kullanıcı", "priority": True, "approved": not yasak,
+                    **({"blocked": {"by": "otomatik", "why": yasak}} if yasak else {})})
         shutil.move(str(src), DONE / src.name)
         print(f"✓ {title}: {round(length)} sn, {a['mood']}, başlangıçlar {a['baslangiclar']} | {a.get('tarz', '')[:60]}")
     save_json(EMBED, lib)

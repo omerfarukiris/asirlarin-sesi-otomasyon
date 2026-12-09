@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-XF = 0.17  # half-length of a scene transition (owner: brisk, a touch calmer than the rivals)
+XF = 0.45  # half-length of a scene transition (9 Dec 2026, owner: "bir anda her şey değişiyor" -> soft ~0.9 s dissolves)
 FONT_PATH = next((f for f in ("/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
                                  "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
                                  "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf")
@@ -282,8 +282,8 @@ def over(base, rgba, y, alpha=1.0):
 
 
 # ---------------- transitions ----------------
-TRANS = ("flash", "punch", "dissolve", "punch", "flash", "dissolve")
-SHOT = 3.1                     # target length of one shot inside a long scene
+TRANS = ("dissolve",)   # 9 Dec 2026: calm cuts only (flash/punch felt abrupt)
+SHOT = 5.5                     # target length of one shot inside a long scene (9 Dec 2026: was 3.1, too busy)
 SHOT_CYCLE = ("close_in", "pan_left", "close_rise", "push_in", "close_right", "pan_right")
 
 
@@ -489,11 +489,11 @@ def render(sb_path, out_path):
         fr = scenes[idx].frame(t)
         cut_prev = idx > 0 and t < scenes[idx].start + XF
         if idx + 1 < len(scenes) and t > scenes[idx].end - XF:  # first half of the transition
-            kind = sb["scenes"][idx + 1].get("trans") or TRANS[idx % len(TRANS)]
+            kind = TRANS[idx % len(TRANS)]
             k = 0.5 * (t - (scenes[idx].end - XF)) / XF
             fr = transition(kind, fr, scenes[idx + 1].frame(t), k)
         elif cut_prev:  # second half
-            kind = sb["scenes"][idx].get("trans") or TRANS[(idx - 1) % len(TRANS)]
+            kind = TRANS[(idx - 1) % len(TRANS)]
             k = 0.5 + 0.5 * (t - scenes[idx].start) / XF
             fr = transition(kind, scenes[idx - 1].frame(t), fr, k)
         fr = fr * VIG + GRAIN[n % 6]

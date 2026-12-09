@@ -78,7 +78,7 @@ Görevin `dates` listesindeki günleri planlamak. **Her gün 2 seri** yayınlan�
 **Her slot için şunları belirle:**
 - `topic`: bölümün olayı (yer + kişi + ne oldu)
 - `ana_soru`: bölümün cevapladığı tek soru
-- `beats`: olay zinciri, 4–6 halka, sırayla (geri dönüş yok); ana soruya hizmet etmeyen yan olay ve en fazla 3 isimli kişi. Her halkada neden → karar (kim, neden) → karşılık → sonuç. Sonucu belirleyen her kişi zincirde önceden görünür.
+- `beats`: olay zinciri, 3–5 halka (az olay, sakin tempo), sırayla (geri dönüş yok); ana soruya hizmet etmeyen yan olay ve en fazla 3 isimli kişi. Her halkada neden → karar (kim, neden) → karşılık → sonuç. Sonucu belirleyen her kişi zincirde önceden görünür.
 - `baglam`: girişte verilecek zemin: o zamanın ve yerin durumu, kahramanın kim olduğu ve neyle karşı karşıya olduğu (2–3 cümle). Bölüm olayın ortasından değil, bu zeminle başlar (9 Ara 2026, kullanıcı isteği). `sahne_ortasi` ve `sondan_basla` kanca/yapılarını seçme.
 - `quote`: kaynakta geçen söz ya da eylem varsa (zorunlu değil; uydurma yok)
 - `kesin_rivayet`: hangi bilgilerin kaynaklarca kesin, hangilerinin rivayet ya da tartışmalı olduğu

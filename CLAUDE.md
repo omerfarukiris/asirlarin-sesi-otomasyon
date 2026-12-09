@@ -104,3 +104,11 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Erkek sahabe: saygın stilize figür olabilir, **yüzü asla görünmez** (arkadan, uzak siluet, gölge, el/nesne yakın planı).
 - Kadın sahabe, ehl-i beyt kadınları, Hz. Meryem, peygamber hanımları/kızları: yalnızca amber ışık.
 - Kodun yeri: `config.SACRED_RULES`, `prompts/_ortak.md`, `gorsel_kontrol.md`, `dogrulayici.md`. Yayınlanmış videolara dokunulmaz.
+
+## Müzik içerik kuralı (9 Ara 2026, kullanıcı: "kesinlikle koyma")
+- İslami hikâyenin altında **Hristiyan/kilise havası** (Latince koro, hymn, org, Amen/Ave) ya da **yabancı dilde (Türkçe dışı, İslami olmayan) sözlü** parça kullanılmaz. Sözsüz mırıltı/vokaliz serbest; Türkçe ve Arapça İslami sözler serbest.
+- 9 Ara'da bütün onaylı parçalar Gemini'ye dinletildi (`soz_tarama` alanı): Roots And Wings, Vefa Sultan Zikir (Latince "Gloriosa, Benedictus, Amen"), Maghreb, Cathedrals Of Light, Battle Of Jagrane, Great Victory Will Be Ours engellendi; Aurora (elektro gitar/synth) kullanıcı beğenmedi, engellendi.
+- Yeni şarkılar `tools/muzik_ekle.py` analizinde aynı kontrolden geçer (`soz_yasak`), uymayan `approved: false` girer.
+
+## Tempo (9 Ara 2026, kullanıcı: "çok hızlı, bir anda her şey değişiyor")
+- Sahne her 8–10 sn'de bir (90 sn → ~10), sahne başına 2–3 cümle, 3–5 olay halkası. `render.py`: geçişler sadece yumuşak dissolve (`XF=0.45`), sahne içi kadraj değişimi 5,5 sn (`SHOT`). `SCRIPT_RULES = 2026-12-09-tempo`.
