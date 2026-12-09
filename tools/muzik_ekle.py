@@ -34,7 +34,9 @@ PROMPT = (
     '{"mood":"huzun|huzur|destan","tarz":"kısa tarif (çalgılar, vokal var mı)",'
     '"bolumler":[{"bas":saniye,"bit":saniye,"tur":"giriş|enstrümantal|mırıltı/koro|nakarat|sözlü kıta|çıkış","not":"kısa"}],'
     '"baslangiclar":[saniye,...],"sozlu":true|false,"diller":["..."],"dini_icerik":"yok|islami|hristiyan|diger",'
-    '"kilise_havasi":true|false}\n'
+    '"kilise_havasi":true|false,"uygun":true|false}\n'
+    "uygun: parça ağırlıkla ilahi/ney/ud/kanun/makam tınısında mı (Türk ya da Arap geleneksel)? Piyano, Batı orkestrası, "
+    "epik film müziği, gitar, synth, pop ya da Noel havası öndeyse false.\n"
     "sozlu: anlaşılır kelimeli şarkı sözü var mı (sözsüz mırıltı/vokaliz = false). kilise_havasi: Latince/Gregoryen "
     "koro, hymn, org, Amen/Hallelujah/Ave gibi kilise müziğini çağrıştıran bir şey var mı.\n"
     "baslangiclar: fon için en iyi 3-5 başlangıç noktası; önce sözsüz/enstrümantal ya da mırıltılı kısımlar, "
@@ -47,6 +49,8 @@ def soz_yasak(a):
     Turkish nor Islamic (owner, 9 Dec 2026: "kesinlikle koyma")."""
     if a.get("kilise_havasi") or a.get("dini_icerik") in ("hristiyan", "diger"):
         return "kilise/Hristiyan havası"
+    if a.get("uygun") is False:   # 9 Dec 2026 owner: only ilahi / ney / ud / makam music, no Western or Christmas feel
+        return "ilahi/ney tarzı değil"
     diller = {d.lower() for d in a.get("diller") or []}
     if a.get("sozlu") and not diller <= {"türkçe", "turkish", "tr"} and a.get("dini_icerik") != "islami":
         return "yabancı dilde söz: " + ", ".join(sorted(diller))

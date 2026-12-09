@@ -109,6 +109,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - İslami hikâyenin altında **Hristiyan/kilise havası** (Latince koro, hymn, org, Amen/Ave) ya da **yabancı dilde (Türkçe dışı, İslami olmayan) sözlü** parça kullanılmaz. Sözsüz mırıltı/vokaliz serbest; Türkçe ve Arapça İslami sözler serbest.
 - 9 Ara'da bütün onaylı parçalar Gemini'ye dinletildi (`soz_tarama` alanı): Roots And Wings, Vefa Sultan Zikir (Latince "Gloriosa, Benedictus, Amen"), Maghreb, Cathedrals Of Light, Battle Of Jagrane, Great Victory Will Be Ours engellendi; Aurora (elektro gitar/synth) kullanıcı beğenmedi, engellendi.
 - Yeni şarkılar `tools/muzik_ekle.py` analizinde aynı kontrolden geçer (`soz_yasak`), uymayan `approved: false` girer.
+- **Tarz (9 Ara 2026 gece, kullanıcı: "yabancı müzik kullanma, Noel müziği gibi olmasın; ilahi melodisi, ney gibi müzikler kullan"):** sadece ney/ud/kanun/ilahi/tasavvuf/makam tınısı. Piyano, Batı orkestrası, sinematik-epik, gitar, synth, pop çıkarıldı (`tarz_tarama` alanı; Divine Victory, The Last Pharaoh, Empire, Miracle, Gamzedeyim (gitar), Yedi Güzel Adam, Elif Dedim, Maula, الناس للناس, Taqsim Nahawand). Kalan 20 parçanın hepsi `priority: true`.
+- Müzik seviyesi `mix.BED_LUFS = -26` (önceden -30; kullanıcı "birazcık artır").
+- Ebu Hanife (10 Ara 12:00) müziği kullanıcı onayıyla Roots And Wings → Demedim Mi (ney/ud) yapıldı.
 
 ## Tempo (9 Ara 2026, kullanıcı: "çok hızlı, bir anda her şey değişiyor")
 - Sahne her 8–10 sn'de bir (90 sn → ~10), sahne başına 2–3 cümle, 3–5 olay halkası. `render.py`: geçişler sadece yumuşak dissolve (`XF=0.45`), sahne içi kadraj değişimi 5,5 sn (`SHOT`). `SCRIPT_RULES = 2026-12-09-tempo`.
