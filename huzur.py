@@ -995,34 +995,80 @@ def _yt_kayit(item_id, **kw):
     return r
 
 
+YT_ESKI_GUNLUK = 2   # older posts (before YT_BASLANGIC) go up oldest first, 2 series a day (owner, 9 Dec 2026)
+
+
+def _yt_sira():
+    """Videos to put on YouTube, in order: new posts first (as they air), then the older ones oldest series
+    first, part 1 first, at most YT_ESKI_GUNLUK series started per day."""
+    y = load_json(YOUTUBE, {})
+    pub = [i for i in load_json(QUEUE, []) if i.get("state") == "published" and not i.get("test") and i.get("media_id")]
+    yeni = sorted((i for i in pub if i.get("published_at", "") >= YT_BASLANGIC), key=lambda i: i.get("published_at", ""))
+    eski = [i for i in pub if i.get("published_at", "") < YT_BASLANGIC]
+    seriler = {}
+    for i in eski:
+        seriler.setdefault(i.get("series_id") or i["id"], []).append(i)
+    sira = sorted(seriler.values(), key=lambda g: min(i.get("published_at", "") for i in g))
+    bugun = now().date().isoformat()
+    basladi = {k for k, g in seriler.items() if any((y.get(i["id"], {}).get("yuklendi_at") or "")[:10] == bugun
+                                                      for i in g)}
+    secilen, yeni_seri = [], 0
+    for g in sira:
+        g = sorted(g, key=lambda i: int(i.get("part") or 1))
+        kalan = [i for i in g if not y.get(i["id"], {}).get("video_id")]
+        if not kalan:
+            continue
+        sid = g[0].get("series_id") or g[0]["id"]
+        if sid not in basladi:
+            if len(basladi) + yeni_seri >= YT_ESKI_GUNLUK:
+                break
+            yeni_seri += 1
+        secilen += kalan
+    return [i for i in yeni if not y.get(i["id"], {}).get("video_id")] + secilen
+
+
+def _yt_video(item):
+    """The file for YouTube: new posts use their stored copy; older posts (copy deleted after Instagram) are
+    taken from Instagram itself, so it is exactly the video that aired (never a neighbour's run folder)."""
+    if item.get("published_at", "") >= YT_BASLANGIC:
+        return local_video(item), False
+    from publish import instagram
+    out = RUNS / item["date"] / f"slot{item['slot']}" / f"{item['id']}__instagram.mp4"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    instagram.download(item["media_id"], out)
+    return str(out), True
+
+
 def youtube_sync(limit=4):
     """Every video published on Instagram also goes to the YouTube channel as a public Short, in the same order
-    (part 1 first). One record per video in data/youtube.json, shared with the other side before the upload,
-    so the cloud and the Mac never upload the same video twice. The stored video copy is deleted after it."""
+    (part 1 first); older posts follow 2 series a day. One record per video in data/youtube.json, shared with the
+    other side before the upload, so the cloud and the Mac never upload the same video twice."""
     if not youtube_hazir():
         return
     from publish import youtube
-    todo = sorted((i for i in load_json(QUEUE, []) if i.get("state") == "published" and not i.get("test")
-                   and i.get("published_at", "") >= YT_BASLANGIC), key=lambda i: i.get("published_at", ""))
-    todo = [i for i in todo if not load_json(YOUTUBE, {}).get(i["id"], {}).get("video_id")]
-    if not todo:
+    if not _yt_sira():
         return
     _veri("pull")
-    for item in todo:
+    for item in _yt_sira():
         if limit <= 0:
             break
         r = load_json(YOUTUBE, {}).get(item["id"], {})
         at = r.get("yukleniyor_at")
         if (r.get("video_id") or r.get("deneme", 0) >= YT_MAX_DENEME or r.get("sonraki", "") > now().isoformat()
                 or (at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=2))):
+            if not r.get("video_id") and r.get("deneme", 0) < YT_MAX_DENEME:
+                break   # keep series order: a part that is waiting holds back the next ones
             continue
-        _yt_kayit(item["id"], deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat())
+        _yt_kayit(item["id"], deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat(),
+                  eski=item.get("published_at", "") < YT_BASLANGIC)
         _veri("push")
         limit -= 1
+        gecici = False
         try:
-            src = local_video(item)
+            src, gecici = _yt_video(item)
             desc = item.get("caption", "").replace("profilde", "kanalda")
-            vid = youtube.upload(src, f"{item['title']} #Shorts", desc, privacy="public",
+            baslik = item["title"].removesuffix(" 1/1")
+            vid = youtube.upload(src, f"{baslik} #Shorts", desc, privacy="public",
                                  tags=["İslam tarihi", "tarih", "Osmanlı", "sahabe", "Asırların Sesi"])
         except Exception as e:  # noqa: BLE001
             r = _yt_kayit(item["id"], yukleniyor_at=None, hata=redact(str(e))[:300],
@@ -1031,11 +1077,14 @@ def youtube_sync(limit=4):
             log(f"youtube upload failed {item['id']} (try {r.get('deneme')}): {e}")
             if r.get("deneme", 0) >= YT_MAX_DENEME:
                 notify(f"🚨 YouTube'a {YT_MAX_DENEME} denemede yüklenemedi ({item['title']}): {redact(str(e))[:250]}")
-            continue
+            break
+        finally:
+            if gecici:
+                Path(src).unlink(missing_ok=True)
         _yt_kayit(item["id"], video_id=vid, url=f"https://youtube.com/shorts/{vid}", yukleniyor_at=None,
                   hata=None, yuklendi_at=now().isoformat())
         _veri("push")
-        if item.get("video_asset"):
+        if item.get("video_asset") and not gecici:
             asset_del(item["video_asset"])
         log(f"youtube {item['id']} -> https://youtube.com/shorts/{vid}")
         notify(f"▶️ YouTube'da: <b>{item['title']}</b>\nhttps://youtube.com/shorts/{vid}")

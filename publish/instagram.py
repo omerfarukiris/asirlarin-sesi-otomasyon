@@ -184,6 +184,21 @@ def publish(container_id):
     return {"media_id": mid, "permalink": info.get("permalink"), "timestamp": info.get("timestamp")}
 
 
+def download(media_id, out):
+    """Save a published Reel (our own) to `out` from its media_url."""
+    tok, _ = _env()
+    m = _check(requests.get(f"https://graph.facebook.com/{GV}/{media_id}",
+                            params={"fields": "media_url", "access_token": tok}, timeout=30))
+    tmp = Path(out).with_suffix(".part")
+    with requests.get(m["media_url"], stream=True, timeout=120) as r:
+        r.raise_for_status()
+        with open(tmp, "wb") as f:
+            for chunk in r.iter_content(1 << 20):
+                f.write(chunk)
+    tmp.replace(out)
+    return str(out)
+
+
 def copyright_check(media_id):
     """Instagram's own copyright scan of a published video: (status, matches) or (None, []) if not ready."""
     tok, _ = _env()

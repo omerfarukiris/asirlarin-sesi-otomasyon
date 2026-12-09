@@ -72,6 +72,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - YouTube açıkken Instagram yayınından sonra video asset'i silinmez; YouTube yüklemesinden sonra silinir.
   - Bulutta anahtarlar `YOUTUBE_CLIENT_JSON` / `YOUTUBE_REFRESH_TOKEN` secret'larında. Elle: `python huzur.py youtube [N]`.
   - İlk yüklemeler: Fatih ve Karadan Yürüyen Gemiler 1/2 ve 2/2.
+  - **Eski videolar (kullanıcı isteği, 9 Ara):** `YT_BASLANGIC` öncesi yayınlar en eskiden başlayarak **günde 2 seri** (`YT_ESKI_GUNLUK`) yüklenir; dosya Instagram'dan (`instagram.download`, media_url) indirilir, yüklemeden sonra silinir. 9 Ara'da Ebu Eyyub ve Ayn Calut yüklendi.
 - Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
 
 ## Bütçe (7 Ara 2026)
