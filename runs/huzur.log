@@ -687,3 +687,4 @@ Traceback (most recent call last):
 subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-05-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-05/slot1', '--clobber']' returned non-zero exit status 1.
 
 2026-12-10 02:52:29 youtube 2026-12-07-1 -> https://youtube.com/shorts/shxrj1pBAIo
+2026-12-10 02:52:35 youtube 2026-12-07-2 -> https://youtube.com/shorts/cT21tVkcceQ
