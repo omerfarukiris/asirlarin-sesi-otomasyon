@@ -598,3 +598,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 07:11:11 bank: voiced 2026-12-11 slot1 (İbnü'l-Heysem ve Nil'in Sırrı 1/2)
 2026-12-09 07:13:18 flow edit: Açılış: 'Karanlık bir oda' somut ama tehlike yok; 'dışarı çıkması yasak' bilgisi (göz altı, planda var) ikinci sahneye eklendi, yer olarak Kahire verildi.; Bağlaç testi: 'Peki' (2. sahne) ve 'Ama' (4. sahne) birlikte iki kez geçiyor; ikisi de çıkarıldı, bağlantı anlamla kuruldu.; Zincir testi: 3. sa
 2026-12-09 07:14:40 bank: voiced 2026-12-11 slot1p2 (İbnü'l-Heysem ve Nil'in Sırrı 2/2)
+2026-12-09 12:34:24 publish slot1: nothing approved
