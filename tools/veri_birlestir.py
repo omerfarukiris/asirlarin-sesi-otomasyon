@@ -7,6 +7,7 @@ Each dir holds copies of data/*.json (and data/music/embed.json). Rules:
 - tg_offset: the larger offset (never re-handle a Telegram button).
 - state / series / bank: union, OURS wins on the same key.
 - uretim: per video, the newer record wins; attempts = the larger count.
+- youtube: per video, a record with a YouTube video id always wins (never upload twice); else the newer.
 - spend: per month and kind, the larger number.
 - plan: the newest plan (made_at), then the one that reaches further.
 - music library: union by track; a track blocked (approved: false) on either side stays blocked.
@@ -61,6 +62,19 @@ def merge(ours, theirs):
         r["deneme"] = max(a.get("deneme", 0), b.get("deneme", 0))
         ur[k] = r
     out["uretim.json"] = ur
+
+    # YouTube uploads per queue id: once a side has the video id, that record wins (no second upload)
+    y1, y2 = load(ours, "youtube.json", {}), load(theirs, "youtube.json", {})
+    yt = {}
+    for k in set(y1) | set(y2):
+        a, b = y1.get(k, {}), y2.get(k, {})
+        if bool(a.get("video_id")) != bool(b.get("video_id")):
+            yt[k] = a if a.get("video_id") else b
+        else:
+            r = dict(a if a.get("guncel", "") >= b.get("guncel", "") else b)
+            r["deneme"] = max(a.get("deneme", 0), b.get("deneme", 0))
+            yt[k] = r
+    out["youtube.json"] = yt
 
     s1, s2 = load(ours, "spend.json", {}), load(theirs, "spend.json", {})
     spend = {}

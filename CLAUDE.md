@@ -66,7 +66,12 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - OAuth: External, **In production** (yenileme anahtarı 7 günde düşmez).
   - Ana sayfa ve gizlilik sayfası: https://omerfarukiris.github.io/asirlarin-sesi/ (herkese açık depo omerfarukiris/asirlarin-sesi).
 - **Anahtarlar:** `~/.config/huzur-notlar/youtube_client.json` + `youtube_token.json` (yenileme anahtarı; ASLA yazdırma). Yeniden izin: `python tools/youtube_yetki.py`, Huzur Notları hesabı seçilir.
-- **Denetim başvurusu 8 Ara 2026'da gönderildi** (yanıt huzurnotlari@gmail.com'a gelir; belgeler `docs/youtube_denetim/`). Yükleme modülü `publish/youtube.py` hazır ama otomasyona BAĞLI DEĞİL; onay gelince bağlanacak. Denetimsiz projeyle yüklenen videolar kalıcı GİZLİ kilitlenir → onaya kadar yükleme yapma, kopyaları sakla, onay gelince sırayla yükle.
+- **Denetim 9 Ara 2026 14:55'te onaylandı** (günde 100 yükleme). Belgeler `docs/youtube_denetim/`.
+- **Otomasyona bağlı (9 Ara 2026, kullanıcı isteği):** `huzur.youtube_sync()` her tick'te çalışır; Instagram'da yayınlanan her video (published_at ≥ `YT_BASLANGIC`) aynı sırayla YouTube'a **herkese açık** Short olarak yüklenir. Başlık `{title} #Shorts`, açıklama caption ("profilde" → "kanalda").
+  - Kayıt `data/youtube.json` (eşitlemede video_id'li kayıt kazanır → çift yükleme yok); yüklemeden önce kayıt diğer tarafa itilir, 2 saatlik kilit, en fazla 5 deneme, 30 dk arayla.
+  - YouTube açıkken Instagram yayınından sonra video asset'i silinmez; YouTube yüklemesinden sonra silinir.
+  - Bulutta anahtarlar `YOUTUBE_CLIENT_JSON` / `YOUTUBE_REFRESH_TOKEN` secret'larında. Elle: `python huzur.py youtube [N]`.
+  - İlk yüklemeler: Fatih ve Karadan Yürüyen Gemiler 1/2 ve 2/2.
 - Telifli müzik (Saad Bagdade, Can Atilla…) YouTube'da Content ID'ye takılır: para kazanmaya geçince telifsiz/lisanslı müzik gerekir.
 
 ## Bütçe (7 Ara 2026)

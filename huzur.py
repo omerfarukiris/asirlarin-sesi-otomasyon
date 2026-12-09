@@ -966,7 +966,7 @@ def _publish_item(q, item):
         save_json(QUEUE, q)
         log(f"publish failed (try {tries}): {e}")
         return
-    if item.get("video_asset"):
+    if item.get("video_asset") and not youtube_hazir():  # with YouTube on, the copy is kept for the upload
         asset_del(item["video_asset"])
     item.update(state="published", media_id=res["media_id"], permalink=res["permalink"],
                 published_at=now().isoformat())
@@ -974,6 +974,71 @@ def _publish_item(q, item):
     record_history(item)
     notify(f"✅ Yayında: <b>{item['title']}</b>\n{res['permalink']}")
     log(f"published {item['id']} -> {res['permalink']}")
+
+
+# ------------------------------------------------------------------ YouTube Shorts
+YOUTUBE = DATA / "youtube.json"
+YT_BASLANGIC = "2026-12-09T21:00"   # API audit approved 9 Dec 2026; only videos posted from then on go to YouTube
+YT_MAX_DENEME = 5
+
+
+def youtube_hazir():
+    from publish import youtube
+    return bool(os.environ.get("YOUTUBE_REFRESH_TOKEN")) or (youtube.CONF / "youtube_token.json").exists()
+
+
+def _yt_kayit(item_id, **kw):
+    y = load_json(YOUTUBE, {})
+    r = y.setdefault(item_id, {})
+    r.update(kw, guncel=now().isoformat())
+    save_json(YOUTUBE, y)
+    return r
+
+
+def youtube_sync(limit=4):
+    """Every video published on Instagram also goes to the YouTube channel as a public Short, in the same order
+    (part 1 first). One record per video in data/youtube.json, shared with the other side before the upload,
+    so the cloud and the Mac never upload the same video twice. The stored video copy is deleted after it."""
+    if not youtube_hazir():
+        return
+    from publish import youtube
+    todo = sorted((i for i in load_json(QUEUE, []) if i.get("state") == "published" and not i.get("test")
+                   and i.get("published_at", "") >= YT_BASLANGIC), key=lambda i: i.get("published_at", ""))
+    todo = [i for i in todo if not load_json(YOUTUBE, {}).get(i["id"], {}).get("video_id")]
+    if not todo:
+        return
+    _veri("pull")
+    for item in todo:
+        if limit <= 0:
+            break
+        r = load_json(YOUTUBE, {}).get(item["id"], {})
+        at = r.get("yukleniyor_at")
+        if (r.get("video_id") or r.get("deneme", 0) >= YT_MAX_DENEME or r.get("sonraki", "") > now().isoformat()
+                or (at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=2))):
+            continue
+        _yt_kayit(item["id"], deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat())
+        _veri("push")
+        limit -= 1
+        try:
+            src = local_video(item)
+            desc = item.get("caption", "").replace("profilde", "kanalda")
+            vid = youtube.upload(src, f"{item['title']} #Shorts", desc, privacy="public",
+                                 tags=["İslam tarihi", "tarih", "Osmanlı", "sahabe", "Asırların Sesi"])
+        except Exception as e:  # noqa: BLE001
+            r = _yt_kayit(item["id"], yukleniyor_at=None, hata=redact(str(e))[:300],
+                          sonraki=(now() + dt.timedelta(minutes=30)).isoformat())
+            _veri("push")
+            log(f"youtube upload failed {item['id']} (try {r.get('deneme')}): {e}")
+            if r.get("deneme", 0) >= YT_MAX_DENEME:
+                notify(f"🚨 YouTube'a {YT_MAX_DENEME} denemede yüklenemedi ({item['title']}): {redact(str(e))[:250]}")
+            continue
+        _yt_kayit(item["id"], video_id=vid, url=f"https://youtube.com/shorts/{vid}", yukleniyor_at=None,
+                  hata=None, yuklendi_at=now().isoformat())
+        _veri("push")
+        if item.get("video_asset"):
+            asset_del(item["video_asset"])
+        log(f"youtube {item['id']} -> https://youtube.com/shorts/{vid}")
+        notify(f"▶️ YouTube'da: <b>{item['title']}</b>\nhttps://youtube.com/shorts/{vid}")
 
 
 def copyright_watch():
@@ -1429,6 +1494,12 @@ def tick():
     except Exception as e:  # noqa: BLE001
         log(f"copyright watch failed: {e}")
 
+    # 3d) YouTube Shorts: every new Instagram post also goes to the YouTube channel
+    try:
+        youtube_sync()
+    except Exception as e:  # noqa: BLE001
+        log(f"youtube sync failed: {e}")
+
     # 4) analytics once a day after 22:00 (or the next time the Mac is on)
     if st.get("analytics") != today and t.hour >= 22 or st.get("analytics", "") < (t.date() - dt.timedelta(days=1)).isoformat():
         st["analytics"] = today
@@ -1654,6 +1725,7 @@ def main():
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
         "kodtest": kod_test,
+        "youtube": lambda: youtube_sync(int(a.arg) if a.arg else 4),
     }
     if a.cmd not in cmds:
         ap.error("bilinmeyen komut")
