@@ -660,4 +660,13 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 22:06:19 youtube 2026-12-06-2 -> https://youtube.com/shorts/DLpgSO1HXww
 2026-12-09 22:06:34 youtube 2026-12-05-1 -> https://youtube.com/shorts/aCZ0drC1V84
 2026-12-09 22:06:51 youtube 2026-12-06-1 -> https://youtube.com/shorts/vwvGChbZZFg
-2026-12-09 23:30:57 analytics: 14 videos
+2026-12-09 22:17:02 flow edit: Rivayet ayrımı eksik: atı denize sürme de rivayet (plan: 'Rivayet: atını denize sürmesi'), ama kesinmiş gibi yazılmıştı. 'Rivayete göre' bu cümleye taşındı, duadan önce 'Sonra' ile bağlandı. Böylece metinde tek 'rivayete göre' kaldı.; Sebep eksik: Muâviye'nin Ukbe'yi neden görevden aldığı planda ve 
+2026-12-09 22:30:22 flow edit: Giriş testi geçiyor: zaman-yer görüntüsü (okyanus kıyısı), dönem ve durum (orduların batıya ilerleyişi), kahraman (Ukbe, Kayrevan'ın kurucusu) ve merak cümlesi sırayla veriliyor; olay ondan sonra başlıyor.; Bağlaç testi: 'Peki' iki kez geçiyordu (4. ve son sahne); 4. sahnedeki çıkarıldı, kapanıştaki
+2026-12-09 23:11:28 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
+2026-12-09 23:12:35 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
+2026-12-09 23:15:13 flow edit: İki rivayet kalıbı var ('Rivayete göre' ve 'Kaynaklara göre'). İkincisi 'Aklından şu geçiyor' yapıldı. Eski yapılarla ilgili düşünce İbnü'l-Kıftî'den geliyor; uydurma değil.; Yer adları sınırı aşıyordu: Mısır, Nil ve Asvan. Asvan 'güneyde, nehrin kayalardan köpürerek indiği yer' diye anlatıldı.; Ned
+2026-12-09 23:16:50 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-09 23:17:15 yedek tetikleme (son çalıştırma 4792s önce)
+2026-12-09 23:30:24 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
+2026-12-09 23:32:37 flow edit: "Rivayete göre" iki kez geçiyor (2. ve 3. sahne), 6. sahnede de "Kaynaklara göre" var. Rivayet ibaresi sadece 2. sahnede kaldı. Hikâyenin geri kalanı aynı rivayetin devamı olarak anlatılıyor, caption'da da kaynak belirtiliyor.; "Kaynaklara göre" yazı diline ait bir kalıp. Çıkarıldı. Eski yapılar kar
+2026-12-09 23:34:29 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)

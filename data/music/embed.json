@@ -11,7 +11,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "2331915213559269",
@@ -26,7 +33,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "2327166300652782",
@@ -41,7 +55,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "658899457775904",
@@ -56,7 +77,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "315821023972649",
@@ -70,7 +98,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "2173805929555185",
@@ -85,7 +120,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "2326751167583028",
@@ -99,7 +141,16 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Türkçe"
+   ],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "Oy Leyla, Leyla"
+  }
  },
  {
   "audio_id": "1091586699039129",
@@ -119,14 +170,24 @@
   "mood": "huzun",
   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
+  "approved": false,
   "n": 1,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "kilise/Hristiyan havası (Gemini: dine mono)"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Bilinmeyen"
+   ],
+   "dini_icerik": "hristiyan",
+   "kilise_havasi": true,
+   "anlasilan_sozler": "dine mono"
+  }
  },
  {
   "audio_id": "1941675846329817",
@@ -164,7 +225,16 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Arapça"
+   ],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "Moula ya salli wa sallim"
+  }
  },
  {
   "audio_id": "u-saad-bagdade",
@@ -230,7 +300,16 @@
   "length": 149,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "ar"
+   ],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "سيد أحمد الرفاعي يا الله"
+  }
  },
  {
   "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
@@ -296,7 +375,14 @@
   "length": 157,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-feat-sufism-home",
@@ -356,7 +442,16 @@
   "length": 368,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Arapça"
+   ],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "Sayyid Ahmad Rifa'i, Allah Allah"
+  }
  },
  {
   "audio_id": "u-elif-dedim-kurtlar-vadisi",
@@ -404,7 +499,16 @@
   "length": 295,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Türkçe"
+   ],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "Elif dedim dedim aman, güz senden nedir aman, kuşlar konar dalıma aman, yetiş ana yetiş baba"
+  }
  },
  {
   "audio_id": "u-bars-manco-gulpembe",
@@ -557,7 +661,14 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "1887807918199300",
@@ -651,7 +762,14 @@
   "length": 102,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
@@ -700,7 +818,14 @@
   "length": 282,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
@@ -761,7 +886,14 @@
   "length": 202,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
@@ -814,7 +946,14 @@
   "length": 115,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
@@ -868,7 +1007,14 @@
   "length": 149,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-gamzedeyim-deva-bulmam-ud",
@@ -930,7 +1076,14 @@
   "length": 228,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-yedi-guzel-adam-ozlem-enstrumantal",
@@ -978,7 +1131,14 @@
   "length": 145,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
@@ -1033,7 +1193,14 @@
   "length": 184,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-vefa-sultan-dizi-muzikleri-zikir",
@@ -1069,7 +1236,21 @@
   "length": 165,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": false,
+  "blocked": {
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "kilise/Hristiyan havası (Gemini: Gloriosa, Benedictus, Amen)"
+  },
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Latince"
+   ],
+   "dini_icerik": "hristiyan",
+   "kilise_havasi": true,
+   "anlasilan_sozler": "Gloriosa, Benedictus, Amen"
+  }
  },
  {
   "audio_id": "u-maula-the-protector-rex-al-amin-copyrigh",
@@ -1136,7 +1317,14 @@
   "length": 175,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "u-keskin-bcak-fon-muzigi",
@@ -1163,7 +1351,14 @@
   "length": 51,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "1017089285370465",
@@ -1175,9 +1370,23 @@
   ],
   "length": 276,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "blocked": {
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "yabancı dilde söz (Gemini: Arapça vokal icrası)"
+  },
+  "soz_tarama": {
+   "sozlu": true,
+   "diller": [
+    "Arapça"
+   ],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": "Arapça vokal icrası"
+  }
  },
  {
   "audio_id": "633129632447362",
@@ -1191,7 +1400,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "2536578916631704",
@@ -1205,7 +1421,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "540038253374475",
@@ -1219,7 +1442,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "1124892139286271",
@@ -1231,9 +1461,21 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "blocked": {
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "kilise/Hristiyan havası (Gemini: hristiyan)"
+  },
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "hristiyan",
+   "kilise_havasi": true,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "471120923650418",
@@ -1245,9 +1487,21 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "blocked": {
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "kilise/Hristiyan havası (Gemini: hristiyan)"
+  },
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "hristiyan",
+   "kilise_havasi": true,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "177772883630310",
@@ -1259,9 +1513,21 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "blocked": {
+   "at": "2026-12-09T23:34:25.364559+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "kilise/Hristiyan havası (Gemini: hristiyan)"
+  },
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "hristiyan",
+   "kilise_havasi": true,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "928233038274848",
@@ -1275,7 +1541,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "718752731950127",
@@ -1289,7 +1562,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "1150396202794066",
@@ -1303,7 +1583,14 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  },
  {
   "audio_id": "1255021938307940",
@@ -1315,9 +1602,13 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "blocked": {
+   "at": "2026-12-09T23:30:19.884458+03:00",
+   "why": "kullanıcı 9 Ara: arkadaki müzik kötü (elektro gitar/synth)"
+  }
  },
  {
   "audio_id": "420496875230273",
@@ -1331,6 +1622,13 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00"
+  "onay_at": "2026-12-08T20:15:00+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  }
  }
 ]
