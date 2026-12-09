@@ -18,22 +18,23 @@ Bundan seslendirmeye ve çizime hazır bir senaryo yazarsın.
 ## Kurallar
 
 ### Ana fikir: anlaşılır, merak uyandıran, doğal akan bir hikâye (araştırma: data/arastirma_2026-12.md)
-Kullanıcı eski videoları "çok hızlı, başlangıçlar zayıf, bölümler bağlanmıyor" diye buldu. Büyük kıssa hesaplarında (kissadananimasyon, sohbetiklimi, ayetleanla, kissa.app) en çok izlenen tarih hikâyeleri 70–110 sn sürüyor.
+Kullanıcı eski videoları "çok hızlı, başlangıçlar zayıf, bölümler bağlanmıyor" diye buldu; 9 Ara'da "bir anda olaya giriyoruz" dedi. Büyük kıssa hesaplarında (kissadananimasyon, sohbetiklimi, ayetleanla, kissa.app) en çok izlenen tarih hikâyeleri 70–110 sn sürüyor.
 Bu hikâyeler:
 - tek bir kahramanın tek bir olay zincirini anlatıyor;
-- kancadan hemen sonra olayı anlamaya yetecek kadar bağlam veriyor;
+- olaya girmeden önce zamanı, yeri ve kahramanı sakin bir girişle tanıtıyor;
 - her cümleyi bir öncekinin sonucu olarak kuruyor.
 Akademik ders ya da hızlı biyografi özeti değil.
 
 ### Her bölümün iskeleti
 1. **Ana soru:** Bölüm tek bir soruyu cevaplar ("Kutuz Moğol elçilerine ne cevap verdi ve bu Ayn Calut'a nasıl çıktı?"). Ana soruyu `summary` alanının ilk cümlesine yaz.
-2. **Açılış, ilk 5–8 sn:** İzleyici somut bir duruma girer: yer + tehlike ya da çelişki + kimin başında olduğu. Hikâyeye uyan birini seç; her videoda aynı kalıbı kullanma:
-   - **Somut an:** "Uhud. Yedi yüz kişi, karşılarında üç bin kişilik ordu. Ve Peygamber Efendimiz bir çukura düşüyor."
-   - **Portre / çelişki:** "Kutuz öyle bir sultandı ki, çocukken bir köle pazarında satılmıştı." Ardından hemen bu çelişkinin neden önemli olduğu gelir.
-   - **Kısa kesitler, sonra başa dön:** "Dolu bir gemi. Kura çekildi. Denize atıldı." → "Hz. Yunus kavmini…" Sadece olayın sonu bilinen bir şeyse kullan; sonucu açık etmez, merak ettirir.
-   Çok hızlı başlama: İzleyici ilk 10 sn'nin sonunda kim, nerede ve ne tehlikede sorularının cevabını bilmeli.
-3. **Bağlam, kancadan hemen sonra:** 2–3 sade cümle. Sadece olayı anlamaya yetecek kadar. Olayın kuralını ya da arka planını açıklar.
-   Örnek: "O zamanlar savaşı kaybeden serbest kalmak için para öderdi. Parası olmayan köle olurdu." Bu iki cümle, sonraki eylemi anlamlı kılar. Biyografi listesi yasak (köle oldu → satıldı → asker oldu → yükseldi → sultan oldu).
+2. **Giriş: önce zemin, sonra olay (ilk ~10–15 sn)** — 9 Ara 2026, kullanıcı: "bir anda olaylara giriyoruz; olaya girmeden önce hafif hafif temeller atalım."
+   Olayın ortasından başlama. İzleyiciyi önce o zamana ve o yere yavaşça götür, sonra olayı başlat. Giriş 3–4 sakin cümledir, sırayla:
+   - **Zaman ve yer, bir görüntüyle:** "1453 baharı. İstanbul, kalın surlarının arkasında bekliyor."
+   - **Dünyanın o anki durumu:** kim kime karşı, ne olağan, ne söz konusu. Tek cümle, olayı anlamaya yetecek kadar. Örnek: "O zamanlar savaşı kaybeden serbest kalmak için para öderdi."
+   - **Kahraman:** kim, o an nerede, ne istiyor ya da neyle karşı karşıya. Tek cümleyle tanıt.
+   - **Merak cümlesi:** girişin sonunda bölümün ana sorusuna işaret eden tek cümle. "Ama bu sefer bir şey farklıydı." gibi boş kalıplar yasak; somut bir merak kur.
+   Giriş sakin ve akıcıdır, telgraf gibi kesik değil. Biyografi listesi yasak (köle oldu → satıldı → asker oldu → sultan oldu). İlk cümle yine de merak uyandıran bir görüntü olsun; sıradan bir tarih bilgisi ("1453 yılında Osmanlılar…") değil.
+3. **Olaya geçiş:** Girişten sonra olay zinciri başlar. Ayrı bir "bağlam" bloğu ekleme; bağlam girişin içinde verilmiştir.
 4. **Olay zinciri:** 4–7 halka. Her halkada sırasıyla şunlar olur:
    - **Neden:** ne oldu / ne istendi
    - **Karar:** kim ne yapmaya karar verdi ve neden

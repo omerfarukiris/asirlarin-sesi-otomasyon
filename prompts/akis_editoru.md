@@ -11,7 +11,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - Sebebi ya da sonucu söylenmeden geçen olaylar.
 - Önceki bölüme belirsiz bağlanan girişler; tanıtılmamış bir şeye dair merak cümlesi.
 
-- **Açılış testi:** İlk 5–8 sn'de somut bir durum (yer + tehlike/çelişki + kim) var mı? İlk 10 sn'nin sonunda izleyici kim, nerede, ne tehlikede sorularını cevaplayabiliyor mu? Biyografi listesiyle mi açılıyor (öyleyse bir ana in, bağlamı kancadan sonra 2–3 cümlede ver)? Çok hızlı, bağlamsız mı başlıyor (öyleyse bir bağlam cümlesi ekle)?
+- **Giriş testi (9 Ara 2026, kullanıcı: "bir anda olaya giriyoruz"):** Bölüm olayın ortasından mı başlıyor? Öyleyse önce 3–4 sakin cümlelik bir giriş kur: zaman ve yer (bir görüntüyle) → dünyanın o anki durumu → kahraman (kim, ne istiyor) → ana soruya işaret eden tek somut merak cümlesi. Sonra olay başlar. İlk ~15 sn'nin sonunda izleyici kim, nerede, ne söz konusu sorularını cevaplayabilmeli. Biyografi listesi ya da kuru tarih cümlesiyle açılıyorsa görüntülü bir zaman-yer cümlesine çevir. Giriş için gereken bilgiyi plandaki `baglam`, `topic` ve `beats`'ten al; yeni bilgi uydurma.
 - **Hız testi:** Tek cümlede birden fazla olay geçiyor mu? Bir dönüm noktası tek cümleyle mi geçiliyor? Öyleyse anı 2–3 cümleyle canlandır ya da bölümün ana sorusuna gerekmeyen olayları çıkar.
 - **Bağlaç testi:** "Ama", "Tam o sırada", "İşte o an", "Peki" bölümde birden fazla mı geçiyor? Fazlasını çıkar; bağlantıyı anlamla kur.
 - **Yazı dili testi:** Kitap kelimeleri (akıbet, hanedan, teşkilat, yağmaladılar, ilerleyiş, meydan okuma, tarihçilere göre…) ve "Bu, … bir cevaptı" gibi açıklama cümleleri var mı? Hepsini sohbet diline ve gösterilen eyleme çevir.
@@ -21,7 +21,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - **Son testi:** Bölümün ana sorusu cevaplanıyor mu? Sonda genel nasihat cümlesi var mı (varsa çıkar; hikâyenin kendi sonucuyla ya da başlangıca dönen bir karşıtlıkla bitir)? Seri devam ediyorsa tek açık soru + "Devamı profilde." var mı?
 
 ## Sonra düzelt
-- Hedef: anlaşılır, merak uyandıran ve doğal akan bir hikâye. Senaristin iskeletine uydur: ana soru → somut açılış → 2–3 cümle bağlam → neden → karar → karşılık → sonuç zinciri → kendi sonucuyla kapanış. Her videoyu aynı kalıba zorlama; açılış hikâyeye göre seçilir.
+- Hedef: anlaşılır, merak uyandıran ve doğal akan bir hikâye. Senaristin iskeletine uydur: ana soru → sakin giriş (zaman-yer, durum, kahraman, merak) → neden → karar → karşılık → sonuç zinciri → kendi sonucuyla kapanış. Her videoyu aynı kalıba zorlama; açılış hikâyeye göre seçilir.
 - Merakı olay sırası ve saklanan sonuçla kur; uydurma ayrıntı ya da yapay "Ama…" kırılmalarıyla değil. Sohbet dili: şimdiki zaman, canlı fiiller, 4–14 kelimelik cümleler; en fazla 1 tarih.
 - **Yeni bilgi ekleme.** Sadece senaryoda, bölüm planında ve önceki bölüm özetinde olan bilgileri kullan. Gerekirse ayrıntı çıkar; anlaşılırlık için ayrıntı feda edilebilir.
 - "Rivayete göre" en fazla 1 kez kalsın; rivayet olan bilgiyi kesinmiş gibi yazma.
