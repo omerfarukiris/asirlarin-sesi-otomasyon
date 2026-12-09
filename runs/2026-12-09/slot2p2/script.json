@@ -1,21 +1,20 @@
 {
- "title": "SAÇLARIM KADAR CANIM",
+ "title": "GEMİLER KARADAN YÜRÜDÜ",
  "badge": "BÖLÜM 2/2",
- "hook_type": "duygusal_an",
- "structure": "soru_kancasi",
- "palette": "kizil_savas",
- "mood": "umut",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Bakır bir kazan kaynıyor. Buharı tavana kadar vuruyor. Bizans kralı, esir Abdullah bin Huzâfe'yi bu kazanın önüne getirtiyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, interior of a dark Byzantine stone throne hall at night, a huge hammered copper cauldron in the center boiling violently over a roaring fire, thick white steam rising up to the vaulted ceiling, deep crimson and ember-orange palette with charcoal shadows, on the right a Byzantine king in a purple robe and golden crown sitting on a raised throne seen from behind, face not visible, armored guards with spears standing in the shadows seen from behind, faces not visible, to the left of the cauldron a small soft warm amber glowing light floating at human height, with simple iron chains lying on the floor beside it, flickering firelight on marble columns and hanging bronze lamps, wide shot, slightly low camera angle, no text, no letters",
+   "narration": "[calm] Yirmi iki Nisan sabahı, Haliç. Durgun suyun üstünde ince bir sis var.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dawn over the Golden Horn in 1453, thick soft mist on still water, a row of Ottoman galleys with furled crimson and gold sails emerging from the fog inside the harbor, on the right the tall stone Byzantine sea walls of Constantinople with towers, small Byzantine watchmen on the battlements seen from behind, face not visible, pointing toward the ships, at the far harbor mouth a heavy iron chain on wooden floats stretched across the water toward Galata tower on the opposite hills, golden sunrise light breaking through mist, palette of warm gold, amber, soft peach and deep blue shadows, wide cinematic angle from above the water, no text, no letters, no writing on flags",
    "motion": "push_in",
    "focus": [
-    0.5,
+    0.45,
     0.5
    ],
    "fx": [
-    "embers",
     "mist"
    ],
    "lights": [],
@@ -23,146 +22,19 @@
    "veo_prompt": "",
    "image": "s1.png",
    "vurgu": [
-    "kazan"
+    "sis"
    ],
-   "headline": "BİZANS | KAYNAYAN KAZAN",
-   "accent": "red"
-  },
-  {
-   "narration": "Abdullah, Hz. Ömer'in ordusundan esir düşmüş bir sahabi. Kral onu ne malla ne de oklarla dininden döndürebildi.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.25,
-    0.55
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "esir"
-   ],
-   "headline": "",
+   "headline": "1453 | HALİÇ'TE SİS",
    "accent": "gold"
   },
   {
-   "narration": "Rivayete göre önce Müslüman esirlerden biri kazana atılıyor. Abdullah bunu kendi gözleriyle görüyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "fx": [
-    "mist",
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "[pause] Sıra Abdullah'a geliyor. Askerler onu kaynayan kazana doğru götürüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a narrow torch-lit stone corridor of a Byzantine palace, two armored Byzantine guards with spears and red cloaks walking away from the viewer, seen from behind, faces not visible, between them a small soft warm amber glowing light floating at human height, at the far end of the corridor an archway glowing intense orange-red from a fire, white steam spilling through the arch, deep crimson, ember orange and dark charcoal palette, long shadows on the stone floor, iron wall torches, medium wide shot from behind at eye level, no text, no letters",
-   "motion": "pan_right",
-   "focus": [
-    0.5,
-    0.45
-   ],
-   "fx": [
-    "embers",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "vurgu": [],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "[sad] Ve Abdullah ağlamaya başlıyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "vurgu": [
-    "ağlamaya"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kral onu hemen geri çağırtıyor. Sonunda kırıldığını, dininden döneceğini sanıyor.",
+   "narration": "Surlardaki Bizans nöbetçileri gözlerine inanamıyor. Limanın içinde Osmanlı gemileri duruyor.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_right",
    "focus": [
     0.78,
-    0.4
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "kırıldığını"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Neden ağladığını soruyor. Abdullah'ın cevabı bambaşka. Ölümden korktuğu için ağlamıyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "vurgu": [],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "[whispers] \"Bir canım var, o da bu kazanda gidecek. Keşke saçlarım kadar canım olsaydı, hepsi Allah yolunda gitseydi.\"",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.27,
-    0.5
+    0.3
    ],
    "fx": [
     "mist"
@@ -172,18 +44,144 @@
    "veo_prompt": "",
    "image": "s1.png",
    "vurgu": [
-    "saçlarım kadar"
+    "Osmanlı gemileri"
    ],
-   "headline": "KEŞKE | SAÇLARIM KADAR",
+   "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Kral, ölümle korkutamadığı bu adamdan son bir şey istiyor: \"Başımı öp, seni serbest bırakayım.\"",
+   "narration": "Oysa limanın ağzındaki zincir yerinde. Hiçbir gemi denizden içeri girmemiş.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
-    0.75,
+    0.2,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "zincir"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Fatih iki haftadır İstanbul'u kuşatıyor. Bizans'ın askeri bütün surlara yetmiyor. Haliç'i az askerle bırakmışlar, çünkü zincir orayı koruyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.82,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "az askerle"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Peki gemiler nereden geldi? [pause] Karadan.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Karadan."
+   ],
+   "headline": "GEMİLER | KARADAN",
+   "accent": "gold"
+  },
+  {
+   "narration": "Fatih, Tophane kıyısından Galata'nın arkasındaki tepeye kalaslar döşetiyor. Kalaslar yağlanıyor ki gemiler üstünden kaysın.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, night on a steep wooded hillside behind Galata in 1453, a long track of greased wooden planks laid up the slope glistening in torchlight, a large Ottoman galley on a wooden sledge being hauled uphill with thick ropes by teams of oxen and many soldiers seen from behind, faces not visible, the galley's sails unfurled catching the wind, torches and small fires along the path, on a ridge at the top a young sultan on horseback in a white turban and kaftan seen from behind, face not visible, watching the work, distant view of the Bosphorus water below, palette of warm gold, amber torchlight, deep indigo night, low angle looking up the hill, no text, no letters, no writing on flags",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.6
+    ],
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.65,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kalaslar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Gemiler kızaklara alınıyor. Öküzler ve askerler, halatlarla onları tepeye çekiyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.7
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kızaklara"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre yelkenler açık, iş de tek gecede bitiyor. Gemiler sanki karada yüzüyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
     0.35
    ],
    "fx": [
@@ -192,106 +190,85 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
+   "image": "s6.png",
    "vurgu": [
-    "Başımı öp"
+    "tek gecede"
    ],
    "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Abdullah bir şart koyuyor: \"Bütün Müslüman esirleri de bırakırsan.\" Kral kabul ediyor.",
-   "reuse": 1,
+   "narration": "Tepeyi aşan gemiler, Kasımpaşa tarafında birer birer Haliç'e iniyor.",
+   "reuse": 6,
    "image_prompt": "",
-   "motion": "close_rise",
+   "motion": "close_left",
    "focus": [
-    0.3,
-    0.7
+    0.75,
+    0.2
    ],
    "fx": [
-    "dust"
+    "embers"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.65,
+     0.35
+    ]
+   ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "şart"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Abdullah kralın başını öpüyor. Seksen esir onunla birlikte zindandan çıkıyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.6,
-    0.4
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s4.png",
-   "vurgu": [
-    "Seksen esir"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Esirler Medine'ye ulaşıyor. Hz. Ömer olanları dinliyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, the simple mud-brick gate of seventh-century Medina at sunset, a long line of tired freed men in plain robes walking through the gate seen from behind, faces not visible, palm trees and low earthen houses beyond, warm red-orange sky fading to deep crimson, dust in the golden air, in the foreground near the gate two small soft warm amber glowing lights floating side by side at human height, a simple wooden walking staff leaning against the gate wall near one of them, wide shot at eye level, no text, no letters",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s12.png",
+   "image": "s6.png",
    "vurgu": [],
    "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Ayağa kalkıp diyor ki: \"Her Müslümana düşen, Abdullah bin Huzâfe'nin başını öpmektir. Önce ben öpüyorum.\"",
-   "reuse": 12,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "[excited] Yetmiş kadar gemi artık zincirin ardında.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, bright late morning over the Golden Horn in 1453, a large Ottoman fleet of around seventy galleys with crimson and gold sails anchored inside the harbor, oars resting on calm water, on the far shore the long Byzantine sea walls of Constantinople with a thin, scattered line of tiny defenders on the battlements seen from behind, faces not visible, Hagia Sophia dome faintly visible in the distance on the hill, green hills of Kasımpaşa in the foreground left, gulls in the sky, palette of warm gold, sunlit amber, soft teal water and pale blue sky, high wide aerial angle, no text, no letters, no writing on flags",
+   "motion": "pull_out",
    "focus": [
-    0.45,
-    0.65
+    0.5,
+    0.5
    ],
-   "fx": [
-    "dust"
-   ],
+   "fx": [],
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png",
+   "image": "s10.png",
    "vurgu": [
-    "Önce ben"
+    "Yetmiş"
    ],
    "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Esirler için bir düşmanın başını öpen adamın başını, şimdi halife öpüyor.",
-   "reuse": 12,
+   "narration": "Bu hamle Bizans'a pahalıya patlıyor. Artık Haliç surlarını da savunmak zorundalar.",
+   "reuse": 10,
    "image_prompt": "",
-   "motion": "close_rise",
+   "motion": "close_right",
    "focus": [
-    0.5,
+    0.75,
     0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "pahalıya"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Zaten az olan askerlerini bölüyorlar. Kara surlarındaki savunma her gün biraz daha inceliyor.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.8,
+    0.3
    ],
    "fx": [
     "dust"
@@ -299,38 +276,76 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s12.png",
+   "image": "s10.png",
    "vurgu": [
-    "halife"
+    "bölüyorlar"
    ],
-   "headline": "BAŞINI | HALİFE ÖPÜYOR",
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kuşatmanın dengesi bu adımla değişmeye başlıyor. Beş haftadan biraz sonra şehir düşüyor.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "düşüyor"
+   ],
+   "headline": "ŞEHİR | DÜŞÜYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Zincir hiç kırılmadı. [whispers] Gemiler onu denizden değil, tepeden aştı.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.2,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "tepeden"
+   ],
+   "headline": "",
    "accent": "gold"
   }
  ],
- "caption": "Kaynayan bir kazanın önünde ağlayan bir esir, Bizans kralını nasıl yendi?\n\nHz. Ömer döneminde Bizans'a esir düşen sahabi Abdullah bin Huzâfe, ölüm tehdidi karşısında dininden dönmedi. Rivayete göre kral, sonunda başını öpmesi karşılığında onu serbest bırakmayı teklif etti; Abdullah bütün Müslüman esirlerin de bırakılmasını şart koştu. Medine'de Hz. Ömer de onun başını öptü.\n\nSeri: Abdullah bin Huzâfe ve Bizans Kralı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #abdullahbinhuzafe #hzömer #bizans #tarih #asırlarınsesi #reels",
+ "caption": "Zincir yerinde dururken Osmanlı gemileri Haliç'e nasıl girdi?\n\n22 Nisan 1453'te Fatih Sultan Mehmed, yetmiş kadar gemiyi Galata'nın arkasındaki tepeden yağlı kalaslar üzerinde karadan geçirip Haliç'e indirdi. Bizans, zincirle güvende sandığı Haliç surlarını da savunmak zorunda kaldı ve zaten az olan askerini böldü. İstanbul 29 Mayıs 1453'te fethedildi.\n\nSeri: Fatih ve Karadan Yürüyen Gemiler — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmet #istanbulunfethi #1453 #haliç #osmanlı #islamtarihi #tarih #asırlarınsesi",
  "sources": [
-  "İbn Asâkir, Târîhu Medîneti Dımaşk, Abdullah b. Huzâfe maddesi (kazan kıssası ve Hz. Ömer'in sözü: 'Her Müslümana düşen, Abdullah bin Huzâfe'nin başını öpmektir. Önce ben öpüyorum.')",
-  "İbn Hacer el-Askalânî, el-İsâbe fî temyîzi's-sahâbe, Abdullah b. Huzâfe es-Sehmî maddesi",
-  "Zehebî, Siyeru a'lâmi'n-nübelâ, Abdullah b. Huzâfe maddesi (seksen esir rivayeti)",
-  "TDV İslâm Ansiklopedisi, 'Abdullah b. Huzâfe' maddesi (esir sayısı seksen veya yüz)"
+  "TDV İslâm Ansiklopedisi, 'İstanbul (Fetih)' ve 'Mehmed II' maddeleri",
+  "Kritovulos, Tarih-i Sultan Mehmed Han-ı Sânî",
+  "Nicolò Barbaro, Konstantinopolis Kuşatması Günlüğü (1453)",
+  "İstanbul Tarihi (istanbultarihi.ist), 'The Final Siege and Fall of Constantinople (1453)'"
  ],
- "summary": "Ana soru: Abdullah kazanın önünde neden ağladı? Rivayete göre kral, Abdullah'ın gözü önünde bir Müslüman esiri kaynayan kazana attırıyor. Sıra Abdullah'a geldiğinde Abdullah ağlıyor. Kral onu kırıldı sanıp geri çağırıyor ve neden ağladığını soruyor. Abdullah ölümden korktuğu için değil, Allah yolunda verecek tek canı olduğu için ağladığını söylüyor. Kralın 'başımı öp, seni bırakayım' teklifini bütün Müslüman esirlerin de bırakılması şartıyla kabul ediyor; seksen esir onunla birlikte serbest kalıyor. Medine'de Hz. Ömer onun başını öpüyor. Seri burada kapanıyor.",
+ "summary": "Ana soru: Gemiler bir gecede tepeyi nasıl aştı ve bu Bizans'a neye mal oldu? 22 Nisan sabahı Bizans nöbetçileri, limanın ağzındaki zincir yerindeyken Haliç'in içinde Osmanlı gemilerini görüyor. İki haftadır süren kuşatmada Bizans, Haliç'i zincire güvenip az askerle bırakmıştı. Fatih, Tophane kıyısından Galata'nın arkasındaki tepeye yağlı kalaslar döşetmiş; gemiler kızaklarda öküz ve insan gücüyle çekilip Kasımpaşa tarafında Haliç'e indirilmiştir (rivayete göre yelkenler açık, iş tek gecede). Yetmiş kadar gemi zincirin ardına geçince Bizans Haliç surlarını da savunmak için az olan askerini bölüyor; kuşatmanın dengesi değişiyor ve şehir beş haftadan biraz sonra düşüyor. Zincir hiç kırılmadan, tepeden aşılmış oluyor.",
  "_factcheck": {
-  "changes": [
-   "Değişiklik gerekmedi. Kazan kıssası, Abdullah'ın 'saçlarım kadar canım' sözü, kralın 'başımı öp' teklifi, bütün esirlerin bırakılması şartı ve Hz. Ömer'in kalkıp onun başını öpmesi kaynaklarla uyumlu. Kazan ayrıntısı bütün kaynaklarda geçmiyor; bu yüzden 3. sahnedeki 'Rivayete göre' ifadesi yeterli.",
-   "Kurtarılan esir sayısı kaynaklarda 'seksen (veya yüz)' diye geçiyor. Zehebî ve İbn Asâkir rivayetine dayanan 'seksen' bırakıldı. 'Rivayete göre' bölümde zaten bir kez kullanıldığı için tekrar eklenmedi.",
-   "Teknik kontrol: anlatım yaklaşık 176 kelime. İlk cümle somut ve kısa. Bölüm 'Geçen bölümde' ile başlamıyor, veo yok, 3 yeni resim var, reuse sahneleri önceki sahneleri gösteriyor ve close_* hareketli. Başlık 19 karakter. Rakamlar yazıyla. Sahabe yalnızca amber ışıkla gösteriliyor ve yüzler görünmüyor."
-  ],
+  "changes": [],
   "sources": [
-   "https://islamansiklopedisi.org.tr/abdullah-b-huzafe",
-   "https://sorularlaislamiyet.com/node/425685",
-   "https://sorularlaislamiyet.com/node/180669",
-   "https://sorularlaislamiyet.com/node/348740",
-   "https://www.istiklal.com.tr/islam/abdullah-bin-huzafenin-esarette-imani-sarsmayan-tavri-1077669h",
-   "https://dergipark.org.tr/en/download/article-file/1147719"
+   "https://istanbultarihi.ist/424-the-final-siege-and-fall-of-constantinople-1453",
+   "https://dergipark.org.tr/en/download/article-file/3097222",
+   "https://www.dailysabah.com/turkiye/istanbul/turkiye-celebrates-570th-anniversary-of-conquest-of-istanbul",
+   "https://www.milliyet.com.tr/7635187",
+   "https://www.worldhistory.org/trans/tr/2-1180/1453-istanbulun-fethi/",
+   "https://wikipedia.com/wiki/Fall_of_Istanbul"
   ]
  },
- "_plan_key": "huzafe-kazan-2",
+ "_plan_key": "fatih-halic-gemiler-2",
  "_kural": "2026-12-06-anlatim",
  "_kod_butce": true
 }

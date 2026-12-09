@@ -625,3 +625,7 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 15:58:34 image 1 QA fail: ["Tarih hatası: Ufuktaki şehir silüetinde dört minareli Ayasofya ve minareli camiler var. Sahne 1453 baharında, fetihten önce geçiyor; o tarihte Konstantinopolis'te minare yoktu. Fetihten önceki bir olayda minareli silüet izleyiciyi yanıltır.", 'Ön plandaki kadırgalarda insanlar oldukça büyük ve yakın çizilmiş. Yüzler seçilmiyor ama sınıra yakın.']
 2026-12-09 15:58:46 image 3 QA fail: ["Tarihî hata: 1453 kuşatması sırasında Konstantinopolis'te minare yoktu. Görselde Ayasofya ve diğer kubbeler minareli cami olarak çizilmiş. Bu, şehri fethedilmiş gibi gösteriyor; anlatımla çelişiyor.", 'Diğer kurallar sorunsuz: Sultan arkadan görünüyor, askerlerin yüzü seçilmiyor, okunur yazı yok, bozuk uzuv yok, A stili sıcak elle boyanmış 2D çizim.']
 2026-12-09 16:27:23 sent for approval: 2026-12-09-2b
+2026-12-09 16:27:25 produce 2026-12-09 slot2p2: Fatih ve Karadan Yürüyen Gemiler 2/2
+2026-12-09 16:28:52 flow edit: "Rivayete göre" iki kez geçiyor (sınır 1): yelkenlerin açık olması ve tek gece ayrıntısı tek rivayet cümlesinde birleştirildi.; Ses etiketi sayısı 5 (sınır 4): son sahnedeki [pause] çıkarıldı.; Açılışta kuşatma bağlamı yok: konuyu bilmeyen dinleyici neden gemilerin orada olmaması gerektiğini anlamıy
+2026-12-09 16:30:00 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-09 16:53:59 sent for approval: 2026-12-09-2p2b

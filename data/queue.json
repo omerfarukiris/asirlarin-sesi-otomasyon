@@ -2610,5 +2610,76 @@
   "video_asset": "2026-12-09-2b.mp4",
   "images_asset": "2026-12-09-2b_gorseller.tar",
   "tg_message_id": 195
+ },
+ {
+  "id": "2026-12-09-2p2b",
+  "date": "2026-12-09",
+  "slot": "2p2",
+  "publish_at": "2026-12-09 20:00",
+  "slot_label": "09.12 20:00",
+  "title": "Fatih ve Karadan Yürüyen Gemiler 2/2",
+  "series_id": "fatih-halic-gemiler",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-09/slot2p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nZincir yerinde dururken Osmanlı gemileri Haliç'e nasıl girdi?\n\n22 Nisan 1453'te Fatih Sultan Mehmed, yetmiş kadar gemiyi Galata'nın arkasındaki tepeden yağlı kalaslar üzerinde karadan geçirip Haliç'e indirdi. Bizans, zincirle güvende sandığı Haliç surlarını da savunmak zorunda kaldı ve zaten az olan askerini böldü. İstanbul 29 Mayıs 1453'te fethedildi.\n\nSeri: Fatih ve Karadan Yürüyen Gemiler — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmet #istanbulunfethi #1453 #haliç #osmanlı #islamtarihi #tarih #asırlarınsesi",
+  "music": {
+   "audio_id": "2536578916631704",
+   "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-08T20:15:00+03:00",
+   "start": 92.5,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 80.2,
+   "lufs": -14.6,
+   "problems": []
+  },
+  "plan": {
+   "series_id": "fatih-halic-gemiler",
+   "series_title": "Fatih ve Karadan Yürüyen Gemiler",
+   "parts": 2,
+   "category": "fetih",
+   "era": "Osmanlı",
+   "date": "2026-12-09",
+   "quote": "",
+   "slot": "2p2",
+   "part": 2,
+   "topic": "22 Nisan 1453: Osmanlı gemileri Galata'nın arkasındaki tepeden yağlı kızaklarla karadan yürütülüp Haliç'e indiriliyor",
+   "ana_soru": "Gemiler bir gecede tepeyi nasıl aştı ve bu Bizans'a neye mal oldu?",
+   "beats": "1) 22 Nisan sabahı: Haliç surlarındaki nöbetçiler suda Osmanlı gemilerini görüyor → 2) Bağlam: zincir yerinde duruyordu; gemiler denizden değil karadan gelmişti → 3) Tophane kıyısından Galata'nın arkasındaki tepeye kalaslar döşeniyor, yağlanıyor → 4) Gemiler öküzler ve insan gücüyle tepe boyunca çekiliyor, yelkenler açık; Kasımpaşa tarafında Haliç'e indiriliyor → 5) Sonuç: Bizans artık Haliç surlarını da savunmak zorunda; zaten az olan askerini bölüyor → 6) Bu hamle, kuşatmanın dengesini değiştiren adımlardan biri oluyor; şehir 29 Mayıs'ta düşüyor",
+   "baglam": "Bizans'ın asker sayısı surların tamamını korumaya yetmiyordu. Haliç tarafı, zincir sayesinde güvenli sayılıyordu.",
+   "kesin_rivayet": "Kesin: 22 Nisan 1453'te gemilerin karadan Haliç'e indirilmesi, Galata'nın arkasından geçirilmesi, Bizans'ın savunmayı bölmek zorunda kalması, 29 Mayıs 1453 fethi (TDV İA, Kritovulos, Barbaro). Gemi sayısı kaynaklarda yaklaşık 67-72 arası değişir: 'yetmiş kadar' de, kesin rakam verme. Rivayet: tek gecede bitirildiği ve yelkenlerin açık olduğu ayrıntısı ('rivayete göre').",
+   "question": "İmkânsız denen bir yolu sen olsan kaç gecede açardın?",
+   "baslangic_ani": "Sabah sisi, Haliç'in durgun suyunda beliren Osmanlı gemileri, surlardaki şaşkın nöbetçiler",
+   "bitis_ani": "Haliç'teki Osmanlı gemileri ve uzakta surlar. Seri burada kapanıyor.",
+   "hook_type": "tarih_yer",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "tarih_yer",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "destan",
+   "title": "GEMİLER KARADAN YÜRÜDÜ",
+   "summary": "Ana soru: Gemiler bir gecede tepeyi nasıl aştı ve bu Bizans'a neye mal oldu? 22 Nisan sabahı Bizans nöbetçileri, limanın ağzındaki zincir yerindeyken Haliç'in içinde Osmanlı gemilerini görüyor. İki haftadır süren kuşatmada Bizans, Haliç'i zincire güvenip az askerle bırakmıştı. Fatih, Tophane kıyısından Galata'nın arkasındaki tepeye yağlı kalaslar döşetmiş; gemiler kızaklarda öküz ve insan gücüyle çekilip Kasımpaşa tarafında Haliç'e indirilmiştir (rivayete göre yelkenler açık, iş tek gecede). Yetmiş kadar gemi zincirin ardına geçince Bizans Haliç surlarını da savunmak için az olan askerini bölüyor; kuşatmanın dengesi değişiyor ve şehir beş haftadan biraz sonra düşüyor. Zincir hiç kırılmadan, tepeden aşılmış oluyor."
+  },
+  "video_asset": "2026-12-09-2p2b.mp4",
+  "images_asset": "2026-12-09-2p2b_gorseller.tar",
+  "tg_message_id": 196
  }
 ]
