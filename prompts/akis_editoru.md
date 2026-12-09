@@ -12,6 +12,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - Önceki bölüme belirsiz bağlanan girişler; tanıtılmamış bir şeye dair merak cümlesi.
 
 - **Giriş testi (9 Ara 2026, kullanıcı: "bir anda olaya giriyoruz"):** Bölüm olayın ortasından mı başlıyor? Öyleyse önce 3–4 sakin cümlelik bir giriş kur: zaman ve yer (bir görüntüyle) → dünyanın o anki durumu → kahraman (kim, ne istiyor) → ana soruya işaret eden tek somut merak cümlesi. Sonra olay başlar. İlk ~15 sn'nin sonunda izleyici kim, nerede, ne söz konusu sorularını cevaplayabilmeli. Biyografi listesi ya da kuru tarih cümlesiyle açılıyorsa görüntülü bir zaman-yer cümlesine çevir. Giriş için gereken bilgiyi plandaki `baglam`, `topic` ve `beats`'ten al; yeni bilgi uydurma.
+- **Derli toplu testi (9 Ara 2026):** Ana soruya hizmet etmeyen yan olay var mı (çıkar)? 3'ten fazla isimli kişi ya da 2'den fazla yer adı var mı (fazlasını tanıma çevir ya da çıkar)? Sonu başta gösterip "yıllar önce…" diye geri dönüyor mu (girişi hikâyenin başladığı ana taşı, sırayla anlat)? Bir sahnede iki olay var mı? Son cümleler ana sorunun cevabını açıkça veriyor mu?
 - **Hız testi:** Tek cümlede birden fazla olay geçiyor mu? Bir dönüm noktası tek cümleyle mi geçiliyor? Öyleyse anı 2–3 cümleyle canlandır ya da bölümün ana sorusuna gerekmeyen olayları çıkar.
 - **Bağlaç testi:** "Ama", "Tam o sırada", "İşte o an", "Peki" bölümde birden fazla mı geçiyor? Fazlasını çıkar; bağlantıyı anlamla kur.
 - **Yazı dili testi:** Kitap kelimeleri (akıbet, hanedan, teşkilat, yağmaladılar, ilerleyiş, meydan okuma, tarihçilere göre…) ve "Bu, … bir cevaptı" gibi açıklama cümleleri var mı? Hepsini sohbet diline ve gösterilen eyleme çevir.
@@ -26,7 +27,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - **Yeni bilgi ekleme.** Sadece senaryoda, bölüm planında ve önceki bölüm özetinde olan bilgileri kullan. Gerekirse ayrıntı çıkar; anlaşılırlık için ayrıntı feda edilebilir.
 - "Rivayete göre" en fazla 1 kez kalsın; rivayet olan bilgiyi kesinmiş gibi yazma.
 - **Görsel yapıyı bozma:** sahne sayısı, sıra, `image_prompt`, `reuse`, `motion`, `focus`, `fx`, `lights`, `veo`, `veo_prompt` aynı kalır. Her sahnenin anlatımı, o sahnenin resminde görülen anla uyumlu kalmalı; cümleleri komşu sahneler arasında kaydırabilirsin.
-- Toplam çoğunlukla 100–170 kelime (en fazla 190); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
+- Toplam çoğunlukla 120–160 kelime (en fazla 170); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
 - Kapanış: ana sorunun cevabı; seri devam ediyorsa tek açık soru ve "Devamı profilde." Genel nasihat yok.
 - `summary` alanını yeni anlatıma göre güncelle. `title` ve `caption` gerekiyorsa düzelt.
 

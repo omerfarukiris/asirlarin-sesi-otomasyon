@@ -523,7 +523,7 @@ def auto_checks(video: Path):
     return {"duration": round(dur, 1), "lufs": lufs, "problems": problems}
 
 
-SCRIPT_RULES = "2026-12-09-giris"   # narration rules version: scripts written under older rules are rewritten
+SCRIPT_RULES = "2026-12-09-derli"   # narration rules version: scripts written under older rules are rewritten
 
 
 def get_script(sp, run: Path, force=False):

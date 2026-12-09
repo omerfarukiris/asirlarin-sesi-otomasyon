@@ -14,7 +14,7 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - İsimsiz kalabalıkta yüz görünmesi.
    - Örtüsüz kadın.
 4. **Teknik kontrolleri yap.** Uymayanı düzelt:
-   - Anlatım çoğunlukla 100–170 kelime (en fazla 190); bölümün ana sorusu cevaplanıyor; nerede/kim/ne oldu ve neden net.
+   - Anlatım çoğunlukla 120–160 kelime (en fazla 170); en fazla 3 isimli kişi; sonu başta gösterip geri dönmüyor; bölümün ana sorusu cevaplanıyor; nerede/kim/ne oldu ve neden net.
    - İlk cümle en fazla 14 kelime, zamanı/yeri bir görüntüyle verir; bölüm olayın ortasından değil, 3–4 cümlelik sakin bir girişle (zaman-yer, durum, kahraman, merak) başlar; biyografi listesiyle açılmaz. Girişi bozma, kısaltma.
    - 2+ bölüm "Geçen bölümde" ile başlamıyor; bölüm sonraki bölümün olayını duyurmuyor; sonda genel nasihat cümlesi yok (varsa çıkar).
    - Tırnak içindeki her söz kaynaklarda (kronik, hadis, menâkıb) geçiyor; uydurma konuşma ya da iç düşünce varsa çıkar ya da eyleme çevir. Sözün kaynağını `sources` alanına yaz.

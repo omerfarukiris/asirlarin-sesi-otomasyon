@@ -35,7 +35,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
    - **Merak cümlesi:** girişin sonunda bölümün ana sorusuna işaret eden tek cümle. "Ama bu sefer bir şey farklıydı." gibi boş kalıplar yasak; somut bir merak kur.
    Giriş sakin ve akıcıdır, telgraf gibi kesik değil. Biyografi listesi yasak (köle oldu → satıldı → asker oldu → sultan oldu). İlk cümle yine de merak uyandıran bir görüntü olsun; sıradan bir tarih bilgisi ("1453 yılında Osmanlılar…") değil.
 3. **Olaya geçiş:** Girişten sonra olay zinciri başlar. Ayrı bir "bağlam" bloğu ekleme; bağlam girişin içinde verilmiştir.
-4. **Olay zinciri:** 4–7 halka. Her halkada sırasıyla şunlar olur:
+4. **Olay zinciri:** 4–6 halka. Her halkada sırasıyla şunlar olur:
    - **Neden:** ne oldu / ne istendi
    - **Karar:** kim ne yapmaya karar verdi ve neden
    - **Karşılık:** öteki taraf ne yaptı
@@ -46,6 +46,14 @@ Akademik ders ya da hızlı biyografi özeti değil.
    - Hikâyenin kendi sonucuyla kurulan bir karşıtlık ya da başlangıca dönüş: "Kudüs'ü aldı… ama kendine bir ev bile almadı."
    - Serinin sonraki bölümü varsa tek bir açık soru.
    Genel nasihat cümlesi ("Kalıcı olan Allah için yapılandır", "Şeref kılıkta değil") ekleme. Hikâyenin etkisi kendi sonucuyla kalsın. Kaynaktaki sözün kendisi zaten ders veriyorsa onunla bitir.
+
+### Derli toplu anlatım (9 Ara 2026, kullanıcı: "anlatımı biraz daha derli toplu yap")
+- **Tek iplik:** Her cümle bölümün ana sorusuna hizmet eder. Ana soruya katkısı olmayan yan olayları (ara görevden almalar, atamalar, başka seferler, ikinci derece kişiler) çıkar.
+- **Zaman tek yönde akar:** Giriş, izleyiciyi hikâyenin BAŞLADIĞI zamana ve yere götürür; sonra olaylar sırayla anlatılır. Sonu başta gösterip geri dönme ("Hikâye yıllar önce… başlıyor" yasak). Zaman atlaması gerekiyorsa en fazla bir kez ve açıkça söylenir ("Üç yıl sonra…").
+- **Az isim:** En fazla 3 isimli kişi ve 2 yer adı. Gerisini tanımla anlat ("Mısır valisi", "bir Berberi beyi").
+- **Üç parça:** giriş (~%20) → gelişme (~%60) → doruk ve sonuç (~%20). İzleyici hangi parçada olduğunu hisseder.
+- **Sahne başına tek fikir:** Bir sahnede iki ayrı olay anlatılmaz. Sahneler birbirine sebep-sonuçla bağlanır.
+- **Toparlayan kapanış:** Son 1–2 cümle ana sorunun cevabını açıkça söyler; izleyici "ne oldu" sorusunda kafası karışık kalmaz.
 
 ### Dil
 - Sohbet dili, şimdiki zaman, canlı fiiller ("geliyor", "diyor ki"). Kitap kelimesi yok (akıbet, teşkilat, sefer düzenledi, dönüm noktası, tarihçilere göre…).
@@ -74,7 +82,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - Bütün bir hayatı ya da savaşı tek bölüme koymaya çalışma. Bölümün ana sorusuna gerekmeyen olayları anlatma.
 
 ### Süre ve teknik
-- **Süre hikâyeye göre: çoğunlukla 100–170 kelime (yaklaşık 50–90 sn).** Basit tek sahnelik bir an 80 kelimeyle bitebilir. Zengin bir olay zinciri 190 kelimeye kadar çıkabilir. Sayıyı doldurmak için cümle ekleme.
+- **Süre hikâyeye göre: çoğunlukla 120–160 kelime (yaklaşık 60–85 sn), en fazla 170.** Basit tek sahnelik bir an 90 kelimeyle bitebilir. Sayıyı doldurmak için cümle ekleme; sığmıyorsa yan olayı çıkar.
 - **Seslendirme etiketleri:** ElevenLabs v3 etiketleri en fazla 4 tane: `[calm]` `[sad]` `[excited]` `[whispers]` `[pause]`. Vurucu sözden önce `[pause]`, duygulu anda `[whispers]` ya da `[sad]` iyi çalışır.
 - Rakamları **yazıyla** yaz ("bin dört yüz elli üç"). İstisna: `title` alanında rakam kullanılabilir.
 
