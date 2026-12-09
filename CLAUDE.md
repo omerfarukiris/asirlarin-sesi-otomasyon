@@ -59,7 +59,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Kimlik `TARİH-SLOT`; aynı kimlik başka tarih/slotta varsa sonuna `b` eklenir (6 Ara'da Kutuz 1 kaydı bu yüzden ezilmişti, geri kuruldu: `2026-12-05-1`).
 
 ## YouTube Shorts (8 Ara 2026, kullanıcı: "Huzur Notları kanalına bağla")
-- **Kullanılan kanal:** huzurnotlari@gmail.com hesabındaki eski "Huzur Notları" kanalı (UCPu3uFZBsY1gCwrn4kXntrQ, @HuzurNotlari).
+- **Kullanılan kanal:** Huzur Notları Google hesabındaki eski "Huzur Notları" kanalı (UCPu3uFZBsY1gCwrn4kXntrQ, @HuzurNotlari).
   - 8 Ara'da adı "Asırların Sesi", profil resmi `assets/profil/profil_final.png` yapıldı.
   - Diğer hesaptaki boş "Asırların Sesi" kanalı (UCLfr_a-jBDqQcb9ogcKh8WA, @asirlarinsesitr) KULLANILMIYOR.
 - **Google Cloud:**
@@ -126,4 +126,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - **Sahne geçişlerinde ses YOK** (kullanıcı kaldırttı).
   - Olaylar `item["sfx"]` içinde saklanır; "Müziği değiştir" yeniden karıştırırken de kullanılır.
 - earshot Mac'te `~/.local/share/earshot-venv` (yeni efekt üretmek için); otomasyon sadece hazır mp3'leri kullanır.
+
+## Depo HERKESE AÇIK (10 Ara 2026, kullanıcı onayı) — medya şifreli
+- Sebep: gizli depoda aylık 2000 dk Actions sınırı birkaç günde doluyordu; herkese açık depoda dakika sınırsız.
+- Release dosyaları (`videolar`, `muzik`) **şifreli** yüklenir: `kasa.py` (Fernet), anahtar `MEDYA_KEY` secret'ı / Mac'te `~/.config/huzur-notlar/medya.key` (asla yazdırma). `huzur._gh` upload'da şifreler, download'da çözer; `mix.track_file` ve `muzik_ekle.upload` da öyle. Anahtar yoksa yükleme yapılmaz.
+- Depoya şifresiz medya, anahtar, kişisel e-posta, adres koyma. Actions kayıtları da herkese açık.
 

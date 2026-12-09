@@ -32,6 +32,8 @@ def track_file(m) -> Path:
     if not f.exists():
         subprocess.run(["gh", "release", "download", TAG, "-p", f.name, "-D", str(CACHE), "--clobber"],
                        cwd=ROOT, check=True, capture_output=True)
+        import kasa   # music is stored encrypted (the repo is public, 10 Dec 2026)
+        kasa.coz(f)
     return f
 
 

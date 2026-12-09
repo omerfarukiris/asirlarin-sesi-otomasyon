@@ -90,7 +90,10 @@ def upload(path: Path):
     if subprocess.run(["gh", "release", "view", "muzik"], cwd=ROOT, capture_output=True).returncode != 0:
         subprocess.run(["gh", "release", "create", "muzik", "--title", "muzik (otomatik)", "--notes",
                         "Fon müzikleri"], cwd=ROOT, check=True, capture_output=True)
-    subprocess.run(["gh", "release", "upload", "muzik", str(path), "--clobber"], cwd=ROOT, check=True,
+    import tempfile
+    import kasa   # never upload music in the clear: the repo is public (10 Dec 2026)
+    enc = kasa.sifreli_kopya(path, Path(tempfile.mkdtemp()) / path.name)
+    subprocess.run(["gh", "release", "upload", "muzik", str(enc), "--clobber"], cwd=ROOT, check=True,
                    capture_output=True)
 
 

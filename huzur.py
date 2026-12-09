@@ -1288,11 +1288,26 @@ ASSET_TAG = "videolar"
 
 
 def _gh(*args, check=True):
-    return subprocess.run(["gh", "release", *args], cwd=ROOT, capture_output=True, text=True, check=check)
+    """gh release …; media goes up encrypted and comes down decrypted (kasa.py: the repo is public)."""
+    args = list(args)
+    if args and args[0] == "upload":
+        import kasa
+        import tempfile
+        tmpd = Path(tempfile.mkdtemp())
+        args = [kasa.sifreli_kopya(a, tmpd / Path(a).name) if i >= 2 and Path(str(a)).is_file() else a
+                for i, a in enumerate(args)]
+        args = [str(a) for a in args]
+    r = subprocess.run(["gh", "release", *args], cwd=ROOT, capture_output=True, text=True, check=check)
+    if args and args[0] == "download" and r.returncode == 0 and "-p" in args and "-D" in args:
+        import kasa
+        f = Path(args[args.index("-D") + 1]) / args[args.index("-p") + 1]
+        if f.exists():
+            kasa.coz(f)
+    return r
 
 
 def asset_put(path, name, tag=ASSET_TAG):
-    """Keep a file between cloud runs (private repo release asset)."""
+    """Keep a file between cloud runs (release asset, encrypted by _gh)."""
     if _gh("view", tag, check=False).returncode != 0:
         _gh("create", tag, "--title", f"{tag} (otomatik)", "--notes", "Otomasyonun sakladığı dosyalar")
     tmp = Path(path).with_name(name)
