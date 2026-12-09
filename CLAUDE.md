@@ -115,3 +115,15 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 
 ## Tempo (9 Ara 2026, kullanıcı: "çok hızlı, bir anda her şey değişiyor")
 - Sahne her 8–10 sn'de bir (90 sn → ~10), sahne başına 2–3 cümle, 3–5 olay halkası. `render.py`: geçişler sadece yumuşak dissolve (`XF=0.45`), sahne içi kadraj değişimi 5,5 sn (`SHOT`). `SCRIPT_RULES = 2026-12-09-tempo`.
+
+## Görsel ve ses iyileştirmeleri (10 Ara 2026, kullanıcı onayı: "diğerleri güzel olmuş, bu şekilde ayarlayalım")
+- **Kelime kelime altyazı:** söylenen kelime sarı (`render.KARAOKE`, storyboard `karaoke`, varsayılan açık).
+- **Canlı başlık:** başlık %135'ten küçülüp hafif sekerek gelir (`canli_baslik`, varsayılan açık). Başlığın 2. satırı Türkçe I/İ düzeltmesiyle doğru kelimede çıkar.
+- **Ses efektleri** (`media/sfx.py`, dosyalar `assets/sfx/*.mp3`; earshot ile üretildi, telifsiz):
+  - başlık çıkarken kısa "vuuş";
+  - son başlığın 2. satırında derin davul vuruşu (doruk);
+  - hikâyeye göre çok hafif ortam sesi (nehir / deniz / ateş / çöl rüzgârı).
+  - **Sahne geçişlerinde ses YOK** (kullanıcı kaldırttı).
+  - Olaylar `item["sfx"]` içinde saklanır; "Müziği değiştir" yeniden karıştırırken de kullanılır.
+- earshot Mac'te `~/.local/share/earshot-venv` (yeni efekt üretmek için); otomasyon sadece hazır mp3'leri kullanır.
+

@@ -199,8 +199,12 @@ def _wrap(words, maxw):
     return lines
 
 
-def render_sub(words, keys=()):
-    """One phrase, white; only the emphasis editor's key words in gold (no word-by-word karaoke)."""
+KARAOKE = (255, 214, 10)
+
+
+def render_sub(words, keys=(), cur=None):
+    """One phrase, white; the emphasis editor's key words in gold. With `cur` (karaoke, sb["karaoke"]) the word
+    being spoken is yellow."""
     im = Image.new("RGBA", (W, 400), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     lines = _wrap(words, 900)
@@ -209,7 +213,8 @@ def render_sub(words, keys=()):
         txt = " ".join(words[i] for i in ln)
         x = (W - FONT.getlength(txt)) / 2
         for i in ln:
-            d.text((x, y), words[i], font=FONT, fill=GOLD if i in keys else WHITE, stroke_width=6, stroke_fill=INK)
+            col = KARAOKE if i == cur else GOLD if i in keys else WHITE
+            d.text((x, y), words[i], font=FONT, fill=col, stroke_width=6, stroke_fill=INK)
             x += FONT.getlength(words[i] + " ")
         y += 88
     return np.asarray(im, np.float32)
@@ -449,7 +454,8 @@ def render(sb_path, out_path):
     for ph in phrases(words):
         toks = [w["w"] for w in ph]
         keys = key_indexes(ph, sb["scenes"], off)
-        imgs = [render_sub(toks, keys)] * len(toks)
+        imgs = ([render_sub(toks, keys, cur=j) for j in range(len(toks))] if sb.get("karaoke", True)
+                else [render_sub(toks, keys)] * len(toks))
         starts = [w["s"] + off for w in ph]
         subs.append((ph[0]["s"] + off, ph[-1]["e"] + off, starts, imgs))
     card = text_card(sb.get("title", ""), sb.get("badge", ""))
@@ -464,9 +470,10 @@ def render(sb_path, out_path):
         top, bottom = top.strip().upper(), bottom.strip().upper()
         st, en = (sc["start"] + 0.05 if i else 0.25), scenes[i].end - 0.05
         t2 = st + 0.6
-        key = bottom.split()[0].lower().strip(".,!?'\"") if bottom else ""
+        trl = lambda x: x.replace("I", "ı").replace("İ", "i").lower().strip(".,!?'\"")  # noqa: E731 (Turkish I)
+        key = trl(bottom.split()[0]) if bottom else ""
         for w in words:  # line 2 pops when the narration reaches its first word
-            if st <= w["s"] + off < en and key and w["w"].lower().strip(".,!?'\"").startswith(key[:5]):
+            if st <= w["s"] + off < en and key and trl(w["w"]).startswith(key[:5]):
                 t2 = w["s"] + off
                 break
         accent = RED if sc.get("accent") == "red" else GOLD
@@ -507,6 +514,16 @@ def render(sb_path, out_path):
                 img = img2 if t >= t2 else img1
                 a = min(1, (t - hs) / 0.12) * min(1, (he - t) / 0.12)
                 pop = t2 if t >= t2 else hs
+                if sb.get("canli_baslik", True) and t - pop < 0.28:  # punchier pop: grows in from 135% with a small bounce
+                    k = (t - pop) / 0.28
+                    s = 1 + 0.35 * (1 - k) ** 2 - 0.06 * np.sin(np.pi * k)
+                    h0, w0 = img.shape[:2]
+                    big = np.asarray(Image.fromarray(img.astype(np.uint8), "RGBA").resize(
+                        (int(w0 * s), int(h0 * s)), Image.BILINEAR), np.float32)
+                    x0 = (big.shape[1] - W) // 2
+                    big = big[:, x0:x0 + W] if x0 >= 0 else np.pad(big, ((0, 0), (-x0, W - big.shape[1] + x0), (0, 0)))
+                    fr = over(fr, big, 200 - (big.shape[0] - h0) // 2, a * min(1, k * 3))
+                    continue
                 if t - pop < 0.14:  # pop-in: drop from slightly above
                     y = 200 - int(30 * (1 - (t - pop) / 0.14))
                 else:

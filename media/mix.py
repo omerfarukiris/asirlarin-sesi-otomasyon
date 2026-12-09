@@ -98,7 +98,7 @@ def duration(path) -> float:
     return float(out or 0)
 
 
-def mix(voice_video: Path, music: dict, out: Path):
+def mix(voice_video: Path, music: dict, out: Path, sfx=None):
     """Lay the track under the narration: start a little into the track, loop if short,
     fade in/out, keep it ~16 dB under the voice, then limit."""
     src = track_file(music)
@@ -110,9 +110,13 @@ def mix(voice_video: Path, music: dict, out: Path):
     bed = BED_LUFS - (2 if music.get("priority") else 0)  # songs with vocals sit a little lower
     fc = (f"[1:a]atrim=0:{vid_len:.2f},asetpts=PTS-STARTPTS,"
           f"loudnorm=I={bed}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5[bed];"
-          f"[0:a][bed]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(voice_video),
-                    "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(src), "-filter_complex", fc,
+          f"[0:a][bed]amix=inputs=2:duration=first:normalize=0[vm]")
+    from media import sfx as _sfx   # headline swoosh, climax drum hit, soft ambience (10 Dec 2026)
+    xin, xch, xlab = _sfx.filter_parts(sfx, 2, vid_len)
+    fc += ";" + ";".join(xch) + ";" if xch else ";"
+    fc += f"[vm]{''.join(xlab)}amix=inputs={1 + len(xlab)}:duration=first:normalize=0,alimiter=limit=0.89[a]"
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(voice_video),
+                    "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", str(src), *xin, "-filter_complex", fc,
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-shortest", "-movflags", "+faststart", str(out)], check=True)
     return out

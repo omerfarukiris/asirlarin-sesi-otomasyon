@@ -624,8 +624,15 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     from media import mix
     recent = [h.get("music_id") for h in load_json(HISTORY, [])[-8:]]
     music = series_music(sp) or mix.pick(script.get("mood", "huzun"), recent=recent)
+    sfx_ev = None
+    try:  # headline swoosh, climax drum hit, soft ambience (owner, 10 Dec 2026)
+        from media import sfx
+        sfx_ev = sfx.events(run / "storyboard.json", " ".join(
+            sc.get("image_prompt", "") + " " + sc.get("narration", "") for sc in script["scenes"]))
+    except Exception as e:  # noqa: BLE001  effects must never stop a video
+        log(f"sfx failed: {e}")
     if music:
-        mix.mix(voice_only, music, video)
+        mix.mix(voice_only, music, video, sfx=sfx_ev)
         music = dict(music, embedded=True)
     else:
         import shutil
@@ -648,7 +655,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
             f"{date:%d.%m} {slot_time(slot)}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
             "series_id": sp["series_id"], "part": sp["part"], "parts": sp["parts"], "video": str(video),
             "caption": caption,
-            "music": music, "state": "produced", "test": test, "checks": chk, "plan": sp, "cover_ms": cover_ms,
+            "music": music, "sfx": sfx_ev, "state": "produced", "test": test, "checks": chk, "plan": sp, "cover_ms": cover_ms,
             "script_meta": {k: script.get(k) for k in ("hook_type", "structure", "palette", "mood", "title", "summary")}}
     item["video"] = str(video.relative_to(ROOT))
     if CLOUD:  # the runner is thrown away: keep the upload copy (and the narration-only copy) for later runs
@@ -1324,7 +1331,7 @@ def apply_music(item, music):
     voice = voice_video(item)
     run = voice.parent
     out = run / ("reel.mp4" if voice.name == "reel_voice.mp4" else "reel_ig0.mp4")
-    mix.mix(voice, music, out)
+    mix.mix(voice, music, out, sfx=item.get("sfx"))
     item["music"] = dict(music, embedded=True)
     item.pop("pending_container", None)  # an earlier upload has the old music
     if item.get("video_asset"):  # the Mac bot remixes too: the cloud must publish the new mix, not the stored old one
