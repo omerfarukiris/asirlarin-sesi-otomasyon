@@ -5,10 +5,11 @@
   "mood": "huzur",
   "heard": "Koro mırıltısı (vokal drone), yaylı çalgılar ve ambiyans pedi",
   "source": "ig_audio katalog",
-  "approved": true,
+  "approved": false,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: bati_orkestral — Parçada ney, ud veya kanun gibi geleneksel enstrümanlar yerine öne çıkan piyano ve Batı tarzı ortam pedleri kullanılmakt"
   },
   "priority": true,
   "onay_at": "2026-12-08T20:15:00+03:00",
@@ -18,6 +19,17 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "bati_orkestral",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "piyano",
+    "vokal",
+    "sentetik_ped"
+   ],
+   "neden": "Parçada ney, ud veya kanun gibi geleneksel enstrümanlar yerine öne çıkan piyano ve Batı tarzı ortam pedleri kullanılmaktadır."
   }
  },
  {
@@ -26,11 +38,12 @@
   "mood": "huzun",
   "heard": "keman, bağlama, yaylılar",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
+  "approved": false,
   "n": 4,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: turk_makam — Keman melodisine eşlik eden akustik gitar ritmi ve yapısı istenen geleneksel ney/ud/kanun tasavvuf konseptine uymamaktad"
   },
   "priority": true,
   "onay_at": "2026-12-08T20:15:00+03:00",
@@ -40,6 +53,16 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "akustik gitar"
+   ],
+   "neden": "Keman melodisine eşlik eden akustik gitar ritmi ve yapısı istenen geleneksel ney/ud/kanun tasavvuf konseptine uymamaktadır."
   }
  },
  {
@@ -55,13 +78,25 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "akordeon",
+    "keman",
+    "kanun",
+    "ud"
+   ],
+   "neden": "Geleneksel Türk makam ve Doğu müziği tınısına sahip, akustik enstrümanlarla icra edilen uygun bir parçadır."
   }
  },
  {
@@ -77,13 +112,24 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "ud",
+    "kanun"
+   ],
+   "neden": "Geleneksel Türk makam müziği üslubunda icra edilen, tasavvuf ve tarih temalarına uygun etnik enstrümantal yapıda bir eserdir."
   }
  },
  {
@@ -92,10 +138,11 @@
   "mood": "huzun",
   "heard": "Ney/duduk solo, ney üflemesi, yaylı grubu, atmosferik ped ve piyano",
   "source": "ig_audio katalog",
-  "approved": true,
+  "approved": false,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: sinematik_epik — Parça genelinde Batı orkestral yaylıları, epik sinematik davullar, synth ve elektro gitar hakimdir; geleneksel İslami/ta"
   },
   "priority": true,
   "onay_at": "2026-12-08T20:15:00+03:00",
@@ -105,6 +152,19 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "sinematik_epik",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "orkestral yaylılar",
+    "sinematik davullar",
+    "synth",
+    "elektro gitar",
+    "piyano"
+   ],
+   "neden": "Parça genelinde Batı orkestral yaylıları, epik sinematik davullar, synth ve elektro gitar hakimdir; geleneksel İslami/tasavvuf enstrümanları barındırmamaktadır."
   }
  },
  {
@@ -120,13 +180,25 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "def"
+   ],
+   "neden": "Parça ud, kanun ve ney eşliğinde tamamen geleneksel Türk makam müziği tarzındadır."
   }
  },
  {
@@ -141,7 +213,7 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -150,6 +222,18 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": "Oy Leyla, Leyla"
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "vokal",
+    "bendir"
+   ],
+   "neden": "Parça ney, ud, vokal ve geleneksel ritim çalgıları içeren otantik tasavvuf/doğu makam müziği yapısındadır, İslam tarihi içeriklerine tamamen uygundur."
   }
  },
  {
@@ -225,7 +309,7 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -234,6 +318,18 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": "Moula ya salli wa sallim"
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "bendir",
+    "vokal"
+   ],
+   "neden": "Geleneksel tasavvuf ve makam müziği formunda ud, kanun, perküsyon ve otantik vokalizasyon barındırıyor."
   }
  },
  {
@@ -299,7 +395,7 @@
   ],
   "length": 149,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": true,
@@ -309,7 +405,19 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": "سيد أحمد الرفاعي يا الله"
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "vokal",
+    "bendir",
+    "ritim"
+   ],
+   "neden": "Geleneksel tempolu ilahi/zikir formunda, erkek koro vokalleri ve ritim sazlar içeren tasavvufi eser."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
@@ -374,7 +482,7 @@
   ],
   "length": 157,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -382,7 +490,22 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "darbuka",
+    "bendir",
+    "vokal"
+   ],
+   "neden": "Geleneksel Orta Doğu/Türk makam müziği, ud, kanun, ney ve ritim çalgıları ile tamamen ilahi ve tasavvuf atmosferine uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-feat-sufism-home",
@@ -441,7 +564,7 @@
   ],
   "length": 368,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": true,
@@ -451,7 +574,20 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": "Sayyid Ahmad Rifa'i, Allah Allah"
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "vokal",
+    "koro",
+    "bendir",
+    "kudüm"
+   ],
+   "neden": "Geleneksel tasavvuf/zikir ritimleri ve vokal kaside/ilahi icrası içeren, İslami içeriklere uygun geleneksel bir parçadır."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-elif-dedim-kurtlar-vadisi",
@@ -499,7 +635,7 @@
   "length": 295,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -508,6 +644,22 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": "Elif dedim dedim aman, güz senden nedir aman, kuşlar konar dalıma aman, yetiş ana yetiş baba"
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_halk",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "akustik gitar",
+    "vokal",
+    "keman"
+   ],
+   "neden": "Akustik gitar eşliğinde seslendirilen Türk halk müziği (türkü) formundadır; gitar kullanımı istenen kriterlere uymamaktadır."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: turk_halk — Akustik gitar eşliğinde seslendirilen Türk halk müziği (türkü) formundadır; gitar kullanımı istenen kriterlere uymamakta"
   }
  },
  {
@@ -661,13 +813,25 @@
    "reason": "yabancı katalog müziği istenmiyor"
   },
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "bendir",
+    "vokal"
+   ],
+   "neden": "Parça baştan sona ud, kanun, geleneksel ritimler ve doğu tarzı vokalizasyon ile geleneksel makam/tasavvuf müziği karakterindedir. Batı orkestrasyonu veya kilise/Noel havası içermemektedir."
   }
  },
  {
@@ -762,13 +926,29 @@
   "length": 102,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "pop",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "akustik gitar",
+    "bas gitar",
+    "perküsyons"
+   ],
+   "neden": "Akustik gitar ve Batı tarzı ritim/armoni hakimdir; ney, ud veya tasavvuf makam yapısı bulunmamaktadır."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: pop — Akustik gitar ve Batı tarzı ritim/armoni hakimdir; ney, ud veya tasavvuf makam yapısı bulunmamaktadır."
   }
  },
  {
@@ -817,7 +997,7 @@
   ],
   "length": 282,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -825,7 +1005,19 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir"
+   ],
+   "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
@@ -885,7 +1077,7 @@
   ],
   "length": 202,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -893,7 +1085,20 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "bendir"
+   ],
+   "neden": "Geleneksel tasavvuf ve Türk makam müziği enstrümanları (ud, ney, kanun, bendir) ön plandadır."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
@@ -945,7 +1150,7 @@
   ],
   "length": 115,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -953,7 +1158,21 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "bağlama",
+    "ud",
+    "keman",
+    "darbuka",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
@@ -1006,7 +1225,7 @@
   ],
   "length": 149,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -1014,7 +1233,20 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "bağlama",
+    "kudüm",
+    "bendir"
+   ],
+   "neden": "Geleneksel ud, saz ve tasavvuf ritimleriyle tamamen Doğu/İslam tarihine uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-gamzedeyim-deva-bulmam-ud",
@@ -1076,13 +1308,28 @@
   "length": 228,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "klasik gitar",
+    "akustik gitar"
+   ],
+   "neden": "Parçanın ana enstrümanı klasik/flamenko gitardır; ney, ud veya kanun gibi istenen geleneksel tasavvuf çalgıları kullanılmamıştır."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: turk_makam — Parçanın ana enstrümanı klasik/flamenko gitardır; ney, ud veya kanun gibi istenen geleneksel tasavvuf çalgıları kullanıl"
   }
  },
  {
@@ -1131,13 +1378,27 @@
   "length": 145,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "diger",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "akustik gitar"
+   ],
+   "neden": "Parça Batı acoustic folk/gitar tarzında olup ney, ud, kanun gibi geleneksel tasavvuf ve makam çalgıları içermediğinden uygun değildir."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: diger — Parça Batı acoustic folk/gitar tarzında olup ney, ud, kanun gibi geleneksel tasavvuf ve makam çalgıları içermediğinden u"
   }
  },
  {
@@ -1192,7 +1453,7 @@
   ],
   "length": 184,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -1200,7 +1461,20 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "keman",
+    "ud",
+    "perküsyon"
+   ],
+   "neden": "Geleneksel Türk makam müziği ve ney/keman ağırlıklı tasavvuf/ilahi yapısı İslam tarihi videoları için tamamen uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "u-vefa-sultan-dizi-muzikleri-zikir",
@@ -1317,13 +1591,30 @@
   "length": 175,
   "source": "kullanıcı",
   "priority": false,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "keman",
+    "elektronik davul (hip-hop ritmi)"
+   ],
+   "neden": "Doğu/makam ezgileri barındırmasına rağmen parçada yoğun elektronik hip-hop/lo-fi davul ritimleri ve modern altyapı mevcuttur."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: turk_makam — Doğu/makam ezgileri barındırmasına rağmen parçada yoğun elektronik hip-hop/lo-fi davul ritimleri ve modern altyapı mevcu"
   }
  },
  {
@@ -1350,7 +1641,7 @@
   ],
   "length": 51,
   "source": "kullanıcı",
-  "priority": false,
+  "priority": true,
   "approved": true,
   "soz_tarama": {
    "sozlu": false,
@@ -1358,7 +1649,20 @@
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
-  }
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "kanun",
+    "bendir"
+   ],
+   "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00"
  },
  {
   "audio_id": "1017089285370465",
@@ -1400,13 +1704,26 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "darbuka",
+    "kemane"
+   ],
+   "neden": "Parça baştan sona ney, ud ve ritmik bendir/darbuka eşliğinde geleneksel tasavvuf ve Doğu makam müzikleri tınısına sahip olduğundan İslam tarihi videoları için tam uygundur."
   }
  },
  {
@@ -1421,13 +1738,24 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "ud",
+    "bendir"
+   ],
+   "neden": "Baştan sona doğu/Türk makam tınılarına sahip keman melodisi, ud ve ritimde bendir eşliğinde geleneksel ve tasavvufi bir hava sunmaktadır. İslam tarihi içerikleri için oldukça uygundur."
   }
  },
  {
@@ -1442,13 +1770,26 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "kudüm",
+    "bendir",
+    "ud",
+    "kanun"
+   ],
+   "neden": "Parça boyunca ney, kudüm, bendir ve geleneksel makam ezgileri öne çıkmakta, tasavvuf ve İslam tarihi konseptine uygun bir atmosfer sunmaktadır."
   }
  },
  {
@@ -1539,7 +1880,7 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
   "onay_at": "2026-12-08T20:15:00+03:00",
   "soz_tarama": {
@@ -1548,6 +1889,22 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "sinematik_epik",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "piyano",
+    "orkestra yaylıları",
+    "bakır üflemeliler"
+   ],
+   "neden": "Parçada piyano ve Batı orkestrasına dayalı sinematik film müziği tarzı hakimdir; ney, ud veya ilahi/tasavvuf makam yapısı bulunmamaktadır."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: sinematik_epik — Parçada piyano ve Batı orkestrasına dayalı sinematik film müziği tarzı hakimdir; ney, ud veya ilahi/tasavvuf makam yapıs"
   }
  },
  {
@@ -1562,13 +1919,25 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "kudüm"
+   ],
+   "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
   }
  },
  {
@@ -1581,7 +1950,7 @@
   ],
   "length": 0,
   "source": "ig_audio katalog (8 Ara seçim)",
-  "approved": true,
+  "approved": false,
   "priority": true,
   "onay_at": "2026-12-08T20:15:00+03:00",
   "soz_tarama": {
@@ -1590,6 +1959,23 @@
    "dini_icerik": "yok",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "sinematik_epik",
+   "bati_havasi": true,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "piyano",
+    "orkestra yaylıları",
+    "bakır üflemeliler",
+    "akustik gitar"
+   ],
+   "neden": "Parça Batı senfonik orkestrası, piyano ve epik sinematik ögeler barındırmaktadır; ney, ud veya tasavvuf tınısı içermez."
+  },
+  "blocked": {
+   "at": "2026-12-09T23:45:41.446198+03:00",
+   "by": "kullanıcı kuralı 9 Ara",
+   "why": "ilahi/ney tarzı değil: sinematik_epik — Parça Batı senfonik orkestrası, piyano ve epik sinematik ögeler barındırmaktadır; ney, ud veya tasavvuf tınısı içermez."
   }
  },
  {
@@ -1622,13 +2008,25 @@
   "source": "ig_audio katalog (8 Ara seçim)",
   "approved": true,
   "priority": true,
-  "onay_at": "2026-12-08T20:15:00+03:00",
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
   "soz_tarama": {
    "sozlu": false,
    "diller": [],
    "dini_icerik": "islami",
    "kilise_havasi": false,
    "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk/Arap makam ve tasavvuf müziği yapısında; ud, ney, kanun ve ritim çalgıları hâkimdir."
   }
  }
 ]

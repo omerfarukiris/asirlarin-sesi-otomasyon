@@ -2269,19 +2269,73 @@
   "video": "runs/2026-12-10/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nTek bir 'evet' onu kırbaçtan kurtaracaktı; neden söylemedi?\n\nİmam Ebu Hanife, Kûfe'de ipek kumaş ticaretiyle geçinen büyük bir âlimdi. Emevîlerin Irak valisi İbn Hübeyre ona mühür görevini teklif etti; kabul etseydi valinin her emri onun mührüyle çıkacaktı. Rivayete göre reddettiği için günlerce kırbaçlandı, serbest kalınca Mekke'ye gitti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İmamıAzam #İslamTarihi #Emeviler #Kûfe #Âlimler #AsırlarınSesi",
   "music": {
-   "audio_id": "948449740176870",
-   "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+   "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
+   "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
    "mood": "huzun",
-   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
-   "source": "ig_audio katalog (titiz seçim)",
-   "approved": true,
-   "n": 1,
-   "blocked": {
-    "by": "kullanıcı",
-    "reason": "yabancı katalog müziği istenmiyor"
-   },
+   "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
+   "starts": [
+    0,
+    32,
+    102,
+    164,
+    205
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 32,
+     "tur": "giriş",
+     "not": "Yavaş, derin ve duygusal Ney taksimi"
+    },
+    {
+     "bas": 32,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Hüzünlü ve huzur verici Ney melodisi"
+    },
+    {
+     "bas": 102,
+     "bit": 164,
+     "tur": "enstrümantal",
+     "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
+    },
+    {
+     "bas": 164,
+     "bit": 225,
+     "tur": "mırıltı/koro",
+     "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
+    },
+    {
+     "bas": 225,
+     "bit": 282,
+     "tur": "çıkış",
+     "not": "Tempolu enstrümantal ve ritmik final"
+    }
+   ],
+   "length": 282,
+   "source": "kullanıcı",
    "priority": true,
-   "onay_at": "2026-12-08T20:15:00+03:00",
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "bendir"
+    ],
+    "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 32.0,
    "embedded": true
   },
   "state": "approved",
@@ -2340,21 +2394,74 @@
   "video": "runs/2026-12-10/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nBir halife ona makam teklif etti. Verdiği tek cümlelik cevap onu zindana götürdü.\n\nAbbasi halifesi Mansur, yeni başkenti Bağdat'ta İmam Ebu Hanife'yi kadı yapmak istedi. Ebu Hanife layık olmadığını söyleyerek reddetti. Mansur ona yalancı deyince verdiği cevap Târîhu Bağdâd'da geçer. Kaynakların çoğuna göre 150/767'de hapiste vefat etti.\n\nSeri: İmam Ebu Hanife'nin Hayır'ı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#EbuHanife #İslamTarihi #Abbasiler #Bağdat #Âlimler #Hanefi #TarihHikayeleri #AsırlarınSesi",
   "music": {
-   "audio_id": "948449740176870",
-   "title": "Roots And Wings (feat. Habib Meftah) – Loga Ramin Torkian",
+   "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
+   "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
    "mood": "huzun",
-   "heard": "Ney, bendir, kudüm, yaylılar, geri vokal (sözsüz)",
-   "source": "ig_audio katalog (titiz seçim)",
-   "approved": true,
-   "n": 1,
-   "blocked": {
-    "by": "kullanıcı",
-    "reason": "yabancı katalog müziği istenmiyor"
-   },
+   "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
+   "starts": [
+    0,
+    32,
+    102,
+    164,
+    205
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 32,
+     "tur": "giriş",
+     "not": "Yavaş, derin ve duygusal Ney taksimi"
+    },
+    {
+     "bas": 32,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Hüzünlü ve huzur verici Ney melodisi"
+    },
+    {
+     "bas": 102,
+     "bit": 164,
+     "tur": "enstrümantal",
+     "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
+    },
+    {
+     "bas": 164,
+     "bit": 225,
+     "tur": "mırıltı/koro",
+     "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
+    },
+    {
+     "bas": 225,
+     "bit": 282,
+     "tur": "çıkış",
+     "not": "Tempolu enstrümantal ve ritmik final"
+    }
+   ],
+   "length": 282,
+   "source": "kullanıcı",
    "priority": true,
-   "onay_at": "2026-12-08T20:15:00+03:00",
-   "embedded": true,
-   "start": 88.3
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "bendir"
+    ],
+    "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 32.0,
+   "embedded": true
   },
   "state": "approved",
   "test": false,
@@ -2718,12 +2825,12 @@
   "part": 1,
   "parts": 2,
   "video": "runs/2026-12-11/slot1/reel.mp4",
-  "caption": "▶ 2. bölüm profilde 👆\n\nTek bir cümle, bir âlimi dünyanın en korkulan hükümdarlarından birinin karşısına çıkardı.\n\nİbnü'l-Heysem, Nil'in taşkınlarını ve kuraklığını düzenleyebileceğini söyledi. Fâtımî halifesi Hâkim onu Mısır'a çağırdı ve şehrin kapısında bizzat karşıladı. Âlim, ustalarıyla Nil boyunca güneye indi; Asvan'daki çağlayanlara vardığında işin imkânsız olduğunu gördü.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #Fatımiler #Nil #Mısır #Âlimler #Tarih #AsırlarınSesi",
+  "caption": "▶ 2. bölüm profilde 👆\n\nTek bir cümle, bir âlimi hükümdarın karşısına eli boş çıkmak zorunda bıraktı.\n\nOptiğin babası sayılan İbnü'l-Heysem, rivayete göre Nil'in suyunu düzenleyebileceğini söyledi. Fâtımî halifesi Hâkim onu Mısır'a çağırdı. Âlim nehir boyunca Asvan'a kadar indi ve gerçekle yüzleşti.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #Fatımiler #Nil #Asvan #Âlimler #TarihHikayeleri #AsırlarınSesi",
   "music": {
-   "audio_id": "1255021938307940",
-   "title": "Aurora – Azam Ali, Loga Ramin Torkian",
+   "audio_id": "540038253374475",
+   "title": "Laconia – Adam Griffith",
    "mood": "destan",
-   "heard": "Ney, Kanun, Ud, Yaylılar, Bendir, Kudüm, Elektro Gitar, Sentezleyici (Synth)",
+   "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
    "starts": [
     0
    ],
@@ -2731,15 +2838,35 @@
    "source": "ig_audio katalog (8 Ara seçim)",
    "approved": true,
    "priority": true,
-   "onay_at": "2026-12-08T20:15:00+03:00",
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "kudüm",
+     "bendir",
+     "ud",
+     "kanun"
+    ],
+    "neden": "Parça boyunca ney, kudüm, bendir ve geleneksel makam ezgileri öne çıkmakta, tasavvuf ve İslam tarihi konseptine uygun bir atmosfer sunmaktadır."
+   },
    "start": 0.0,
    "embedded": true
   },
   "state": "produced",
   "test": true,
   "checks": {
-   "duration": 86.9,
-   "lufs": -14.2,
+   "duration": 80.8,
+   "lufs": -14.4,
    "problems": []
   },
   "plan": {
@@ -2772,7 +2899,7 @@
    "palette": "col_oglesi",
    "mood": "destan",
    "title": "BİR SÖZÜN BEDELİ",
-   "summary": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Mısır'ı Nil'in taşkınları ve kıtlık, sert halife Hâkim de kendi öfkesiyle sıkıştırıyor. Uzak bir şehirdeki âlim İbnü'l-Heysem'in Nil'i düzenleyebileceğini söylemesi Hâkim'e ulaşıyor. Çare arayan halife onu gizlice para göndererek çağırıyor ve şehrin kapısında karşılıyor. Âlim ustalarıyla güneye iniyor, yolda eski tapınakları görüp onları kuranların bile bunu başaramadığını düşünüyor. Çağlayanlara (Asvan) varınca işin imkânsız olduğunu anlıyor ve eli boş halifenin huzuruna dönüyor. Bölüm, canını nasıl kurtaracağı sorusuyla bitiyor. (Kahire, Basra ve Asvan adları, isim sınırı yüzünden anlatımda geçmiyor.)"
+   "summary": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Bölüm, Nil'i ve sert, öngörülemez Fâtımî halifesi Hâkim'i tanıtarak açılıyor. Rivayete göre İbnü'l-Heysem, Nil'in yanında olsa nehri taşkında da çekilmede de faydalı kılacak bir iş yapacağını söylüyor. Bu söz halifeye ulaşıyor; Hâkim onu para göndererek çağırıyor ve şehrin dışında bizzat karşılıyor. Âlim bir ekip kurup Nil boyunca güneye iniyor. Ustaca kesilmiş eski tapınak taşlarını görünce, bu iş mümkün olsaydı onları yapanların çoktan yapacağını düşünüyor. Asvan'da planının imkânsız olduğunu anlıyor. Bölüm, eli boş halifenin huzuruna dönmek zorunda kaldığı anda tek açık soruyla bitiyor: 'yapamam' demek ona neye mal olacak?"
   }
  }
 ]
