@@ -552,6 +552,17 @@ def get_script(sp, run: Path, force=False):
     return script
 
 
+def item_id_for(date: dt.date, slot: str) -> str:
+    """Queue id for a plan slot: date-slot, plus "b" while another video (a shifted date/slot) already owns it.
+    The production guard, image backup and the record all use this id (9 Dec 2026: a new 20:00 series was
+    blocked by the old attempt counter of a video that had once been planned in that slot)."""
+    iid = f"{date.isoformat()}-{slot}"
+    q = load_json(QUEUE, [])
+    while any(i["id"] == iid and (i["date"], i["slot"]) != (date.isoformat(), slot) for i in q):
+        iid += "b"
+    return iid
+
+
 def restore_images(item_id, run: Path):
     """A video made before but whose record was lost (8 Dec 2026: a cloud run made 4 videos, then could not
     save the queue) is made again from its stored pictures (`{id}_gorseller.tar`): no new Gemini images."""
@@ -582,7 +593,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     series = load_json(SERIES, {})
     log(f"produce {date} slot{slot}: {sp['series_title']} {sp['part']}/{sp['parts']}")
     if not item_id:
-        restore_images(f"{date.isoformat()}-{slot}", run)
+        restore_images(item_id_for(date, slot), run)
     script = get_script(sp, run, force=bool(item_id))
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
     prepare_kod(script)
@@ -631,10 +642,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     if "yapay zek" not in caption.lower():
         caption += "\n\nYapay zekâ ile görselleştirilmiştir."
     if not item_id:  # ids are date-slot; never take over another video's record (dates were shifted once)
-        item_id = f"{date.isoformat()}-{slot}"
-        while any(i["id"] == item_id and (i["date"], i["slot"]) != (date.isoformat(), slot)
-                  for i in load_json(QUEUE, [])):
-            item_id += "b"
+        item_id = item_id_for(date, slot)
     item = {"id": item_id, "date": date.isoformat(), "slot": slot,
             "publish_at": f"{date.isoformat()} {slot_time(slot)}", "slot_label": ("🧪 TEST · " if test else "") +
             f"{date:%d.%m} {slot_time(slot)}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
@@ -776,7 +784,7 @@ def uretim_bitti(item_id, ok, hata=""):
 def produce(date: dt.date, slots=("1", "2"), test=False):
     from publish import telegram
     for slot in slots:
-        iid = f"{date.isoformat()}-{slot}"
+        iid = item_id_for(date, slot)
         if not test and uretim_baslat(iid):
             continue
         try:
@@ -1260,7 +1268,7 @@ def _produce_missing(date):
             have = _assets()
             _veri("pull")
             for s in list(missing):
-                iid = f"{date.isoformat()}-{s}"
+                iid = item_id_for(date, s)
                 if f"{iid}.mp4" in have:
                     missing.remove(s)
                     if not kayit_onar(iid, have):
