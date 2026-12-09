@@ -59,8 +59,12 @@
  },
  "2026-12-07-2": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-10T02:52:30.027497+03:00",
+  "yukleniyor_at": null,
   "eski": true,
-  "guncel": "2026-12-10T02:52:30.027531+03:00"
+  "guncel": "2026-12-10T02:52:34.155936+03:00",
+  "video_id": "cT21tVkcceQ",
+  "url": "https://youtube.com/shorts/cT21tVkcceQ",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:34.155835+03:00"
  }
 }
