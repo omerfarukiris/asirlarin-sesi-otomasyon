@@ -2539,5 +2539,76 @@
   "video_asset": "2026-12-10-2p2.mp4",
   "images_asset": "2026-12-10-2p2_gorseller.tar",
   "tg_message_id": 190
+ },
+ {
+  "id": "2026-12-09-2b",
+  "date": "2026-12-09",
+  "slot": "2",
+  "publish_at": "2026-12-09 20:00",
+  "slot_label": "09.12 20:00",
+  "title": "Fatih ve Karadan Yürüyen Gemiler 1/2",
+  "series_id": "fatih-halic-gemiler",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-09/slot2/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nOnlarca Osmanlı kadırgası dört gemiyi neden durduramadı?\nKuşatmanın ilk günlerinde Bizans, Haliç'in ağzını Galata'dan şehre uzanan kalın bir zincirle kapattı. 20 Nisan 1453'te üç Ceneviz ve bir Bizans gemisi, Osmanlı kadırgalarının arasından geçip Haliç'e girdi. Ertesi gün donanma kaptanı Baltaoğlu Süleyman Bey görevden alındı.\nSeri: Fatih ve Karadan Yürüyen Gemiler — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#fatihsultanmehmet #istanbulunfethi #1453 #haliç #osmanlı #islamtarihi #tarih #asırlarınsesi",
+  "music": {
+   "audio_id": "2536578916631704",
+   "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-08T20:15:00+03:00",
+   "start": 0.0,
+   "embedded": true
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 92.5,
+   "lufs": -14.6,
+   "problems": []
+  },
+  "plan": {
+   "series_id": "fatih-halic-gemiler",
+   "series_title": "Fatih ve Karadan Yürüyen Gemiler",
+   "parts": 2,
+   "category": "fetih",
+   "era": "Osmanlı",
+   "date": "2026-12-09",
+   "quote": "",
+   "slot": "2",
+   "part": 1,
+   "topic": "Nisan 1453: Bizans Haliç'i zincirle kapatıyor; Osmanlı donanması zinciri aşamıyor, 20 Nisan'da dört gemi Osmanlı filosunu yarıp Haliç'e giriyor",
+   "ana_soru": "Osmanlı donanması Haliç'e neden giremedi?",
+   "beats": "1) 20 Nisan 1453 öğleden sonra: dört gemi rüzgârla Boğaz'dan geliyor, Osmanlı kadırgaları etrafını sarıyor → 2) Bağlam: kuşatma 6 Nisan'da başladı; Bizans Haliç ağzına Galata'dan şehre kalın bir zincir gerdi; Osmanlı donanması zinciri zorladı ama geçemedi → 3) Rüzgârı arkasına alan yüksek bordalı gemiler alçak kadırgalara üstten ok ve ateş yağdırıyor → 4) Rüzgâr kesiliyor, gemiler sürükleniyor, Fatih kıyıdan izliyor (rivayete göre atını denize sürüyor) → 5) Akşam rüzgâr yeniden esiyor; gemiler zincirin ardına, Haliç'e giriyor → 6) Ertesi gün kaptan Baltaoğlu görevden alınıyor; Fatih denizden geçilmeyen Haliç'e başka bir yol düşünüyor",
+   "baglam": "Haliç, surların en zayıf yanıydı ama zincir yüzünden Osmanlı gemileri oraya giremiyordu. Bizans o tarafı az askerle tutabiliyordu.",
+   "kesin_rivayet": "Kesin: 6 Nisan 1453 kuşatmanın başlaması, Haliç zinciri, 20 Nisan'da Ceneviz ve Bizans gemilerinin Osmanlı donanmasını aşıp Haliç'e girmesi, Baltaoğlu Süleyman Bey'in görevden alınması (TDV İA 'İstanbul fethi', Tursun Bey, Kritovulos). Rivayet: Fatih'in atını denize sürmesi; gemi sayısı ve kayıp rakamları kaynaklara göre değişir, kesin rakam verme.",
+   "question": "Denizden giremediğin bir limana başka nereden girilir?",
+   "baslangic_ani": "Boğaz'da rüzgârla şişen yelkenler, etraflarını saran onlarca küçük kadırga",
+   "bitis_ani": "Gece, Fatih Galata'nın arkasındaki tepeye bakıyor. Açık soru: gemiler başka nereden geçebilir?",
+   "hook_type": "sahne_ortasi",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "sahne_ortasi",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "ZİNCİRİ AŞAMADILAR",
+   "summary": "Ana soru: Osmanlı donanması Haliç'e neden giremedi? 1453'te Fatih İstanbul'u iki haftadır kuşatıyor. Bizans, surların en zayıf yeri olan Haliç'in ağzını Galata'dan şehre kalın bir zincirle kapatmış; Osmanlı gemileri zinciri geçemiyor. 20 Nisan'da erzak ve silah taşıyan Ceneviz ve Bizans gemileri, yüksek bordaları ve arkalarındaki rüzgârla Osmanlı kadırgalarını yarıp zincirin ardına, Haliç'e giriyor. Rivayete göre Fatih öfkeyle atını denize sürüyor. Ertesi gün kaptan Baltaoğlu Süleyman Bey görevden alınıyor; Fatih'in gözü Galata'nın arkasındaki tepelerde."
+  },
+  "video_asset": "2026-12-09-2b.mp4",
+  "images_asset": "2026-12-09-2b_gorseller.tar",
+  "tg_message_id": 195
  }
 ]
