@@ -249,5 +249,37 @@
   "music_id": "540038253374475",
   "music_start": 89.8,
   "media_id": "17979127230170414"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "1",
+  "series_id": "huzafe-kazan",
+  "part": 1,
+  "title": "KRALLIĞIN YARISI",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan",
+  "music_id": "u-gamzedeyim-deva-bulmam-ud",
+  "music_start": 120.0,
+  "media_id": "18134672009513331"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "1p2",
+  "series_id": "huzafe-kazan",
+  "part": 2,
+  "title": "SAÇLARIM KADAR CANIM",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "duygusal_an",
+  "structure": "soru_kancasi",
+  "palette": "kizil_savas",
+  "mood": "umut",
+  "music_id": "u-gamzedeyim-deva-bulmam-ud",
+  "music_start": 0.0,
+  "media_id": "18078871295775492"
  }
 ]

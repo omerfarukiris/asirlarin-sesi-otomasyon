@@ -136,8 +136,11 @@
   "id": "huzafe-kazan",
   "title": "Abdullah bin Huzâfe ve Bizans Kralı",
   "parts": 2,
-  "done": 0,
-  "summaries": {}
+  "done": 2,
+  "summaries": {
+   "1": "Ana soru: Bir esire krallığın yarısı neden teklif edildi? Hz. Ömer döneminde Bizans'a esir düşen Abdullah bin Huzâfe'nin sahabi olduğunu öğrenen kral, onu dininden döndürmeyi büyük bir zafer sayıyor ve Hristiyan olursa onu mülküne ortak etmeyi teklif ediyor. Abdullah reddediyor; ölüm tehdidi ve yanına atılan oklar karşısında da geri adım atmıyor. Bölüm, kralın büyük bir bakır kazanın kaynatılmasını emretmesiyle ve 'Bu su kimin için?' sorusuyla bitiyor.",
+   "2": "Ana soru: Abdullah kazanın önünde neden ağladı? Rivayete göre kral, Abdullah'ın gözü önünde bir Müslüman esiri kaynayan kazana attırıyor. Sıra Abdullah'a geldiğinde Abdullah ağlıyor. Kral onu kırıldı sanıp geri çağırıyor ve neden ağladığını soruyor. Abdullah ölümden korktuğu için değil, Allah yolunda verecek tek canı olduğu için ağladığını söylüyor. Kralın 'başımı öp, seni bırakayım' teklifini bütün Müslüman esirlerin de bırakılması şartıyla kabul ediyor; seksen esir onunla birlikte serbest kalıyor. Medine'de Hz. Ömer onun başını öpüyor. Seri burada kapanıyor."
+  }
  },
  "selahaddin-kudus": {
   "id": "selahaddin-kudus",

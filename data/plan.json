@@ -264,7 +264,7 @@
   },
   {
    "date": "2026-12-09",
-   "slot": "2",
+   "slot": "1",
    "series_id": "huzafe-kazan",
    "series_title": "Abdullah bin Huzâfe ve Bizans Kralı",
    "part": 1,
@@ -287,7 +287,7 @@
   },
   {
    "date": "2026-12-09",
-   "slot": "2p2",
+   "slot": "1p2",
    "series_id": "huzafe-kazan",
    "series_title": "Abdullah bin Huzâfe ve Bizans Kralı",
    "part": 2,
@@ -884,5 +884,5 @@
    "mood": "huzun"
   }
  ],
- "made_at": "2026-12-09T00:10:57.028168+03:00"
+ "made_at": "2026-12-09T12:25:46.153684+03:00"
 }

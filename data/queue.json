@@ -1991,9 +1991,9 @@
  {
   "id": "2026-12-09-2",
   "date": "2026-12-09",
-  "slot": "2",
-  "publish_at": "2026-12-09 20:00",
-  "slot_label": "09.12 20:00",
+  "slot": "1",
+  "publish_at": "2026-12-09 12:00",
+  "slot_label": "09.12 12:00",
   "title": "Abdullah bin Huzâfe ve Bizans Kralı 1/2",
   "series_id": "huzafe-kazan",
   "part": 1,
@@ -2064,7 +2064,7 @@
    "start": 120.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 81.7,
@@ -2105,14 +2105,23 @@
   },
   "video_asset": "2026-12-09-2.mp4",
   "images_asset": "2026-12-09-2_gorseller.tar",
-  "tg_message_id": 172
+  "tg_message_id": 172,
+  "reset_at": "2026-12-09T12:25:46.153684+03:00",
+  "tasima_notu": "12:00 boştu, kullanıcı isteğiyle 12:00'ye alındı",
+  "pending_container": {
+   "id": "18089099639557701",
+   "at": "2026-12-09T12:28:40.949867+03:00"
+  },
+  "media_id": "18134672009513331",
+  "permalink": "https://www.instagram.com/reel/DguQc9HBfjm/",
+  "published_at": "2026-12-09T12:29:25.272515+03:00"
  },
  {
   "id": "2026-12-09-2p2",
   "date": "2026-12-09",
-  "slot": "2p2",
-  "publish_at": "2026-12-09 20:00",
-  "slot_label": "09.12 20:00",
+  "slot": "1p2",
+  "publish_at": "2026-12-09 12:00",
+  "slot_label": "09.12 12:00",
   "title": "Abdullah bin Huzâfe ve Bizans Kralı 2/2",
   "series_id": "huzafe-kazan",
   "part": 2,
@@ -2183,7 +2192,7 @@
    "start": 0.0,
    "embedded": true
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 88.3,
@@ -2224,7 +2233,18 @@
   },
   "video_asset": "2026-12-09-2p2.mp4",
   "images_asset": "2026-12-09-2p2_gorseller.tar",
-  "tg_message_id": 173
+  "tg_message_id": 173,
+  "reset_at": "2026-12-09T12:25:46.153684+03:00",
+  "tasima_notu": "12:00 boştu, kullanıcı isteğiyle 12:00'ye alındı",
+  "publish_tries": 1,
+  "retry_after": "",
+  "pending_container": {
+   "id": "18089100428557701",
+   "at": "2026-12-09T12:34:28.153030+03:00"
+  },
+  "media_id": "18078871295775492",
+  "permalink": "https://www.instagram.com/reel/DguRICfJTej/",
+  "published_at": "2026-12-09T12:35:09.857051+03:00"
  },
  {
   "id": "2026-12-10-1",
