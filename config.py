@@ -11,11 +11,11 @@ ASSETS = ROOT / "assets"
 SECRETS_DIR = Path.home() / ".config" / "huzur-notlar"
 
 TZ = "Europe/Istanbul"
-SLOTS = {"1": "12:00", "2": "20:00"}          # publish times (TR)
+SLOTS = {"1": "16:00", "2": "20:00"}          # publish times (TR); 10 Dec 2026: 12:00 -> 16:00 (rival analysis)
 
 
 def block(slot) -> str:
-    """Publish block of a slot. Two series a day (owner, 6 Dec 2026): block "1" = 12:00, "2" = 20:00.
+    """Publish block of a slot. Two series a day (owner, 6 Dec 2026): block "1" = 16:00 (12:00 until 10 Dec 2026), "2" = 20:00.
     Part 1 of a series is slot "1"/"2"; its later parts are "1p2", "1p3" … and go out with it."""
     return str(slot).split("p")[0]
 

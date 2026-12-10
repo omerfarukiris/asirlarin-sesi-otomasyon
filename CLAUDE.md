@@ -13,7 +13,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Telegram onay botu: @huzurnotlar_onay_bot. Anahtarlar: `~/.config/huzur-notlar/*.env` (asla yazdırma).
 
 ## Akış
-- **Günde 2 seri** (6 Ara 2026, kullanıcı isteği): 12:00'de bir seri, 20:00'de başka bir seri; serinin bütün bölümleri o saatte, 1. bölümden başlayarak birlikte yayınlanır. Slotlar: `1`, `1p2`, `1p3` (12:00) ve `2`, `2p2`, `2p3` (20:00); `config.slot_time()`. Plan 4 günlük. Süre 35–65 sn (60–120 kelime).
+- **Günde 2 seri** (6 Ara 2026, kullanıcı isteği): **16:00**'da bir seri (10 Ara'ya kadar 12:00; rakip analizi: 12–13 ortalamanın altı, 16:00 ve 19–21 en iyi, 17–18 en kötü), 20:00'de başka bir seri; serinin bütün bölümleri o saatte, 1. bölümden başlayarak birlikte yayınlanır. Slotlar: `1`, `1p2`, `1p3` (16:00) ve `2`, `2p2`, `2p3` (20:00); `config.slot_time()`. Plan 4 günlük. Süre 35–65 sn (60–120 kelime).
 - Canlı (Omni) sahne günde 1: sadece 20:00 serisinin 1. bölümü (`budget.omni_allowed`). Bakiye ~4,5 video/gün ile Aralık sonuna yakın biter → Telegram'dan yükleme sorulur.
 - Kapak (`media/cover.py`): seri adı + "N. BÖLÜM / M" rozeti + bölüm başlığı videonun ilk ~0,75 sn'sine basılır, `thumb_offset=150` ile Instagram kapağı olur (API ayrı kapak yüklemeye izin vermiyor; sayfa izni yok).
 - Ekip (`prompts/*.md`, `claude -p` ile): stratejist (haftalık plan) → senarist → **akis_editoru** (akış + merak) → dogrulayici (web ile tarih kontrolü) → görseller (Gemini, gorsel_kontrol QA) → ses (ElevenLabs) → render (`media/render.py`) → Telegram onayı → yayın (Graph API, müzik IG kütüphanesinden).
@@ -23,7 +23,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 
 ## Otomasyon — BULUTTA (6 Ara 2026'dan beri)
 - Sistem **GitHub Actions**'ta çalışır: gizli depo `omerfarukiris/asirlarin-sesi-otomasyon`, iş akışı `.github/workflows/otomasyon.yml`. Mac kapalı olabilir; Mac'teki launchd işleri kapatıldı (`~/Library/LaunchAgents/*.bulut-oncesi`).
-- Zamanlama (UTC): `0 9,17` (12:00/20:00 TR yayın) ve `20 5-20` (08:20–23:20 TR saatte bir). Her çalıştırma `python huzur.py cloud`: Telegram güncellemelerini işler (`poll_once`), işleri (üretim/redo/banka) aynı süreçte yapar, `tick`, sonra `data/` ve `runs/**/script.json|voice.*` depoya commit edilir. Çalıştırmalar sırayla (`concurrency: huzur`).
+- Zamanlama (UTC): `0 13,17` (16:00/20:00 TR yayın) ve `20 5-20` (08:20–23:20 TR saatte bir). Her çalıştırma `python huzur.py cloud`: Telegram güncellemelerini işler (`poll_once`), işleri (üretim/redo/banka) aynı süreçte yapar, `tick`, sonra `data/` ve `runs/**/script.json|voice.*` depoya commit edilir. Çalıştırmalar sırayla (`concurrency: huzur`).
 - Videolar gitte değil: Instagram kopyası (720p, `*_ig0.mp4`) **release `videolar`** varlığı olarak saklanır (`item.video_asset`), yayından sonra silinir. `local_video(item)` gerekirse indirir.
 - Anahtarlar GitHub Secrets'ta (değerler hiç yazdırılmaz). `CLAUDE_CODE_OAUTH_TOKEN` kullanıcının `claude setup-token` çıktısı; yoksa bulut yalnızca yayın + Telegram yapar.
 - Elle çalıştırma: `gh workflow run otomasyon.yml -f komut=cloud|selftest|health`. Bir çalıştırma ~1 dk; ayda ~2000 ücretsiz dakika sınırı var (ses bankası bulutta günde 2).

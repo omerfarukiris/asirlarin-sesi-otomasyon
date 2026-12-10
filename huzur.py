@@ -3,7 +3,7 @@
 Komutlar:
   plan-week                 gelecek 7 günün 14 yayın yerini planla (stratejist)
   produce [--date D] [--slot N] [--test]   günün videolarını üret ve Telegram'a onaya gönder
-  publish SLOT              onaylı videoyu yayınla (1=12:00, 2=20:00)
+  publish SLOT              onaylı videoyu yayınla (1=16:00, 2=20:00)
   bot                       Telegram onay botu (sürekli çalışır)
   analytics                 yayınlanan videoların performansını topla
 """
@@ -100,7 +100,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
 
 
 def planned_slots(date: str):
-    """Slots planned for a day, in publishing order (12:00 series first, part by part)."""
+    """Slots planned for a day, in publishing order (16:00 series first, part by part)."""
     sl = [str(s["slot"]) for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == date]
     return sorted(set(sl), key=lambda x: (slot_time(x), x))
 

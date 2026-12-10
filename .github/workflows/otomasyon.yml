@@ -2,7 +2,7 @@ name: otomasyon
 
 on:
   schedule:
-    - cron: "0 9,17 * * *"     # 12:00 ve 20:00 (TR) yayın
+    - cron: "0 13,17 * * *"    # 16:00 ve 20:00 (TR) yayın (10 Ara 2026: 12:00 -> 16:00)
     - cron: "17 5-20 * * *"    # 08:17–23:17 (TR) saatte bir: Telegram, üretim, plan
   workflow_dispatch:
     inputs:
