@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-11-2p2",
+ "date": "2026-12-11",
+ "slot": "2p2",
+ "publish_at": "2026-12-11 20:00",
+ "slot_label": "11.12 20:00",
+ "title": "Ukbe bin Nâfi: Okyanusun Kıyısında 2/2",
+ "series_id": "ukbe-okyanus",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-11/slot2p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nZincire vurduğu adamla aynı safta şehit düştü.\nOkyanustan dönen Ukbe bin Nâfi, yanında küçük bir birlikle kalınca Berberi lider Kuseyle'nin pususuna düştü. Rivayete göre zincirli tuttuğu eski vali Ebu'l-Muhâcir'i serbest bıraktı; ikisi kınlarını kırıp birlikte savaştı ve Tehûde yakınında şehit oldu (682). Kabri bugün Cezayir'deki Sîdî Ukbe kasabasındadır.\nSeri: Ukbe bin Nâfi: Okyanusun Kıyısında — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#UkbeBinNafi #İslamTarihi #Emeviler #Sahabe #KuzeyAfrika #Tarih #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+  "starts": [
+   6,
+   39,
+   56
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Derin vokal mırıltı/drone girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 39,
+    "tur": "enstrümantal",
+    "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+   },
+   {
+    "bas": 39,
+    "bit": 56,
+    "tur": "enstrümantal",
+    "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+   },
+   {
+    "bas": 56,
+    "bit": 110,
+    "tur": "enstrümantal",
+    "not": "Keman ve udun coşkulu ve tempolu uyumu"
+   },
+   {
+    "bas": 110,
+    "bit": 128,
+    "tur": "enstrümantal",
+    "not": "Ana temanın güçlendirilmiş tekrarı"
+   },
+   {
+    "bas": 128,
+    "bit": 154,
+    "tur": "çıkış",
+    "not": "Yükselen tempo ile görkemli kapanış"
+   }
+  ],
+  "length": 115,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "bağlama",
+    "ud",
+    "keman",
+    "darbuka",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 0.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 49.58
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 67.48
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 68.83
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 88.8,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-11",
+  "slot": "2p2",
+  "series_id": "ukbe-okyanus",
+  "series_title": "Ukbe bin Nâfi: Okyanusun Kıyısında",
+  "part": 2,
+  "parts": 2,
+  "topic": "Tehûde, 683: Ukbe küçük birliğiyle Kuseyle'nin pususuna düşüyor; zincirlediği eski rakibi Ebu'l-Muhâcir'i serbest bırakıp yan yana şehit düşüyorlar",
+  "ana_soru": "Ukbe son savaşında zincirlerini çözdüğü adamla neden yan yana savaştı?",
+  "beats": "1) Ukbe'nin ordusunu bölüp küçük birlikle geride kalması → 2) Daha önce aşağıladığı Berberi lider Kuseyle'nin kaçıp ordu toplaması → 3) Tehûde yakınında pusu, binlerce atlının çevreyi sarması → 4) Ukbe'nin zincirli tuttuğu eski vali Ebu'l-Muhâcir'i serbest bırakması → 5) Kılıçlarının kınlarını kırıp birlikte savaşmaları → 6) İkisinin de şehit düşmesi; bugün Cezayir'deki Sîdî Ukbe kasabası",
+  "baglam": "Ukbe sert bir komutandı. Kendinden önceki vali Ebu'l-Muhâcir'i zincire vurmuş, Kuseyle'yi de herkesin önünde küçük düşürmüştü. Şimdi geride çok az askeri kalmıştı.",
+  "quote": "Kınlarını kırmaları İbnü'l-Esîr'de geçer.",
+  "kesin_rivayet": "Kesin: Kuseyle'nin pususu ve Ukbe'nin Tehûde yakınında şehadeti (63/683). Rivayet: Ebu'l-Muhâcir'in serbest bırakılması ve kın kırma sahnesi (İbnü'l-Esîr). Kuseyle halkı aşağılanmaz.",
+  "question": "Son anında kiminle barışmak isterdin?",
+  "baslangic_ani": "Çöl tepelerinin ardından yükselen toz; çevrelenmiş küçük bir birlik",
+  "bitis_ani": "Kumda yan yana iki amber ışık; bugün o yerde bir kasaba ve bir türbe var. Seri burada kapanıyor.",
+  "category": "fetih",
+  "era": "Emevi",
+  "hook_type": "duygusal_an",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "duygusal_an",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "title": "SON SAVAŞTA YAN YANA",
+  "summary": "Ana soru: Ukbe son savaşında zincirlerini çözdüğü adamla neden yan yana savaştı? Yıl 682, okyanustan dönüş yolu. Ordunun çoğu önden gitmiş, Ukbe'nin yanında küçük bir birlik ve zincirli eski vali Ebu'l-Muhâcir kalmış. Daha önce küçük düşürülen Berberi lider Kuseyle kaçıp binlerce atlı toplamış; birliği Tehûde yakınında kuşatıyor. Ukbe, Ebu'l-Muhâcir'in zincirlerini çözdürüyor. Rivayete göre ona 'git, kendini kurtar' diyor, o ise kalmayı seçiyor. İkisi kınlarını kırıp birlikte savaşıyor ve şehit düşüyor. Cevap: Serbest bırakılan adam kaçabilirdi ama eski rakibinin yanında kalmayı seçti. Bugün orada Sîdî Ukbe kasabası ve Ukbe'nin kabri var. Not: Plandaki 'iki amber ışık' kapanışı kutsal kişi kuralına uymuyor (amber ışık yalnızca kadınlar için); bu yüzden kumdaki açık zincir ve kırık kınlarla anlatıldı. Kuseyle saygılı tasvir edildi."
+ },
+ "video_asset": "2026-12-11-2p2.mp4",
+ "images_asset": "2026-12-11-2p2_gorseller.tar",
+ "tg_message_id": 215
+}

@@ -702,3 +702,7 @@ subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar'
 2026-12-10 03:34:17 produce 2026-12-11 slot2: Ukbe bin Nâfi: Okyanusun Kıyısında 1/2
 2026-12-10 03:36:20 flow edit: Açılışta 'Kuzey Afrika' adı Kayrevan, Şam ve Atlas Okyanusu ile birlikte yer adı sınırını (en fazla 2) aşıyordu. 'Kuzey Afrika' görüntülü bir çöl cümlesine, 'Şam' da 'başkent'e çevrildi; adı geçen yerler Kayrevan ve Atlas Okyanusu kaldı.; Giriş zaman-yer görüntüsüyle açılıyor ama Kayrevan'ın neden ö
 2026-12-10 03:56:10 sent for approval: 2026-12-11-2
+2026-12-10 03:56:12 produce 2026-12-11 slot2p2: Ukbe bin Nâfi: Okyanusun Kıyısında 2/2
+2026-12-10 03:58:02 flow edit: Zaman sırası bozuk: 1. sahnede toz görünüyor, 3. sahnede Kuseyle adı veriliyor, 4. sahnede ise geriye dönülüp kaçışı anlatılıyor. Toz 3. sahneye taşındı, kaçış kısa bir yan cümleyle verildi.; Giriş zaman ve yer veriyor ama merak cümlesi yok. 1. sahneye tarih, 2. sahneye ana soruya işaret eden merak 
+2026-12-10 03:59:27 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-10 04:21:07 sent for approval: 2026-12-11-2p2

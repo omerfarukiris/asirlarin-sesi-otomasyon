@@ -1,0 +1,230 @@
+{
+ "title": "SON SAVAŞTA YAN YANA",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] Yıl altı yüz seksen iki. Okyanustan dönüş yolu, kızıl kum tepeleri. Ordunun büyük kısmı çoktan önden gitmiş. Ukbe'nin yanında sadece küçük bir birlik kalmış.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vast North African desert at late afternoon, rolling crimson and ochre dunes, a small band of early Muslim horsemen in white and brown robes and turbans riding in a thin line, seen from behind, faces not visible, one rider at the front holding a plain dark banner without any writing, among them a man on foot with iron chains on his wrists walking beside a horse, beyond the far dunes a tall column of dust rising against a deep red sky, long shadows, ember and dark crimson palette, wide cinematic vertical composition, rich detail for close-ups: horses, chained hands, banner, dust cloud, no text, no letters",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kızıl kum"
+   ],
+   "headline": "682 | KÜÇÜK BİRLİK",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bu birlikte zincirli bir adam da yürüyor: Ebu'l-Muhâcir. Ukbe'den önce bu toprakların valisiydi. Ukbe göreve dönünce onu zincire vurdurdu.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.68
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "zincirli"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Tepelerin ardında ince bir toz yükseliyor. Tozu kaldıran Kuseyle, bölgenin güçlü bir Berberi lideri. Kaynaklara göre Ukbe onu da herkesin önünde küçük düşürmüştü.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dusk on a rocky desert ridge, a dignified Berber leader in a dark hooded burnous standing on the hilltop seen from behind, face not visible, looking down at a valley where many hundreds of Berber horsemen gather around campfires, tents of woven wool, spears and round leather shields, horses being saddled, smoke drifting, deep crimson sky turning to dark purple, ember and firelight palette, respectful and noble mood, rich detail for close-ups: campfires, spears, horses, the leader's cloak, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "küçük düşürmüştü"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kuseyle bir ara fırsat bulup kaçmıştı. Kabilesine dönüp binlerce atlı topladı. Küçük birliğin hangi yoldan döneceğini de biliyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "binlerce atlı"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Tehûde yakınında atlılar tepeleri aşıyor. Çember her yandan daralıyor. Önden giden ordu ise çok uzakta.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Çember"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Ukbe zincirli adama dönüyor ve zincirlerini çözdürüyor. Rivayete göre ona, git, kendini kurtar, diyor. Ebu'l-Muhâcir gitmiyor, kalmayı seçiyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, sunset battlefield in the desert, foreground: opened iron chains lying on red sand next to two broken sword scabbards, middle ground: two robed Muslim warriors with turbans standing shoulder to shoulder holding drawn swords, seen from behind, faces not visible, on the surrounding dune ridges a ring of distant horsemen silhouettes closing in, dust in the air, low blood-red sun, crimson, ember and dark brown palette, solemn and sorrowful mood, rich detail for close-ups: chains, broken scabbards, sword blades, the two figures' backs, the ridge of horsemen, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kalmayı"
+   ],
+   "headline": "ZİNCİRLER | ÇÖZÜLÜYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] İki adam kılıçlarının kınlarını kırıp atıyor. Kılıç bir daha kınına girmeyecek. Artık yan yana savaşıyorlar.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.82
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kınlarını"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "[sad] İkisi de o gün şehit düşüyor. [pause] Zincire vuran da zincirlenen de aynı kumda, omuz omuza.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "şehit"
+   ],
+   "headline": "OMUZ OMUZA | ŞEHİT",
+   "accent": "red"
+  },
+  {
+   "narration": "Bugün orada Sîdî Ukbe kasabası ve Ukbe'nin kabri var. Ebu'l-Muhâcir eski rakibinin yanında kalmayı seçti. Dünyanın ucuna varan komutan, son savaşını onunla yan yana verdi.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "yan yana"
+   ],
+   "headline": "",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Zincire vurduğu adamla aynı safta şehit düştü.\nOkyanustan dönen Ukbe bin Nâfi, yanında küçük bir birlikle kalınca Berberi lider Kuseyle'nin pususuna düştü. Rivayete göre zincirli tuttuğu eski vali Ebu'l-Muhâcir'i serbest bıraktı; ikisi kınlarını kırıp birlikte savaştı ve Tehûde yakınında şehit oldu (682). Kabri bugün Cezayir'deki Sîdî Ukbe kasabasındadır.\nSeri: Ukbe bin Nâfi: Okyanusun Kıyısında — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#UkbeBinNafi #İslamTarihi #Emeviler #Sahabe #KuzeyAfrika #Tarih #AsırlarınSesi",
+ "sources": [
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh (62. yıl olayları: Ukbe'nin Ebu'l-Muhâcir'i serbest bırakması ve kınlarını kırmaları)",
+  "İbn Abdülhakem, Fütûhu Mısr ve'l-Mağrib",
+  "TDV İslâm Ansiklopedisi, \"Ukbe b. Nâfi\" ve \"Kuseyle\" maddeleri (ölüm 62/682, Biskra yakınında Tehûde)",
+  "TDV İslâm Ansiklopedisi, \"Ebü'l-Muhâcir Dînâr\" maddesi"
+ ],
+ "summary": "Ana soru: Ukbe son savaşında zincirlerini çözdüğü adamla neden yan yana savaştı? Yıl 682, okyanustan dönüş yolu. Ordunun çoğu önden gitmiş, Ukbe'nin yanında küçük bir birlik ve zincirli eski vali Ebu'l-Muhâcir kalmış. Daha önce küçük düşürülen Berberi lider Kuseyle kaçıp binlerce atlı toplamış; birliği Tehûde yakınında kuşatıyor. Ukbe, Ebu'l-Muhâcir'in zincirlerini çözdürüyor. Rivayete göre ona 'git, kendini kurtar' diyor, o ise kalmayı seçiyor. İkisi kınlarını kırıp birlikte savaşıyor ve şehit düşüyor. Cevap: Serbest bırakılan adam kaçabilirdi ama eski rakibinin yanında kalmayı seçti. Bugün orada Sîdî Ukbe kasabası ve Ukbe'nin kabri var. Not: Plandaki 'iki amber ışık' kapanışı kutsal kişi kuralına uymuyor (amber ışık yalnızca kadınlar için); bu yüzden kumdaki açık zincir ve kırık kınlarla anlatıldı. Kuseyle saygılı tasvir edildi.",
+ "_factcheck": {
+  "changes": [
+   "Yıl düzeltildi: TDV İslâm Ansiklopedisi Ukbe b. Nâfi'nin ölümünü 62/682 olarak veriyor. 1. sahnede 'altı yüz seksen üç' yerine 'altı yüz seksen iki', açıklamada (683) yerine (682) yazıldı, kaynak notu '62. yıl olayları' yapıldı.",
+   "Anlatım yaklaşık 179 kelimeydi, sınır en fazla 170. 2. sahnedeki 'Bu iki adamın hesabı henüz kapanmadı.' cümlesi çıkarıldı.",
+   "9. sahnedeki 'Zincirleri çözülen adam kaçabilirdi.' cümlesi çıkarıldı. Aynı bilgi 6. sahnede zaten var; anlatım şimdi yaklaşık 169 kelime.",
+   "Bunlar kontrol edildi ve doğru: Ebu'l-Muhâcir eski validir, Ukbe onu zincire vurdurdu. Kuseyle hapisten kaçıp kabilesini topladı. Savaş Biskra yakınında, Tehûde'de oldu. Kınları kırma ve 'git, kendini kurtar' sözü İbnü'l-Esîr'de rivayet olarak geçiyor. Ukbe'nin kabri Sîdî Ukbe kasabasında. Kutsal kişi kuralları da yerinde: yüzler görünmüyor, amber ışık kullanılmıyor, veo yok, 3 yeni resim var."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ukbe-b-nafi",
+   "https://islamansiklopedisi.org.tr/ukbe-b-nafi/iliskili-maddeler",
+   "https://kureansiklopedi.com/tr/detay/ukbe-b-nafi"
+  ]
+ },
+ "_plan_key": "ukbe-okyanus-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
