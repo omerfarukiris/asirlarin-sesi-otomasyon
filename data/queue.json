@@ -3470,7 +3470,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 86.4,
@@ -3510,6 +3510,14 @@
    "summary": "Ana soru: Regaip gecesi neden bu kadar beklenir ve 'kandil' adı nereden gelir? Bölüm akşam ezanında ışıklanan İstanbul minareleriyle açılır. Regaip'in Recep'in ilk cuma gecesi olduğunu ve Ramazan'a hazırlığın başladığı Üç Aylar'ı açtığını anlatır. Adının 'rağbet edilen, değerli lütuflar' anlamına geldiğini, Kur'an'da geçen dört haram aydan birinin hadise göre Recep olduğunu söyler ve rivayete göre Peygamber Efendimiz'in Recep duasını aktarır. Kandil adı, II. Selim döneminde minarelere yakılan kandillerden gelir. Bölüm, Ramazan'a iki ay kala izleyiciye bir niyet sorusu bırakarak biter."
   },
   "onay": "sohbette, 10 Ara 2026",
-  "video_asset": "2026-12-10-1p3.mp4"
+  "video_asset": "2026-12-10-1p3.mp4",
+  "publish_tries": 1,
+  "pending_container": {
+   "id": "18089285375557701",
+   "at": "2026-12-10T14:07:49.393502+03:00"
+  },
+  "media_id": "18030788816923578",
+  "permalink": "https://www.instagram.com/reel/DgxAlpHQst0/",
+  "published_at": "2026-12-10T14:08:33.635451+03:00"
  }
 ]

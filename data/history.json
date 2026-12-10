@@ -345,5 +345,21 @@
   "music_id": "u-ercan-irmak-demedim-mi-official-audio",
   "music_start": 32.0,
   "media_id": "17945104572384311"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "1p3",
+  "series_id": "regaip-kandili-2026",
+  "part": 1,
+  "title": "RAĞBET EDİLEN GECE",
+  "category": "kandil",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "huzur",
+  "music_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
+  "music_start": 0.0,
+  "media_id": "18030788816923578"
  }
 ]
