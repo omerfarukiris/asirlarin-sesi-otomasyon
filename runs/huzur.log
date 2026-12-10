@@ -699,3 +699,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-10 13:18:25 bekçi: 2026-12-11-1 önceden yüklendi (18089278964557701)
 2026-12-10 13:20:44 bekçi başladı: 2026-12-09 16:00
 2026-12-10 13:20:46 bekçi bitti: 2026-12-09 16:00 (yayınlanacak onaylı video yoktu ya da olmadı)
+2026-12-10 13:26:09 produce 2026-12-10 slot1p3: Regaip Kandili 1/1
+2026-12-10 13:27:35 flow edit: Giriş testi geçti: zaman-yer görüntüyle kuruluyor (akşam ezanı, İstanbul, minareler); kahraman yerine gecenin kendisi tanıtılıyor, ana soru 2. sahnede açıkça soruluyor.; Derli toplu testi geçti: tek iplik, zaman tek yönde, isimli kişi 1 (Peygamber Efendimiz), yer adı 2 (İstanbul, Medine sahnesi görü
+2026-12-10 13:29:18 image 3 QA fail: ['Duvar çinilerindeki kuşaklarda ve madalyonlarda açıkça okunur Arapça hat yazıları var (özellikle sol üstteki kuşak ve sol taraftaki madalyon). Yapay zekâ bunları yarı anlamsız harflerle çizmiş; dinî metne benzeyen bozuk yazı istenmez.', "Rahlede açık duran kitabın sayfalarında yazı satırları görünüyor; tarifte 'no letters on the pages' istenmişti.", 'Küçük not: Üslup biraz fazla gerçekçi ve ayrıntılı; A stilindeki sıcak, elle boyanmış 2D masal resmi havasına daha yakın olmalı. Kutsal kişi kuralı sorunsuz: adam arkadan görünüyor, yüzü seçilmiyor.']
+2026-12-10 13:29:44 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-10 13:30:33 canlı resim: 8 sahne, 1 kervan/gemi

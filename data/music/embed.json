@@ -207,10 +207,11 @@
   "mood": "huzun",
   "heard": "Ney, kanun/ud, yaylı çalgılar, koro mırıltısı (vokalizasyon)",
   "source": "ig_audio katalog",
-  "approved": true,
+  "approved": false,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-10T13:50:32.448746+03:00",
+   "by": "kullanıcı 10 Ara",
+   "why": "sözlü parça istenmiyor (dil fark etmez): Oy Leyla, Leyla"
   },
   "priority": true,
   "onay_at": "2026-12-09T23:45:41.446198+03:00",
@@ -303,10 +304,11 @@
   "mood": "huzur",
   "heard": "Ney, ritim sazlar (bendir), vokal mırıltı/melizma, yaylı/pad altyapı",
   "source": "ig_audio katalog",
-  "approved": true,
+  "approved": false,
   "blocked": {
-   "by": "kullanıcı",
-   "reason": "yabancı katalog müziği istenmiyor"
+   "at": "2026-12-10T13:50:32.448746+03:00",
+   "by": "kullanıcı 10 Ara",
+   "why": "sözlü parça istenmiyor (dil fark etmez): Moula ya salli wa sallim"
   },
   "priority": true,
   "onay_at": "2026-12-09T23:45:41.446198+03:00",
@@ -396,7 +398,7 @@
   "length": 149,
   "source": "kullanıcı",
   "priority": true,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -417,7 +419,12 @@
    ],
    "neden": "Geleneksel tempolu ilahi/zikir formunda, erkek koro vokalleri ve ritim sazlar içeren tasavvufi eser."
   },
-  "onay_at": "2026-12-09T23:45:41.446198+03:00"
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "blocked": {
+   "at": "2026-12-10T13:50:32.448746+03:00",
+   "by": "kullanıcı 10 Ara",
+   "why": "sözlü parça istenmiyor (dil fark etmez): سيد أحمد الرفاعي يا الله"
+  }
  },
  {
   "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
@@ -565,7 +572,7 @@
   "length": 368,
   "source": "kullanıcı",
   "priority": true,
-  "approved": true,
+  "approved": false,
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -587,7 +594,12 @@
    ],
    "neden": "Geleneksel tasavvuf/zikir ritimleri ve vokal kaside/ilahi icrası içeren, İslami içeriklere uygun geleneksel bir parçadır."
   },
-  "onay_at": "2026-12-09T23:45:41.446198+03:00"
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "blocked": {
+   "at": "2026-12-10T13:50:32.448746+03:00",
+   "by": "kullanıcı 10 Ara",
+   "why": "sözlü parça istenmiyor (dil fark etmez): Sayyid Ahmad Rifa'i, Allah Allah"
+  }
  },
  {
   "audio_id": "u-elif-dedim-kurtlar-vadisi",

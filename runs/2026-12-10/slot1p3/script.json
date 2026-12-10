@@ -1,0 +1,241 @@
+{
+ "title": "RAĞBET EDİLEN GECE",
+ "badge": "",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Akşam ezanı okunurken İstanbul'un minareleri birer birer ışıklanıyor. Bu gece, Recep ayının ilk cuma gecesi. Müslümanlar ona Regaip Kandili diyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Istanbul at dusk seen from across the Bosphorus, deep teal and midnight-blue sky with a thin crescent moon, the silhouette of a great Ottoman mosque with domes and four slender minarets, tiny oil lamps glowing amber on each minaret balcony, a string of small lamps hung between two minarets forming a simple glowing pattern with no letters or writing, wooden houses with lit windows along the shore, calm water reflecting golden lights, light mist over the sea, a few distant boats, wide establishing shot, no people faces visible, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push-in toward the mosque across the water, small oil lamps on the minaret balconies softly flickering, thin mist drifting over the Bosphorus, golden reflections rippling on calm water, no people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "vurgu": [
+    "Regaip Kandili"
+   ],
+   "headline": "REGAİP KANDİLİ | BU GECE",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bu geceyle Üç Aylar başlıyor: Recep, Şaban ve Ramazan. Müslümanlar için Ramazan'a hazırlık bu gece başlar. Peki bu gece neden bu kadar beklenir, adı nereden gelir?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.42,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Üç Aylar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Regaib, Arapçada rağbet edilen, değerli lütuflar demek. Yani insanların değer verdiği, özlemle beklediği gece.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of an Ottoman mosque at night, teal tiled walls and a carved marble prayer niche, a large round chandelier of small glass oil lamps glowing amber, an old leather-bound book open on a carved wooden book stand on a red carpet, prayer beads beside it, a man in a white turban kneeling and seen from behind, face not visible, soft candle glow, quiet and peaceful atmosphere, deep teal and gold palette, no text, no letters on the pages",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.18
+    ],
+    [
+     0.35,
+     0.2
+    ],
+    [
+     0.65,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "değerli lütuflar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Recep'in değeri çok daha eskiye dayanıyor. Kur'an, Tevbe suresinde dört haram aydan söz ediyor. Hadise göre Recep onlardan biri: savaşın yasak olduğu, saygı gösterilen bir ay.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.18
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "haram"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre Peygamber Efendimiz Recep girince şöyle dua ederdi: [pause] \"Allah'ım, Receb'i ve Şaban'ı bize mübarek kıl, bizi Ramazan'a ulaştır.\"",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, the city of Medina seen from far away at night, low mud-brick houses and date palm groves under a deep teal starry sky, a thin crescent moon rising above the palms, soft golden glow from a few distant windows, sandy path with camel footprints in the foreground leading toward the city, calm desert breeze, no people, no figures, no silhouettes, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "mübarek"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kandil adı ise Osmanlı'ya uzanıyor. İkinci Selim döneminde bu gecelerde minarelere kandiller yakılırdı, karanlık şehir ışıkla dolardı. Halk da bu yüzden bu gecelere \"kandil gecesi\" dedi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.28
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kandiller"
+   ],
+   "headline": "MİNARELERDE | KANDİLLER",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bu gece de camiler dolar. Kimi dua eder, kimi tövbe eder, kimi Ramazan'a hazırlanır.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.18
+    ],
+    [
+     0.35,
+     0.2
+    ],
+    [
+     0.65,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] Minareler yanıyor, şehir susuyor. Ramazan'a iki ay kaldı. [pause] Bu gece sen neyi değiştirmeye niyet ediyorsun?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "niyet"
+   ],
+   "headline": "RAMAZAN'A | İKİ AY",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Bu gece minareler neden ışıklanıyor? 🌙\n\nRegaip, Recep ayının ilk cuma gecesidir ve Üç Aylar onunla başlar. Kur'an (Tevbe 36) dört haram aydan söz eder; Recep'in bunlardan biri olduğu hadiste bildirilir. \"Kandil\" adı, II. Selim döneminde (1566-1574) bu gecelerde minarelere kandiller yakılması geleneğinden gelir.\n\nSeri: Regaip Kandili — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#RegaipKandili #ÜçAylar #Recep #Kandil #İslamTarihi #Osmanlı #Ramazan",
+ "sources": [
+  "Kur'an-ı Kerim, Tevbe 9/36 (dört haram ay)",
+  "Buhârî, Tefsîr (Tevbe 9/36): haram aylar Zilkade, Zilhicce, Muharrem ve Recep",
+  "Diyanet İşleri Başkanlığı, 2026 dinî günler takvimi (Regaip Kandili ve 1 Recep 1448: 10 Aralık 2026)",
+  "TDV İslâm Ansiklopedisi, \"Regâib Gecesi\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Kandil\" (gece) maddesi: II. Selim döneminde minarelere kandil yakılması — https://islamansiklopedisi.org.tr/kandil--gece",
+  "Ahmed b. Hanbel, Müsned (Recep duası; senedi zayıf, rivayet olarak verildi)"
+ ],
+ "summary": "Ana soru: Regaip gecesi neden bu kadar beklenir ve 'kandil' adı nereden gelir? Bölüm akşam ezanında ışıklanan İstanbul minareleriyle açılır. Regaip'in Recep'in ilk cuma gecesi olduğunu ve Ramazan'a hazırlığın başladığı Üç Aylar'ı açtığını anlatır. Adının 'rağbet edilen, değerli lütuflar' anlamına geldiğini, Kur'an'da geçen dört haram aydan birinin hadise göre Recep olduğunu söyler ve rivayete göre Peygamber Efendimiz'in Recep duasını aktarır. Kandil adı, II. Selim döneminde minarelere yakılan kandillerden gelir. Bölüm, Ramazan'a iki ay kala izleyiciye bir niyet sorusu bırakarak biter.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 4: Kur'an'da dört haram ay geçer ama adları sayılmaz; Recep'in bunlardan biri olduğu hadiste (Buhârî) bildirilir. Cümle 'Hadise göre Recep onlardan biri' olarak düzeltildi.",
+   "Sahne 6: TDV 'Kandil' maddesine göre bu gelenek II. Selim döneminde (1566-1574) başladı. 'O zamanlar' yerine 'İkinci Selim döneminde' yazıldı. Bilgi kaynakta kesin olduğu için 'Anlatılana göre' kaldırıldı.",
+   "Sahne 8: Diyanet takvimine göre 1 Recep 1448 = 10 Aralık 2026, Ramazan ise ~8 Şubat 2027'de başlıyor; yani Ramazan'a üç değil iki ay var. 'Ramazan'a üç ay kaldı' → 'Ramazan'a iki ay kaldı.'",
+   "Caption: Recep'in haram ay olduğunun hadiste bildirildiği eklendi. Kandil adının kaynağı II. Selim dönemine bağlandı.",
+   "Summary: 'üç ay kala' → 'iki ay kala'. Kandil adının kaynağı güncellendi.",
+   "Sources: Buhârî (Tefsîr, Tevbe 9/36) eklendi. TDV 'Kandil' maddesinin bağlantısı yazıldı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kandil--gece",
+   "https://www.milligazete.com.tr/10-aralik-regaip-kandili-hangi-gune-denk-geliyor-gece-ne-zaman-baslayip-bitecek",
+   "https://www.yeniasir.com.tr/yasam/2026/12/04/regaip-kandili-ne-zaman-uc-aylarin-baslangici-ne-zaman-ramazan-ayi-ne-zaman-basliyor-ramazana-kac-gun-kaldi",
+   "https://www.posta.com.tr/galeri/regaip-kandili-ne-zaman-hangi-gun-ayin-kacinda-uc-aylar-ne-zaman-basliyor-2026-2027-diyanet-kandil-takvimi-3068684"
+  ]
+ },
+ "_plan_key": "regaip-kandili-2026-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
