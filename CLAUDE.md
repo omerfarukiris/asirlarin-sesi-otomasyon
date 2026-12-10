@@ -141,3 +141,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - `produce_one` render'dan önce hazırlar; hata olursa video canlı efektsiz devam eder. Yerel deneme: 81 sn video ~8 dk.
 - Actions `timeout-minutes: 300` (render uzadı; depo herkese açık, dakika sınırı yok).
 
+## Zamanında yayın: bekçi çalıştırması (10 Ara 2026, kullanıcı: "bu saatlerde kesin yayınlanmış olsun")
+- Sorun: GitHub zamanlanmış tetikleyicilerin çoğunu çalıştırmıyor (günde 2–3 rastgele çalıştırma), Instagram yükleme sunucusu da sık düşürüyor → yayınlar saatlerce gecikiyordu.
+- Çözüm `huzur.bekle` (`komut=bekle arg=TARİH-BLOK`): her bulut çalıştırması sonunda `bekci_kur()` 4 saat içindeki yayın için bekçi başlatır (state `bekci-…` tek sefer). Bekçi ayrı concurrency grubunda bekler, yayından **50 dk önce videoyu yükler** (`on_yukle`, pending_container), **dakikasında yayınlar**, olmazsa 90 dk boyunca dener, sonra sıradaki yayının bekçisini kurar (16:00 → 20:00).
+- Kilit `data/uretim.json` → `yayin-TARİH-BLOK` (15 dk nabız, 40 dk geçerli): bekçi yaşarken diğer çalıştırmalar o yayına dokunmaz (`yayin_baskasinda`). Bekçi ölürse 40 dk sonra normal akış yayınlar.
+- Elle konmuş `retry_after` (bekletme) bekçi tarafından silinmez; sadece Instagram'ın 30 dk tekrar beklemesi atlanır.
+- 12:00–15:40 arası ek cron (`*/20 9-12` UTC): 16:00 bekçisini kurma şansı. Mac'teki `com.huzurnotlar.bulutyedek` da yedek tetikleyici.
+

@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "0 13,17 * * *"    # 16:00 ve 20:00 (TR) yayın (10 Ara 2026: 12:00 -> 16:00)
     - cron: "17 5-20 * * *"    # 08:17–23:17 (TR) saatte bir: Telegram, üretim, plan
+    # GitHub drops most scheduled runs: extra chances between 12:00 and 15:40 (TR) to start the 16:00 watcher
+    - cron: "*/20 9-12 * * *"
   workflow_dispatch:
     inputs:
       komut:
@@ -14,16 +16,18 @@ on:
         default: ""
 
 concurrency:
-  group: huzur
+  # the on-time publishing watcher (komut=bekle) waits for hours: it must not block Telegram / production runs
+  group: ${{ github.event.inputs.komut == 'bekle' && format('huzur-bekle-{0}', github.event.inputs.arg) || 'huzur' }}
   cancel-in-progress: false
 
 permissions:
   contents: write
+  actions: write   # a run starts the next slot's watcher (gh workflow run)
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     env:
       HUZUR_CLOUD: "1"
       TZ: Europe/Istanbul

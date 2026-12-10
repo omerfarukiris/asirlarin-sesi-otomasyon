@@ -836,7 +836,19 @@ def produce(date: dt.date, slots=("1", "2"), test=False):
 
 
 # ------------------------------------------------------------------ publishing
+def yayin_baskasinda(date, slot):
+    """A watcher run (bekle) owns this slot's publishing: other runs must not post it too (10 Dec 2026)."""
+    key = f"yayin-{(date or now().date()).isoformat()}-{block(slot)}"
+    if os.environ.get("HUZUR_BEKCI") == key:
+        return False
+    at = load_json(URETIM, {}).get(key, {}).get("uretiliyor_at")
+    return bool(at) and now() - dt.datetime.fromisoformat(at) < dt.timedelta(minutes=40)
+
+
 def publish_slot(slot: str, date: dt.date | None = None):
+    if yayin_baskasinda(date, slot):
+        log(f"publish slot{slot}: bekçi çalıştırması yayınlıyor, atlandı")
+        return
     fh = _lock(DATA / ".publish.lock")  # never two uploads of the same video at once (tick + manual)
     if not fh:
         log("publish already running")
@@ -845,6 +857,113 @@ def publish_slot(slot: str, date: dt.date | None = None):
         _publish_slot(slot, date)
     finally:
         fh.close()
+
+
+# ------------------------------------------------------------------ on-time publishing (10 Dec 2026)
+# GitHub runs our cron triggers only 2-3 times a day, at random times, and Instagram's upload server often drops
+# files. So a "bekle" run is dispatched up to 4 h ahead: it uploads the videos ~50 min early, publishes at the
+# minute, and starts the watcher for the next slot. It holds a lock in data/uretim.json ("yayin-DATE-BLOCK").
+BEKCI_ONCE_DK = 50
+BEKCI_ILERI_SAAT = 4
+
+
+def _slot_dt(date, blk):
+    hh, mm = map(int, SLOTS[blk].split(":"))
+    return dt.datetime.combine(date, dt.time(hh, mm), tzinfo=TZI)
+
+
+def _bekci_ogeleri(date, blk):
+    q = load_json(QUEUE, [])
+    return sorted((i for i in q if i["date"] == date.isoformat() and block(i["slot"]) == blk and not i.get("test")
+                   and i["state"] in ("approved", "sent", "produced")), key=lambda i: int(i.get("part") or 1))
+
+
+def on_yukle(item_id):
+    """Upload one approved video to Instagram now and keep the container for the publish minute."""
+    from publish import instagram
+    q = load_json(QUEUE, [])
+    item = next(i for i in q if i["id"] == item_id)
+    pend = item.get("pending_container")
+    if pend and pend.get("at", "") > (now() - dt.timedelta(hours=20)).isoformat():
+        code, _ = instagram.status(pend["id"])
+        if code in ("FINISHED", "IN_PROGRESS"):
+            return code
+    m = item.get("music") or {}
+    src = local_video(item)
+    cid = instagram.start_container(src, item["caption"], audio_id=None if m.get("embedded") else m.get("audio_id"),
+                                    thumb_offset=item.get("cover_ms"))
+    item["pending_container"] = {"id": cid, "at": now().isoformat()}
+    save_json(QUEUE, q)
+    log(f"bekçi: {item_id} önceden yüklendi ({cid})")
+    return "IN_PROGRESS"
+
+
+def bekle(arg):
+    """Watcher run for one slot, e.g. arg "2026-12-11-1"."""
+    date_s, blk = arg.rsplit("-", 1)
+    date = dt.date.fromisoformat(date_s)
+    at = _slot_dt(date, blk)
+    key = f"yayin-{date_s}-{blk}"
+    os.environ["HUZUR_BEKCI"] = key
+    log(f"bekçi başladı: {date_s} {SLOTS[blk]}")
+    yayinlandi, son_nabiz = False, None
+    while now() < at + dt.timedelta(minutes=90):
+        if not son_nabiz or now() - son_nabiz > dt.timedelta(minutes=15) or now() >= at - dt.timedelta(minutes=60):
+            _veri("pull")
+            _uretim_yaz(key, uretiliyor_at=now().isoformat())   # heartbeat: other runs leave this slot alone
+            _veri("push")
+            son_nabiz = now()
+        items = _bekci_ogeleri(date, blk)
+        hazir = [i for i in items if i["state"] == "approved" and not yayin_bekliyor(i)]
+        if not items and now() > at:
+            break
+        if now() >= at - dt.timedelta(minutes=BEKCI_ONCE_DK):
+            for it in hazir:
+                try:
+                    on_yukle(it["id"])
+                except Exception as e:  # noqa: BLE001  publishing will upload again
+                    log(f"bekçi: {it['id']} önceden yüklenemedi: {redact(str(e))[:200]}")
+            _veri("push")
+        if now() >= at and hazir:
+            q = load_json(QUEUE, [])
+            for i in q:   # skip Instagram's 30-min retry pause, but keep a hold someone set for later
+                if i["id"] in {h["id"] for h in hazir} and i.get("retry_after", "") <= (at + dt.timedelta(minutes=35)).isoformat():
+                    i.pop("retry_after", None)
+            save_json(QUEUE, q)
+            publish_slot(blk, date)
+            _veri("push")
+            if not [i for i in _bekci_ogeleri(date, blk) if i["state"] == "approved"]:
+                yayinlandi = True
+                break
+        gap = (at - now()).total_seconds()
+        time.sleep(300 if gap > 300 else max(20, gap) if gap > 0 else 180)
+    _veri("pull")
+    _uretim_yaz(key, uretiliyor_at=None, bitti_at=now().isoformat())
+    _veri("push")
+    log(f"bekçi bitti: {date_s} {SLOTS[blk]} ({'yayınlandı' if yayinlandi else 'yayınlanacak onaylı video yoktu ya da olmadı'})")
+    bekci_kur()
+
+
+def bekci_kur():
+    """Start the watcher for the next slot when it is at most BEKCI_ILERI_SAAT hours away (cloud only)."""
+    if not CLOUD:
+        return
+    t = now()
+    for d in (t.date(), t.date() + dt.timedelta(days=1)):
+        for blk in SLOTS:
+            at = _slot_dt(d, blk)
+            if not (t < at <= t + dt.timedelta(hours=BEKCI_ILERI_SAAT)):
+                continue
+            k = f"bekci-{d.isoformat()}-{blk}"
+            st = load_json(STATE, {})
+            if st.get(k) or not _bekci_ogeleri(d, blk):
+                continue
+            st[k] = t.isoformat()
+            save_json(STATE, st)
+            _veri("push")
+            r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle",
+                                "-f", f"arg={d.isoformat()}-{blk}"], cwd=ROOT, capture_output=True, text=True)
+            log(f"bekçi kuruldu: {d} {SLOTS[blk]}" if r.returncode == 0 else f"bekçi kurulamadı: {r.stderr[-200:]}")
 
 
 def yayin_bekliyor(i):
@@ -1726,6 +1845,10 @@ def cloud_run():
     run_jobs()
     tick()
     run_jobs()
+    try:
+        bekci_kur()
+    except Exception as e:  # noqa: BLE001
+        log(f"bekçi kurulamadı: {e}")
     if LOG.exists():  # keep the committed log small
         lines = LOG.read_text().splitlines()[-3000:]
         LOG.write_text("\n".join(lines) + "\n")
@@ -1803,6 +1926,8 @@ def main():
         "bot": run_bot,
         "analytics": analytics,
         "redo": lambda: redo(a.arg),
+        "bekle": lambda: bekle(a.arg),
+        "on-yukle": lambda: print(on_yukle(a.arg)),
         "tick": tick,
         "cloud": cloud_run,
         "selftest": selftest,
