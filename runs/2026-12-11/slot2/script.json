@@ -1,0 +1,245 @@
+{
+ "title": "DENİZ OLMASAYDI",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Uçsuz bir çölün ortasında yepyeni bir şehir yükseliyor: Kayrevan. Burası, İslam ordularının batıdaki en uzak üssü.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn palette (amber, honey gold, soft peach sky, sandy ochre). A young city rising in the middle of a vast North African desert in the 7th century: mud-brick walls under construction, wooden scaffolding, a simple early mosque with a square minaret, palm trees, camels resting, tiny distant workers seen from behind carrying bricks, faces not visible. On a small rise in the foreground, a saddled dark horse stands beside a small warm amber glow of light hovering at human height, no human figure, no body, no silhouette. Long morning shadows, dust in the air, wide establishing shot from a slight elevation. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Kayrevan"
+   ],
+   "headline": "ÇÖLDE | YENİ BİR ŞEHİR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şehri kuran adam Ukbe bin Nâfi. Bu topraklara İslam'ı taşıyan komutanların öncüsü. Gözü hep batıda, kimsenin gitmediği yerlerde.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.7
+   ],
+   "fx": [
+    "amber_light",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "batıda"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Derken yeni bir vali geliyor ve Ukbe görevden alınıyor. Batıya giden yol yarım kalıyor. Bu yolun sonunda onu ne bekliyordu?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "görevden"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Yıllar sonra yeni halife Yezid, Ukbe'yi yeniden bu topraklara gönderiyor. Ukbe ordusunu topluyor ve batıya yürüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn palette (amber, honey gold, peach, warm ochre). A long column of early Islamic cavalry and camels marching west through rugged North African mountains and desert valleys, seen from behind, faces not visible, riders in simple robes and turbans, plain unmarked banners fluttering, spears catching the sunlight. At the head of the column a dark horse carries a small warm amber glow of light instead of a rider, no human figure. Distant jagged mountain ridges, dry riverbed, dust rising from hooves, sun low on the horizon ahead. Wide panoramic shot from behind and slightly above. No text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Dağlar, çöller geride kalıyor. Ordu durmadan batıya ilerliyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Atlas Okyanusu. Önlerinde uçsuz bucaksız, gri bir deniz. Ötesinde bilinen hiçbir kara yok.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn palette with silver-grey sea (amber sky fading into misty grey, honey-gold light on wet sand). The endless Atlantic Ocean at the western edge of North Africa, huge grey waves rolling to a horizon with no land. A dark horse stands chest-deep in the surf, foam around its body, carrying a small warm amber glow of light where a rider would be, no human figure, no body, no silhouette. On the beach behind, a distant army of riders seen from behind, faces not visible, plain unmarked banners. Sea mist, wet reflections, low golden sun. Wide shot from the shore. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push toward the sea. Grey ocean waves roll in and break softly around the standing horse, foam swirling, sea mist drifting, the small amber glow flickering softly, banners on the distant shore moving in the wind. No new people, no faces, no text, no dialogue, no music.",
+   "image": "s6.png",
+   "veo_file": "s6_veo.mp4",
+   "vurgu": [
+    "Atlas Okyanusu"
+   ],
+   "headline": "YOLUN SONU | ATLAS OKYANUSU",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre Ukbe atını dalgalara sürüyor. Su, atın karnına kadar çıkıyor. Ukbe göğe dönüp şöyle diyor:",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "amber_light",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "dalgalara"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] Allah'ım, şu deniz önüme çıkmasaydı, senin adını duyurmak için yoluma devam ederdim.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "amber_light",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "devam ederdim"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Onu durduran bir ordu değil, denizin kendisi. Ukbe dönüş emrini veriyor. Askerlerinin çoğunu önden yolluyor, yanında küçük bir birlik kalıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "denizin"
+   ],
+   "headline": "ONU DURDURAN | DENİZ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Dünyanın ucuna varan bu komutanı dönüş yolunda ne bekliyordu? Devamı profilde.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Bir komutan atını okyanusa sürdü, çünkü önünde gidecek toprak kalmamıştı.\nUkbe bin Nâfi, Kuzey Afrika'da Kayrevan şehrini kuran Emevi komutanıdır. Görevden alındıktan yıllar sonra yeniden bu topraklara gönderildi ve ordusuyla Atlas Okyanusu kıyısına kadar yürüdü. Rivayete göre orada atını dalgalara sürüp dua etti.\nSeri: Ukbe bin Nâfi: Okyanusun Kıyısında — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#islamtarihi #ukbebinnafi #kayrevan #emeviler #kuzeyafrika #tarih #fetih #asırlarınsesi",
+ "sources": [
+  "İbn Abdülhakem, Futûhu Mısr ve'l-Mağrib (Ukbe'nin batı seferi ve okyanus rivayeti)",
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh (Ukbe'nin Mesleme b. Muhalled tarafından görevden alınması, Yezid döneminde yeniden atanması, okyanus kıyısındaki sözü)",
+  "TDV İslâm Ansiklopedisi, 'Ukbe b. Nâfi' ve 'Kayrevan' maddeleri"
+ ],
+ "summary": "Ana soru: Ukbe okyanusun kıyısında neden atını denize sürdü? Çölün ortasında Kayrevan'ı kuran Ukbe'yi yeni vali görevden alıyor. Yıllar sonra halife Yezid onu yeniden gönderiyor; ordusuyla batıya yürüyüp Atlas Okyanusu'na varıyor. Rivayete göre atını karnına kadar dalgalara sürüp deniz önüne çıkmasaydı Allah'ın adını duyurmak için yoluna devam edeceğini söylüyor. Cevap: onu durduran bir ordu değil, denizin kendisi. Ukbe dönüş emrini veriyor, ordunun çoğunu önden yolluyor ve yanında küçük bir birlik kalıyor. Açık soru: dünyanın ucuna varan bu komutanı dönüş yolunda ne bekliyordu? (Yer adı sınırı yüzünden Kuzey Afrika, Şam ve Sûs adları anlatımda anılmadı.)",
+ "_factcheck": {
+  "changes": [
+   "3. sahne: Ukbe'yi görevden alan emir doğrudan başkentten gelmedi. Mısır ve İfrîkıye valiliğine getirilen Mesleme b. Muhalled onu azledip yerine Ebü'l-Muhâcir Dînâr'ı atadı (55/675). Cümle 'Derken yeni bir vali geliyor ve Ukbe görevden alınıyor.' yapıldı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ukbe-b-nafi",
+   "https://islamansiklopedisi.org.tr/kayrevan",
+   "https://www.britannica.com/biography/Uqbah-ibn-Nafi"
+  ]
+ },
+ "_plan_key": "ukbe-okyanus-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

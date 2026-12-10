@@ -3036,5 +3036,157 @@
   "video_asset": "2026-12-11-1p2.mp4",
   "images_asset": "2026-12-11-1p2_gorseller.tar",
   "tg_message_id": 213
+ },
+ {
+  "id": "2026-12-11-2",
+  "date": "2026-12-11",
+  "slot": "2",
+  "publish_at": "2026-12-11 20:00",
+  "slot_label": "11.12 20:00",
+  "title": "Ukbe bin Nâfi: Okyanusun Kıyısında 1/2",
+  "series_id": "ukbe-okyanus",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-11/slot2/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBir komutan atını okyanusa sürdü, çünkü önünde gidecek toprak kalmamıştı.\nUkbe bin Nâfi, Kuzey Afrika'da Kayrevan şehrini kuran Emevi komutanıdır. Görevden alındıktan yıllar sonra yeniden bu topraklara gönderildi ve ordusuyla Atlas Okyanusu kıyısına kadar yürüdü. Rivayete göre orada atını dalgalara sürüp dua etti.\nSeri: Ukbe bin Nâfi: Okyanusun Kıyısında — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#islamtarihi #ukbebinnafi #kayrevan #emeviler #kuzeyafrika #tarih #fetih #asırlarınsesi",
+  "music": {
+   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+   "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+   "mood": "destan",
+   "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+   "starts": [
+    6,
+    39,
+    56
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 6,
+     "tur": "giriş",
+     "not": "Derin vokal mırıltı/drone girişi"
+    },
+    {
+     "bas": 6,
+     "bit": 39,
+     "tur": "enstrümantal",
+     "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+    },
+    {
+     "bas": 39,
+     "bit": 56,
+     "tur": "enstrümantal",
+     "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+    },
+    {
+     "bas": 56,
+     "bit": 110,
+     "tur": "enstrümantal",
+     "not": "Keman ve udun coşkulu ve tempolu uyumu"
+    },
+    {
+     "bas": 110,
+     "bit": 128,
+     "tur": "enstrümantal",
+     "not": "Ana temanın güçlendirilmiş tekrarı"
+    },
+    {
+     "bas": 128,
+     "bit": 154,
+     "tur": "çıkış",
+     "not": "Yükselen tempo ile görkemli kapanış"
+    }
+   ],
+   "length": 115,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "bağlama",
+     "ud",
+     "keman",
+     "darbuka",
+     "bendir"
+    ],
+    "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 56.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "baslik.mp3",
+     "t": 0.3
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 42.17
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 63.64
+    },
+    {
+     "f": "vurgu.mp3",
+     "t": 65.49
+    }
+   ],
+   "amb": "deniz.mp3"
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 79.8,
+   "lufs": -14.1,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-11",
+   "slot": "2",
+   "series_id": "ukbe-okyanus",
+   "series_title": "Ukbe bin Nâfi: Okyanusun Kıyısında",
+   "part": 1,
+   "parts": 2,
+   "topic": "Atlas Okyanusu kıyısı, 680'ler: Ukbe bin Nâfi atını dalgalara sürüyor ve bir söz söylüyor",
+   "ana_soru": "Ukbe okyanusun kıyısında neden atını denize sürdü?",
+   "beats": "1) Kayrevan'ı kuran Ukbe'nin görevden alınması → 2) Yıllar sonra Yezid döneminde yeniden Kuzey Afrika'ya gönderilmesi → 3) Batıya, Sûs'a doğru yürüyüş → 4) Ordunun Atlas Okyanusu'na varması → 5) Ukbe'nin atını karnına kadar suya sürmesi ve sözü → 6) Dönüş emrinin verilmesi ve ordunun bölünmesi",
+   "baglam": "Ukbe, İslam'ın Kuzey Afrika'daki öncüsüydü ve Kayrevan şehrini o kurmuştu. Önündeki tek engel artık bilinen dünyanın sonuydu.",
+   "quote": "Rivayete göre: 'Allah'ım, şu deniz önüme çıkmasaydı, senin adını duyurmak için yoluma devam ederdim.' (İbnü'l-Esîr, İbn Abdülhakem)",
+   "kesin_rivayet": "Kesin: Kayrevan'ı kurması ve batı seferi. Rivayet: atını denize sürmesi ve sözünün tam metni. Ukbe'nin sahabi olup olmadığı tartışmalıdır; ışık kuralı (amber) uygulanır.",
+   "question": "Dünyanın ucuna varan bir komutanı geri dönüşte ne bekliyordu?",
+   "baslangic_ani": "Uçsuz bucaksız gri bir okyanus, dalgaların içinde bir at ve üstünde amber ışık",
+   "bitis_ani": "Ordu dönüyor; Ukbe askerlerinin çoğunu önden yolluyor ve yanında küçük bir birlik kalıyor. Açık soru: bu karar neye mal olacak?",
+   "category": "fetih",
+   "era": "Emevi",
+   "hook_type": "alinti",
+   "structure": "sondan_basla",
+   "palette": "altin_safak",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "tarih_yer",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "destan",
+   "title": "DENİZ OLMASAYDI",
+   "summary": "Ana soru: Ukbe okyanusun kıyısında neden atını denize sürdü? Çölün ortasında Kayrevan'ı kuran Ukbe'yi yeni vali görevden alıyor. Yıllar sonra halife Yezid onu yeniden gönderiyor; ordusuyla batıya yürüyüp Atlas Okyanusu'na varıyor. Rivayete göre atını karnına kadar dalgalara sürüp deniz önüne çıkmasaydı Allah'ın adını duyurmak için yoluna devam edeceğini söylüyor. Cevap: onu durduran bir ordu değil, denizin kendisi. Ukbe dönüş emrini veriyor, ordunun çoğunu önden yolluyor ve yanında küçük bir birlik kalıyor. Açık soru: dünyanın ucuna varan bu komutanı dönüş yolunda ne bekliyordu? (Yer adı sınırı yüzünden Kuzey Afrika, Şam ve Sûs adları anlatımda anılmadı.)"
+  },
+  "video_asset": "2026-12-11-2.mp4",
+  "images_asset": "2026-12-11-2_gorseller.tar",
+  "tg_message_id": 214
  }
 ]

@@ -196,7 +196,10 @@
   "title": "Ukbe bin Nâfi: Okyanusun Kıyısında",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Ukbe okyanusun kıyısında neden atını denize sürdü? Çölün ortasında Kayrevan'ı kuran Ukbe'yi yeni vali görevden alıyor. Yıllar sonra halife Yezid onu yeniden gönderiyor; ordusuyla batıya yürüyüp Atlas Okyanusu'na varıyor. Rivayete göre atını karnına kadar dalgalara sürüp deniz önüne çıkmasaydı Allah'ın adını duyurmak için yoluna devam edeceğini söylüyor. Cevap: onu durduran bir ordu değil, denizin kendisi. Ukbe dönüş emrini veriyor, ordunun çoğunu önden yolluyor ve yanında küçük bir birlik kalıyor. Açık soru: dünyanın ucuna varan bu komutanı dönüş yolunda ne bekliyordu? (Yer adı sınırı yüzünden Kuzey Afrika, Şam ve Sûs adları anlatımda anılmadı.)"
+  }
  },
  "osman-rume-kuyusu": {
   "id": "osman-rume-kuyusu",

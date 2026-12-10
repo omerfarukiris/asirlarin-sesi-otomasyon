@@ -699,3 +699,6 @@ subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar'
 2026-12-10 03:12:05 flow edit: 1. sahne önceki bölümün son anına (Asvan'dan eli boş dönüş) açıkça bağlanmıyordu; dönüş tek yan cümleyle sahnenin içine kondu.; 3. sahnede 'korktuğu için kabul ediyor' mantığı kafa karıştırıcıydı; plandaki 'görevden de korkması' sade biçimde verildi.; 'Kaynaklara göre' ve 'Kaynaklar … anlatıyor' ark
 2026-12-10 03:13:53 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-10 03:34:14 sent for approval: 2026-12-11-1p2
+2026-12-10 03:34:17 produce 2026-12-11 slot2: Ukbe bin Nâfi: Okyanusun Kıyısında 1/2
+2026-12-10 03:36:20 flow edit: Açılışta 'Kuzey Afrika' adı Kayrevan, Şam ve Atlas Okyanusu ile birlikte yer adı sınırını (en fazla 2) aşıyordu. 'Kuzey Afrika' görüntülü bir çöl cümlesine, 'Şam' da 'başkent'e çevrildi; adı geçen yerler Kayrevan ve Atlas Okyanusu kaldı.; Giriş zaman-yer görüntüsüyle açılıyor ama Kayrevan'ın neden ö
+2026-12-10 03:56:10 sent for approval: 2026-12-11-2
