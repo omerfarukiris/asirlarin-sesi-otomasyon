@@ -706,3 +706,7 @@ subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar'
 2026-12-10 03:58:02 flow edit: Zaman sırası bozuk: 1. sahnede toz görünüyor, 3. sahnede Kuseyle adı veriliyor, 4. sahnede ise geriye dönülüp kaçışı anlatılıyor. Toz 3. sahneye taşındı, kaçış kısa bir yan cümleyle verildi.; Giriş zaman ve yer veriyor ama merak cümlesi yok. 1. sahneye tarih, 2. sahneye ana soruya işaret eden merak 
 2026-12-10 03:59:27 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-10 04:21:07 sent for approval: 2026-12-11-2p2
+2026-12-10 11:19:25 flow edit: "Rivayete göre" iki kez geçiyor (5. ve 8. sahne). Kural en fazla bir kez. İkinci fiyat (sekiz bin dirhem) çıkarıldı. Kalan yarının satılması kesin bilgi olduğu için rivayet ifadesi olmadan kaldı.; Giriş 1. sahnede tek cümleyle hızlı geçiyordu. Zaman-yer sahnesi sıcak ve kova sırası görüntüsüyle 3 kı
+2026-12-10 11:20:48 bank: voiced 2026-12-12 slot1 (Hz. Osman ve Rume Kuyusu 1/2)
+2026-12-10 11:22:35 flow edit: Giriş testi: Bölüm doğrudan 'kapıda silahlı kalabalık' ile açılıyor; zaman-yer, o anki durum ve kahraman sakin bir girişle kurulmuyor. İlk iki sahne zaman-yer → durum → kahraman sırasına çevrildi.; Zaman-yer cümlesi yok: 'Aradan yıllar geçmiş' belirsiz kalıyor. Plandaki 'Medine, h. 35' bilgisi görün
+2026-12-10 11:23:48 bank: voiced 2026-12-12 slot1p2 (Hz. Osman ve Rume Kuyusu 2/2)

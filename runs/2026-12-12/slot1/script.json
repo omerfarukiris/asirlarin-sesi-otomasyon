@@ -1,0 +1,178 @@
+{
+ "title": "SUYU PARAYLA SATTI",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "soru",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Medine, hicretin ilk yılları. Öğle güneşi kumu yakıyor. Bir kuyunun başında uzun bir kova sırası var.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, early 7th century Medina at harsh noon. A round stone well with a wooden pulley frame and a frayed rope stands in sandy ground among date palms. A long quiet line of plainly dressed men in simple robes and head cloths waits with empty clay jugs and leather buckets, all seen from behind, faces not visible. In the foreground a weathered hand holds an empty water skin. Low mudbrick houses and distant volcanic hills. Palette: pale sand, ochre, sun-bleached white, soft pale blue sky, heat haze. Wide eye-level shot, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push-in toward the stone well. Heat shimmer over the sand, palm fronds sway softly in a light wind, the well rope swings slightly, fine dust drifts. People stay still and seen from behind, no faces turn, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Şehrin sularının çoğu acı. Tatlı su veren Rume kuyusu ise bir adamın elinde. Adam suyunu parayla satıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mekke'den göç eden muhacirler evlerini, mallarını geride bırakmış. Ellerinde para yok. Bu insanlar suyu nereden içecek?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.25,
+    0.75
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz bir müjde veriyor. Rume kuyusunu kim satın alır da kovasını Müslümanların kovalarıyla bir tutarsa, ona cennette daha hayırlısı var.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a simple early mosque in Medina with a roof of palm trunks and palm leaves, golden sunbeams falling through the gaps onto the empty sandy floor, a quiet courtyard with a single date palm, soft dust floating in the light. No people at all, no figures, no silhouettes. Palette: pale sand, warm ochre, sun-bleached white, soft pale blue. Calm wide interior shot, no text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu sözü Hz. Osman duyuyor. Mekke'nin varlıklı tüccarlarından biri. Hemen kalkıp kuyunun sahibine gidiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a dignified man in a clean white robe and white turban stands at the wooden doorway of a mudbrick house, seen from behind, face not visible, holding a heavy leather coin pouch at his side. Inside the doorway another man in a dark robe stands half in deep shadow, face hidden in shadow. In the far background the stone well with its wooden pulley among date palms. Palette: pale sand, ochre, sun-bleached white, soft pale blue, strong noon shadows. Medium shot, no text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Adam kuyunun tamamını satmıyor. Rivayete göre yalnızca yarısına razı oluyor, on iki bin dirheme.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.4,
+    0.62
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Anlaşma şöyle: Kuyu gün aşırı kullanılacak. Hz. Osman kendi gününde suyu herkese parasız bırakıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Medineliler Hz. Osman'ın gününde iki günlük suyunu çekiyor. Sahibinin gününde kuyunun başına kimse gelmiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.7,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Satıcı kazancının bittiğini görüyor. Kalan yarıyı da Hz. Osman'a satıyor. [pause] Kuyu artık bütün Medine'nin.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[whispers] Peki yıllar sonra bu kuyunun suyu, neden Hz. Osman'ın kendisine yasaklanacak? Devamı profilde.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Medine'de tatlı su parayla satılıyordu; parası olmayan muhacir ne yapacaktı?\n\nHicretin ilk yıllarında Medine'nin tatlı su veren Rume kuyusu bir adamın elindeydi ve suyu satılıyordu. Peygamber Efendimiz (s.a.v.) kuyuyu satın alıp Müslümanlara açana cennet müjdeledi. Hz. Osman (r.a.) kuyuyu alıp herkese vakfetti; fiyatlar ve anlaşmanın ayrıntıları rivayetlerde farklıdır.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Medine #Sahabe #İslamTarihi #AsrıSaadet #Vakıf",
+ "sources": [
+  "Tirmizî, Menâkıb (Hz. Osman'ın faziletleri) — Rume kuyusu hadisi; kuşatmada Hz. Osman'ın bu kuyudan su içmesinin engellenmesi",
+  "Nesâî, Ahbâs — Rume kuyusu rivayeti",
+  "Buhârî, Müsâkât (ta'lîkan) — 'Rume kuyusunu kim satın alır da kovasını Müslümanların kovalarıyla bir tutarsa…'",
+  "Semhûdî, İbn Kesîr, Suyûtî — yarısını on iki bin dirheme alma ve gün aşırı kullanım rivayeti (ikinci yarının fiyatı ve toplam tutar kaynaklarda farklı: 8.000 / 12.000 / 20.000 dirhem)",
+  "TDV İslâm Ansiklopedisi, 'Osman' maddesi"
+ ],
+ "summary": "Ana soru: Medine'de parası olmayan muhacir suyu nereden içecekti? Şehrin tatlı su veren tek kaynağı Rume kuyusunun sahibi suyu parayla satıyor. Peygamber Efendimiz'in müjdesi üzerine Hz. Osman kuyunun önce yarısını alıyor (rivayete göre on iki bin dirhem) ve kendi gününde suyu herkese parasız bırakıyor. Medineliler o gün iki günlük suyunu çekince satıcının gününde kimse gelmiyor. Satıcı kalan yarıyı da satıyor ve kuyu bütün Medine'nin oluyor. Satıcıya isim verilmedi, ikinci fiyat söylenmedi. Açık soru: Yıllar sonra bu kuyunun suyu Hz. Osman'a neden yasaklanacak?",
+ "_factcheck": {
+  "changes": [],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/osman",
+   "https://www.islamveihsan.com/rume-kuyusunu-vakfeden-sahabi.html",
+   "https://www.islamveihsan.com/hz-osmanin-ra-essiz-fedakarligi.html",
+   "https://new.alislam.org/library/en/books/khilafat-centenary-souvenir-1908-2008?page=50"
+  ]
+ },
+ "_plan_key": "osman-rume-kuyusu-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

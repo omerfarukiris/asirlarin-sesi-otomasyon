@@ -207,7 +207,11 @@
   "title": "Hz. Osman ve Rume Kuyusu",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Medine'de parası olmayan muhacir suyu nereden içecekti? Şehrin tatlı su veren tek kaynağı Rume kuyusunun sahibi suyu parayla satıyor. Peygamber Efendimiz'in müjdesi üzerine Hz. Osman kuyunun önce yarısını alıyor (rivayete göre on iki bin dirhem) ve kendi gününde suyu herkese parasız bırakıyor. Medineliler o gün iki günlük suyunu çekince satıcının gününde kimse gelmiyor. Satıcı kalan yarıyı da satıyor ve kuyu bütün Medine'nin oluyor. Satıcıya isim verilmedi, ikinci fiyat söylenmedi. Açık soru: Yıllar sonra bu kuyunun suyu Hz. Osman'a neden yasaklanacak?",
+   "2": "Ana soru: Herkese su veren adam kendi evinde neden susuz kaldı? Hicretin otuz beşinci yılında Medine'de, on iki yıldır halife olan Hz. Osman'ın evi, valilerinden şikâyetçi olan ve uzak şehirlerden gelen gruplarca kuşatılıyor. Kuşatanlar eve su girmesini engelliyor. Hz. Osman üst kattan, Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlatıyor; kalabalıktan bazıları bunu doğruluyor. Kan dökülmesin diye onu savunmak isteyen sahabeleri geri çeviriyor. Rivayete göre oruçlu ve Kur'an okurken evinde şehit ediliyor. Kuyu ise kimseye kapanmadı, bugün hâlâ Medine'de duruyor. Kuşatanların kimliğine ve fitnenin siyasi ayrıntılarına bilerek girilmedi. Konuşma birebir alıntı olarak değil, sözün özü olarak aktarıldı. Seri burada kapanıyor."
+  }
  },
  "biruni-dunya": {
   "id": "biruni-dunya",
