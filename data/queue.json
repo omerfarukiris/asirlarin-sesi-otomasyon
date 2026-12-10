@@ -2819,7 +2819,7 @@
   "date": "2026-12-11",
   "slot": "1",
   "publish_at": "2026-12-11 12:00",
-  "slot_label": "🧪 TEST · 11.12 12:00",
+  "slot_label": "11.12 12:00",
   "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
   "series_id": "heysem-nil",
   "part": 1,
@@ -2827,16 +2827,17 @@
   "video": "runs/2026-12-11/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nTek bir cümle, bir âlimi hükümdarın karşısına eli boş çıkmak zorunda bıraktı.\n\nOptiğin babası sayılan İbnü'l-Heysem, rivayete göre Nil'in suyunu düzenleyebileceğini söyledi. Fâtımî halifesi Hâkim onu Mısır'a çağırdı. Âlim nehir boyunca Asvan'a kadar indi ve gerçekle yüzleşti.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #Fatımiler #Nil #Asvan #Âlimler #TarihHikayeleri #AsırlarınSesi",
   "music": {
-   "audio_id": "540038253374475",
-   "title": "Laconia – Adam Griffith",
+   "audio_id": "2327166300652782",
+   "title": "Segah Pesrevi – Mike Block",
    "mood": "destan",
-   "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
-   "starts": [
-    0
-   ],
-   "length": 0,
-   "source": "ig_audio katalog (8 Ara seçim)",
+   "heard": "ney, darbuka, bendir, ud, yaylılar",
+   "source": "ig_audio katalog (titiz seçim)",
    "approved": true,
+   "n": 2,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
    "priority": true,
    "onay_at": "2026-12-09T23:45:41.446198+03:00",
    "soz_tarama": {
@@ -2847,26 +2848,45 @@
     "anlasilan_sozler": ""
    },
    "tarz_tarama": {
-    "gelenek": "ilahi_tasavvuf",
+    "gelenek": "turk_makam",
     "bati_havasi": false,
     "noel_kilise_havasi": false,
     "ana_calgilar": [
-     "ney",
-     "kudüm",
-     "bendir",
-     "ud",
-     "kanun"
+     "akordeon",
+     "keman",
+     "kanun",
+     "ud"
     ],
-    "neden": "Parça boyunca ney, kudüm, bendir ve geleneksel makam ezgileri öne çıkmakta, tasavvuf ve İslam tarihi konseptine uygun bir atmosfer sunmaktadır."
+    "neden": "Geleneksel Türk makam ve Doğu müziği tınısına sahip, akustik enstrümanlarla icra edilen uygun bir parçadır."
    },
-   "start": 0.0,
    "embedded": true
   },
-  "state": "produced",
-  "test": true,
+  "sfx": {
+   "ev": [
+    {
+     "f": "baslik.mp3",
+     "t": 0.3
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 36.99
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 61.08
+    },
+    {
+     "f": "vurgu.mp3",
+     "t": 68.45
+    }
+   ],
+   "amb": "nehir.mp3"
+  },
+  "state": "sent",
+  "test": false,
   "checks": {
    "duration": 80.8,
-   "lufs": -14.4,
+   "lufs": -14.3,
    "problems": []
   },
   "plan": {
@@ -2900,6 +2920,9 @@
    "mood": "destan",
    "title": "BİR SÖZÜN BEDELİ",
    "summary": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Bölüm, Nil'i ve sert, öngörülemez Fâtımî halifesi Hâkim'i tanıtarak açılıyor. Rivayete göre İbnü'l-Heysem, Nil'in yanında olsa nehri taşkında da çekilmede de faydalı kılacak bir iş yapacağını söylüyor. Bu söz halifeye ulaşıyor; Hâkim onu para göndererek çağırıyor ve şehrin dışında bizzat karşılıyor. Âlim bir ekip kurup Nil boyunca güneye iniyor. Ustaca kesilmiş eski tapınak taşlarını görünce, bu iş mümkün olsaydı onları yapanların çoktan yapacağını düşünüyor. Asvan'da planının imkânsız olduğunu anlıyor. Bölüm, eli boş halifenin huzuruna dönmek zorunda kaldığı anda tek açık soruyla bitiyor: 'yapamam' demek ona neye mal olacak?"
-  }
+  },
+  "video_asset": "2026-12-11-1.mp4",
+  "images_asset": "2026-12-11-1_gorseller.tar",
+  "tg_message_id": 212
  }
 ]

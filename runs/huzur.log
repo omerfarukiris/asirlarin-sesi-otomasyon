@@ -690,3 +690,8 @@ subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar'
 2026-12-10 02:52:35 youtube 2026-12-07-2 -> https://youtube.com/shorts/cT21tVkcceQ
 2026-12-10 02:52:42 youtube 2026-12-07-1b -> https://youtube.com/shorts/0J4Rz7iEPhw
 2026-12-10 02:52:48 youtube 2026-12-07-1p2 -> https://youtube.com/shorts/ZUdOrlpyaew
+2026-12-10 02:52:54 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
+2026-12-10 02:52:55 görseller yedekten alındı: 2026-12-11-1_gorseller.tar
+2026-12-10 02:52:55 reusing existing script
+2026-12-10 02:52:55 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-10 03:10:17 sent for approval: 2026-12-11-1

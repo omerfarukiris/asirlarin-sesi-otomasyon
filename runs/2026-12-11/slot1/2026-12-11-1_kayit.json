@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-11-1",
+ "date": "2026-12-11",
+ "slot": "1",
+ "publish_at": "2026-12-11 12:00",
+ "slot_label": "11.12 12:00",
+ "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
+ "series_id": "heysem-nil",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-11/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nTek bir cümle, bir âlimi hükümdarın karşısına eli boş çıkmak zorunda bıraktı.\n\nOptiğin babası sayılan İbnü'l-Heysem, rivayete göre Nil'in suyunu düzenleyebileceğini söyledi. Fâtımî halifesi Hâkim onu Mısır'a çağırdı. Âlim nehir boyunca Asvan'a kadar indi ve gerçekle yüzleşti.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #Fatımiler #Nil #Asvan #Âlimler #TarihHikayeleri #AsırlarınSesi",
+ "music": {
+  "audio_id": "2327166300652782",
+  "title": "Segah Pesrevi – Mike Block",
+  "mood": "destan",
+  "heard": "ney, darbuka, bendir, ud, yaylılar",
+  "source": "ig_audio katalog (titiz seçim)",
+  "approved": true,
+  "n": 2,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  },
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "akordeon",
+    "keman",
+    "kanun",
+    "ud"
+   ],
+   "neden": "Geleneksel Türk makam ve Doğu müziği tınısına sahip, akustik enstrümanlarla icra edilen uygun bir parçadır."
+  },
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 36.99
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 61.08
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 68.45
+   }
+  ],
+  "amb": "nehir.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 80.8,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-11",
+  "slot": "1",
+  "series_id": "heysem-nil",
+  "series_title": "İbnü'l-Heysem ve Nil'in Sırrı",
+  "part": 1,
+  "parts": 2,
+  "topic": "Kahire, 11. yüzyıl başı: Nil'i düzenleyebileceğini söyleyen İbnü'l-Heysem, Fâtımî halifesi Hâkim'in emriyle Asvan'a gidiyor ve işin imkânsız olduğunu görüyor",
+  "ana_soru": "Hangi söz bir âlimi hayatının en büyük tehlikesine soktu?",
+  "beats": "1) Basralı âlimin 'Nil'in suyunu düzenleyebilirim' sözünün Kahire'ye ulaşması → 2) Sert ve öngörülemez halife Hâkim'in onu çağırması → 3) İbnü'l-Heysem'in ekibiyle Nil boyunca güneye inmesi → 4) Yol boyunca eski mimarların eserlerini görüp 'bunlar yapabilseydi yaparlardı' diye düşünmesi → 5) Asvan'da planının imkânsız olduğunu anlaması → 6) Halifenin karşısına eli boş dönmek zorunda kalması",
+  "baglam": "Halife Hâkim, emirlerini bir günde değiştiren, gözünden düşenleri cezalandıran bir hükümdar olarak biliniyordu. Ona verilen sözü tutmamak hayati bir tehlikeydi.",
+  "quote": "İbnü'l-Kıftî'ye göre İbnü'l-Heysem eski yapıları görünce bu işin mümkün olsaydı onlar tarafından yapılmış olacağını düşündü.",
+  "kesin_rivayet": "Hikâyenin kaynağı İbnü'l-Kıftî'dir (Târîhu'l-Hukemâ); rivayet olarak verilir. Halifenin karakteri ve İbnü'l-Heysem'in kim olduğu kesin. Uydurma iç düşünce yazılmaz.",
+  "question": "Halifeye 'yapamam' demek İbnü'l-Heysem'e neye mal olacak?",
+  "baslangic_ani": "Asvan'da kayalıkların arasından çağlayan Nil; kıyıda sırtı dönük bir âlim",
+  "bitis_ani": "İbnü'l-Heysem halifenin huzurunda. Açık soru: canını nasıl kurtaracak?",
+  "category": "alim",
+  "era": "Fâtımî",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "title": "BİR SÖZÜN BEDELİ",
+  "summary": "Ana soru: Hangi söz bir âlimi hayatının en büyük tehlikesine soktu? Bölüm, Nil'i ve sert, öngörülemez Fâtımî halifesi Hâkim'i tanıtarak açılıyor. Rivayete göre İbnü'l-Heysem, Nil'in yanında olsa nehri taşkında da çekilmede de faydalı kılacak bir iş yapacağını söylüyor. Bu söz halifeye ulaşıyor; Hâkim onu para göndererek çağırıyor ve şehrin dışında bizzat karşılıyor. Âlim bir ekip kurup Nil boyunca güneye iniyor. Ustaca kesilmiş eski tapınak taşlarını görünce, bu iş mümkün olsaydı onları yapanların çoktan yapacağını düşünüyor. Asvan'da planının imkânsız olduğunu anlıyor. Bölüm, eli boş halifenin huzuruna dönmek zorunda kaldığı anda tek açık soruyla bitiyor: 'yapamam' demek ona neye mal olacak?"
+ },
+ "video_asset": "2026-12-11-1.mp4",
+ "images_asset": "2026-12-11-1_gorseller.tar",
+ "tg_message_id": 212
+}
