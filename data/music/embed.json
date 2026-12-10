@@ -398,7 +398,7 @@
   "length": 149,
   "source": "kullanıcı",
   "priority": true,
-  "approved": false,
+  "approved": true,
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -419,12 +419,8 @@
    ],
    "neden": "Geleneksel tempolu ilahi/zikir formunda, erkek koro vokalleri ve ritim sazlar içeren tasavvufi eser."
   },
-  "onay_at": "2026-12-09T23:45:41.446198+03:00",
-  "blocked": {
-   "at": "2026-12-10T13:50:32.448746+03:00",
-   "by": "kullanıcı 10 Ara",
-   "why": "sözlü parça istenmiyor (dil fark etmez): سيد أحمد الرفاعي يا الله"
-  }
+  "onay_at": "2026-12-10T13:52:32.900815+03:00",
+  "soz_izin": true
  },
  {
   "audio_id": "u-onbesliler-dizi-muzikleri-artovali",
@@ -572,7 +568,7 @@
   "length": 368,
   "source": "kullanıcı",
   "priority": true,
-  "approved": false,
+  "approved": true,
   "soz_tarama": {
    "sozlu": true,
    "diller": [
@@ -594,12 +590,8 @@
    ],
    "neden": "Geleneksel tasavvuf/zikir ritimleri ve vokal kaside/ilahi icrası içeren, İslami içeriklere uygun geleneksel bir parçadır."
   },
-  "onay_at": "2026-12-09T23:45:41.446198+03:00",
-  "blocked": {
-   "at": "2026-12-10T13:50:32.448746+03:00",
-   "by": "kullanıcı 10 Ara",
-   "why": "sözlü parça istenmiyor (dil fark etmez): Sayyid Ahmad Rifa'i, Allah Allah"
-  }
+  "onay_at": "2026-12-10T13:52:32.900917+03:00",
+  "soz_izin": true
  },
  {
   "audio_id": "u-elif-dedim-kurtlar-vadisi",
