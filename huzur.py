@@ -610,6 +610,20 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     save_json(run / "script.json", script)
     sb = build_storyboard(script, run)
     make_kod_clips(script, sb, run)
+    try:  # living paintings (owner, 10 Dec 2026): depth maps, then what moves in each scene
+        from media import canli, derinlik
+        derinlik.hazirla(run, log=log)
+        sbp = run / "storyboard.json"
+        sbj = load_json(sbp, {})
+        prompts = {sc.get("image"): sc.get("image_prompt", "") for sc in script["scenes"] if sc.get("image_prompt")}
+        yer = load_json(run / "canli_yer.json", {})
+        sbj["canli"] = {str(k): v for k, v in canli.auto(sbj, run, prompts, yer).items()}
+        save_json(run / "canli_yer.json", yer)
+        save_json(sbp, sbj)
+        log(f"canlı resim: {len(sbj['canli'])} sahne, "
+            f"{sum(1 for v in sbj['canli'].values() if 'kervan' in v or 'gemi' in v)} kervan/gemi")
+    except Exception as e:  # noqa: BLE001  a video must never stop for this
+        log(f"canlı resim atlandı: {e}")
     video = run / "reel.mp4"
     voice_only = run / "reel_voice.mp4"
     render(run / "storyboard.json", voice_only)

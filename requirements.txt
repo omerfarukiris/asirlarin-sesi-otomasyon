@@ -2,3 +2,5 @@ requests==2.34.2
 numpy==2.5.5
 pillow==13.0.0
 cryptography==51.0.1
+# canlı resim: workflow ayrıca torch (CPU) + transformers kurar
+opencv-python-headless==5.1.0.95

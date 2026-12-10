@@ -132,3 +132,12 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Release dosyaları (`videolar`, `muzik`) **şifreli** yüklenir: `kasa.py` (Fernet), anahtar `MEDYA_KEY` secret'ı / Mac'te `~/.config/huzur-notlar/medya.key` (asla yazdırma). `huzur._gh` upload'da şifreler, download'da çözer; `mix.track_file` ve `muzik_ekle.upload` da öyle. Anahtar yoksa yükleme yapılmaz.
 - Depoya şifresiz medya, anahtar, kişisel e-posta, adres koyma. Actions kayıtları da herkese açık.
 
+## Canlı resim (10 Ara 2026, kullanıcı: "B'den devam et") — çizim tarzı aynı
+- `media/derinlik.py`: her yeni resme derinlik haritası (`s*_depth.png`, Depth Anything V2 Small, Apache-2.0, CPU). Bulutta CPU torch + transformers, model `~/.cache/huggingface` önbelleğinde.
+- `media/canli.py` (render.Scene'e takılır, storyboard `canli` bloğu):
+  - derinlik hareketi (ön plan arka plandan çok kayar, OpenCV remap);
+  - kuş sürüsü (gökyüzü varsa, geniş planda), ışık huzmesi (dış mekân), suda parıltı (turkuaz su);
+  - kodla çizilen kervan / yelkenli: her resmin ilk geniş planında bir tane; yerini Gemini flash söyler (`canli_yer.json`, resim başı ~kuruş).
+- `produce_one` render'dan önce hazırlar; hata olursa video canlı efektsiz devam eder. Yerel deneme: 81 sn video ~8 dk.
+- Actions `timeout-minutes: 300` (render uzadı; depo herkese açık, dakika sınırı yok).
+

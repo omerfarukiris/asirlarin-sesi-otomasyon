@@ -447,6 +447,9 @@ def render(sb_path, out_path):
     off, tail = sb.get("offset", 0.4), sb.get("tail", 1.4)
     words = sb["words"]
     total = off + words[-1]["e"] + tail
+    from media import canli   # living paintings: depth movement, birds, light, water, caravan/boat (10 Dec 2026)
+    if sb.get("canli") is not None or canli._INSTALLED[0]:
+        canli.install(sys.modules[__name__], {"sahne": sb.get("canli")})
     scenes = [Scene(s, base) for s in sb["scenes"]]
     scenes[-1].end = max(scenes[-1].end, total)
 
