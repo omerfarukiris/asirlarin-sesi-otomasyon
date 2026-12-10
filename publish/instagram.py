@@ -107,6 +107,30 @@ def start_container(video_path, caption, audio_id=None, audio_volume=25, thumb_o
     raise RuntimeError(last or "upload failed")
 
 
+def start_story(video_path):
+    """Upload a story video (3-60 s, 9:16) the same way as a Reel; returns the container id (10 Dec 2026)."""
+    tok, ig = _env()
+    params = {"media_type": "STORIES", "upload_type": "resumable", "access_token": tok}
+    last = None
+    for tier in (0, 1, 2):
+        path = _ig_copy(video_path, tier)
+        size = os.path.getsize(path)
+        c = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media", data=params, timeout=60))
+        uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GV}/{c['id']}"
+        _ilog(f"story {c['id']}: uploading {size // 1_000_000} MB (tier {tier})")
+        with open(path, "rb") as fh:
+            r = requests.post(uri, data=fh.read(), timeout=300, headers={
+                "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)})
+        time.sleep(5)
+        vs = requests.get(f"https://graph.facebook.com/{GV}/{c['id']}", params={
+            "fields": "video_status", "access_token": tok}, timeout=30).json().get("video_status", {})
+        if r.status_code == 200 or vs.get("uploading_phase", {}).get("status") == "complete":
+            return c["id"]
+        last = f"upload {r.status_code}: {r.text[:120]}"
+        _ilog(f"story upload not received ({last})")
+    raise RuntimeError(last or "story upload failed")
+
+
 def create_container(video_path, caption, audio_id=None, audio_volume=25, cover_offset_ms=None):
     tok, ig = _env()
     video_path = _ig_copy(video_path)
