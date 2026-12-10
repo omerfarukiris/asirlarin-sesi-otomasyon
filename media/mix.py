@@ -63,6 +63,43 @@ MOOD_WORDS = {"huzun": ("duygusal", "dingin", "sakin", "solo", "hüzün", "melan
 BED_TYPES = ("enstrümantal", "mırıltı/koro", "giriş")   # under a voice: no sung verses, no outro
 
 
+SOZ_KONTROL = DATA / "music" / "soz_kontrol.json"
+
+
+def soz_var(music, dur=95.0):
+    """Does the part of the track that will play contain singing with words (any language)? Gemini listens to
+    exactly that part (owner, 10 Dec 2026: "sözlü olmasın"). Cached per track and start. Unknown -> False."""
+    key = f"{music['audio_id']}@{int(music.get('start', 0))}"
+    cache = load_json(SOZ_KONTROL, {})
+    if key in cache:
+        return cache[key]
+    try:
+        import base64
+        import tempfile
+        import requests
+        from config import secrets
+        src = track_file(music)
+        tmp = Path(tempfile.mkdtemp()) / "parca.mp3"
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-ss", str(music.get("start", 0)), "-t", str(dur),
+                        "-i", str(src), "-ac", "1", "-b:a", "48k", str(tmp)], check=True)
+        body = {"contents": [{"parts": [
+            {"inline_data": {"mime_type": "audio/mp3", "data": base64.b64encode(tmp.read_bytes()).decode()}},
+            {"text": "Bu müzik parçasında şarkı söyleyen bir insan sesi ve anlaşılır kelimeler (hangi dilde olursa "
+                     "olsun: Türkçe, Arapça, Latince…) var mı? Sözsüz mırıltı / 'aaa' vokalizi kelime sayılmaz. "
+                     'Sadece JSON: {"sozlu": true|false, "ornek": "duyduğun kelimeler"}'}]}],
+                "generationConfig": {"responseMimeType": "application/json"}}
+        r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
+                          params={"key": secrets()["GEMINI_API_KEY"]}, json=body, timeout=180).json()
+        j = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+        j = j[0] if isinstance(j, list) else j
+        cache[key] = bool(j.get("sozlu"))
+        from config import save_json
+        save_json(SOZ_KONTROL, cache)
+        return cache[key]
+    except Exception:  # noqa: BLE001  the library itself is already lyric-free
+        return False
+
+
 def best_start(m, mood="huzun", need=75, avoid=()):
     """Start point from the song's analysed sections (tools/muzik_ekle.py): a wordless part whose
     character fits the episode's mood, with enough music after it; not the start used last time."""

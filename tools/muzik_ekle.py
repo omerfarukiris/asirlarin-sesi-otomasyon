@@ -51,9 +51,8 @@ def soz_yasak(a):
         return "kilise/Hristiyan havası"
     if a.get("uygun") is False:   # 9 Dec 2026 owner: only ilahi / ney / ud / makam music, no Western or Christmas feel
         return "ilahi/ney tarzı değil"
-    diller = {d.lower() for d in a.get("diller") or []}
-    if a.get("sozlu") and not diller <= {"türkçe", "turkish", "tr"} and a.get("dini_icerik") != "islami":
-        return "yabancı dilde söz: " + ", ".join(sorted(diller))
+    if a.get("sozlu"):   # 10 Dec 2026 owner: no lyrics at all, in any language
+        return "sözlü parça: " + ", ".join(sorted(a.get("diller") or []))
     return None
 
 
