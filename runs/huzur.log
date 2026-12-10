@@ -695,3 +695,7 @@ subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar'
 2026-12-10 02:52:55 reusing existing script
 2026-12-10 02:52:55 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-10 03:10:17 sent for approval: 2026-12-11-1
+2026-12-10 03:10:19 produce 2026-12-11 slot1p2: İbnü'l-Heysem ve Nil'in Sırrı 2/2
+2026-12-10 03:12:05 flow edit: 1. sahne önceki bölümün son anına (Asvan'dan eli boş dönüş) açıkça bağlanmıyordu; dönüş tek yan cümleyle sahnenin içine kondu.; 3. sahnede 'korktuğu için kabul ediyor' mantığı kafa karıştırıcıydı; plandaki 'görevden de korkması' sade biçimde verildi.; 'Kaynaklara göre' ve 'Kaynaklar … anlatıyor' ark
+2026-12-10 03:13:53 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-10 03:34:14 sent for approval: 2026-12-11-1p2

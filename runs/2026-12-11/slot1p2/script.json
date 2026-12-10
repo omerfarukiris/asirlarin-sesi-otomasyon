@@ -1,5 +1,5 @@
 {
- "title": "DELİ DEĞİLDİ",
+ "title": "KARANLIKTA DOĞAN IŞIK",
  "badge": "BÖLÜM 2/2",
  "hook_type": "soru",
  "structure": "nesnenin_gozunden",
@@ -7,25 +7,68 @@
  "mood": "umut",
  "scenes": [
   {
-   "narration": "[calm] Kahire. Karanlık bir oda. Duvardaki küçük bir delikten tek bir ışık giriyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A pitch-dark room in an old Cairo house at the 11th century, Fatimid era. A single thin beam of daylight enters through a tiny round hole in a wooden window shutter and crosses the dusty air. On the opposite plastered wall, a soft faint upside-down image of the street outside is projected: an inverted minaret, inverted palm tree and an inverted arched doorway. In the foreground a middle-aged scholar in a dark turban and simple robe sits on a reed mat, seen from behind, face not visible, looking at the wall. Beside him a low wooden desk with an open manuscript showing a hand-drawn diagram of an eye and straight lines (no letters), a reed pen, an inkwell, an unlit oil lamp, a small brass bowl of water. Deep teal and midnight blue shadows, the beam a pale gold. Dust particles glowing in the beam. Medium-wide shot, slightly low angle. No text, no writing.",
+   "narration": "[calm] Kahire, gece. Sarayda kandiller yanıyor. Asvan'dan eli boş dönen İbnü'l-Heysem, halife Hâkim'in karşısında. Bu halifenin öfkesi hiç kestirilemiyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. A grand Fatimid palace hall in Cairo at night, deep teal shadows and soft golden lamplight from hanging brass lanterns, carved stucco arches and tall wooden lattice windows. In the foreground a modest scholar in a simple dark robe and white turban stands seen from behind, face not visible, holding a rolled bundle of papers. Far ahead, on a raised dais under an arch, a stern ruler in rich robes sits on a cushioned throne, small and distant, face in deep shadow. Two guards with spears stand at the sides seen from behind. Polished stone floor reflecting lamp glow. No text, no letters, no writing on banners. Teal and amber palette, cinematic low angle.",
    "motion": "push_in",
    "focus": [
-    0.55,
+    0.5,
     0.4
    ],
    "fx": [
+    "candle",
     "dust"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.2,
+     0.15
+    ],
+    [
+     0.8,
+     0.15
+    ]
+   ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "öfkesi"
+   ],
+   "headline": "KAHİRE | HALİFENİN KARŞISINDA",
+   "accent": "gold"
   },
   {
-   "narration": "Odada bir âlim oturuyor: İbnü'l-Heysem. Dışarı çıkması yasak. Bu odaya nasıl kapandı?",
+   "narration": "Ama halife onu cezalandırmıyor. Kaynaklara göre özrünü kabul ediyor. Üstelik ona devlet dairesinde bir görev veriyor.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "cezalandırmıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Âlim görevi alıyor, yine de korkuyor. Bu halifenin yanında tek bir hata, hayatına mal olabilir.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
    "focus": [
     0.45,
     0.7
@@ -35,133 +78,91 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "hayatına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Her şey Asvan'dan eli boş dönünce başlıyor. Halife Hâkim'e, Nil'i düzenlemenin imkânsız olduğunu söylüyor. Hâkim onu cezalandırmıyor, tersine sarayda bir göreve getiriyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A vast Fatimid palace hall in Cairo at night, tall horseshoe arches, carved wooden ceiling, hanging bronze oil lamps casting pools of warm light against deep teal shadows. Far at the end of the hall, a caliph in white robes and a large white turban sits on a raised cushioned throne, small and distant, face in shadow. In the foreground a scholar in a dark turban and plain robe stands alone on the marble floor, seen from behind, face not visible, hands empty at his sides. Along the columns, guards with tall spears and round shields stand in a line, seen from a distance, faces not visible. Polished floor reflecting lamplight. Wide shot, symmetrical composition. No text.",
-   "motion": "pull_out",
+   "narration": "Rivayete göre bir kurtuluş yolu buluyor. [pause] Delirmiş gibi davranıyor. Görevden alınıyor, malına el konuyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. A narrow old Cairo street at dusk outside a simple mud-brick house with a heavy wooden door, deep teal sky and a single warm lantern by the door. Two guards with spears stand beside the door, seen from behind, faces not visible. Through a small barred window a faint figure of a scholar in a turban is visible only as a dark silhouette from behind. Scattered papers and an overturned inkwell lie on the doorstep, a wooden chest being carried away by a servant seen from behind. No text, no letters. Teal and amber palette, medium-wide shot.",
+   "motion": "pan_right",
    "focus": [
     0.5,
-    0.35
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.2
-    ],
-    [
-     0.7,
-     0.2
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Âlim bu görevden de korkuyor. Bu halife, emrini bir günde değiştirebiliyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.2
-    ],
-    [
-     0.7,
-     0.2
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Ona karşı tek bir yanlış, ölüm demek. Âlim bir çıkış yolu buluyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.2,
-    0.55
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Rivayete göre deli taklidi yapıyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. The inner courtyard of a modest Cairo house at dusk, 11th century, Fatimid era. A scholar in a crooked turban and dishevelled robe sits on the ground among scattered torn papers and overturned books, seen from behind, face not visible, one arm raised strangely. At the heavy wooden street gate two guards with spears stand watching, seen from a distance, faces not visible. A small fountain, a potted palm, a closed shutter window with a tiny round hole in it. Beyond the wall, domes and minarets of Cairo against a deep teal evening sky with the first stars. Cool teal and slate blue tones with a little warm lamplight from a doorway. Medium-wide shot from a high angle. No text.",
-   "motion": "drift",
-   "focus": [
-    0.45,
-    0.6
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [
-    [
-     0.8,
-     0.55
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Hâkim onu gerçekten deli sanıyor. Malına el koyuyor, onu evine kapatıp başına adamlar koyuyor.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.75,
     0.5
    ],
-   "fx": [],
+   "fx": [
+    "dust",
+    "mist"
+   ],
    "lights": [
     [
-     0.8,
-     0.55
+     0.62,
+     0.35
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Delirmiş"
+   ],
+   "headline": "DELİ | TAKLİDİ",
+   "accent": "red"
   },
   {
-   "narration": "Bu yıllarda tam olarak ne yaptığı bilinmiyor. Onu ünlü yapan deney ise böyle karanlık bir odada geçiyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.3,
-    0.3
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Küçük bir delikten giren ışık, dışarıdaki görüntüyü karşı duvara taşıyor. Baş aşağı.",
-   "reuse": 1,
+   "narration": "Sonra evine kapatılıyor. Kapıda nöbetçiler bekliyor. Bu, halife yaşadığı sürece sürüyor.",
+   "reuse": 4,
    "image_prompt": "",
    "motion": "close_right",
    "focus": [
     0.7,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "nöbetçiler"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] Onun anlattığı bir deney var. Karanlık oda, duvarda küçük bir delik, dışarıda yan yana mumlar. Karşı duvarda mumların ışığı ters sırayla beliriyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vertical 9:16. Inside a dark bare room, deep teal darkness. A tiny round hole in the left wall; just outside it, seen through the opening, three lit candles stand in a row on a ledge. Three thin golden beams of light cross through the hole, passing through floating dust, and land on the opposite plastered wall as three small glowing spots of candlelight arranged in reversed order. A scholar in a simple robe and turban sits on the floor seen from behind, face not visible, watching the light spots. Beside him a low wooden desk with paper sheets, reed pens and an inkwell. No text, no letters. Teal and gold palette, cinematic composition.",
+   "motion": "drift",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "ters"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bir mumu kapatınca duvardaki ışığı da sönüyor. Işığın dümdüz yollarla ilerlediğini böyle gösteriyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.3,
     0.35
    ],
    "fx": [
@@ -169,80 +170,70 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "dümdüz"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Bin yirmi bir yılında Hâkim bir gece ortadan kayboluyor. Bir daha bulunamıyor.",
-   "reuse": 6,
+   "narration": "Yıllar geçiyor. Bir gece halife Hâkim ortadan kayboluyor. İbnü'l-Heysem ancak o zaman aklının yerinde olduğunu gösteriyor.",
+   "reuse": 4,
    "image_prompt": "",
    "motion": "close_rise",
    "focus": [
-    0.5,
-    0.2
+    0.55,
+    0.55
    ],
    "fx": [
     "mist"
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "kayboluyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "İbnü'l-Heysem artık deli taklidini bırakıyor. Aklının yerinde olduğunu gösteriyor, malı da geri veriliyor.",
+   "narration": "Büyük eserinin adı Kitâbü'l-Menâzır. O güne kadar pek çok âlim, gözden çıkan ışınlarla gördüğümüzü savunuyordu.",
    "reuse": 6,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
     0.4,
-    0.6
-   ],
-   "fx": [],
-   "lights": [
-    [
-     0.8,
-     0.55
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Büyük eseri de ortaya çıkıyor: Kitâbü'l-Menâzır, yani Optik Kitabı.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.3,
     0.75
    ],
    "fx": [
-    "dust"
+    "candle"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.35,
+     0.72
+    ]
+   ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "Kitâbü'l-Menâzır"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Pek çok âlim, gözden ışık çıktığı için gördüğümüzü düşünüyordu. İbnü'l-Heysem tersini gösteriyor: Işık nesneden gelip göze giriyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.35,
-    0.7
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[whispers] Onu karanlığa kapatan halifeden geriye bir kayboluş kaldı. Karanlıkta ışığı izleyen âlimden ise ışığın kitabı.",
-   "reuse": 1,
+   "narration": "[pause] O ise ışığın eşyadan göze girdiğini anlatıyor. Yapamam demek, onu yıllarca evine kapattı. Ama ışığa duyduğu merak, görmenin sırrını açtı.",
+   "reuse": 6,
    "image_prompt": "",
    "motion": "close_right",
    "focus": [
-    0.65,
+    0.7,
     0.4
    ],
    "fx": [
@@ -250,31 +241,39 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "görmenin sırrını"
+   ],
+   "headline": "IŞIK | GÖZE GİRİYOR",
+   "accent": "gold"
   }
  ],
- "caption": "Deli sanılan bir adam, karanlık bir odada ışığın sırrını çözdü.\n\nNil'i düzenleyemeyeceğini anlayan İbnü'l-Heysem, rivayete göre Fâtımî halifesi Hâkim'in öfkesinden korunmak için deli taklidi yaptı ve yıllarca evinde göz altında tutuldu. Hâkim'in 1021'de ortadan kaybolmasından sonra aklının yerinde olduğunu gösterdi. Kitâbü'l-Menâzır'da görmenin, ışığın nesneden göze gelmesiyle olduğunu anlattı ve karanlık oda deneylerini yazdı.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #Fatımiler #Kahire #Optik #Âlimler #Bilimtarihi #AsırlarınSesi",
+ "caption": "Halifenin gözünden kaçmak için deli taklidi yapan bir âlim, görmenin sırrını nasıl çözdü?\n\nİbnü'l-Heysem (965–1040 civarı), Fâtımî halifesi Hâkim'e verdiği sözü yerine getiremeyince, rivayete göre deli taklidi yaparak canını kurtardı ve Hâkim ölene kadar evinde göz altında kaldı. Kitâbü'l-Menâzır'da karanlık oda ve mum deneyleriyle ışığın düz yollarla ilerlediğini, görmenin ise ışığın eşyadan göze girmesiyle olduğunu anlattı. Bu eser optik biliminin temel eserlerinden biri sayılır.\n\nSeri: İbnü'l-Heysem ve Nil'in Sırrı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#İbnülHeysem #İslamTarihi #KaranlıkOda #Optik #Fatımiler #Kahire #Âlimler #AsırlarınSesi",
  "sources": [
-  "İbnü'l-Kıftî, İhbârü'l-ulemâ bi-ahbâri'l-hukemâ (İbnü'l-Heysem maddesi: Hâkim, deli taklidi, göz altı, malın iadesi)",
-  "TDV İslâm Ansiklopedisi, \"İbnü'l-Heysem\" ve \"Kitâbü'l-Menâzır\" maddeleri",
-  "A. I. Sabra, The Optics of Ibn al-Haytham (1989)",
-  "TDV İslâm Ansiklopedisi, \"Hâkim-Biemrillâh\" maddesi (1021'de kayboluşu)"
+  "İbnü'l-Kıftî, Ta'rîhu'l-hukemâ (İbnü'l-Heysem maddesi: Hâkim'in görev vermesi, deli taklidi, malına el konması, göz altı, Hâkim'in ölümünden sonra aklını gösterdiği)",
+  "İbnü'l-Heysem, Kitâbü'l-Menâzır, I. kitap: karanlık odada mum deneyi (A. I. Sabra, The Optics of Ibn al-Haytham, Warburg Institute, 1989)",
+  "TDV İslam Ansiklopedisi, 'İbnü'l-Heysem' maddesi",
+  "https://en.wikipedia.org/wiki/Ibn_al-Haytham (gözden ışın çıkması görüşü: Öklid, Batlamyus; ışığın göze girmesi görüşü; eserin yazılış tarihi tartışmalı)"
  ],
- "summary": "Ana soru: Bir âlim zorla tutulduğu odayı nasıl bir laboratuvara çevirdi? Bölüm, Kahire'de dışarı çıkması yasak olan İbnü'l-Heysem'in, küçük bir delikten ışık giren karanlık odasıyla açılıyor, sonra Asvan dönüşüne geri gidiyor. Hâkim onu cezalandırmayıp sarayda bir göreve getiriyor; emirlerini bir günde değiştiren halifeden korkan âlim, rivayete göre deli taklidi yapıyor. Onu deli sanan Hâkim malına el koyup evine kapatıyor. Bu yıllarda ne yaptığı bilinmiyor; ünlü deneyi, delikten giren ışığın dışarıdaki görüntüyü duvara ters yansıtması karanlık bir odada geçiyor. Hâkim 1021'de kaybolunca âlim aklının yerinde olduğunu gösteriyor, malı geri veriliyor ve görmenin ışığın göze girmesiyle olduğunu anlatan Kitâbü'l-Menâzır ortaya çıkıyor. Kitabın göz altındayken yazıldığı söylenmedi. Seri burada kapanıyor.",
+ "summary": "Ana soru: Halifenin korkusuyla evine kapanan bir âlim, görmenin sırrını nasıl çözdü? Asvan'dan eli boş dönen İbnü'l-Heysem, Kahire'de halife Hâkim'in karşısına çıkıyor. Halife onu cezalandırmayıp devlet dairesinde görev veriyor, âlim yine de korkuyor. Rivayete göre deli taklidi yapıyor, görevden alınıyor, malına el konuyor ve Hâkim ölene kadar evinde göz altında kalıyor. Kitâbü'l-Menâzır'da anlattığı karanlık oda deneyinde, delikten giren mum ışıkları karşı duvarda ters sırayla beliriyor; bir mum kapatılınca ışığı da sönüyor ve böylece ışığın düz gittiği gösteriliyor. Hâkim kaybolunca aklının yerinde olduğunu gösteriyor. Eser, görmenin ışığın eşyadan göze girmesiyle olduğunu anlatıyor (yazılış tarihi tartışmalı olduğu için zaman verilmedi). Bu bölüme sığmayan: Ezher yakınındaki sonraki hayatı ve kitap istinsahıyla geçimi.",
  "_factcheck": {
   "changes": [
-   "Anlatım ~197 kelimeydi (üst sınır 190); 4. ve 5. sahne ile 13. sahne anlam bozulmadan kısaltıldı (~189 kelime).",
-   "9. sahne: 'dışarıdaki sokağı' yerine 'dışarıdaki görüntüyü'. İbnü'l-Heysem'in kaynaklardaki karanlık oda gözlemleri delikten geçen mum/güneş görüntüleri üzerinedir; sokak ayrıntısı kaynakta yok.",
-   "Diğer bilgiler kaynaklarla uyumlu: Asvan dönüşü ve görev (İbnü'l-Kıftî), deli taklidi (bölümde 1 kez 'rivayete göre'), mala el konulup ev hapsi ve Hâkim'in kayboluşundan (411/1021) sonra malın iadesi (Kıftî; Sabra), Kitâbü'l-Menâzır'da görmenin ışığın nesneden göze gelmesiyle açıklanması. Görsellerde kutsal kişi yok, yüzler görünmüyor; 2. bölümde veo yok, 3 yeni resim var, reuse sahneleri önceki sahnelere bağlı."
+   "Sahne 4 görseli: kanıtı olmayan 'evin duvarındaki delik' ayrıntısı çıkarıldı.",
+   "Sahne 5: 'Dışarıyla tek bağı, duvardaki küçük bir delik' kaynakta yok, çıkarıldı. Yerine göz altının Hâkim ölene kadar sürdüğü yazıldı (İbnü'l-Kıftî).",
+   "Sahne 6: Göz altındaki evde karanlık oda deneyi yaptığı anlatılıyordu ama bu kaynakta yok, sonradan çıkmış bir efsane. Ayrıca sokağın baş aşağı görüntüsü yanlış aktarılmıştı. Bunun yerine Kitâbü'l-Menâzır'da anlattığı deney kondu: karanlık oda, küçük delik, yan yana mumlar, duvarda ters sırayla beliren ışıklar. Görsel de buna göre değişti.",
+   "Sahne 7: Işığın düz yollarla gittiği, kitaptaki mum kapatma deneyiyle anlatıldı.",
+   "Sahne 9: Kitâbü'l-Menâzır'ın ne zaman yazıldığı tartışmalı: göz altı yılları mı (1011–1021), 1028 sonrası mı belli değil. Bu yüzden 'Sonra yazıyor' yerine tarih vermeyen bir cümle yazıldı. 'Çoğu kişi' de 'pek çok âlim … savunuyordu' yapıldı (görmenin gözden çıkan ışınlarla olduğunu söyleyen görüş: Öklid, Batlamyus).",
+   "Sahne 10: 'O oda da görmenin sırrını açtı' cümlesi, odada yapılmış bir keşif varmış gibi gösteriyordu. 'Işığa duyduğu merak' olarak değiştirildi.",
+   "Caption ve summary bu değişikliklere göre düzeltildi. Toplam anlatım yaklaşık 163 kelime."
   ],
   "sources": [
-   "https://kureansiklopedi.com/tr/detay/ibnul-heysem-2",
-   "https://www.aramcoworld.com/articles/2019/cairos-house-of-knowledge",
-   "https://Www.Wikipedia.org/wiki/Caliph_el-Hakim",
-   "https://aldizkaria.elhuyar.eus/istorioak/ibn-al-haytham-jakintsu-zientzialaria/en"
+   "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "https://islamansiklopedisi.org.tr/ibnul-heysem (erişim 403 verdi)"
   ]
  },
  "_plan_key": "heysem-nil-2",
- "_kural": "2026-12-06-anlatim",
+ "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }
