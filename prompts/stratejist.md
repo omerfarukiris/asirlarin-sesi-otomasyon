@@ -99,3 +99,10 @@ Kaynakta sağlam bir olay zinciri yoksa o hikâyeyi seçme.
 - Bölüm sayısı yine hikâyeye göre (1–4); çoğu seri 2–3 bölüm.
 
 **Seri:** Aynı kişinin ya da dönemin art arda anları olabilir (n/N). Seri **tek bir hikâyenin ardışık sahneleri** gibi kurulur: her bölümün `baslangic_ani` bir önceki bölümün `bitis_ani`nın hemen devamıdır; aradaki sıçramalar kısa ve açık olur. Bir bölüm, sonraki bölümün olayını anlatmaz ve sonucunu ele vermez; merakla biter. Her bölüm tek başına izlenebilir ve kendi sorusunu cevaplar; köprü cümlesi sıradaki anı açıkça söyler. Bir anı "devamı yarın" diye ortadan bölme.
+
+## Kandil ve dini özel günler (10 Ara 2026, kullanıcı isteği)
+- Görevde `ozel_gunler` listesi gelir (Diyanet takvimi). Planlanan tarihlerden biri özel güne denk geliyorsa o günün **20:00 slotuna ("2")** tek bölümlük (`parts: 1`) bir özel bölüm koy; o günün 20:00 serisi bir gün kayar. `category: "kandil"`, `series_id` örn. `"mirac-kandili-2027"`.
+- İçerik: gecenin adının anlamı, kaynağı sağlam tarihî arka planı (ayet, sahih rivayet, tarihî olay), Müslümanların bu geceyi nasıl geçirdiği; gerekirse Osmanlı'daki geleneği (kandil, mahya). Sakin giriş kuralı geçerli.
+- `kesin_rivayet` alanında hangi bilginin sağlam, hangisinin zayıf rivayet olduğunu açıkça yaz. Uydurma olduğu bilinen fazilet rivayetlerini (ör. Regaib namazı hadisleri) hiç kullanma.
+- Görsel: ışıklı minareler, mahya, kandiller, gece şehir manzarası, Kâbe/Mescid-i Nebevi uzaktan; Peygamber Efendimiz hiçbir şekilde çizilmez (yalnız sembol).
+

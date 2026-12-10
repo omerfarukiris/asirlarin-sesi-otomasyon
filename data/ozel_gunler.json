@@ -1,0 +1,12 @@
+{
+ "not": "Diyanet dini günler takvimi (10 Ara 2026'da gazetelerden derlendi; yakın tarihte Diyanet'ten tekrar doğrula). Kandiller akşamı (gecesi) idrak edilir: bölüm o günün 20:00 slotunda yayınlanır.",
+ "gunler": [
+  {"tarih": "2026-12-10", "ad": "Regaip Kandili", "konu": "Üç ayların başlangıcı, Recep'in ilk cuma gecesi"},
+  {"tarih": "2027-01-04", "ad": "Miraç Kandili", "konu": "İsra ve Miraç gecesi; namazın farz kılınması"},
+  {"tarih": "2027-01-22", "ad": "Berat Kandili", "konu": "Şaban'ın 15. gecesi; af ve arınma"},
+  {"tarih": "2027-02-08", "ad": "Ramazan başlangıcı (yaklaşık)", "konu": "İlk teravih / ilk sahur; Diyanet tarihini doğrula"},
+  {"tarih": "2027-03-05", "ad": "Kadir Gecesi", "konu": "Kur'an'ın indirilmeye başlandığı gece (Kadr suresi)"},
+  {"tarih": "2027-03-09", "ad": "Ramazan Bayramı 1. gün", "konu": "Bayram sabahı; Peygamber Efendimiz'in bayramı"},
+  {"tarih": "2027-08-13", "ad": "Mevlid Kandili", "konu": "Peygamber Efendimiz'in doğumu"}
+ ]
+}

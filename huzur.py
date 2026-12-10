@@ -76,6 +76,8 @@ def plan_week(start: dt.date | None = None, quiet=False):
         "already_planned_not_published": upcoming,
         "rejected_never_plan_again": rejected,
         "topic_pool": (DATA / "konu_havuzu.md").read_text()[:12000],
+        "ozel_gunler": [g for g in load_json(DATA / "ozel_gunler.json", {}).get("gunler", [])
+                        if start.isoformat() <= g["tarih"] <= (start + dt.timedelta(days=3)).isoformat()],
         "calendar": "2 Ocak 1492 Gırnata; 18 Mart 1915 Çanakkale; 29 Nisan 1916 Kut; 29 Mayıs 1453 İstanbul; "
                     "26 Ağustos 1071 Malazgirt / 1922 Büyük Taarruz; 16 Eylül 1890 Ertuğrul Fırkateyni",
     }, ensure_ascii=False)
