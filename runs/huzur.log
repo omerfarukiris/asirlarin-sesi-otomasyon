@@ -670,43 +670,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 23:30:24 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
 2026-12-09 23:32:37 flow edit: "Rivayete göre" iki kez geçiyor (2. ve 3. sahne), 6. sahnede de "Kaynaklara göre" var. Rivayet ibaresi sadece 2. sahnede kaldı. Hikâyenin geri kalanı aynı rivayetin devamı olarak anlatılıyor, caption'da da kaynak belirtiliyor.; "Kaynaklara göre" yazı diline ait bir kalıp. Çıkarıldı. Eski yapılar kar
 2026-12-09 23:34:29 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-10 01:06:34 selftest FAILED: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-05-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-05/slot1', '--clobber']' returned non-zero exit status 1.
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1804, in main
-    cmds[a.cmd]()
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1691, in selftest
-    print("video deposu:", local_video(item))
-                           ^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1368, in local_video
-    _gh("download", ASSET_TAG, "-p", item["video_asset"], "-D", str(run), "--clobber")
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1300, in _gh
-    r = subprocess.run(["gh", "release", *args], cwd=ROOT, capture_output=True, text=True, check=check)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
-    raise CalledProcessError(retcode, process.args,
-subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-05-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-05/slot1', '--clobber']' returned non-zero exit status 1.
-
-2026-12-10 02:52:29 youtube 2026-12-07-1 -> https://youtube.com/shorts/shxrj1pBAIo
-2026-12-10 02:52:35 youtube 2026-12-07-2 -> https://youtube.com/shorts/cT21tVkcceQ
-2026-12-10 02:52:42 youtube 2026-12-07-1b -> https://youtube.com/shorts/0J4Rz7iEPhw
-2026-12-10 02:52:48 youtube 2026-12-07-1p2 -> https://youtube.com/shorts/ZUdOrlpyaew
-2026-12-10 02:52:54 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
-2026-12-10 02:52:55 görseller yedekten alındı: 2026-12-11-1_gorseller.tar
-2026-12-10 02:52:55 reusing existing script
-2026-12-10 02:52:55 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-10 03:10:17 sent for approval: 2026-12-11-1
-2026-12-10 03:10:19 produce 2026-12-11 slot1p2: İbnü'l-Heysem ve Nil'in Sırrı 2/2
-2026-12-10 03:12:05 flow edit: 1. sahne önceki bölümün son anına (Asvan'dan eli boş dönüş) açıkça bağlanmıyordu; dönüş tek yan cümleyle sahnenin içine kondu.; 3. sahnede 'korktuğu için kabul ediyor' mantığı kafa karıştırıcıydı; plandaki 'görevden de korkması' sade biçimde verildi.; 'Kaynaklara göre' ve 'Kaynaklar … anlatıyor' ark
-2026-12-10 03:13:53 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-10 03:34:14 sent for approval: 2026-12-11-1p2
-2026-12-10 03:34:17 produce 2026-12-11 slot2: Ukbe bin Nâfi: Okyanusun Kıyısında 1/2
-2026-12-10 03:36:20 flow edit: Açılışta 'Kuzey Afrika' adı Kayrevan, Şam ve Atlas Okyanusu ile birlikte yer adı sınırını (en fazla 2) aşıyordu. 'Kuzey Afrika' görüntülü bir çöl cümlesine, 'Şam' da 'başkent'e çevrildi; adı geçen yerler Kayrevan ve Atlas Okyanusu kaldı.; Giriş zaman-yer görüntüsüyle açılıyor ama Kayrevan'ın neden ö
-2026-12-10 03:56:10 sent for approval: 2026-12-11-2
-2026-12-10 03:56:12 produce 2026-12-11 slot2p2: Ukbe bin Nâfi: Okyanusun Kıyısında 2/2
-2026-12-10 03:58:02 flow edit: Zaman sırası bozuk: 1. sahnede toz görünüyor, 3. sahnede Kuseyle adı veriliyor, 4. sahnede ise geriye dönülüp kaçışı anlatılıyor. Toz 3. sahneye taşındı, kaçış kısa bir yan cümleyle verildi.; Giriş zaman ve yer veriyor ama merak cümlesi yok. 1. sahneye tarih, 2. sahneye ana soruya işaret eden merak 
-2026-12-10 03:59:27 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-10 04:21:07 sent for approval: 2026-12-11-2p2
-2026-12-10 11:19:25 flow edit: "Rivayete göre" iki kez geçiyor (5. ve 8. sahne). Kural en fazla bir kez. İkinci fiyat (sekiz bin dirhem) çıkarıldı. Kalan yarının satılması kesin bilgi olduğu için rivayet ifadesi olmadan kaldı.; Giriş 1. sahnede tek cümleyle hızlı geçiyordu. Zaman-yer sahnesi sıcak ve kova sırası görüntüsüyle 3 kı
-2026-12-10 11:20:48 bank: voiced 2026-12-12 slot1 (Hz. Osman ve Rume Kuyusu 1/2)
-2026-12-10 11:22:35 flow edit: Giriş testi: Bölüm doğrudan 'kapıda silahlı kalabalık' ile açılıyor; zaman-yer, o anki durum ve kahraman sakin bir girişle kurulmuyor. İlk iki sahne zaman-yer → durum → kahraman sırasına çevrildi.; Zaman-yer cümlesi yok: 'Aradan yıllar geçmiş' belirsiz kalıyor. Plandaki 'Medine, h. 35' bilgisi görün
-2026-12-10 11:23:48 bank: voiced 2026-12-12 slot1p2 (Hz. Osman ve Rume Kuyusu 2/2)
+2026-12-10 11:53:48 bot started

@@ -2882,7 +2882,7 @@
    ],
    "amb": "nehir.mp3"
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 80.8,
@@ -2994,7 +2994,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 86.1,
