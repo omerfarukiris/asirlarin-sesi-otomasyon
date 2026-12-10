@@ -641,7 +641,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     recent = [h.get("music_id") for h in load_json(HISTORY, [])[-8:]]
     music = series_music(sp) or mix.pick(script.get("mood", "huzun"), recent=recent)
     for _ in range(4):  # owner, 10 Dec 2026: never a sung part (any language) under the narration
-        if not music or not mix.soz_var(music):
+        if not music or music.get("soz_izin") or not mix.soz_var(music):   # soz_izin: owner kept this zikir
             break
         log(f"müzik sözlü çıktı, başka parça seçiliyor: {music.get('title')}")
         music = mix.pick(script.get("mood", "huzun"), exclude=(music["audio_id"],), recent=recent)

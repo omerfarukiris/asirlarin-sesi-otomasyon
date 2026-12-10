@@ -147,5 +147,5 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Kilit `data/uretim.json` → `yayin-TARİH-BLOK` (15 dk nabız, 40 dk geçerli): bekçi yaşarken diğer çalıştırmalar o yayına dokunmaz (`yayin_baskasinda`). Bekçi ölürse 40 dk sonra normal akış yayınlar.
 - Elle konmuş `retry_after` (bekletme) bekçi tarafından silinmez; sadece Instagram'ın 30 dk tekrar beklemesi atlanır.
 - 12:00–15:40 arası ek cron (`*/20 9-12` UTC): 16:00 bekçisini kurma şansı. Mac'teki `com.huzurnotlar.bulutyedek` da yedek tetikleyici.
-- **Sözlü parça YOK (10 Ara 2026, kullanıcı: "sözlü olmasın"):** dil fark etmez (Türkçe, Arapça salavat/zikir dahil). Hamza, Crescent Moon, Saad Bagdade, Seyyid Ahmed Rifai çıkarıldı; 16 sözsüz parça kaldı. `muzik_ekle.soz_yasak` sözlü parçayı almaz; `mix.soz_var` her videoda çalınacak kısmı Gemini'ye dinletir (`data/music/soz_kontrol.json` önbellek), sözlüyse başka parça seçilir.
+- **Sözlü parça YOK (10 Ara 2026, kullanıcı: "sözlü olmasın"):** dil fark etmez (Türkçe, Arapça salavat/zikir dahil). Hamza ve Crescent Moon çıkarıldı. İstisna: kullanıcı "Saad Bagdade" ve "Seyyid Ahmed Rifai" zikirlerini tutmak istedi (`soz_izin: true`, kontrol atlanır). `muzik_ekle.soz_yasak` sözlü parçayı almaz; `mix.soz_var` her videoda çalınacak kısmı Gemini'ye dinletir (`data/music/soz_kontrol.json` önbellek), sözlüyse başka parça seçilir.
 
