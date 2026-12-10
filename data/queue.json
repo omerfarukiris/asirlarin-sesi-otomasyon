@@ -2589,7 +2589,9 @@
   },
   "video_asset": "2026-12-10-2.mp4",
   "images_asset": "2026-12-10-2_gorseller.tar",
-  "tg_message_id": 189
+  "tg_message_id": 189,
+  "retry_after": "2026-12-10T21:00:00+03:00",
+  "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
   "id": "2026-12-10-2p2",
@@ -2660,7 +2662,9 @@
   },
   "video_asset": "2026-12-10-2p2.mp4",
   "images_asset": "2026-12-10-2p2_gorseller.tar",
-  "tg_message_id": 190
+  "tg_message_id": 190,
+  "retry_after": "2026-12-10T21:00:00+03:00",
+  "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
   "id": "2026-12-09-2b",
