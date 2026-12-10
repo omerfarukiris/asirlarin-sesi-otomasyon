@@ -671,3 +671,19 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-09 23:32:37 flow edit: "Rivayete göre" iki kez geçiyor (2. ve 3. sahne), 6. sahnede de "Kaynaklara göre" var. Rivayet ibaresi sadece 2. sahnede kaldı. Hikâyenin geri kalanı aynı rivayetin devamı olarak anlatılıyor, caption'da da kaynak belirtiliyor.; "Kaynaklara göre" yazı diline ait bir kalıp. Çıkarıldı. Eski yapılar kar
 2026-12-09 23:34:29 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-10 11:53:48 bot started
+2026-12-10 12:17:45 ig: container 18089272718557701: uploading 6 MB (720p tier 0)
+2026-12-10 12:18:23 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-10 12:18:31 ig: container 18089272757557701: uploading 4 MB (720p tier 1)
+2026-12-10 12:19:13 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-10 12:19:20 ig: container 18089272856557701: uploading 3 MB (720p tier 2)
+2026-12-10 12:19:58 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-10 12:19:59 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
+2026-12-10 12:19:59 series stopped at 2026-12-10-1 (not published)
+2026-12-10 12:20:20 ig: container 18089272904557701: uploading 6 MB (720p tier 0)
+2026-12-10 12:20:59 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-10 12:21:00 ig: container 18089273171557701: uploading 4 MB (720p tier 1)
+2026-12-10 12:21:33 ig: upload complete, Instagram is processing
+2026-12-10 12:22:12 published 2026-12-10-1 -> https://www.instagram.com/reel/Dgw0b7_hg1T/
+2026-12-10 12:22:59 ig: container 18089273363557701: uploading 6 MB (720p tier 0)
+2026-12-10 12:23:28 ig: upload complete, Instagram is processing
+2026-12-10 12:24:07 published 2026-12-10-1p2 -> https://www.instagram.com/reel/Dgw0qbMzXbL/

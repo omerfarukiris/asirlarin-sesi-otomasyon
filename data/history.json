@@ -313,5 +313,37 @@
   "music_id": "2536578916631704",
   "music_start": 92.5,
   "media_id": "17981306112152578"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "1",
+  "series_id": "ebu-hanife-kadilik",
+  "part": 1,
+  "title": "MÜHRÜ VERMEDİ",
+  "category": "alim",
+  "era": "Emevi",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzun",
+  "music_id": "u-ercan-irmak-demedim-mi-official-audio",
+  "music_start": 32.0,
+  "media_id": "18095896568300242"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "1p2",
+  "series_id": "ebu-hanife-kadilik",
+  "part": 2,
+  "title": "HALİFEYE DE HAYIR",
+  "category": "alim",
+  "era": "Abbasi",
+  "hook_type": "alinti",
+  "structure": "vasiyet_mektup",
+  "palette": "karli_mavi",
+  "mood": "huzur",
+  "music_id": "u-ercan-irmak-demedim-mi-official-audio",
+  "music_start": 32.0,
+  "media_id": "17945104572384311"
  }
 ]
