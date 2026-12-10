@@ -1686,7 +1686,8 @@ def selftest():
             print("claude rol testi HATA:", str(e)[:200])
     else:
         print("claude anahtarı: YOK")
-    item = next((i for i in load_json(QUEUE, []) if i.get("video_asset")), None)
+    item = next((i for i in load_json(QUEUE, []) if i.get("video_asset") and i.get("state") in ("approved", "sent")),
+                None)   # published videos' copies are deleted after posting
     if item:
         print("video deposu:", local_video(item))
     try:  # music: download a track from storage and mix it under a stored narration
