@@ -687,3 +687,7 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-10 12:22:59 ig: container 18089273363557701: uploading 6 MB (720p tier 0)
 2026-12-10 12:23:28 ig: upload complete, Instagram is processing
 2026-12-10 12:24:07 published 2026-12-10-1p2 -> https://www.instagram.com/reel/Dgw0qbMzXbL/
+2026-12-10 12:40:03 produce 2026-12-11 slot1: İbnü'l-Heysem ve Nil'in Sırrı 1/2
+2026-12-10 12:40:03 reusing existing script
+2026-12-10 12:40:03 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-10 12:40:30 canlı resim: 12 sahne, 3 kervan/gemi
