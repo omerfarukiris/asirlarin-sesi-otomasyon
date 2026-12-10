@@ -698,3 +698,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-10 13:18:25 ig: upload complete, Instagram is processing
 2026-12-10 13:18:25 bekçi: 2026-12-11-1 önceden yüklendi (18089278964557701)
 2026-12-10 13:20:44 bekçi başladı: 2026-12-09 16:00
+2026-12-10 13:20:46 bekçi bitti: 2026-12-09 16:00 (yayınlanacak onaylı video yoktu ya da olmadı)
