@@ -1237,6 +1237,94 @@ def youtube_sync(limit=4):
         notify(f"▶️ YouTube'da: <b>{item['title']}</b>\nhttps://youtube.com/shorts/{vid}")
 
 
+# ------------------------------------------------------------------ Instagram story (10 Dec 2026, owner)
+HIKAYE = DATA / "hikaye.json"
+HIKAYE_BASLANGIC = "2026-12-10T14:30"   # videos posted from then on also go to the story
+
+
+def hikaye_kes(item, out):
+    """A <= 59 s story copy (the API's limit is 60 s): cut at the last sentence end, 'TAMAMI PROFİLDE' at the end."""
+    import numpy as np
+    from PIL import Image
+    from media import render
+    src = Path(local_video(item))
+    run = RUNS / item["date"] / f"slot{item['slot']}"
+    words = load_json(run / "voice.json", {}).get("words", [])
+    off = load_json(run / "storyboard.json", {}).get("offset", 0.4)
+    from media.mix import duration
+    total = duration(src)
+    if total <= 59.0:
+        cut = total
+    else:
+        ends = [w["e"] + off for w in words if w["w"].rstrip('"\'”’»').endswith((".", "?", "!", "…"))
+                and w["e"] + off <= 58.3]
+        if not ends:
+            return None
+        cut = min(59.0, ends[-1] + 0.35)
+    png = run / "profilde.png"
+    Image.fromarray(np.clip(render.headline_img("TAMAMI", "PROFİLDE", render.GOLD), 0, 255).astype("uint8"),
+                    "RGBA").save(png)
+    w = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width",
+                            "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip() or 1080)
+    sc = f"scale={w}:-1," if w != 1080 else ""
+    fc = (f"[1:v]{sc}format=rgba[p];[0:v][p]overlay=0:H*0.375:enable='gte(t,{max(0, cut - 4.4):.2f})',"
+          f"fade=t=out:st={cut - 0.6:.2f}:d=0.6[v]")
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src), "-i", str(png), "-t", f"{cut:.2f}",
+                    "-filter_complex", fc, "-map", "[v]", "-map", "0:a", "-af", f"afade=t=out:st={cut - 1.0:.2f}:d=1.0",
+                    "-c:v", "libx264", "-crf", "21", "-preset", "fast", "-c:a", "aac", "-b:a", "160k",
+                    "-movflags", "+faststart", str(out)], check=True)
+    return out
+
+
+def hikaye_sync(limit=2):
+    """Each new series (its part 1) and each single video also goes to the Instagram story, once."""
+    from publish import instagram
+    q = load_json(QUEUE, [])
+    todo = sorted((i for i in q if i.get("state") == "published" and not i.get("test")
+                   and i.get("published_at", "") >= HIKAYE_BASLANGIC and int(i.get("part") or 1) == 1
+                   and not load_json(HIKAYE, {}).get(i["id"], {}).get("media_id")),
+                  key=lambda i: i.get("published_at", ""))
+    if not todo:
+        return
+    _veri("pull")
+    for item in todo[:limit]:
+        r = load_json(HIKAYE, {}).get(item["id"], {})
+        at = r.get("yukleniyor_at")
+        if r.get("media_id") or r.get("deneme", 0) >= 3 or (at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=1)):
+            continue
+        y = load_json(HIKAYE, {})
+        y[item["id"]] = dict(r, deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat(), guncel=now().isoformat())
+        save_json(HIKAYE, y)
+        _veri("push")
+        try:
+            out = hikaye_kes(item, RUNS / item["date"] / f"slot{item['slot']}" / f"{item['id']}_hikaye.mp4")
+            if not out:
+                raise RuntimeError("cümle sonu bulunamadı")
+            cid = instagram.start_story(out)
+            code = "IN_PROGRESS"
+            for _ in range(20):
+                time.sleep(15)
+                code, _ = instagram.status(cid)
+                if code != "IN_PROGRESS":
+                    break
+            if code != "FINISHED":
+                raise RuntimeError(f"story container {code}")
+            res = instagram.publish(cid)
+        except Exception as e:  # noqa: BLE001
+            y = load_json(HIKAYE, {})
+            y[item["id"]] = dict(y.get(item["id"], {}), yukleniyor_at=None, hata=redact(str(e))[:200], guncel=now().isoformat())
+            save_json(HIKAYE, y)
+            _veri("push")
+            log(f"hikaye olmadı {item['id']}: {e}")
+            continue
+        y = load_json(HIKAYE, {})
+        y[item["id"]] = dict(y.get(item["id"], {}), media_id=res["media_id"], yukleniyor_at=None, hata=None,
+                             at=now().isoformat(), guncel=now().isoformat())
+        save_json(HIKAYE, y)
+        _veri("push")
+        log(f"hikaye {item['id']} -> {res['media_id']}")
+
+
 def copyright_watch():
     """After each post: read Instagram's copyright scan. A song that gets matched is taken out of the
     library (so the account does not pile up strikes) and the owner is told on Telegram."""
@@ -1705,7 +1793,13 @@ def tick():
     except Exception as e:  # noqa: BLE001
         log(f"copyright watch failed: {e}")
 
-    # 3d) YouTube Shorts: every new Instagram post also goes to the YouTube channel
+    # 3d) Instagram story for each new series (before YouTube: the stored copy is deleted after that upload)
+    try:
+        hikaye_sync()
+    except Exception as e:  # noqa: BLE001
+        log(f"hikaye sync failed: {e}")
+
+    # 3e) YouTube Shorts: every new Instagram post also goes to the YouTube channel
     try:
         youtube_sync()
     except Exception as e:  # noqa: BLE001

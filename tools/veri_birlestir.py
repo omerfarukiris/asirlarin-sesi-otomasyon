@@ -76,6 +76,19 @@ def merge(ours, theirs):
             yt[k] = r
     out["youtube.json"] = yt
 
+    # Instagram stories per queue id: the record with a media id wins (never post twice)
+    h1, h2 = load(ours, "hikaye.json", {}), load(theirs, "hikaye.json", {})
+    hk = {}
+    for k in set(h1) | set(h2):
+        a, c = h1.get(k, {}), h2.get(k, {})
+        if bool(a.get("media_id")) != bool(c.get("media_id")):
+            hk[k] = a if a.get("media_id") else c
+        else:
+            r = dict(a if a.get("guncel", "") >= c.get("guncel", "") else c)
+            r["deneme"] = max(a.get("deneme", 0), c.get("deneme", 0))
+            hk[k] = r
+    out["hikaye.json"] = hk
+
     s1, s2 = load(ours, "spend.json", {}), load(theirs, "spend.json", {})
     spend = {}
     for month in set(s1) | set(s2):

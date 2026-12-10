@@ -15,7 +15,7 @@ from tools.veri_birlestir import merge  # noqa: E402
 
 FILES = {"queue.json": "data/queue.json", "tg_offset.json": "data/tg_offset.json", "state.json": "data/state.json",
          "series.json": "data/series.json", "bank.json": "data/bank.json", "spend.json": "data/spend.json",
-         "plan.json": "data/plan.json", "uretim.json": "data/uretim.json", "youtube.json": "data/youtube.json", "embed.json": "data/music/embed.json"}
+         "plan.json": "data/plan.json", "uretim.json": "data/uretim.json", "youtube.json": "data/youtube.json", "hikaye.json": "data/hikaye.json", "embed.json": "data/music/embed.json"}
 GIT_ID = ["-c", "user.name=otomasyon", "-c", "user.email=otomasyon@users.noreply.github.com"]
 
 

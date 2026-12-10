@@ -149,3 +149,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - 12:00–15:40 arası ek cron (`*/20 9-12` UTC): 16:00 bekçisini kurma şansı. Mac'teki `com.huzurnotlar.bulutyedek` da yedek tetikleyici.
 - **Sözlü parça YOK (10 Ara 2026, kullanıcı: "sözlü olmasın"):** dil fark etmez (Türkçe, Arapça salavat/zikir dahil). Hamza ve Crescent Moon çıkarıldı. İstisna: kullanıcı "Saad Bagdade" ve "Seyyid Ahmed Rifai" zikirlerini tutmak istedi (`soz_izin: true`, kontrol atlanır). `muzik_ekle.soz_yasak` sözlü parçayı almaz; `mix.soz_var` her videoda çalınacak kısmı Gemini'ye dinletir (`data/music/soz_kontrol.json` önbellek), sözlüyse başka parça seçilir.
 
+## Instagram hikâyesi (10 Ara 2026, kullanıcı: "otomatik yap")
+- `hikaye_sync()` (tick, YouTube'dan önce): 10 Ara 14:30'dan sonra yayınlanan her serinin 1. bölümü ve tek bölümlük videolar hikâyeye de konur. API sınırı 60 sn → `hikaye_kes` son cümle sonunda (≤59 sn) keser, son ~4 sn "TAMAMI PROFİLDE" yazısı. Tıklanabilir bağlantı etiketi API'de yok.
+- Kayıt `data/hikaye.json` (media_id olan kazanır, çift paylaşım yok), en fazla 3 deneme. `publish/instagram.start_story`.
+
