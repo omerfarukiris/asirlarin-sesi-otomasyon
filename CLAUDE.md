@@ -152,4 +152,5 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 ## Instagram hikâyesi (10 Ara 2026, kullanıcı: "otomatik yap")
 - `hikaye_sync()` (tick, YouTube'dan önce): 10 Ara 14:30'dan sonra yayınlanan her serinin 1. bölümü ve tek bölümlük videolar hikâyeye de konur. API sınırı 60 sn → `hikaye_kes` son cümle sonunda (≤59 sn) keser, son ~4 sn "TAMAMI PROFİLDE" yazısı. Tıklanabilir bağlantı etiketi API'de yok.
 - Kayıt `data/hikaye.json` (media_id olan kazanır, çift paylaşım yok), en fazla 3 deneme. `publish/instagram.start_story`.
+- **Zincir (11 Ara 2026):** GitHub ek cron'ları da çalıştırmadı; 10 Ara 20:00 Kanuni (Mac'e bırakılmıştı) hiç çıkmadı. Artık bekçi bir sonraki en yakın yayının bekçisini 26 saat öncesine kadar kurar; uzaktaysa ~5 saat uyur ve kendini yeni çalıştırmaya devreder (`BEKCI_ZINCIR_SAAT`). Aynı anda tek bekçi. Cron sadece zincir koparsa yedek.
 

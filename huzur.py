@@ -871,7 +871,8 @@ def publish_slot(slot: str, date: dt.date | None = None):
 # files. So a "bekle" run is dispatched up to 4 h ahead: it uploads the videos ~50 min early, publishes at the
 # minute, and starts the watcher for the next slot. It holds a lock in data/uretim.json ("yayin-DATE-BLOCK").
 BEKCI_ONCE_DK = 50
-BEKCI_ILERI_SAAT = 4
+BEKCI_ILERI_SAAT = 4     # the watcher starts waiting actively this many hours before its slot
+BEKCI_ZINCIR_SAAT = 26   # but it is started (and sleeps / hands over) up to this far ahead: a chain, not cron
 
 
 def _slot_dt(date, blk):
@@ -913,6 +914,16 @@ def bekle(arg):
     key = f"yayin-{date_s}-{blk}"
     os.environ["HUZUR_BEKCI"] = key
     log(f"bekçi başladı: {date_s} {SLOTS[blk]}")
+    # far away (e.g. tomorrow 16:00 after tonight's 20:00): sleep up to ~5 h, then hand over to a fresh run
+    # (GitHub stops a job after 6 h, and its own cron triggers mostly never come; 11 Dec 2026)
+    bitis = now() + dt.timedelta(hours=5)
+    while at - now() > dt.timedelta(hours=BEKCI_ILERI_SAAT):
+        if now() >= bitis:
+            r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle", "-f", f"arg={arg}"],
+                               cwd=ROOT, capture_output=True, text=True)
+            log(f"bekçi devretti: {date_s} {SLOTS[blk]}" if r.returncode == 0 else f"bekçi devredemedi: {r.stderr[-200:]}")
+            return
+        time.sleep(600)
     yayinlandi, son_nabiz = False, None
     while now() < at + dt.timedelta(minutes=90):
         if not son_nabiz or now() - son_nabiz > dt.timedelta(minutes=15) or now() >= at - dt.timedelta(minutes=60):
@@ -952,26 +963,26 @@ def bekle(arg):
 
 
 def bekci_kur():
-    """Start the watcher for the next slot when it is at most BEKCI_ILERI_SAAT hours away (cloud only)."""
+    """Start the watcher for the nearest coming slot (up to BEKCI_ZINCIR_SAAT ahead), once (cloud only)."""
     if not CLOUD:
         return
     t = now()
     for d in (t.date(), t.date() + dt.timedelta(days=1)):
         for blk in SLOTS:
             at = _slot_dt(d, blk)
-            if not (t < at <= t + dt.timedelta(hours=BEKCI_ILERI_SAAT)):
+            if not (t < at <= t + dt.timedelta(hours=BEKCI_ZINCIR_SAAT)):
                 continue
             k = f"bekci-{d.isoformat()}-{blk}"
             st = load_json(STATE, {})
-            if st.get(k) or not _bekci_ogeleri(d, blk):
-                continue
+            if st.get(k):
+                return   # nearest slot already has its watcher; it starts the next one when it is done
             st[k] = t.isoformat()
             save_json(STATE, st)
             _veri("push")
             r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle",
                                 "-f", f"arg={d.isoformat()}-{blk}"], cwd=ROOT, capture_output=True, text=True)
             log(f"bekçi kuruldu: {d} {SLOTS[blk]}" if r.returncode == 0 else f"bekçi kurulamadı: {r.stderr[-200:]}")
-
+            return   # one watcher at a time: the nearest slot
 
 def yayin_bekliyor(i):
     """A series the owner wants to confirm in chat before it goes out (state "yayin_sor": [series_id]),
