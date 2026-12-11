@@ -788,3 +788,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 17:26:53 ig: story 18089499773557701: uploading 5 MB (tier 0)
 2026-12-11 17:27:31 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
 2026-12-11 17:27:54 ig: story 18089499854557701: uploading 4 MB (tier 1)
+2026-12-11 17:28:45 hikaye 2026-12-11-1 -> 17932995579441770
