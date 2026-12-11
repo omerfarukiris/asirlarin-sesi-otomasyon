@@ -743,3 +743,5 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 14:44:25 bot started
 2026-12-11 14:50:19 bekçi başladı: 2026-12-11 16:00
 2026-12-11 14:55:15 zamanlı yayın bekliyor: ['2026-12-10-2', '2026-12-10-2p2'] 11.12 21:30
+2026-12-11 21:19:40 publish slot1: nothing approved
+2026-12-11 21:19:40 publish slot2: nothing approved
