@@ -263,7 +263,10 @@
   "title": "Barbaros ve Preveze",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Sayıca çok daha az olan Osmanlı donanması körfezde neden beklemeyi seçti? Eylül 1538'de Andrea Doria komutasındaki Haçlı donanması Preveze körfezinin ağzını kapattı. Haçlıların karaya asker çıkarıp kaleyi alma denemesi Osmanlı kuvvetlerince püskürtüldü. Rivayete göre bazı Osmanlı kaptanları karada savaşmak istedi; Barbaros kıyıyı bırakmadı. Çünkü dar körfezde düşmanın büyük gemileri dönemeyecek ve kale toplarının altında kalacaktı; açık denizde ise sayı üstünlüğü onlara yarayacaktı. Günlerce bekleyen Doria körfeze giremeyip çekilmeye başlayınca Barbaros çıkış emri verdi. Bölüm, kadırgaların açık denize çıkmasıyla ve rüzgârın kimden yana döneceği sorusuyla biter."
+  }
  },
  "fatih-halic-gemiler": {
   "id": "fatih-halic-gemiler",

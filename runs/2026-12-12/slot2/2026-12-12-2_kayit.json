@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-12-2",
+ "date": "2026-12-12",
+ "slot": "2",
+ "publish_at": "2026-12-12 20:00",
+ "slot_label": "12.12 20:00",
+ "title": "Barbaros ve Preveze 1/2",
+ "series_id": "barbaros-preveze",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-12/slot2/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nKendisinden çok daha kalabalık bir donanmanın karşısında Barbaros neden körfezden çıkmadı?\n\nEylül 1538'de Papa'nın çağrısıyla kurulan Kutsal İttifak donanması, Andrea Doria komutasında Preveze önüne geldi. Barbaros Hayreddin Paşa gemilerini dar körfezin içinde tuttu, kalenin korumasına yaslandı ve düşmanın hamle yapmasını bekledi. Doria geri çekilmeye başlayınca Osmanlı kadırgaları açık denize çıktı.\n\nSeri: Barbaros ve Preveze — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddin #OsmanlıTarihi #DenizSavaşı #KanuniSultanSüleyman #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Endülüs 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Epik Doğu enstrümantali, ud, ney, davul perküsyon ve yaylılar (sözsüz)",
+  "starts": [
+   0,
+   19,
+   57,
+   77
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "giriş",
+    "not": "Tempolu perküsyon ve ritim girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 57,
+    "tur": "enstrümantal",
+    "not": "Ana ud ve ritm eşliğinde epik anlatım melodisi"
+   },
+   {
+    "bas": 57,
+    "bit": 77,
+    "tur": "enstrümantal",
+    "not": "Dramatik ve coşkulu yükseliş bölümü"
+   },
+   {
+    "bas": 77,
+    "bit": 96,
+    "tur": "enstrümantal",
+    "not": "Sakin ve duygusal ud solosu geçişi"
+   },
+   {
+    "bas": 96,
+    "bit": 115,
+    "tur": "enstrümantal",
+    "not": "Görkemli ve güçlü ana temanın tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Yavaşlayan ve sönümlenen akustik kapanış"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "bağlama",
+    "kudüm",
+    "bendir"
+   ],
+   "neden": "Geleneksel ud, saz ve tasavvuf ritimleriyle tamamen Doğu/İslam tarihine uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 57.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 69.83
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 71.87
+   }
+  ],
+  "amb": "deniz.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 85.5,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-12",
+  "series_id": "barbaros-preveze",
+  "series_title": "Barbaros ve Preveze",
+  "parts": 2,
+  "category": "fetih",
+  "era": "Osmanlı",
+  "quote": "",
+  "slot": "2",
+  "part": 1,
+  "topic": "Preveze Körfezi, Eylül 1538: Andrea Doria'nın komutasındaki Haçlı donanması, sayıca çok daha az olan Barbaros'un gemilerini körfeze kıstırıyor",
+  "ana_soru": "Sayıca yarı yarıya az olan Osmanlı donanması körfezde neden beklemeyi seçti?",
+  "beats": "1) Papa, Venedik, İspanya ve diğerlerinin kurduğu Kutsal İttifak donanmasının Preveze önüne gelmesi → 2) Barbaros'un gemilerinin dar körfezin içinde olması → 3) Doria'nın karaya asker çıkarıp kaleyi alma denemesi ve bunun geri püskürtülmesi → 4) Osmanlı kaptanlarının karaya çıkıp savaşmak istemesi, Barbaros'un kıyıyı tutup açığa çıkmama kararı → 5) Doria'nın günlerce bekledikten sonra geri çekilmeye başlaması → 6) Barbaros'un 'şimdi' emri: gemiler körfezden çıkıyor",
+  "baglam": "Barbaros Hayreddin, Kanuni'nin kaptan-ı deryasıydı ve Akdeniz'in en tecrübeli denizcisiydi. Karşısındaki Andrea Doria da çağının en ünlü amiraliydi; iki usta ilk kez karşı karşıya geliyordu.",
+  "kesin_rivayet": "Kesin: Preveze Deniz Savaşı (28 Eylül 1538), Kutsal İttifak donanmasının Osmanlı'dan sayıca üstün olması, Barbaros ve Doria'nın komutanlığı (Kâtip Çelebi, Tuhfetü'l-Kibâr). Gemi sayıları kaynaklara göre değişir; kesin rakam verilmez, 'kat kat fazla' denir. Rivayet: savaş öncesi konuşmaların ayrıntıları.",
+  "question": "Doria geri çekilirken Barbaros neden peşine düştü?",
+  "baslangic_ani": "Dar bir körfezin ağzını kapatan yüzlerce yelken; sabah sisi, kıyıda bir kale",
+  "bitis_ani": "Osmanlı kadırgaları körfezden açık denize çıkıyor. Açık soru: rüzgâr kimden yana dönecek?",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "gerilim"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "gerilim",
+  "title": "KÖRFEZDEKİ SABIR",
+  "summary": "Ana soru: Sayıca çok daha az olan Osmanlı donanması körfezde neden beklemeyi seçti? Eylül 1538'de Andrea Doria komutasındaki Haçlı donanması Preveze körfezinin ağzını kapattı. Haçlıların karaya asker çıkarıp kaleyi alma denemesi Osmanlı kuvvetlerince püskürtüldü. Rivayete göre bazı Osmanlı kaptanları karada savaşmak istedi; Barbaros kıyıyı bırakmadı. Çünkü dar körfezde düşmanın büyük gemileri dönemeyecek ve kale toplarının altında kalacaktı; açık denizde ise sayı üstünlüğü onlara yarayacaktı. Günlerce bekleyen Doria körfeze giremeyip çekilmeye başlayınca Barbaros çıkış emri verdi. Bölüm, kadırgaların açık denize çıkmasıyla ve rüzgârın kimden yana döneceği sorusuyla biter."
+ },
+ "video_asset": "2026-12-12-2.mp4",
+ "images_asset": "2026-12-12-2_gorseller.tar",
+ "tg_message_id": 224
+}
