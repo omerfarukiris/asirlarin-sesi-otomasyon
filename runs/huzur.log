@@ -770,3 +770,13 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 15:23:38 ig: container 18089480876557701: uploading 3 MB (720p tier 2)
 2026-12-11 15:24:16 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-11 15:24:16 bekçi: 2026-12-11-1p2 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
+2026-12-11 15:29:20 ig: container 18089481779557701: uploading 5 MB (720p tier 0)
+2026-12-11 15:29:57 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-11 15:29:58 ig: container 18089481899557701: uploading 4 MB (720p tier 1)
+2026-12-11 15:30:25 ig: upload complete, Instagram is processing
+2026-12-11 15:30:25 bekçi: 2026-12-11-1 önceden yüklendi (18089481899557701)
+2026-12-11 15:30:26 ig: container 18089481923557701: uploading 5 MB (720p tier 0)
+2026-12-11 15:31:03 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-11 15:31:04 ig: container 18089482070557701: uploading 4 MB (720p tier 1)
+2026-12-11 15:31:39 ig: upload complete, Instagram is processing
+2026-12-11 15:31:39 bekçi: 2026-12-11-1p2 önceden yüklendi (18089482070557701)
