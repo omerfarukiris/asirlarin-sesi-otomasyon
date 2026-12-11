@@ -2911,7 +2911,7 @@
    ],
    "amb": "nehir.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 80.8,
@@ -2956,7 +2956,10 @@
   "pending_container": {
    "id": "18089481899557701",
    "at": "2026-12-11T15:30:25.825757+03:00"
-  }
+  },
+  "media_id": "17983333556924940",
+  "permalink": "https://www.instagram.com/reel/Dgzu2k3TENF/",
+  "published_at": "2026-12-11T16:00:12.067650+03:00"
  },
  {
   "id": "2026-12-11-1p2",
@@ -3027,7 +3030,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 86.1,
@@ -3072,7 +3075,10 @@
   "pending_container": {
    "id": "18089482070557701",
    "at": "2026-12-11T15:31:39.899878+03:00"
-  }
+  },
+  "media_id": "18028960886928829",
+  "permalink": "https://www.instagram.com/reel/Dgzu-r-zZYK/",
+  "published_at": "2026-12-11T16:00:43.079660+03:00"
  },
  {
   "id": "2026-12-11-2",

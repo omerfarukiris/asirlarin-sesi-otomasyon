@@ -361,5 +361,37 @@
   "music_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
   "music_start": 0.0,
   "media_id": "18030788816923578"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "1",
+  "series_id": "heysem-nil",
+  "part": 1,
+  "title": "BİR SÖZÜN BEDELİ",
+  "category": "alim",
+  "era": "Fâtımî",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "music_id": "2327166300652782",
+  "music_start": null,
+  "media_id": "17983333556924940"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "1p2",
+  "series_id": "heysem-nil",
+  "part": 2,
+  "title": "KARANLIKTA DOĞAN IŞIK",
+  "category": "alim",
+  "era": "Fâtımî",
+  "hook_type": "soru",
+  "structure": "nesnenin_gozunden",
+  "palette": "teal_gece",
+  "mood": "umut",
+  "music_id": "2327166300652782",
+  "music_start": 80.8,
+  "media_id": "18028960886928829"
  }
 ]
