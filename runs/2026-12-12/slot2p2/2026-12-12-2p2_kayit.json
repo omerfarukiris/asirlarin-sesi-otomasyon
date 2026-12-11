@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-12-2p2",
+ "date": "2026-12-12",
+ "slot": "2p2",
+ "publish_at": "2026-12-12 20:00",
+ "slot_label": "12.12 20:00",
+ "title": "Barbaros ve Preveze 2/2",
+ "series_id": "barbaros-preveze",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-12/slot2p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nSayıca çok daha büyük bir donanma, rüzgâr durduğu için nasıl yenildi?\n\n28 Eylül 1538'de Preveze açıklarında rüzgâr kesilince Andrea Doria'nın büyük yelkenlileri hareketsiz kaldı. Barbaros Hayreddin Paşa'nın kürekli kadırgaları onları tek tek kuşattı. Haçlı donanması gece çekildi ve Akdeniz'de Osmanlı üstünlüğü uzun yıllar sürdü.\n\nSeri: Barbaros ve Preveze — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddinPaşa #OsmanlıDonanması #Akdeniz #OsmanlıTarihi #DenizSavaşı #İslamTarihi",
+ "music": {
+  "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Endülüs 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Epik Doğu enstrümantali, ud, ney, davul perküsyon ve yaylılar (sözsüz)",
+  "starts": [
+   0,
+   19,
+   57,
+   77
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "giriş",
+    "not": "Tempolu perküsyon ve ritim girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 57,
+    "tur": "enstrümantal",
+    "not": "Ana ud ve ritm eşliğinde epik anlatım melodisi"
+   },
+   {
+    "bas": 57,
+    "bit": 77,
+    "tur": "enstrümantal",
+    "not": "Dramatik ve coşkulu yükseliş bölümü"
+   },
+   {
+    "bas": 77,
+    "bit": 96,
+    "tur": "enstrümantal",
+    "not": "Sakin ve duygusal ud solosu geçişi"
+   },
+   {
+    "bas": 96,
+    "bit": 115,
+    "tur": "enstrümantal",
+    "not": "Görkemli ve güçlü ana temanın tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Yavaşlayan ve sönümlenen akustik kapanış"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "bağlama",
+    "kudüm",
+    "bendir"
+   ],
+   "neden": "Geleneksel ud, saz ve tasavvuf ritimleriyle tamamen Doğu/İslam tarihine uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 19.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 23.89
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 73.01
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 79.86
+   }
+  ],
+  "amb": "deniz.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 90.8,
+  "lufs": -14.6,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-12",
+  "series_id": "barbaros-preveze",
+  "series_title": "Barbaros ve Preveze",
+  "parts": 2,
+  "category": "fetih",
+  "era": "Osmanlı",
+  "quote": "",
+  "slot": "2p2",
+  "part": 2,
+  "topic": "Preveze, 28 Eylül 1538: Rüzgâr kesilince Doria'nın büyük yelkenlileri hareketsiz kalıyor; kürekli Osmanlı kadırgaları saldırıyor ve Haçlı donanması geri çekiliyor",
+  "ana_soru": "Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi?",
+  "beats": "1) Doria'nın donanmasının açıkta dağınık halde ilerlemesi → 2) Rüzgârın kesilmesi; büyük yelkenlilerin olduğu yerde kalması → 3) Osmanlı kadırgalarının kürekle yaklaşıp yelkenlileri tek tek kuşatması → 4) Doria'nın akşam karanlığında gemilerinin fenerlerini söndürüp çekilmesi → 5) Osmanlı'nın hiç gemi kaybetmemesi, düşman gemilerinin ele geçmesi ya da batması → 6) Zaferin ardından Akdeniz'de Osmanlı üstünlüğünün yerleşmesi",
+  "baglam": "Preveze'de beklemek bir kaçış değildi. Barbaros açık denizde, rüzgârın yelkenlilere değil kürekli kadırgalara yaradığı anı kolluyordu.",
+  "kesin_rivayet": "Kesin: Osmanlı zaferi, Doria'nın gece çekilmesi, savaşın Akdeniz'de Osmanlı üstünlüğünü pekiştirmesi. Kaynaklara göre değişen: ele geçirilen/batırılan gemi sayıları ('kaynaklara göre' denir). Rivayet: Doria'nın fenerleri söndürmesinin ayrıntısı.",
+  "question": "Senin hayatında da beklemenin bir hamle olduğu an oldu mu?",
+  "baslangic_ani": "Rüzgârsız, cam gibi bir deniz; hareketsiz duran dev yelkenliler",
+  "bitis_ani": "Gece, fenerleri sönmüş gemiler ufukta kayboluyor; körfezde Osmanlı sancakları. Seri burada kapanıyor.",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "title": "RÜZGÂR DURUNCA",
+  "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor."
+ },
+ "video_asset": "2026-12-12-2p2.mp4",
+ "images_asset": "2026-12-12-2p2_gorseller.tar",
+ "tg_message_id": 225
+}

@@ -739,3 +739,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 06:27:41 flow edit: "Peki" iki kez geçiyor (3. ve 9. sahne). Sondaki "Peki" çıkarıldı, açık soru doğrudan soruluyor.; 7. sahnedeki "Sonbahar ilerliyor" planda ve senaryonun kaynak bilgisinde yok. Doria'nın çekilmesine yeni bir sebep ekliyor; çıkarıldı.; 5. sahnedeki "Kaynaklara göre" kitap dili. Kaptanların sözleri pla
 2026-12-11 06:30:39 canlı resim: 8 sahne, 1 kervan/gemi
 2026-12-11 06:53:09 sent for approval: 2026-12-12-2
+2026-12-11 06:53:11 produce 2026-12-12 slot2p2: Barbaros ve Preveze 2/2
+2026-12-11 06:54:36 flow edit: Giriş testi: Bölüm sakin bir zaman-yer cümlesiyle açılıyor; kahraman ve durum ilk iki sahnede veriliyor. Yapı korundu.; Zincir testi: Önceki bölüm kadırgaların açık denize çıkmasıyla bitti; 2. sahne 'Barbaros açıkta bekliyor' diye bu anın devamı yapıldı ('körfezden çıkmış' geri dönüş hissi veriyordu
+2026-12-11 06:55:28 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-11 06:56:15 canlı resim: 8 sahne, 2 kervan/gemi
+2026-12-11 07:22:34 sent for approval: 2026-12-12-2p2
