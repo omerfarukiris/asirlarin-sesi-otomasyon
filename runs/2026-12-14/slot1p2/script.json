@@ -1,0 +1,181 @@
+{
+ "title": "MIZRAKTAKİ ANTLAŞMA",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bin dört yüz kırk dört, bir kasım sabahı. Varna kıyısında denizden soğuk bir rüzgâr esiyor. İki ordu karşı karşıya saf tutuyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, wide high-angle view of a cold November dawn on a Black Sea coastal plain near Varna, 1444. On the left, a long line of Ottoman soldiers in red and white with tall janissary caps and crimson banners without any writing, a small elevated command post with a horseman under a large plain red banner in the center, seen from behind. On the right, a European crusader army of armored knights on horses with lances and plain colored pennants, their backs to a grey stormy sea with waves and a lagoon. Low hills, frost on the grass, smoky red sunrise sky, deep crimson, rust and steel-grey palette, drifting mist over the field. Faces not visible, all figures small and distant. No text, no letters, no symbols on flags.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir yanda barışı bozan yirmi yaşındaki Kral Vladislav'ın Haçlı ordusu var. Sırtları denize dayalı, kaçacak yerleri yok. Karşılarında tahta geri dönen Sultan Murad bekliyor. Bu sabah tek bir karar, savaşın kaderini değiştirecek.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.78,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Savaş başlıyor. Haçlı atlıları Osmanlı kanatlarına yükleniyor. Kanatlar geri çekiliyor, ortalık karışıyor. Sultan'ın merkezi neredeyse tek başına kalıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.22,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Rivayete göre Murad, bozulan antlaşmayı bir mızrağın ucuna taktırıp havaya kaldırtıyor. Çiğnenen söz, iki ordunun gözü önünde dalgalanıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, low angle from behind an Ottoman sultan on a dark horse, wearing a white turban and a deep red kaftan, seen from behind, face not visible. Beside him a soldier raises a long lance high into the smoky sky; a blank rolled parchment document is fastened to the tip of the lance and flutters in the wind, completely blank with no writing. Around them a tight wall of janissaries with tall white caps, shields and muskets stand firm, seen from behind. In the distance dust clouds of a chaotic battle and a grey sea. Crimson, rust and steel-grey palette, red sunrise light, drifting smoke and embers. No text, no letters, no symbols.",
+   "motion": "rise",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Merkezde yeniçeriler yerinden kıpırdamıyor. Sultan da kaçmıyor, sancağının altında kalıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Kanatları dağıtan genç kral, savaşı kazandığını düşünüyor. Zaferi kendi eliyle bitirmek istiyor. Atlılarıyla doğrudan Sultan'ın merkezine dalıyor.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, dramatic side view of a young European king in shining plate armor and a crown-shaped helmet with closed visor, face not visible, charging on a white armored warhorse at the head of a small group of knights with lowered lances and plain colored pennants. They gallop across a frosty muddy field toward a dense wall of janissary shields and spears in the background. Mud and dust thrown up by hooves, smoke drifting, grey sea on the horizon, red stormy sky. Crimson, rust and steel-grey palette, strong motion. No text, no letters, no symbols on flags or shields.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yeniçeriler geri adım atmıyor. Kralın atı vuruluyor. [pause] Genç kral yere düşüyor. Orada başı kesiliyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kralını kaybeden ordu dağılıyor. Büyük Haçlı seferi bozguna dönüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kanatları dağılan ordu, merkezi sağlam durduğu için kazanıyor. Antlaşmayı bozan kral Varna'dan dönemiyor. Bu zaferle Balkanlarda Osmanlı'nın yolu açılıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.22
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Kanatları dağılan bir ordu, savaşı nasıl kazandı?\nVarna Savaşı 10 Kasım 1444'te Karadeniz kıyısında yapıldı. Barışı bozan Haçlı ordusu, Kral Vladislav'ın Osmanlı merkezine yaptığı hücumda ölmesiyle dağıldı. Rivayete göre II. Murad, bozulan antlaşmayı bir mızrağın ucuna taktırmıştı.\nSeri: II. Murad Tahta Dönüyor — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#varna #2murad #osmanlı #osmanlıtarihi #yeniçeri #tarih #islamtarihi #asırlarınsesi",
+ "sources": [
+  "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar (TTK)",
+  "TDV İslâm Ansiklopedisi, 'Varna Savaşı' ve 'Murad II' maddeleri",
+  "Britannica, 'Battle of Varna' ve 'Władysław III' maddeleri",
+  "Kemal Paşazâde / Âşıkpaşazâde tarihleri (antlaşmanın mızrağa takılması rivayeti)"
+ ],
+ "summary": "Ana soru: Sırtı denize dayalı bir ordu, kanatları dağılınca nasıl kazandı? 1444 kasımında Varna kıyısında iki ordu karşılaşır; Haçlıların sırtı denize dayalıdır. Haçlı atlıları Osmanlı kanatlarını geri çekilmeye zorlar ve merkez yalnız kalır. Rivayete göre Murad, bozulan antlaşmayı mızrağa taktırır; yeniçeriler ve Sultan yerinden kıpırdamaz. Savaşı kazandığını sanan Kral Vladislav atlılarıyla merkeze dalar, atı vurulur, düşer ve başı kesilir. Kralsız kalan Haçlı ordusu dağılır, Balkanlarda Osmanlı'nın yolu açılır. Hunyadi Yanoş isim sınırı ve tek iplik için anlatılmadı. Ordu büyüklükleri tartışmalı olduğu için sayı verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi. Tarih (10 Kasım 1444), yer (Varna kıyısı), Vladislav'ın yaşı (31 Ekim 1424 doğumlu, savaşta 20 yaşında), II. Murad'ın savaş için tahta geri dönmesi, Osmanlı kanatlarının bozulması, merkezde yeniçerilerin direnmesi, kralın merkeze hücumu, atının vurulması ve başının kesilmesi kaynaklarla uyumlu.",
+   "Antlaşmanın mızrağa takılması kaynaklarda rivayet olarak geçiyor; metinde zaten 'Rivayete göre' ile verilmiş ve bölümde bu ifade tek kez kullanılmış.",
+   "Teknik kontroller: anlatım ~158 kelime; isimli kişi 2 (Vladislav, Murad); yeni resim 3 sahnede (1, 4, 6); 2. bölüm olduğu için veo yok; başlık 19 karakter; rakamlar yazıyla; sonda nasihat yok; 'Geçen bölümde' yok.",
+   "Kutsal kişi kuralı: sahnelerde sahabe ya da peygamber yok. Sultan, kral ve askerler yüzleri görünmeden, arkadan ya da uzaktan çizilmiş."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/varna-savasi",
+   "https://islamansiklopedisi.org.tr/murad-ii",
+   "https://www.britannica.com/event/Battle-of-Varna",
+   "https://www.britannica.com/biography/Wladyslaw-III"
+  ]
+ },
+ "_plan_key": "murad-varna-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
