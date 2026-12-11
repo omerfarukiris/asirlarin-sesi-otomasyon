@@ -724,3 +724,9 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-10 17:12:08 youtube upload failed 2026-12-09-2b (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
 2026-12-11 05:38:42 youtube upload failed 2026-12-09-2b (try 3): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
 2026-12-11 05:38:45 analytics: 18 videos
+2026-12-11 05:38:51 produce 2026-12-12 slot1: Hz. Osman ve Rume Kuyusu 1/2
+2026-12-11 05:38:51 reusing existing script
+2026-12-11 05:39:16 image 5 QA fail: ['Hz. Osman (erkek sahabe) arkadan çizilmiş ama başı yana dönük; yanağı, sakalı ve yüz profili seçiliyor. Kurala göre yüzü hiç görünmemeli.', "Kapıdaki kuyu sahibinin yüzü gölgede olsa da gözleri, burnu ve sakalı açıkça seçiliyor. Tarifte 'face hidden in shadow' isteniyordu; sahabe olmadığı için kural ihlali değil ama tarife uymuyor."]
+2026-12-11 05:39:25 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-11 05:40:10 canlı resim: 6 sahne, 1 kervan/gemi
+2026-12-11 06:02:07 sent for approval: 2026-12-12-1

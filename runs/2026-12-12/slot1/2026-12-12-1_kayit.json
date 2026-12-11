@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-12-1",
+ "date": "2026-12-12",
+ "slot": "1",
+ "publish_at": "2026-12-12 16:00",
+ "slot_label": "12.12 16:00",
+ "title": "Hz. Osman ve Rume Kuyusu 1/2",
+ "series_id": "osman-rume-kuyusu",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-12/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nMedine'de tatlı su parayla satılıyordu; parası olmayan muhacir ne yapacaktı?\n\nHicretin ilk yıllarında Medine'nin tatlı su veren Rume kuyusu bir adamın elindeydi ve suyu satılıyordu. Peygamber Efendimiz (s.a.v.) kuyuyu satın alıp Müslümanlara açana cennet müjdeledi. Hz. Osman (r.a.) kuyuyu alıp herkese vakfetti; fiyatlar ve anlaşmanın ayrıntıları rivayetlerde farklıdır.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Medine #Sahabe #İslamTarihi #AsrıSaadet #Vakıf",
+ "music": {
+  "audio_id": "718752731950127",
+  "title": "Warrior – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "kudüm"
+   ],
+   "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+  },
+  "start": 0.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 47.98
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 63.25
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 70.0
+   }
+  ],
+  "amb": "nehir.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 79.1,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-12",
+  "slot": "1",
+  "series_id": "osman-rume-kuyusu",
+  "series_title": "Hz. Osman ve Rume Kuyusu",
+  "part": 1,
+  "parts": 2,
+  "topic": "Medine, hicretin ilk yılları: Şehrin tatlı su kuyusu Rume'nin sahibi suyu parayla satıyor; Hz. Osman kuyuyu satın alıp Müslümanlara açıyor.",
+  "ana_soru": "Medine'de parası olmayan muhacir suyu nereden içecekti?",
+  "beats": "1) Muhacirler Medine'ye geliyor. Şehirdeki suların çoğu acı, tatlı su veren Rume kuyusu ise bir adamın elinde ve suyunu satıyor. Yoksul muhacirler bu suyu alamıyor. 2) Hz. Peygamber (s.a.v.), Rume kuyusunu satın alıp kovasını Müslümanların kovalarıyla bir tutana cennet müjdeliyor. 3) Hz. Osman sahibine gidiyor. Adam kuyunun tamamını satmıyor, sadece yarısına razı oluyor (rivayete göre 12.000 dirhem). 4) Karar: Kuyu gün aşırı kullanılacak. Osman kendi gününde suyu herkese parasız bırakıyor. 5) Karşılık: Medineliler Osman'ın gününde iki günlük su çekiyor, sahibinin gününde kimse gelmiyor. 6) Sonuç: Satıcı kalan yarıyı da satıyor (rivayete göre 8.000 dirhem) ve kuyu tamamen vakıf oluyor. Açık soru: Yıllar sonra bu kuyunun suyu Osman'ın kendisine neden yasaklanacak?",
+  "baglam": "Medine'ye göç eden Mekkeliler evlerini ve mallarını geride bırakmıştı. Çölde tatlı su hayat demekti ve sahibi suyunu dilediği fiyata satabiliyordu.",
+  "quote": "Hz. Peygamber'in 'Rume kuyusunu kim satın alır da kovasını Müslümanların kovalarıyla bir tutarsa, ona cennette daha hayırlısı vardır' buyurduğu aktarılır (Tirmizî, Nesâî; Buhârî ta'lîkan).",
+  "kesin_rivayet": "Kesin: Hz. Osman'ın kuyuyu satın alıp vakfetmesi ve hadis. Rivayet: satış fiyatları (12.000 + 8.000 dirhem; başka rivayette 35.000), satıcının kimliği (Gıfarlı bir adam ya da bir Yahudi, kaynaklar farklı söylüyor), gün aşırı kullanım anlaşmasının ayrıntıları.",
+  "question": "Bir kuyu, sahibine neden hem servet hem kayıp getirdi?",
+  "baslangic_ani": "Kuyunun başında kova sırası: Muhacirin elinde para yok.",
+  "bitis_ani": "Kuyu bütün Medine'nin oluyor. Açık soru: Bu kuyunun suyu bir gün Osman'a neden yasaklanacak?",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "umut",
+  "title": "SUYU PARAYLA SATTI",
+  "summary": "Ana soru: Medine'de parası olmayan muhacir suyu nereden içecekti? Şehrin tatlı su veren tek kaynağı Rume kuyusunun sahibi suyu parayla satıyor. Peygamber Efendimiz'in müjdesi üzerine Hz. Osman kuyunun önce yarısını alıyor (rivayete göre on iki bin dirhem) ve kendi gününde suyu herkese parasız bırakıyor. Medineliler o gün iki günlük suyunu çekince satıcının gününde kimse gelmiyor. Satıcı kalan yarıyı da satıyor ve kuyu bütün Medine'nin oluyor. Satıcıya isim verilmedi, ikinci fiyat söylenmedi. Açık soru: Yıllar sonra bu kuyunun suyu Hz. Osman'a neden yasaklanacak?"
+ },
+ "video_asset": "2026-12-12-1.mp4",
+ "images_asset": "2026-12-12-1_gorseller.tar",
+ "tg_message_id": 222
+}

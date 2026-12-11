@@ -19,7 +19,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow gentle push-in toward the stone well. Heat shimmer over the sand, palm fronds sway softly in a light wind, the well rope swings slightly, fine dust drifts. People stay still and seen from behind, no faces turn, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Very slow gentle push-in toward the stone well. Heat shimmer over the sand, palm fronds sway softly in a light wind, the well rope swings slightly, fine dust drifts. People stay still and seen from behind, no faces turn, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "vurgu": [
+    "kova"
+   ],
+   "headline": "MEDİNE | SU SIRASI",
+   "accent": "gold"
   },
   {
    "narration": "Şehrin sularının çoğu acı. Tatlı su veren Rume kuyusu ise bir adamın elinde. Adam suyunu parayla satıyor.",
@@ -35,7 +41,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "acı",
+    "parayla"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Mekke'den göç eden muhacirler evlerini, mallarını geride bırakmış. Ellerinde para yok. Bu insanlar suyu nereden içecek?",
@@ -49,7 +62,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "para"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz bir müjde veriyor. Rume kuyusunu kim satın alır da kovasını Müslümanların kovalarıyla bir tutarsa, ona cennette daha hayırlısı var.",
@@ -64,7 +83,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "cennette"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu sözü Hz. Osman duyuyor. Mekke'nin varlıklı tüccarlarından biri. Hemen kalkıp kuyunun sahibine gidiyor.",
@@ -77,7 +102,11 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Adam kuyunun tamamını satmıyor. Rivayete göre yalnızca yarısına razı oluyor, on iki bin dirheme.",
@@ -91,7 +120,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "yarısına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Anlaşma şöyle: Kuyu gün aşırı kullanılacak. Hz. Osman kendi gününde suyu herkese parasız bırakıyor.",
@@ -107,7 +142,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "parasız"
+   ],
+   "headline": "SU HERKESE | PARASIZ",
+   "accent": "gold"
   },
   {
    "narration": "Medineliler Hz. Osman'ın gününde iki günlük suyunu çekiyor. Sahibinin gününde kuyunun başına kimse gelmiyor.",
@@ -121,7 +162,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kimse"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Satıcı kazancının bittiğini görüyor. Kalan yarıyı da Hz. Osman'a satıyor. [pause] Kuyu artık bütün Medine'nin.",
@@ -135,7 +182,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "bütün Medine'nin"
+   ],
+   "headline": "KUYU ARTIK | MEDİNE'NİN",
+   "accent": "gold"
   },
   {
    "narration": "[whispers] Peki yıllar sonra bu kuyunun suyu, neden Hz. Osman'ın kendisine yasaklanacak? Devamı profilde.",
@@ -151,7 +204,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yasaklanacak"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Medine'de tatlı su parayla satılıyordu; parası olmayan muhacir ne yapacaktı?\n\nHicretin ilk yıllarında Medine'nin tatlı su veren Rume kuyusu bir adamın elindeydi ve suyu satılıyordu. Peygamber Efendimiz (s.a.v.) kuyuyu satın alıp Müslümanlara açana cennet müjdeledi. Hz. Osman (r.a.) kuyuyu alıp herkese vakfetti; fiyatlar ve anlaşmanın ayrıntıları rivayetlerde farklıdır.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Medine #Sahabe #İslamTarihi #AsrıSaadet #Vakıf",
