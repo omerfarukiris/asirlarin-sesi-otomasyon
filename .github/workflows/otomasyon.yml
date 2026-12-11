@@ -17,7 +17,7 @@ on:
 
 concurrency:
   # the on-time publishing watcher (komut=bekle) waits for hours: it must not block Telegram / production runs
-  group: ${{ github.event.inputs.komut == 'bekle' && format('huzur-bekle-{0}', github.event.inputs.arg) || 'huzur' }}
+  group: ${{ (github.event.inputs.komut == 'bekle' || github.event.inputs.komut == 'zamanli') && format('huzur-bekle-{0}', github.event.inputs.arg) || 'huzur' }}
   cancel-in-progress: false
 
 permissions:

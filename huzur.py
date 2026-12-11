@@ -962,6 +962,59 @@ def bekle(arg):
     bekci_kur()
 
 
+def zamanli(arg):
+    """Publish given videos, in order, at a given minute: arg "ID1,ID2@2026-12-11T21:30" (11 Dec 2026: a series
+    that missed its slot goes out after the evening one). Uploads 50 min early like the watcher."""
+    ids, _, when = arg.partition("@")
+    ids = [x for x in ids.split(",") if x]
+    at = dt.datetime.fromisoformat(when).replace(tzinfo=TZI)
+    os.environ["HUZUR_BEKCI"] = "zamanli"
+    log(f"zamanlı yayın bekliyor: {ids} {at:%d.%m %H:%M}")
+    bitis = now() + dt.timedelta(hours=5)
+    while at - now() > dt.timedelta(hours=BEKCI_ILERI_SAAT):   # GitHub stops a job after 6 h: hand over
+        if now() >= bitis:
+            subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=zamanli", "-f", f"arg={arg}"],
+                           cwd=ROOT, capture_output=True, text=True)
+            log("zamanlı yayın devretti")
+            return
+        time.sleep(600)
+    while now() < at - dt.timedelta(minutes=BEKCI_ONCE_DK):
+        time.sleep(min(300, max(20, (at - dt.timedelta(minutes=BEKCI_ONCE_DK) - now()).total_seconds())))
+    _veri("pull")
+    for iid in ids:
+        try:
+            if next(i for i in load_json(QUEUE, []) if i["id"] == iid)["state"] == "approved":
+                on_yukle(iid)
+        except Exception as e:  # noqa: BLE001
+            log(f"zamanlı: {iid} önceden yüklenemedi: {redact(str(e))[:200]}")
+    _veri("push")
+    while now() < at:
+        time.sleep(min(60, max(5, (at - now()).total_seconds())))
+    son = at + dt.timedelta(minutes=90)
+    for iid in ids:
+        while now() < son:
+            _veri("pull")
+            fh = _lock(DATA / ".publish.lock")
+            if not fh:
+                time.sleep(30)
+                continue
+            try:
+                q = load_json(QUEUE, [])
+                it = next(i for i in q if i["id"] == iid)
+                if it["state"] != "approved":
+                    break
+                it.pop("retry_after", None)
+                _publish_item(q, it)
+            finally:
+                fh.close()
+            _veri("push")
+            if next(i for i in load_json(QUEUE, []) if i["id"] == iid)["state"] != "approved":
+                break
+            time.sleep(60)
+        time.sleep(20)
+    log(f"zamanlı yayın bitti: {[(i['id'], i['state']) for i in load_json(QUEUE, []) if i['id'] in ids]}")
+
+
 def bekci_kur():
     """Start the watcher for the nearest coming slot (up to BEKCI_ZINCIR_SAAT ahead), once (cloud only)."""
     if not CLOUD:
@@ -2039,6 +2092,7 @@ def main():
         "analytics": analytics,
         "redo": lambda: redo(a.arg),
         "bekle": lambda: bekle(a.arg),
+        "zamanli": lambda: zamanli(a.arg),
         "on-yukle": lambda: print(on_yukle(a.arg)),
         "tick": tick,
         "cloud": cloud_run,
