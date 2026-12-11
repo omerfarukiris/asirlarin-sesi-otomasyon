@@ -1,167 +1,72 @@
 {
- "title": "RÜZGÂR DURUNCA",
+ "title": "SULTANIN SIRRI",
  "badge": "BÖLÜM 2/2",
- "hook_type": "celiski",
- "structure": "karar_ani",
- "palette": "kizil_savas",
- "mood": "destan",
+ "hook_type": "az_bilinen",
+ "structure": "az_bilinen_detay",
+ "palette": "teal_gece",
+ "mood": "huzun",
  "scenes": [
   {
-   "narration": "[calm] Yirmi sekiz Eylül sabahı, Preveze açıkları. Deniz cam gibi parlıyor. Haçlı amirali Andrea Doria'nın dev yelkenlileri ufka dağılmış, ağır ağır ilerliyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, wide aerial view of a calm glassy sea at early morning off a rocky Greek coastline, a large 16th-century Christian war fleet of tall multi-masted galleons and carracks scattered loosely across the horizon, sails half-filled, deep crimson and burnt orange sky reflecting on still water, thin haze, small distant Ottoman galleys with long oars emerging from a narrow bay mouth on the left, detailed rigging, cannons ports, wooden hulls, no text, no writing on flags, kizil palette of crimson, ember orange, dark teal water",
+   "narration": "[whispers] Zigetvar önünde kapalı bir otağ. Kapıda nöbetçiler, içeride tek bir mum.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, night Ottoman army camp in 1566 outside a Hungarian fortress. A large closed imperial tent in the center glowing faintly from a single candle inside, its curtains shut. Two guards with spears stand at the entrance, seen from behind, faces not visible. In the foreground an elderly vizier in a dark fur-trimmed robe and white turban stands seen from behind, face not visible, holding a rolled scroll in his hand. On the far horizon the walls of Szigetvar fortress with small fires and smoke. Rows of smaller tents and campfires fading into mist. Teal night palette, deep blue-green shadows, soft amber candle glow, low wide angle, no text, no letters, no writing on flags.",
    "motion": "push_in",
    "focus": [
-    0.55,
+    0.5,
     0.45
    ],
    "fx": [
-    "mist"
+    "mist",
+    "candle"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
    "veo": false,
    "veo_prompt": "",
    "image": "s1.png",
    "vurgu": [
-    "Preveze"
+    "mum"
    ],
-   "headline": "1538 | PREVEZE AÇIKLARI",
+   "headline": "1566 | SULTANIN SIRRI",
    "accent": "gold"
   },
   {
-   "narration": "O günlerde denizde iki tür savaş gemisi var. Yelkenli rüzgârla gider, kadırga ise kürekle. Barbaros kadırgalarıyla açıkta bekliyor. Gözü düşmanın yelkenlerinde.",
+   "narration": "İçeride Kanuni Sultan Süleyman yatıyor. Ölmüş. Dışarıdaki koca ordu ise hiçbir şey bilmiyor.",
    "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.2,
-    0.6
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "kürekle"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Öğleye doğru rüzgâr birden kesiliyor. [pause] Yelkenler boş bez gibi direklerden sarkıyor. Doria'nın en büyük gemileri olduğu yerde çakılıp kalıyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a huge 16th-century European galleon completely becalmed on a mirror-flat sea at noon, enormous sails hanging slack and limp from tall masts, flags drooping, heavy wooden hull with rows of cannon ports, tiny sailors seen from far away on deck, other motionless galleons scattered behind, hot hazy crimson and amber sky, still reflections on dark teal water, no text, no writing on flags",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "vurgu": [
-    "rüzgâr",
-    "kesiliyor"
-   ],
-   "headline": "RÜZGÂR | BİRDEN KESİLİYOR",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kadırgaların ise rüzgâra ihtiyacı yok. Barbaros kürek emrini veriyor. Yüzlerce kürek aynı anda suya iniyor.",
-   "reuse": 3,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
     0.5,
-    0.25
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "vurgu": [
-    "ihtiyacı yok"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "[excited] Kadırgalar hareketsiz yelkenlileri tek tek kuşatıyor. Dev gemi dönemiyor, toplarını çeviremiyor. Kürekliler istedikleri yerden yaklaşıp vuruyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, dramatic naval battle at afternoon, several sleek Ottoman galleys with long rows of oars and red banners without any writing surrounding a single massive becalmed galleon, cannon smoke billowing, flashes of fire, splashing oars, an Ottoman admiral with a white turban and red kaftan seen from behind standing at the prow of the nearest galley pointing forward, face not visible, crimson smoke-filled sky, embers in the air, dark teal water, no text",
-   "motion": "handheld",
-   "focus": [
-    0.45,
-    0.5
+    0.48
    ],
    "fx": [
-    "embers",
-    "dust"
+    "candle"
    ],
-   "lights": [],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s5.png",
+   "image": "s1.png",
    "vurgu": [
-    "kuşatıyor"
+    "Ölmüş."
    ],
    "headline": "",
    "accent": "red"
   },
   {
-   "narration": "Doria gemilerine yardım göndermek istiyor. Ama rüzgâr yokken yardım da yetişemiyor. Akşama doğru bazı gemiler ele geçiyor, bazıları batıyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.7,
-    0.45
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s5.png",
-   "vurgu": [],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Karanlık çöküyor. Rivayete göre Doria, görülmemek için gemilerinin fenerlerini söndürtüyor. Kalan donanmasını sessizce geri çekiyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.75,
-    0.4
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "vurgu": [
-    "fenerlerini"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "[calm] Sabah körfezde yalnızca Osmanlı sancakları dalgalanıyor. Kaynaklara göre Barbaros tek gemi bile kaybetmiyor. Daha büyük donanmayı, rüzgârın durduğu anı bekleyen kadırgalar yeniyor. Akdeniz uzun yıllar Osmanlı'nın denizi oluyor.",
+   "narration": "Asker padişaha bağlı. Padişah ölürse, yenisi gelene kadar ordunun ne yapacağını kimse bilemez.",
    "reuse": 1,
    "image_prompt": "",
-   "motion": "close_in",
+   "motion": "close_left",
    "focus": [
-    0.2,
+    0.42,
     0.55
    ],
    "fx": [
@@ -171,29 +76,308 @@
    "veo": false,
    "veo_prompt": "",
    "image": "s1.png",
-   "vurgu": [
-    "tek gemi"
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Veziriazam Sokullu Mehmed Paşa, sırrı sadece birkaç kişiye söylüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.7
    ],
-   "headline": "TEK GEMİ | KAYBETMİYOR",
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "sırrı"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kâtip Feridun Bey, sultan adına fermanlar yazıyor. Emirler otağdan çıkıyor, sanki sultan hâlâ hükmediyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.28,
+    0.75
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "fermanlar"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Çok geçmeden Zigetvar kalesi düşüyor. Zafer haberi sultanın adıyla her yere gidiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.75,
+    0.25
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "düşüyor."
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Askerler bu zaferi sultanlarıyla birlikte kazandıklarına inanıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şimdi asıl mesele taht. Tahtın tek varisi Şehzade Selim, çok uzakta, Kütahya'da.",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, dusk on a long dirt road through autumn Balkan hills in 1566. A long Ottoman army column marches away into the distance, soldiers seen from behind, faces not visible. In the middle of the column a closed, curtained imperial carriage pulled by horses, its curtains fully drawn. Beside the road a lone courier on a fast horse gallops away on a side path, seen from behind, face not visible, a leather message pouch at his side. In the far distance a wide river and the faint silhouette of a city fortress. Teal dusk palette, cold blue-green sky with a thin amber band on the horizon, wide high angle, no text, no letters, no writing on flags.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "taht."
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sokullu, Kütahya'ya gizlice bir ulak yolluyor. Haberi Selim'den başka kimse duymayacak.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.8,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "gizlice"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Selim önce İstanbul'a gidip tahta oturuyor. Sonra Belgrad'a, ordunun yoluna çıkıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "SELİM'İN YOLU",
+    "alt": "1566",
+    "noktalar": [
+     {
+      "ad": "Kütahya",
+      "yil": "",
+      "lon": 29.98,
+      "lat": 39.42
+     },
+     {
+      "ad": "İstanbul",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Belgrad",
+      "yil": "",
+      "lon": 20.46,
+      "lat": 44.82
+     }
+    ]
+   },
+   "image": "s8.png",
+   "vurgu": [
+    "tahta"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Ordu da geri dönüyor. Sultanın arabası kapalı. Rivayete göre Kanuni, içinde oturur gibi taşınıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.48,
+    0.58
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sır haftalarca tutuluyor. Belgrad yakınında vakit geliyor. [pause] Sultanın öldüğü açıklanıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "öldüğü"
+   ],
+   "headline": "SIR | AÇIKLANIYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Koca ordu yasa bürünüyor. Askerler, haftalardır ölü bir sultanın ardından yürüdüklerini o an anlıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "ölü bir sultanın"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[sad] Kırk altı yıl hükmeden sultan, [pause] son yolculuğunu bir sır olarak yapıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.48
+   ],
+   "fx": [
+    "candle",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.48
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "sır"
+   ],
+   "headline": "46 YIL | SON YOLCULUK",
    "accent": "gold"
   }
  ],
- "caption": "Sayıca çok daha büyük bir donanma, rüzgâr durduğu için nasıl yenildi?\n\n28 Eylül 1538'de Preveze açıklarında rüzgâr kesilince Andrea Doria'nın büyük yelkenlileri hareketsiz kaldı. Barbaros Hayreddin Paşa'nın kürekli kadırgaları onları tek tek kuşattı. Haçlı donanması gece çekildi ve Akdeniz'de Osmanlı üstünlüğü uzun yıllar sürdü.\n\nSeri: Barbaros ve Preveze — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddinPaşa #OsmanlıDonanması #Akdeniz #OsmanlıTarihi #DenizSavaşı #İslamTarihi",
+ "caption": "Koca bir ordu, haftalarca ölü bir sultanın ardından yürüdü.\nKanuni Sultan Süleyman 1566'da Zigetvar önünde vefat etti. Veziriazam Sokullu Mehmed Paşa, yeni padişah II. Selim tahta oturana kadar ölümü gizledi; emirler sultan adına yazıldı, kale onun adıyla alındı. Haber ancak Belgrad yakınında açıklandı.\nSeri: Kanuni'nin Son Seferi — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#kanunisultansüleyman #sokullumehmedpaşa #zigetvar #osmanlıtarihi #islamtarihi #asırlarınsesi #tarih",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Preveze Deniz Savaşı\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Barbaros Hayreddin Paşa\" maddesi",
-  "Kâtib Çelebi, Tuhfetü'l-kibâr fî esfâri'l-bihâr"
+  "Peçevî İbrahim Efendi, Peçevî Tarihi (Kanuni'nin vefatı ve ölümün gizlenmesi)",
+  "Selânikî Mustafa Efendi, Tarih-i Selânikî (Zigetvar seferi, II. Selim'in cülusu)",
+  "TDV İslam Ansiklopedisi, 'Süleyman I' ve 'Sokullu Mehmed Paşa' maddeleri",
+  "TDV İslam Ansiklopedisi, 'Feridun Ahmed Bey' maddesi"
  ],
- "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor.",
+ "summary": "Ana soru: Bir sultanın ölümü haftalarca nasıl saklandı? Kanuni otağında ölü yatarken ordu hiçbir şey bilmiyor. Sokullu sırrı birkaç kişiyle paylaşıyor, kâtip Feridun Bey sultan adına fermanlar yazıyor ve Zigetvar sultanın adıyla alınıyor. Gizli bir ulakla haber alan Selim, İstanbul'da tahta oturup Belgrad'a, ordunun yoluna çıkıyor. Ölüm ancak Belgrad yakınında açıklanıyor ve ordu yasa bürünüyor. Gizleme süresi kaynaklarda farklı olduğu için 'haftalarca' denildi. Sultanın arabada oturur gibi taşınması rivayet olarak verildi.",
  "_factcheck": {
-  "changes": [],
+  "changes": [
+   "Değişiklik gerekmedi: Kanuni'nin Zigetvar önünde ölümü (Eylül 1566), kalenin hemen ardından düşmesi, Sokullu'nun ölümü gizlemesi, Feridun Bey'in sultan adına ferman yazması, Kütahya'daki Şehzade Selim'e gizli ulak gönderilmesi, Selim'in İstanbul'da tahta oturup Belgrad'a gelmesi ve ölümün Belgrad yakınında açıklanması kaynaklarla uyumlu.",
+   "Kırk altı yıllık saltanat (1520–1566) doğru; Bayezid 1561'de öldürüldüğü için Selim'in tek varis olması doğru.",
+   "Gizleme süresi kaynaklarda 40 ile 48 gün arasında veriliyor; 'haftalarca' ifadesi doğru ve yerinde.",
+   "Cesedin arabada oturur gibi taşınması rivayet olarak işaretlenmiş; 'rivayete göre' bölümde yalnızca 1 kez geçiyor.",
+   "Harita koordinatları (Kütahya 39.42/29.98, İstanbul 41.01/28.98, Belgrad 44.82/20.46) ve sırası doğru.",
+   "Teknik kontroller tamam: yaklaşık 170 kelime, ilk cümle 5 kelime, 2 yeni resim (1. sahne yeni), bölüm 2 olduğu için veo yok, başlık 14 karakter, rakamlar yazıyla, son bölümde 'Devamı profilde' veya nasihat cümlesi yok, image_prompt'larda yüz görünmüyor."
+  ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/preveze-deniz-savasi",
-   "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa",
-   "https://www.britannica.com/event/Battle-of-Preveza"
+   "https://islamansiklopedisi.org.tr/suleyman-i",
+   "https://islamansiklopedisi.org.tr/sokullu-mehmed-pasa",
+   "https://islamansiklopedisi.org.tr/feridun-ahmed-bey",
+   "https://islamansiklopedisi.org.tr/selim-ii",
+   "https://islamansiklopedisi.org.tr/zigetvar",
+   "https://www.britannica.com/biography/Suleyman-the-Magnificent"
   ]
  },
- "_plan_key": "barbaros-preveze-2",
- "_kural": "2026-12-09-tempo",
+ "_plan_key": "kanuni-zigetvar-2",
+ "_kural": "2026-12-06-anlatim",
  "_kod_butce": true
 }

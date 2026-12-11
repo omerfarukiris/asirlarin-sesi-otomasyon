@@ -1,77 +1,17 @@
 {
- "title": "DAĞDAN DÜNYAYI ÖLÇTÜ",
+ "title": "RÜZGÂR DURUNCA",
  "badge": "BÖLÜM 2/2",
- "hook_type": "sasirtici_rakam",
- "structure": "az_bilinen_detay",
- "palette": "col_oglesi",
- "mood": "huzur",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Sıcak bir öğle vakti. Nandana kalesinin önünde uçsuz bucaksız bir ova uzanıyor. Ovanın kenarında tek başına bir dağ yükseliyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, desert noon palette of ochre, sand gold and pale turquoise sky. Wide establishing shot from a rocky ridge: a small medieval stone fortress with crenellated walls perched on a dry hill on the left, below it a vast sun-bleached plain stretching to a hazy flat horizon, and on the right edge of the plain a single lone mountain with layered reddish rock faces. A thin dusty road winds across the plain, a few acacia trees, heat shimmer near the horizon. A tiny robed scholar figure in a white turban stands on a ledge below the fortress, seen from behind, face not visible, holding a brass astrolabe. Soft high sunlight, gentle shadows, no text, no letters.",
-   "motion": "pull_out",
-   "focus": [
-    0.55,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "O günlerde âlimler Dünya'nın yuvarlak olduğunu biliyor. İki asır önce ise büyüklüğünü ölçmek için ekipler çölde günlerce yürümüştü.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.45,
-    0.62
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Kalenin eteğinde, Gazneli sultanın sarayından gelen âlim Biruni duruyor. Ne ekibi var ne kervanı; elinde sadece bir usturlap. Aklındaki soru şu: Dünya'yı yürümeden, tek bir tepeden ölçebilir mi?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, desert noon palette of ochre, sand gold and turquoise. Medium shot on the dry plain at the foot of a hill: a medieval Persian scholar in a cream robe and white turban seen from behind, face not visible, raising a detailed brass astrolabe toward a lone reddish mountain in the distance. Beside him a low wooden folding desk with unrolled paper scrolls covered in abstract geometric lines and triangles (no readable letters), an ink pot with a reed pen, a small leather bag of instruments, a wooden measuring rod stuck in the ground casting a long thin shadow. Pale sky, light dust in the air, no text, no letters.",
+   "narration": "[calm] Yirmi sekiz Eylül sabahı, Preveze açıkları. Deniz cam gibi parlıyor. Haçlı amirali Andrea Doria'nın dev yelkenlileri ufka dağılmış, ağır ağır ilerliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, wide aerial view of a calm glassy sea at early morning off a rocky Greek coastline, a large 16th-century Christian war fleet of tall multi-masted galleons and carracks scattered loosely across the horizon, sails half-filled, deep crimson and burnt orange sky reflecting on still water, thin haze, small distant Ottoman galleys with long oars emerging from a narrow bay mouth on the left, detailed rigging, cannons ports, wooden hulls, no text, no writing on flags, kizil palette of crimson, ember orange, dark teal water",
    "motion": "push_in",
    "focus": [
-    0.6,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Önce dağın boyunu bilmesi gerekiyor. Ovada iki ayrı noktaya geçiyor, iki yerden de zirveye bakıyor. Böylece dağın yüksekliğini hesaplıyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.7,
-    0.3
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Sonra zirveye tırmanıyor. [pause] Buradan ufuk tam karşıda görünmüyor. Dünya kıvrıldığı için biraz aşağıda kalıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, desert noon palette of ochre, sand gold and turquoise. View from the very summit of a rocky mountain: a medieval scholar in a cream robe and white turban seen from behind, face not visible, standing on the edge of reddish rocks, holding a brass astrolabe up at eye level toward the far horizon. Below, an immense golden plain fades into haze, and the distant horizon line appears gently curved and slightly lower than eye level. A small fortress far below on a hill, wind moving the hem of his robe, thin high clouds, bright clear light, no text, no letters.",
-   "motion": "rise",
-   "focus": [
-    0.5,
+    0.55,
     0.45
    ],
    "fx": [
@@ -79,43 +19,21 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Usturlabı ufka çevirip ufkun ne kadar aşağıda kaldığını ölçüyor. Açı çok küçük, ama hesap için yetiyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
-    0.38
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Preveze"
    ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
+   "headline": "1538 | PREVEZE AÇIKLARI",
+   "accent": "gold"
   },
   {
-   "narration": "Elinde artık iki sayı var: dağın yüksekliği ve ufkun açısı. Biruni ikisini üçgen hesabıyla birleştiriyor ve Dünya'nın yarıçapını buluyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.3,
-    0.7
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Sonuç yaklaşık altı bin üç yüz kırk kilometre. Bugünkü ölçüm altı bin üç yüz yetmiş bir kilometre. Biruni bunu el-Kânûnü'l-Mes'ûdî kitabına yazıyor.",
-   "reuse": 5,
+   "narration": "O günlerde denizde iki tür savaş gemisi var. Yelkenli rüzgârla gider, kadırga ise kürekle. Barbaros kadırgalarıyla açıkta bekliyor. Gözü düşmanın yelkenlerinde.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
-    0.35,
+    0.2,
     0.6
    ],
    "fx": [
@@ -123,48 +41,159 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kürekle"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Başkaları Dünya'yı ölçmek için çölde günlerce yürümüştü. [pause] Biruni ise tek bir dağa tırmandı.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Öğleye doğru rüzgâr birden kesiliyor. [pause] Yelkenler boş bez gibi direklerden sarkıyor. Doria'nın en büyük gemileri olduğu yerde çakılıp kalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a huge 16th-century European galleon completely becalmed on a mirror-flat sea at noon, enormous sails hanging slack and limp from tall masts, flags drooping, heavy wooden hull with rows of cannon ports, tiny sailors seen from far away on deck, other motionless galleons scattered behind, hot hazy crimson and amber sky, still reflections on dark teal water, no text, no writing on flags",
+   "motion": "pull_out",
    "focus": [
-    0.8,
-    0.45
+    0.5,
+    0.35
    ],
    "fx": [
     "dust"
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "rüzgâr",
+    "kesiliyor"
+   ],
+   "headline": "RÜZGÂR | BİRDEN KESİLİYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kadırgaların ise rüzgâra ihtiyacı yok. Barbaros kürek emrini veriyor. Yüzlerce kürek aynı anda suya iniyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "ihtiyacı yok"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[excited] Kadırgalar hareketsiz yelkenlileri tek tek kuşatıyor. Dev gemi dönemiyor, toplarını çeviremiyor. Kürekliler istedikleri yerden yaklaşıp vuruyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dramatic naval battle at afternoon, several sleek Ottoman galleys with long rows of oars and red banners without any writing surrounding a single massive becalmed galleon, cannon smoke billowing, flashes of fire, splashing oars, an Ottoman admiral with a white turban and red kaftan seen from behind standing at the prow of the nearest galley pointing forward, face not visible, crimson smoke-filled sky, embers in the air, dark teal water, no text",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "kuşatıyor"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Doria gemilerine yardım göndermek istiyor. Ama rüzgâr yokken yardım da yetişemiyor. Akşama doğru bazı gemiler ele geçiyor, bazıları batıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Karanlık çöküyor. Rivayete göre Doria, görülmemek için gemilerinin fenerlerini söndürtüyor. Kalan donanmasını sessizce geri çekiyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "fenerlerini"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[calm] Sabah körfezde yalnızca Osmanlı sancakları dalgalanıyor. Kaynaklara göre Barbaros tek gemi bile kaybetmiyor. Daha büyük donanmayı, rüzgârın durduğu anı bekleyen kadırgalar yeniyor. Akdeniz uzun yıllar Osmanlı'nın denizi oluyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.2,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "tek gemi"
+   ],
+   "headline": "TEK GEMİ | KAYBETMİYOR",
+   "accent": "gold"
   }
  ],
- "caption": "Ne çölde günlerce yürüdü ne de kalabalık bir ekip kurdu; Dünya'yı tek bir dağın tepesinden ölçtü.\n\nBiruni, Nandana kalesi yakınında önce bir dağın yüksekliğini iki noktadan bakarak hesapladı. Sonra zirveye çıkıp ufkun ne kadar aşağıda göründüğünü usturlapla ölçtü ve iki sayıyı trigonometriyle birleştirdi. Bulduğu yarıçap yaklaşık 6.340 km; bugünkü değer 6.371 km. Hesabını el-Kânûnü'l-Mes'ûdî'de kaydetti.\n\nSeri: Biruni Dünyayı Ölçüyor — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Biruni #İslamTarihi #İslamBilimi #Gazneliler #Astronomi #Matematik #Tarih #AsırlarınSesi",
+ "caption": "Sayıca çok daha büyük bir donanma, rüzgâr durduğu için nasıl yenildi?\n\n28 Eylül 1538'de Preveze açıklarında rüzgâr kesilince Andrea Doria'nın büyük yelkenlileri hareketsiz kaldı. Barbaros Hayreddin Paşa'nın kürekli kadırgaları onları tek tek kuşattı. Haçlı donanması gece çekildi ve Akdeniz'de Osmanlı üstünlüğü uzun yıllar sürdü.\n\nSeri: Barbaros ve Preveze — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddinPaşa #OsmanlıDonanması #Akdeniz #OsmanlıTarihi #DenizSavaşı #İslamTarihi",
  "sources": [
-  "Biruni, el-Kânûnü'l-Mes'ûdî (dağ yüksekliği ve ufuk alçalma açısı yöntemi)",
-  "TDV İslâm Ansiklopedisi, 'Bîrûnî' maddesi",
-  "MacTutor History of Mathematics, 'Al-Biruni' biyografisi",
-  "MuslimHeritage.com, 'Al-Biruni and the Measurement of the Earth' (sonucun ~6.335–6.340 km'ye çevrilmesi)",
-  "Me'mun dönemi Sincar çölü ölçümü (9. yüzyıl başı) — Britannica / TDV"
+  "TDV İslâm Ansiklopedisi, \"Preveze Deniz Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Barbaros Hayreddin Paşa\" maddesi",
+  "Kâtib Çelebi, Tuhfetü'l-kibâr fî esfâri'l-bihâr"
  ],
- "summary": "Ana soru: Bir adam tek başına, bir dağın tepesinden Dünya'nın büyüklüğünü nasıl ölçtü? Bir öğle vakti, Gazneli sarayından gelen Biruni Nandana kalesinin önünde, ovanın kenarındaki tek bir dağa bakıyor. İki asır önce Dünya'yı ölçmek için ekipler çölde günlerce yürümüştü; Biruni'nin ise yalnızca bir usturlabı var. Önce ovadaki iki noktadan bakarak dağın yüksekliğini hesaplıyor. Sonra zirveye çıkıyor ve ufkun ne kadar aşağıda kaldığını usturlapla ölçüyor. İki sayıyı üçgen hesabıyla birleştirip Dünya'nın yarıçapını yaklaşık 6.340 km buluyor (bugün 6.371 km) ve bunu el-Kânûnü'l-Mes'ûdî'ye yazıyor. Seri, çölde günlerce yürüyen ekiplerle tek bir dağa tırmanan âlimin karşıtlığıyla kapanıyor. Ölçümün yılı kesin olmadığı için tarih verilmedi. Kilometre değeri Arap mili çevirisine bağlı olduğu için 'yaklaşık' dendi ve sayı kartı kullanılmadı. Açının derece değeri planda olmadığı için anlatılmadı.",
+ "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor.",
  "_factcheck": {
-  "changes": [
-   "Sahne 2: Me'mun dönemindeki çöl ölçümü Biruni'den yaklaşık iki asır önceydi; 'o günlerde ... yürüyor' yerine 'İki asır önce ise ... yürümüştü' yazıldı (Biruni'nin çağdaşları gibi gösterilmesin diye)",
-   "Anlatım 175 kelimeydi, en fazla 170 olmalı: sahne 2, 4, 6 ve 8'de küçük kısaltmalar yapıldı (giriş ve akış korundu)",
-   "Diğer bilgiler doğru: Nandana kalesi, Gazneli sarayı, iki noktadan dağ yüksekliği ölçümü, zirveden ufuk alçalma açısı, sonuç ≈6.340 km (6.339,6 km), bugünkü ortalama yarıçap 6.371 km, yöntemin el-Kânûnü'l-Mes'ûdî'de anlatılması"
-  ],
+  "changes": [],
   "sources": [
-   "https://islamansiklopedisi.org.tr/biruni",
-   "https://www.britannica.com/biography/al-Biruni",
-   "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/",
-   "https://muslimheritage.com/al-biruni-and-the-measurement-of-the-earth/"
+   "https://islamansiklopedisi.org.tr/preveze-deniz-savasi",
+   "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa",
+   "https://www.britannica.com/event/Battle-of-Preveza"
   ]
  },
- "_plan_key": "biruni-dunya-2",
+ "_plan_key": "barbaros-preveze-2",
  "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }

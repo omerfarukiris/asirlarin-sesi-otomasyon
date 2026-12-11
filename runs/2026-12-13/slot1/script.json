@@ -1,55 +1,142 @@
 {
- "title": "SANDIKTAKİ USTURLAP",
+ "title": "KÖRFEZDEKİ SABIR",
  "badge": "BÖLÜM 1/2",
- "hook_type": "duygusal_an",
+ "hook_type": "tarih_yer",
  "structure": "kronolojik",
  "palette": "teal_gece",
- "mood": "umut",
+ "mood": "gerilim",
  "scenes": [
   {
-   "narration": "[calm] Harezm, bin on yedi yılının bir gecesi. Sokaklarda yabancı bir ordunun meşaleleri yanıyor. Bir odada bir adam, kitaplarını tek tek sandığa diziyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, night in an 11th-century Central Asian city of Khwarezm. Interior of a scholar's study with mud-brick walls and a carved wooden window; through the window, distant streets glow with rows of soldiers' torches. A middle-aged scholar in a simple robe and turban, seen from behind, face not visible, kneels beside an open wooden chest, placing bound manuscripts inside. Beside the chest: a polished brass astrolabe, rolled star charts, an oil lamp, a small brass globe, ink pots and reed pens on a low table. Deep teal night tones with warm amber lamplight and orange torch glow, slightly high camera angle, rich detail for close-ups, no text, no letters.",
+   "narration": "[calm] Bin beş yüz otuz sekiz, eylül. Preveze'de dar bir körfez sisin içinde uyanıyor. Körfezin ağzını sayısız yelken kapatmış.",
+   "image_prompt": "Vertical 9:16 hand-painted warm 2D storybook illustration, early dawn over a narrow gulf entrance on the Ionian coast in 1538. Low morning mist drifts over calm teal water. On the left, a small stone fortress with cannon openings sits on a low green hill above the shore. Outside the narrow mouth of the gulf, a vast fleet of many tall sailing ships and galleys with pale sails fills the horizon in rows. Inside the gulf in the foreground, a smaller group of Ottoman galleys with long oars rests close to the shore, lanterns still glowing faintly. Deep teal and night-blue palette with soft gold first light on the clouds, high wide establishing angle. Tiny distant sailors seen from behind, no faces visible. No text, no letters, no writing on flags.",
    "motion": "push_in",
    "focus": [
-    0.45,
-    0.6
+    0.55,
+    0.35
    ],
    "fx": [
-    "candle",
-    "dust"
+    "mist"
    ],
-   "lights": [
-    [
-     0.3,
-     0.55
-    ]
-   ],
+   "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push toward the scholar kneeling by the open chest, seen from behind; oil lamp flame flickers softly, dust drifts in the lamplight, distant torches outside the window waver in the wind. The scholar's face never turns toward the camera, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle camera push toward the gulf entrance, morning mist drifting slowly across the water, sails of the distant fleet moving slightly in the wind, soft ripples on the teal sea, lantern flames flickering on the galleys. No new people, no faces, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "vurgu": [
+    "Preveze'de"
+   ],
+   "headline": "1538 | PREVEZE KÖRFEZİ",
+   "accent": "gold"
   },
   {
-   "narration": "Ordu, Gazneli Mahmud'un. O günlerde sultanlar âlimleri birer hazine gibi görüyor. Mahmud da Harezm'in âlimlerini kendi sarayında istiyor.",
+   "narration": "Bunlar Papa'nın çağrısıyla birleşen Haçlı donanması. Başlarında çağının en ünlü amirali var: Andrea Doria.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
    "focus": [
-    0.78,
-    0.3
+    0.6,
+    0.28
    ],
    "fx": [
-    "embers"
+    "mist"
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Haçlı donanması"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Sandığın başındaki adam Biruni; gökyüzünü ve takvimleri inceleyen bir âlim. İbn Sina gibi bazıları sultandan kaçtı. Biruni ise burada kaldı.",
+   "narration": "Körfezin içinde Osmanlı donanması bekliyor. Başında Kanuni'nin kaptan-ı deryası, yaşlı denizci Barbaros Hayreddin. Düşman gemileri onunkilerin iki katından fazla. [pause] Peki kapana kısılan gerçekten o mu?",
+   "image_prompt": "Vertical 9:16 hand-painted warm 2D storybook illustration, the deck of an Ottoman flagship galley inside a calm gulf at dusk in 1538. An elderly Ottoman admiral with a long white beard, white turban and dark red kaftan stands at the stern seen from behind, face not visible, one hand resting on a wooden table with an unrolled sea chart, compass and brass spyglass. Around him several Ottoman captains in turbans and kaftans, seen from behind and in shadow, faces not visible, gesturing toward the sea. In the far distance beyond the narrow gulf mouth, a long line of enemy sails on the horizon. Lanterns hanging from the mast, coiled ropes, oars resting on the water. Teal and deep blue palette with warm amber lantern light, medium-wide angle from behind the group. No text, no letters, no writing on flags.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.8,
+     0.32
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "iki katından"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Haçlılar önce kıyıya asker çıkarıyor. Hedefleri Preveze kalesi. Ama Osmanlı askerleri karşı koyuyor, Haçlılar gemilere geri dönüyor.",
    "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.5,
+    0.25,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kalesi"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Osmanlı kaptanları sabırsız. Rivayete göre bazıları karaya çıkıp savaşmak istiyor. Barbaros ise kıyıyı bırakmıyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.32
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "sabırsız"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Çünkü körfezin ağzı dar. Büyük gemiler içeri girerse dönemez, kale toplarının altında kalır. Açık denizde ise sayı onların işine yarar. Barbaros bu yüzden bekliyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
     0.68
    ],
    "fx": [
@@ -57,130 +144,24 @@
    ],
    "lights": [
     [
-     0.3,
-     0.55
+     0.2,
+     0.3
     ]
    ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Şehir düşüyor. Âlimler sultanın başkentine götürülüyor, Biruni de aralarında. Esir olarak mı, saray âlimi olarak mı? Bu bugün de tartışılıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.62,
-    0.62
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Biruni orada da çalışmayı bırakmıyor. Sultan Hindistan'a sefere çıkınca, o da orduyla birlikte yola düşüyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [],
-   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "kod": {
-    "tur": "harita",
-    "baslik": "BİRUNİ'NİN YOLU",
-    "alt": "1017'den sonra",
-    "noktalar": [
-     {
-      "ad": "Gürgenç",
-      "yil": "1017",
-      "lon": 59.15,
-      "lat": 42.33
-     },
-     {
-      "ad": "Gazne",
-      "yil": "",
-      "lon": 68.42,
-      "lat": 33.55
-     },
-     {
-      "ad": "Nandana",
-      "yil": "",
-      "lon": 73.24,
-      "lat": 32.73
-     }
-    ]
-   }
+   "image": "s3.png",
+   "vurgu": [
+    "dar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Askerler savaşı düşünüyor, Biruni ise Hint bilginlerini. [pause] Onları anlamak için dillerini, Sanskritçeyi öğrenmeye karar veriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, early evening in 11th-century northern India. A stone hill fortress stands on a rocky ridge above a plain, with army tents and campfires spread below. In the foreground under a cloth canopy, a scholar in a turban and dark robe, seen from behind, face not visible, sits on a rug with two Indian pandits seen from a distance with faces turned away, palm-leaf manuscripts spread between them. Next to the scholar lie a brass astrolabe, a measuring rod and an open notebook with reed pen. A tall mountain peak rises beside the fortress. Deep teal dusk sky with first stars, warm amber lantern light, wide composition rich in details for close-ups, no text, no letters.",
-   "motion": "pull_out",
-   "focus": [
-    0.4,
-    0.65
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [
-    [
-     0.42,
-     0.6
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bilginlerle yan yana oturuyor. Sayılarını, takvimlerini, inançlarını soruyor. Duyduğu her şeyi tek tek not ediyor.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.45,
-    0.72
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.42,
-     0.6
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bu notlar büyük bir kitaba dönüşüyor: Hindistan'ı anlatan Kitâbü'l-Hind. Seçmediği yolculuk böylece bir keşfe dönüyor.",
-   "reuse": 6,
+   "narration": "Günler geçiyor. Doria körfeze girmeyi göze alamıyor. Sonunda gemilerini geri çekmeye başlıyor.",
+   "reuse": 1,
    "image_prompt": "",
    "motion": "close_left",
-   "focus": [
-    0.3,
-    0.7
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Yanında hep ölçü aletleri var. Bir gün yolu, dağ başındaki bir kaleye düşüyor. Biruni o dağın tepesinde neyi ölçecek? Devamı profilde.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_rise",
    "focus": [
     0.65,
     0.3
@@ -190,34 +171,76 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "geri çekmeye"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Barbaros'un beklediği an geliyor. Çıkış emrini veriyor. Kadırgalar kürek çekerek körfezden açık denize çıkıyor.",
+   "image_prompt": "Vertical 9:16 hand-painted warm 2D storybook illustration, morning over the sea in 1538: a line of Ottoman galleys rowing out through a narrow gulf mouth into open water. Long rows of oars splash white foam, red and green pennants without any writing fly from the masts, lateen sails half raised and catching wind. Rowers and sailors seen from behind, faces not visible. On a low hill to the side a small stone fortress. Far ahead on the horizon, the enemy fleet's pale sails turning away. Teal sea, deep blue shadows, golden morning light breaking through clouds, dynamic low angle from behind the lead galley's stern. No text, no letters, no writing on flags.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "Çıkış emrini"
+   ],
+   "headline": "BARBAROS | ÇIKIŞ EMRİ",
+   "accent": "red"
+  },
+  {
+   "narration": "Düşman hâlâ çok daha kalabalık. Açık denizde rüzgâr kimden yana dönecek? Devamı profilde.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
- "caption": "Seçmediği bir yolculuk, onu tarihin en büyük keşiflerinden birine götürdü.\nBiruni, 1017'de Gazneli Mahmud Harezm'i alınca öteki âlimlerle birlikte Gazne'ye götürüldü. Sultanın Hindistan seferlerinde Sanskritçe öğrendi, Hint bilginleriyle konuştu ve Hindistan'ı anlatan Kitâbü'l-Hind'i yazdı. Esir mi, saray âlimi mi olarak gittiği bugün de tartışılıyor.\nSeri: Biruni Dünyayı Ölçüyor — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#Biruni #İslamTarihi #Gazneliler #Harezm #KitabülHind #Âlimler #Tarih #AsırlarınSesi",
+ "caption": "Kendisinden çok daha kalabalık bir donanmanın karşısında Barbaros neden körfezden çıkmadı?\n\nEylül 1538'de Papa'nın çağrısıyla kurulan Kutsal İttifak donanması, Andrea Doria komutasında Preveze önüne geldi. Barbaros Hayreddin Paşa gemilerini dar körfezin içinde tuttu, kalenin korumasına yaslandı ve düşmanın hamle yapmasını bekledi. Doria geri çekilmeye başlayınca Osmanlı kadırgaları açık denize çıktı.\n\nSeri: Barbaros ve Preveze — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddin #OsmanlıTarihi #DenizSavaşı #KanuniSultanSüleyman #İslamTarihi #AsırlarınSesi",
  "sources": [
-  "Biruni, Tahkîk mâ li'l-Hind (Kitâbü'l-Hind)",
-  "TDV İslâm Ansiklopedisi, \"Bîrûnî\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Hârizmşahlar\" maddesi (1017 Gazneli fethi)",
-  "Nizâmî-i Arûzî, Çehâr Makâle (İbn Sina'nın Mahmud'un davetinden kaçışı)",
-  "Encyclopaedia Iranica, \"Biruni, Abu Rayhan\"",
-  "Encyclopaedia of Islam, \"al-Bīrūnī\""
+  "Kâtip Çelebi, Tuhfetü'l-Kibâr fî Esfâri'l-Bihâr",
+  "TDV İslâm Ansiklopedisi, \"Preveze Deniz Muharebesi\" ve \"Barbaros Hayreddin Paşa\" maddeleri",
+  "Küre Ansiklopedi, \"Preveze Deniz Muharebesi\" (Haçlı yaklaşık 300 gemi, Osmanlı 122 kadırga; Preveze Kalesi'ne yapılan karadan saldırı Osmanlı kuvvetlerince püskürtüldü)",
+  "İdris Bostan, Osmanlı denizciliği ve Preveze üzerine çalışmalar"
  ],
- "summary": "Ana soru: Özgür bir âlim, bir sultanın sarayında nasıl dünyayı ölçmeye kadar gitti? 1017'de bir gece Gazneli Mahmud'un ordusu Harezm'e girer. Âlimleri hazine gibi gören sultan onları sarayında istemektedir; İbn Sina gibi bazıları kaçmış, Biruni kalmıştır. Şehir düşünce Biruni öteki âlimlerle sultanın başkentine götürülür; esir mi, saray âlimi mi olarak gittiği tartışmalıdır. Çalışmayı bırakmaz, sultanın Hindistan seferine katılır, Hint bilginlerini anlamak için Sanskritçe öğrenir ve notlarından Kitâbü'l-Hind'i yazar. Bölüm, yanında ölçü aletleriyle yolu dağ başındaki bir kaleye düşen Biruni'nin o dağın tepesinde neyi ölçeceği sorusuyla biter.",
+ "summary": "Ana soru: Sayıca çok daha az olan Osmanlı donanması körfezde neden beklemeyi seçti? Eylül 1538'de Andrea Doria komutasındaki Haçlı donanması Preveze körfezinin ağzını kapattı. Haçlıların karaya asker çıkarıp kaleyi alma denemesi Osmanlı kuvvetlerince püskürtüldü. Rivayete göre bazı Osmanlı kaptanları karada savaşmak istedi; Barbaros kıyıyı bırakmadı. Çünkü dar körfezde düşmanın büyük gemileri dönemeyecek ve kale toplarının altında kalacaktı; açık denizde ise sayı üstünlüğü onlara yarayacaktı. Günlerce bekleyen Doria körfeze giremeyip çekilmeye başlayınca Barbaros çıkış emri verdi. Bölüm, kadırgaların açık denize çıkmasıyla ve rüzgârın kimden yana döneceği sorusuyla biter.",
  "_factcheck": {
   "changes": [
-   "5. sahne harita: Nandana Kalesi'nin koordinatları düzeltildi (72.95 / 32.72 → 73.24 / 32.73; kale Jhelum bölgesinde, 32°43′K 73°14′D).",
-   "9. sahne: 'ordu kalenin önünde duruyor' ve 'tek başına çıkıp' çıkarıldı. Kaynaklarda Biruni'nin ölçümü Nandana Kalesi'nde yaptığı geçiyor; ordunun orada durduğu ya da dağa tek başına çıktığı geçmiyor. Kale 1014'te, Biruni gelmeden önce alınmıştı. Cümle 'Bir gün yolu, dağ başındaki bir kaleye düşüyor. Biruni o dağın tepesinde neyi ölçecek?' oldu."
+   "Sahne 3: 'kat kat fazla' abartılı. Kaynaklarda Haçlı donanması yaklaşık 300 gemi, Osmanlı donanması 122 kadırga; cümle 'iki katından fazla' yapıldı.",
+   "Sahne 4: Kaynaklar Haçlıların karaya çıkardığı askerlerin kale toplarıyla değil, Osmanlı kuvvetlerince (Turgut Reis ve diğer reisler) püskürtüldüğünü yazıyor; cümle buna göre düzeltildi.",
+   "Sahne 9: 'kat kat fazla' yerine 'çok daha kalabalık' yazıldı.",
+   "Caption ve summary'deki 'kat kat' ifadeleri de buna uyduruldu; caption'daki 'kaledeki toplara yaslandı' yerine 'kalenin korumasına yaslandı' yazıldı."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/biruni",
-   "https://islamansiklopedisi.org.tr/harizmsahlar",
-   "https://islamansiklopedisi.org.tr/gazneliler",
-   "https://en.wikipedia.org/wiki/Nandana_Fort",
-   "https://arxiv.org/pdf/1312.7288",
-   "https://biyografya.com/biyografi/1047?lang=en"
+   "https://kureansiklopedi.com/tr/detay/preveze-deniz-muharebesi-21a46",
+   "https://islamansiklopedisi.org.tr/preveze-deniz-muharebesi",
+   "https://www.wikipedia.org/wiki/Battle_of_Preveza"
   ]
  },
- "_plan_key": "biruni-dunya-1",
+ "_plan_key": "barbaros-preveze-1",
  "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }
