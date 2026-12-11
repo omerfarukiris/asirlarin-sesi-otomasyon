@@ -785,6 +785,7 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 16:01:07 bekçi bitti: 2026-12-11 16:00 (yayınlandı)
 2026-12-11 16:01:10 bekçi kuruldu: 2026-12-11 20:00
 2026-12-11 16:02:40 bekçi başladı: 2026-12-11 20:00
+<<<<<<< Updated upstream
 2026-12-11 17:26:53 ig: story 18089499773557701: uploading 5 MB (tier 0)
 2026-12-11 17:27:31 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
 2026-12-11 17:27:54 ig: story 18089499854557701: uploading 4 MB (tier 1)
@@ -820,3 +821,13 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 19:36:15 ig: container 18089518289557701: uploading 4 MB (720p tier 1)
 2026-12-11 19:36:42 ig: upload complete, Instagram is processing
 2026-12-11 19:36:42 bekçi: 2026-12-11-2 önceden yüklendi (18089518289557701)
+=======
+2026-12-11 17:24:46 yedek tetikleme (son çalıştırma 5013s önce)
+2026-12-11 18:39:54 yedek tetikleme (son çalıştırma 4506s önce)
+2026-12-11 19:36:21 bot started
+>>>>>>> Stashed changes
+2026-12-11 19:53:18 publish slot2: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-11 19:53:48 publish slot2: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-11 19:54:18 publish slot2: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-11 19:54:48 publish slot2: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-11 19:55:18 publish slot2: bekçi çalıştırması yayınlıyor, atlandı
