@@ -393,5 +393,37 @@
   "music_id": "2327166300652782",
   "music_start": 80.8,
   "media_id": "18028960886928829"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2",
+  "series_id": "ukbe-okyanus",
+  "part": 1,
+  "title": "DENİZ OLMASAYDI",
+  "category": "fetih",
+  "era": "Emevi",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "destan",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 56.0,
+  "media_id": "18122514764046980"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2p2",
+  "series_id": "ukbe-okyanus",
+  "part": 2,
+  "title": "SON SAVAŞTA YAN YANA",
+  "category": "fetih",
+  "era": "Emevi",
+  "hook_type": "duygusal_an",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 0.0,
+  "media_id": "17920051539470988"
  }
 ]
