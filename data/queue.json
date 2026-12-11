@@ -2600,7 +2600,7 @@
   "video_asset": "2026-12-10-2.mp4",
   "images_asset": "2026-12-10-2_gorseller.tar",
   "tg_message_id": 189,
-  "retry_after": "2026-12-10T21:00:00+03:00",
+  "retry_after": "2026-12-11T23:59",
   "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
@@ -2673,7 +2673,7 @@
   "video_asset": "2026-12-10-2p2.mp4",
   "images_asset": "2026-12-10-2p2_gorseller.tar",
   "tg_message_id": 190,
-  "retry_after": "2026-12-10T21:00:00+03:00",
+  "retry_after": "2026-12-11T23:59",
   "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
@@ -3528,12 +3528,7 @@
   },
   "media_id": "18030788816923578",
   "permalink": "https://www.instagram.com/reel/DgxAlpHQst0/",
-  "published_at": "2026-12-10T14:08:33.635451+03:00",
-  "copyright": {
-   "status": "complete",
-   "matches": [],
-   "checked": "2026-12-10T14:42:13.153080+03:00"
-  }
+  "published_at": "2026-12-10T14:08:33.635451+03:00"
  },
  {
   "id": "2026-12-12-1",

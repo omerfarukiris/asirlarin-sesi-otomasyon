@@ -719,34 +719,25 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-10 14:07:49 ig: upload complete, Instagram is processing
 2026-12-10 14:08:34 published 2026-12-10-1p3 -> https://www.instagram.com/reel/DgxAlpHQst0/
 2026-12-10 14:08:57 ig: story 18089285459557701: uploading 5 MB (tier 0)
-2026-12-10 14:42:18 youtube upload failed 2026-12-09-2b (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-10 17:12:03 publish slot1: nothing approved
-2026-12-10 17:12:08 youtube upload failed 2026-12-09-2b (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-11 05:38:42 youtube upload failed 2026-12-09-2b (try 3): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-11 05:38:45 analytics: 18 videos
-2026-12-11 05:38:51 produce 2026-12-12 slot1: Hz. Osman ve Rume Kuyusu 1/2
-2026-12-11 05:38:51 reusing existing script
-2026-12-11 05:39:16 image 5 QA fail: ['Hz. Osman (erkek sahabe) arkadan çizilmiş ama başı yana dönük; yanağı, sakalı ve yüz profili seçiliyor. Kurala göre yüzü hiç görünmemeli.', "Kapıdaki kuyu sahibinin yüzü gölgede olsa da gözleri, burnu ve sakalı açıkça seçiliyor. Tarifte 'face hidden in shadow' isteniyordu; sahabe olmadığı için kural ihlali değil ama tarife uymuyor."]
-2026-12-11 05:39:25 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-11 05:40:10 canlı resim: 6 sahne, 1 kervan/gemi
-2026-12-11 06:02:07 sent for approval: 2026-12-12-1
-2026-12-11 06:02:10 produce 2026-12-12 slot1p2: Hz. Osman ve Rume Kuyusu 2/2
-2026-12-11 06:02:10 reusing existing script
-2026-12-11 06:02:31 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-11 06:03:02 canlı resim: 8 sahne, 0 kervan/gemi
-2026-12-11 06:25:46 sent for approval: 2026-12-12-1p2
-2026-12-11 06:25:48 produce 2026-12-12 slot2: Barbaros ve Preveze 1/2
-2026-12-11 06:27:41 flow edit: "Peki" iki kez geçiyor (3. ve 9. sahne). Sondaki "Peki" çıkarıldı, açık soru doğrudan soruluyor.; 7. sahnedeki "Sonbahar ilerliyor" planda ve senaryonun kaynak bilgisinde yok. Doria'nın çekilmesine yeni bir sebep ekliyor; çıkarıldı.; 5. sahnedeki "Kaynaklara göre" kitap dili. Kaptanların sözleri pla
-2026-12-11 06:30:39 canlı resim: 8 sahne, 1 kervan/gemi
-2026-12-11 06:53:09 sent for approval: 2026-12-12-2
-2026-12-11 06:53:11 produce 2026-12-12 slot2p2: Barbaros ve Preveze 2/2
-2026-12-11 06:54:36 flow edit: Giriş testi: Bölüm sakin bir zaman-yer cümlesiyle açılıyor; kahraman ve durum ilk iki sahnede veriliyor. Yapı korundu.; Zincir testi: Önceki bölüm kadırgaların açık denize çıkmasıyla bitti; 2. sahne 'Barbaros açıkta bekliyor' diye bu anın devamı yapıldı ('körfezden çıkmış' geri dönüş hissi veriyordu
-2026-12-11 06:55:28 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-11 06:56:15 canlı resim: 8 sahne, 2 kervan/gemi
-2026-12-11 07:22:34 sent for approval: 2026-12-12-2p2
-2026-12-11 07:23:41 youtube upload failed 2026-12-09-2b (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-11 07:25:51 flow edit: Toplam yaklaşık 174 kelime, sınır 170. Cümleler kısaltıldı, yaklaşık 165 kelimeye indi.; Giriş: kahraman ancak 3. sahnede tanıtılıyor. Bu kabul edilebilir, çünkü 1–3. sahneler zaman-yer → durum → kahraman sırasıyla sakin bir giriş kuruyor. Sadece 1. sahnedeki zaman-yer cümlesi 'bir gecesi' diye görü
-2026-12-11 07:27:04 bank: voiced 2026-12-13 slot1 (Biruni Dünyayı Ölçüyor 1/2)
-2026-12-11 07:28:40 flow edit: Giriş yeterli: zaman-yer (öğle, Nandana, ova, dağ), durum (ölçümler çölde günlerce yürüyerek yapılıyor), kahraman (Biruni) ve merak cümlesi var. Yapı korunuyor.; Uzunluk: toplam ~172 kelime, sınır 170. 3., 6. ve 8. sahneler kısaltıldı; yeni toplam ~155 kelime.; Yeni bilgi: 'bir derecenin yarısından 
-2026-12-11 07:29:49 bank: voiced 2026-12-13 slot1p2 (Biruni Dünyayı Ölçüyor 2/2)
-2026-12-11 09:22:28 youtube upload failed 2026-12-09-2b (try 5): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
+2026-12-10 14:40:47 yedek tetikleme (son çalıştırma 4858s önce)
+2026-12-10 15:50:28 bot started
+2026-12-10 16:56:21 bot started
+2026-12-10 17:48:31 bot started
+2026-12-10 18:09:06 bot started
+2026-12-10 19:10:10 bot started
+2026-12-10 19:35:55 bot started
+2026-12-10 20:58:57 bot started
+2026-12-10 21:57:20 bot started
+2026-12-10 23:14:09 bot started
+2026-12-10 23:58:11 bot started
+2026-12-11 00:41:22 bot started
+2026-12-11 01:32:34 bot started
+2026-12-11 03:43:33 bot started
+2026-12-11 06:00:20 bot started
+2026-12-11 08:42:26 bot started
+2026-12-11 11:01:11 bot started
+2026-12-11 12:00:33 bot started
+2026-12-11 13:01:31 bot started
+2026-12-11 14:20:05 bot started
+2026-12-11 14:38:49 bot started
+2026-12-11 14:44:25 bot started
