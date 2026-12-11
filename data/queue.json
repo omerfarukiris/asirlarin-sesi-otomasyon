@@ -3199,7 +3199,7 @@
    ],
    "amb": "deniz.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 79.8,
@@ -3244,7 +3244,10 @@
   "pending_container": {
    "id": "18089518289557701",
    "at": "2026-12-11T19:36:42.637775+03:00"
-  }
+  },
+  "media_id": "18122514764046980",
+  "permalink": "https://www.instagram.com/reel/Dg0LCeoyIm-/",
+  "published_at": "2026-12-11T20:00:15.102882+03:00"
  },
  {
   "id": "2026-12-11-2p2",
@@ -3355,7 +3358,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 88.8,
@@ -3400,7 +3403,10 @@
   "pending_container": {
    "id": "18089515763557701",
    "at": "2026-12-11T19:16:32.877234+03:00"
-  }
+  },
+  "media_id": "17920051539470988",
+  "permalink": "https://www.instagram.com/reel/Dg0IuDDzUrL/",
+  "published_at": "2026-12-11T20:00:44.066998+03:00"
  },
  {
   "id": "2026-12-10-1p3",
