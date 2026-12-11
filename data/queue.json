@@ -3871,7 +3871,7 @@
    ],
    "amb": "deniz.mp3"
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 85.5,
@@ -4023,7 +4023,7 @@
    ],
    "amb": "deniz.mp3"
   },
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 90.8,
