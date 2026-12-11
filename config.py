@@ -25,7 +25,16 @@ def block(slot) -> str:
 
 
 def slot_time(slot) -> str:
-    return SLOTS[block(slot)]
+    """Publish time of a slot. The main block can be moved by the weekly time analysis (state "yayin_saati")."""
+    b = block(slot)
+    if b == ANA_BLOK:
+        try:
+            s = json.loads((DATA / "state.json").read_text()).get("yayin_saati")
+            if s and len(s) == 5 and s[2] == ":":
+                return s
+        except (OSError, ValueError):
+            pass
+    return SLOTS[b]
 VIDEO_W, VIDEO_H, FPS = 1080, 1920, 30
 TARGET_SECONDS = (35, 50)
 

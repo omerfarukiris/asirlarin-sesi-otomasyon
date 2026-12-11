@@ -876,7 +876,7 @@ BEKCI_ZINCIR_SAAT = 26   # but it is started (and sleeps / hands over) up to thi
 
 
 def _slot_dt(date, blk):
-    hh, mm = map(int, SLOTS[blk].split(":"))
+    hh, mm = map(int, slot_time(blk).split(":"))   # follows the weekly time analysis
     return dt.datetime.combine(date, dt.time(hh, mm), tzinfo=TZI)
 
 
@@ -886,6 +886,7 @@ def _bekci_ogeleri(date, blk):
                    and i["state"] in ("approved", "sent", "produced")), key=lambda i: int(i.get("part") or 1))
 
 
+ANA_BLOK_SLOT = "1"
 IS_SURESI = dt.timedelta(hours=5, minutes=10)   # GitHub kills a job at 6 h (our timeout 350 min): hand over before
 
 
@@ -1034,6 +1035,45 @@ def zamanli(arg):
             time.sleep(60)
         time.sleep(20)
     log(f"zamanlı yayın bitti: {[(i['id'], i['state']) for i in load_json(QUEUE, []) if i['id'] in ids]}")
+
+
+def saat_analizi():
+    """Weekly: when are OUR followers online (Instagram insight "online_followers", hourly)? Move the daily
+    publish time to the best hour between 12:00 and 22:00 if it beats the current one by 15 %+ (11 Dec 2026,
+    owner: "saatini en çok ne zaman etkileşim geliyorsa o zaman olsun"). Until Instagram gives that data
+    (it needs enough followers), the time stays 19:00 from the rival analysis."""
+    import requests
+    from collections import defaultdict
+    from publish import instagram
+    tok, me = instagram._env()
+    r = requests.get(f"https://graph.facebook.com/{instagram.GV}/{me}/insights",
+                     params={"metric": "online_followers", "period": "lifetime", "access_token": tok}, timeout=30).json()
+    saat = defaultdict(list)
+    for d in r.get("data", []):
+        for v in d.get("values", []):
+            for h, n in (v.get("value") or {}).items():     # hours are in UTC (Pacific per docs: shift checked below)
+                saat[int(h)].append(n)
+    if not saat:
+        log("saat analizi: Instagram henüz takipçi saat verisi vermiyor; saat aynı kaldı")
+        return None
+    # Instagram gives hours in the account's reporting time zone (Pacific); convert to Turkey time (+11 h)
+    ort = {(h + 11) % 24: sum(v) / len(v) for h, v in saat.items()}
+    aday = {h: n for h, n in ort.items() if 12 <= h <= 22}
+    if not aday:
+        return None
+    en = max(aday, key=aday.get)
+    simdi = slot_time(ANA_BLOK_SLOT)
+    cur = aday.get(int(simdi[:2]), 0)
+    yeni = f"{max(12, en - 1):02d}:00"   # post an hour before the peak so the video is fresh when they arrive
+    if yeni != simdi and aday[en] > cur * 1.15:
+        st = load_json(STATE, {})
+        st["yayin_saati"] = yeni
+        save_json(STATE, st)
+        notify(f"🕖 Takipçilerin en çok {en:02d}:00'te çevrimiçi. Günlük yayın saati {simdi} → {yeni} yapıldı.")
+        log(f"saat analizi: {simdi} -> {yeni}")
+        return yeni
+    log(f"saat analizi: en yoğun {en:02d}:00, saat {simdi} kaldı")
+    return None
 
 
 def bekci_kur():
@@ -1818,7 +1858,8 @@ def tick():
     today = t.date().isoformat()
 
     # 1) publishing: due slots whose time has passed and are not yet handled
-    for slot, hhmm in SLOTS.items():
+    for slot in SLOTS:
+        hhmm = slot_time(slot)
         key = f"pub-{today}-{slot}"
         if t.strftime("%H:%M") >= hhmm and not st.get(key):
             st[key] = t.isoformat()
@@ -1880,6 +1921,15 @@ def tick():
         copyright_watch()
     except Exception as e:  # noqa: BLE001
         log(f"copyright watch failed: {e}")
+
+    # 3c2) weekly: move the daily publish time to when our followers are online
+    if t.weekday() == 0 and st.get("saat-analizi") != today:
+        st["saat-analizi"] = today
+        save_json(STATE, st)
+        try:
+            saat_analizi()
+        except Exception as e:  # noqa: BLE001
+            log(f"saat analizi olmadı: {e}")
 
     # 3d) Instagram story for each new series (before YouTube: the stored copy is deleted after that upload)
     try:
@@ -2117,6 +2167,7 @@ def main():
         "redo": lambda: redo(a.arg),
         "bekle": lambda: bekle(a.arg),
         "zamanli": lambda: zamanli(a.arg),
+        "saat-analizi": lambda: print(saat_analizi()),
         "on-yukle": lambda: print(on_yukle(a.arg)),
         "tick": tick,
         "cloud": cloud_run,
