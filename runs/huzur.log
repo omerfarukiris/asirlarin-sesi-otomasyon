@@ -746,3 +746,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 21:19:40 publish slot1: nothing approved
 2026-12-11 21:19:40 publish slot2: nothing approved
 2026-12-11 21:20:34 ig: story 18089532743557701: uploading 6 MB (tier 0)
+2026-12-11 21:21:24 hikaye 2026-12-11-2 -> 18114051527462253
