@@ -2533,15 +2533,15 @@
  },
  {
   "id": "2026-12-10-2",
-  "date": "2026-12-10",
-  "slot": "2",
-  "publish_at": "2026-12-10 20:00",
-  "slot_label": "10.12 20:00",
+  "date": "2026-12-12",
+  "slot": "1",
+  "publish_at": "2026-12-12 19:00",
+  "slot_label": "12.12 19:00",
   "title": "Kanuni'nin Son Seferi 1/2",
   "series_id": "kanuni-zigetvar",
   "part": 1,
   "parts": 2,
-  "video": "runs/2026-12-10/slot2/reel.mp4",
+  "video": "runs/2026-12-12/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nZafere günler kala sultan öldü, ama ordu bunu duymadı.\nKanuni Sultan Süleyman, 1566'da on üçüncü seferi için çıktığı Zigetvar kuşatmasında, kale düşmeden bir iki gün önce otağında vefat etti. Veziriazam Sokullu Mehmed Paşa, ordu dağılmasın diye bu haberi gizlemeye karar verdi.\nSeri: Kanuni'nin Son Seferi — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#kanuni #kanunisultansüleyman #zigetvar #sokullumehmedpaşa #osmanlı #osmanlıtarihi #islamtarihi #tarih",
   "music": {
    "audio_id": "315821023972649",
@@ -2566,8 +2566,8 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-10",
-   "slot": "2",
+   "date": "2026-12-12",
+   "slot": "1",
    "series_id": "kanuni-zigetvar",
    "series_title": "Kanuni'nin Son Seferi",
    "part": 1,
@@ -2600,20 +2600,19 @@
   "video_asset": "2026-12-10-2.mp4",
   "images_asset": "2026-12-10-2_gorseller.tar",
   "tg_message_id": 189,
-  "retry_after": "2026-12-11T21:29:00+03:00",
   "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
   "id": "2026-12-10-2p2",
-  "date": "2026-12-10",
-  "slot": "2p2",
-  "publish_at": "2026-12-10 20:00",
-  "slot_label": "10.12 20:00",
+  "date": "2026-12-12",
+  "slot": "1p2",
+  "publish_at": "2026-12-12 19:00",
+  "slot_label": "12.12 19:00",
   "title": "Kanuni'nin Son Seferi 2/2",
   "series_id": "kanuni-zigetvar",
   "part": 2,
   "parts": 2,
-  "video": "runs/2026-12-10/slot2p2/reel.mp4",
+  "video": "runs/2026-12-12/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nKoca bir ordu, haftalarca ölü bir sultanın ardından yürüdü.\nKanuni Sultan Süleyman 1566'da Zigetvar önünde vefat etti. Veziriazam Sokullu Mehmed Paşa, yeni padişah II. Selim tahta oturana kadar ölümü gizledi; emirler sultan adına yazıldı, kale onun adıyla alındı. Haber ancak Belgrad yakınında açıklandı.\nSeri: Kanuni'nin Son Seferi — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#kanunisultansüleyman #sokullumehmedpaşa #zigetvar #osmanlıtarihi #islamtarihi #asırlarınsesi #tarih",
   "music": {
    "audio_id": "315821023972649",
@@ -2639,8 +2638,8 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-10",
-   "slot": "2p2",
+   "date": "2026-12-12",
+   "slot": "1p2",
    "series_id": "kanuni-zigetvar",
    "series_title": "Kanuni'nin Son Seferi",
    "part": 2,
@@ -2673,7 +2672,6 @@
   "video_asset": "2026-12-10-2p2.mp4",
   "images_asset": "2026-12-10-2p2_gorseller.tar",
   "tg_message_id": 190,
-  "retry_after": "2026-12-11T21:29:00+03:00",
   "mac_yayin": "20:00'de Mac'ten yayınlanacak (bulut yüklemeleri reddediliyor)"
  },
  {
@@ -3575,15 +3573,15 @@
  },
  {
   "id": "2026-12-12-1",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "slot": "1",
-  "publish_at": "2026-12-15 19:00",
-  "slot_label": "15.12 19:00",
+  "publish_at": "2026-12-16 19:00",
+  "slot_label": "16.12 19:00",
   "title": "Hz. Osman ve Rume Kuyusu 1/2",
   "series_id": "osman-rume-kuyusu",
   "part": 1,
   "parts": 2,
-  "video": "runs/2026-12-15/slot1/reel.mp4",
+  "video": "runs/2026-12-16/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nMedine'de tatlı su parayla satılıyordu; parası olmayan muhacir ne yapacaktı?\n\nHicretin ilk yıllarında Medine'nin tatlı su veren Rume kuyusu bir adamın elindeydi ve suyu satılıyordu. Peygamber Efendimiz (s.a.v.) kuyuyu satın alıp Müslümanlara açana cennet müjdeledi. Hz. Osman (r.a.) kuyuyu alıp herkese vakfetti; fiyatlar ve anlaşmanın ayrıntıları rivayetlerde farklıdır.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Medine #Sahabe #İslamTarihi #AsrıSaadet #Vakıf",
   "music": {
    "audio_id": "718752731950127",
@@ -3649,7 +3647,7 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "slot": "1",
    "series_id": "osman-rume-kuyusu",
    "series_title": "Hz. Osman ve Rume Kuyusu",
@@ -3686,15 +3684,15 @@
  },
  {
   "id": "2026-12-12-1p2",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "slot": "1p2",
-  "publish_at": "2026-12-15 19:00",
-  "slot_label": "15.12 19:00",
+  "publish_at": "2026-12-16 19:00",
+  "slot_label": "16.12 19:00",
   "title": "Hz. Osman ve Rume Kuyusu 2/2",
   "series_id": "osman-rume-kuyusu",
   "part": 2,
   "parts": 2,
-  "video": "runs/2026-12-15/slot1p2/reel.mp4",
+  "video": "runs/2026-12-16/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nHerkese parasız su veren adam, kendi evinde neden susuz kaldı?\n\nHz. Osman, halifeliğinin son yılında Medine'deki evinde kuşatıldı ve eve su sokulmadı. Üst kattan kalabalığa seslenip Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlattı. Onu savunmak isteyenleri kan dökülmesin diye geri çevirdi ve hicretin otuz beşinci yılında evinde şehit edildi. Vakfettiği kuyu bugün hâlâ Medine'de duruyor.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Sahabe #İslamTarihi #Medine #Vakıf #AsırlarınSesi",
   "music": {
    "audio_id": "718752731950127",
@@ -3760,7 +3758,7 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "slot": "1p2",
    "series_id": "osman-rume-kuyusu",
    "series_title": "Hz. Osman ve Rume Kuyusu",
@@ -3797,15 +3795,15 @@
  },
  {
   "id": "2026-12-12-2",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slot": "1",
-  "publish_at": "2026-12-12 19:00",
-  "slot_label": "12.12 19:00",
+  "publish_at": "2026-12-13 19:00",
+  "slot_label": "13.12 19:00",
   "title": "Barbaros ve Preveze 1/2",
   "series_id": "barbaros-preveze",
   "part": 1,
   "parts": 2,
-  "video": "runs/2026-12-12/slot1/reel.mp4",
+  "video": "runs/2026-12-13/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nKendisinden çok daha kalabalık bir donanmanın karşısında Barbaros neden körfezden çıkmadı?\n\nEylül 1538'de Papa'nın çağrısıyla kurulan Kutsal İttifak donanması, Andrea Doria komutasında Preveze önüne geldi. Barbaros Hayreddin Paşa gemilerini dar körfezin içinde tuttu, kalenin korumasına yaslandı ve düşmanın hamle yapmasını bekledi. Doria geri çekilmeye başlayınca Osmanlı kadırgaları açık denize çıktı.\n\nSeri: Barbaros ve Preveze — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddin #OsmanlıTarihi #DenizSavaşı #KanuniSultanSüleyman #İslamTarihi #AsırlarınSesi",
   "music": {
    "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
@@ -3908,7 +3906,7 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "series_id": "barbaros-preveze",
    "series_title": "Barbaros ve Preveze",
    "parts": 2,
@@ -3945,15 +3943,15 @@
  },
  {
   "id": "2026-12-12-2p2",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slot": "1p2",
-  "publish_at": "2026-12-12 19:00",
-  "slot_label": "12.12 19:00",
+  "publish_at": "2026-12-13 19:00",
+  "slot_label": "13.12 19:00",
   "title": "Barbaros ve Preveze 2/2",
   "series_id": "barbaros-preveze",
   "part": 2,
   "parts": 2,
-  "video": "runs/2026-12-12/slot1p2/reel.mp4",
+  "video": "runs/2026-12-13/slot1p2/reel.mp4",
   "caption": "◀ Önceki bölüm profilde 👆\n\nSayıca çok daha büyük bir donanma, rüzgâr durduğu için nasıl yenildi?\n\n28 Eylül 1538'de Preveze açıklarında rüzgâr kesilince Andrea Doria'nın büyük yelkenlileri hareketsiz kaldı. Barbaros Hayreddin Paşa'nın kürekli kadırgaları onları tek tek kuşattı. Haçlı donanması gece çekildi ve Akdeniz'de Osmanlı üstünlüğü uzun yıllar sürdü.\n\nSeri: Barbaros ve Preveze — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddinPaşa #OsmanlıDonanması #Akdeniz #OsmanlıTarihi #DenizSavaşı #İslamTarihi",
   "music": {
    "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
@@ -4060,7 +4058,7 @@
    "problems": []
   },
   "plan": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "series_id": "barbaros-preveze",
    "series_title": "Barbaros ve Preveze",
    "parts": 2,

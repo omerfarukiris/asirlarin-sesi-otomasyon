@@ -424,52 +424,6 @@
    "mood": "huzur"
   },
   {
-   "date": "2026-12-10",
-   "slot": "2",
-   "series_id": "kanuni-zigetvar",
-   "series_title": "Kanuni'nin Son Seferi",
-   "part": 1,
-   "parts": 2,
-   "topic": "Zigetvar, Eylül 1566: 72 yaşındaki Kanuni kalenin düşmesine günler kala çadırında vefat ediyor",
-   "ana_soru": "Kanuni son seferinde neyi göremedi?",
-   "beats": "1) Yaşlı ve hasta sultanın 13. seferine çıkması → 2) Zigetvar kalesinin ve komutanı Zrinyi'nin direnişi → 3) Kuşatmanın uzaması, sultanın hastalığının ağırlaşması → 4) 6/7 Eylül gecesi Kanuni'nin otağında vefatı → 5) Sokullu Mehmed Paşa'nın haberi duyması → 6) Sokullu'nun ilk kararı: kimse bilmeyecek",
-   "baglam": "Kanuni 46 yıldır tahttaydı. Ordu sultanın varlığıyla savaşırdı; kuşatmanın ortasında ölüm haberi her şeyi dağıtabilirdi.",
-   "quote": "",
-   "kesin_rivayet": "Kesin: 1566 Zigetvar seferi, Kanuni'nin kale düşmeden vefatı (6/7 Eylül), kalenin 8 Eylül'de düşmesi, Sokullu'nun ölümü gizlemesi (Peçevî, Selânikî). Rivayet: otaktaki son anların ayrıntıları.",
-   "question": "Sokullu bir sultanın ölümünü koca bir ordudan nasıl saklayacak?",
-   "baslangic_ani": "Gece, sefer otağı; mum alevi titriyor, kale yönünden top sesleri",
-   "bitis_ani": "Sokullu otağın perdesini kapatıyor. Açık soru: sırrı kimler bilecek?",
-   "category": "fetih",
-   "era": "Osmanlı",
-   "hook_type": "tarih_yer",
-   "structure": "kronolojik",
-   "palette": "kizil_savas",
-   "mood": "huzun"
-  },
-  {
-   "date": "2026-12-10",
-   "slot": "2p2",
-   "series_id": "kanuni-zigetvar",
-   "series_title": "Kanuni'nin Son Seferi",
-   "part": 2,
-   "parts": 2,
-   "topic": "Sokullu, Kanuni'nin ölümünü haftalarca gizliyor; ordu Zigetvar'ı alıyor, yeni padişah Selim yola çıkıyor",
-   "ana_soru": "Bir sultanın ölümü haftalarca nasıl saklandı?",
-   "beats": "1) Sokullu'nun sadece birkaç kişiye sırrı söylemesi → 2) Sultan adına emirler ve zafer fermanları yazılması → 3) Kalenin düşmesi; ordunun sultanı hayatta sanması → 4) Şehzade Selim'e gizlice haber gönderilmesi → 5) Selim'in Kütahya'dan İstanbul'a, oradan Belgrad'a gelmesi → 6) Belgrad yakınında ölümün açıklanması ve ordunun yas tutması",
-   "baglam": "Padişahın ölümü duyulursa askerin isyan edip etmeyeceği belli değildi. Yeni padişah tahta oturmadan önce haberi kimse duymamalıydı.",
-   "quote": "",
-   "kesin_rivayet": "Kesin: ölümün yeni padişah gelene kadar gizlenmesi (Peçevî, Selânikî). Kaynaklarda farklı olan gizleme süresi kesin rakamla verilmez ('haftalarca' denir). Rivayet: sultanın arabada oturur gibi taşınması.",
-   "question": "Bir sırrı herkes için tutmak zorunda kalsaydın, ne kadar dayanırdın?",
-   "baslangic_ani": "Kapalı bir otağın önünde nöbet, içeride tek bir mum",
-   "bitis_ani": "Belgrad yakınında ordu ölüm haberini duyuyor. Seri burada kapanıyor.",
-   "category": "fetih",
-   "era": "Osmanlı",
-   "hook_type": "az_bilinen",
-   "structure": "az_bilinen_detay",
-   "palette": "teal_gece",
-   "mood": "huzun"
-  },
-  {
    "date": "2026-12-11",
    "slot": "1",
    "series_id": "heysem-nil",
@@ -563,6 +517,52 @@
   },
   {
    "date": "2026-12-12",
+   "slot": "1",
+   "series_id": "kanuni-zigetvar",
+   "series_title": "Kanuni'nin Son Seferi",
+   "part": 1,
+   "parts": 2,
+   "topic": "Zigetvar, Eylül 1566: 72 yaşındaki Kanuni kalenin düşmesine günler kala çadırında vefat ediyor",
+   "ana_soru": "Kanuni son seferinde neyi göremedi?",
+   "beats": "1) Yaşlı ve hasta sultanın 13. seferine çıkması → 2) Zigetvar kalesinin ve komutanı Zrinyi'nin direnişi → 3) Kuşatmanın uzaması, sultanın hastalığının ağırlaşması → 4) 6/7 Eylül gecesi Kanuni'nin otağında vefatı → 5) Sokullu Mehmed Paşa'nın haberi duyması → 6) Sokullu'nun ilk kararı: kimse bilmeyecek",
+   "baglam": "Kanuni 46 yıldır tahttaydı. Ordu sultanın varlığıyla savaşırdı; kuşatmanın ortasında ölüm haberi her şeyi dağıtabilirdi.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: 1566 Zigetvar seferi, Kanuni'nin kale düşmeden vefatı (6/7 Eylül), kalenin 8 Eylül'de düşmesi, Sokullu'nun ölümü gizlemesi (Peçevî, Selânikî). Rivayet: otaktaki son anların ayrıntıları.",
+   "question": "Sokullu bir sultanın ölümünü koca bir ordudan nasıl saklayacak?",
+   "baslangic_ani": "Gece, sefer otağı; mum alevi titriyor, kale yönünden top sesleri",
+   "bitis_ani": "Sokullu otağın perdesini kapatıyor. Açık soru: sırrı kimler bilecek?",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "tarih_yer",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "huzun"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "1p2",
+   "series_id": "kanuni-zigetvar",
+   "series_title": "Kanuni'nin Son Seferi",
+   "part": 2,
+   "parts": 2,
+   "topic": "Sokullu, Kanuni'nin ölümünü haftalarca gizliyor; ordu Zigetvar'ı alıyor, yeni padişah Selim yola çıkıyor",
+   "ana_soru": "Bir sultanın ölümü haftalarca nasıl saklandı?",
+   "beats": "1) Sokullu'nun sadece birkaç kişiye sırrı söylemesi → 2) Sultan adına emirler ve zafer fermanları yazılması → 3) Kalenin düşmesi; ordunun sultanı hayatta sanması → 4) Şehzade Selim'e gizlice haber gönderilmesi → 5) Selim'in Kütahya'dan İstanbul'a, oradan Belgrad'a gelmesi → 6) Belgrad yakınında ölümün açıklanması ve ordunun yas tutması",
+   "baglam": "Padişahın ölümü duyulursa askerin isyan edip etmeyeceği belli değildi. Yeni padişah tahta oturmadan önce haberi kimse duymamalıydı.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: ölümün yeni padişah gelene kadar gizlenmesi (Peçevî, Selânikî). Kaynaklarda farklı olan gizleme süresi kesin rakamla verilmez ('haftalarca' denir). Rivayet: sultanın arabada oturur gibi taşınması.",
+   "question": "Bir sırrı herkes için tutmak zorunda kalsaydın, ne kadar dayanırdın?",
+   "baslangic_ani": "Kapalı bir otağın önünde nöbet, içeride tek bir mum",
+   "bitis_ani": "Belgrad yakınında ordu ölüm haberini duyuyor. Seri burada kapanıyor.",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "az_bilinen",
+   "structure": "az_bilinen_detay",
+   "palette": "teal_gece",
+   "mood": "huzun"
+  },
+  {
+   "date": "2026-12-13",
    "series_id": "barbaros-preveze",
    "series_title": "Barbaros ve Preveze",
    "parts": 2,
@@ -585,7 +585,7 @@
    "mood": "gerilim"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "series_id": "barbaros-preveze",
    "series_title": "Barbaros ve Preveze",
    "parts": 2,
@@ -608,7 +608,7 @@
    "mood": "destan"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "slot": "1",
    "series_id": "murad-varna",
    "series_title": "II. Murad Tahta Dönüyor",
@@ -631,7 +631,7 @@
    "mood": "destan"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "slot": "1p2",
    "series_id": "murad-varna",
    "series_title": "II. Murad Tahta Dönüyor",
@@ -654,7 +654,7 @@
    "mood": "destan"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "slot": "1",
    "series_id": "kosova-1389",
    "series_title": "Kosova: Zaferin Bedeli",
@@ -677,7 +677,7 @@
    "mood": "destan"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "slot": "1p2",
    "series_id": "kosova-1389",
    "series_title": "Kosova: Zaferin Bedeli",
@@ -700,7 +700,7 @@
    "mood": "huzun"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "slot": "1",
    "series_id": "osman-rume-kuyusu",
    "series_title": "Hz. Osman ve Rume Kuyusu",
@@ -723,7 +723,7 @@
    "mood": "umut"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "slot": "1p2",
    "series_id": "osman-rume-kuyusu",
    "series_title": "Hz. Osman ve Rume Kuyusu",
