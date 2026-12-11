@@ -749,3 +749,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 07:27:04 bank: voiced 2026-12-13 slot1 (Biruni Dünyayı Ölçüyor 1/2)
 2026-12-11 07:28:40 flow edit: Giriş yeterli: zaman-yer (öğle, Nandana, ova, dağ), durum (ölçümler çölde günlerce yürüyerek yapılıyor), kahraman (Biruni) ve merak cümlesi var. Yapı korunuyor.; Uzunluk: toplam ~172 kelime, sınır 170. 3., 6. ve 8. sahneler kısaltıldı; yeni toplam ~155 kelime.; Yeni bilgi: 'bir derecenin yarısından 
 2026-12-11 07:29:49 bank: voiced 2026-12-13 slot1p2 (Biruni Dünyayı Ölçüyor 2/2)
+2026-12-11 09:22:28 youtube upload failed 2026-12-09-2b (try 5): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
