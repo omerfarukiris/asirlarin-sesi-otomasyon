@@ -52,7 +52,7 @@ def videos_left(today=None):
 def omni_allowed(part=1, today=None, slot="2"):
     """Live scene: one a day (owner, 6 Dec 2026: two series a day, "canlı sahneleri biraz azalt") -
     only in part 1 of the 20:00 series, and only while a week of images stays paid for."""
-    if part != 1 or str(slot).split("p")[0] != "2":
+    if part != 1 or str(slot).split("p")[0] != "1":   # 11 Dec 2026: one series a day (block "1", 19:00)
         return False
     c = cfg()
     spare = gemini_left() - c["reserve_usd"] - 7 * c["videos_per_day"] * c["image_cost_per_video"]

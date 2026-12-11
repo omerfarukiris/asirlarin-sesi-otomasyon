@@ -154,3 +154,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Kayıt `data/hikaye.json` (media_id olan kazanır, çift paylaşım yok), en fazla 3 deneme. `publish/instagram.start_story`.
 - **Zincir (11 Ara 2026):** GitHub ek cron'ları da çalıştırmadı; 10 Ara 20:00 Kanuni (Mac'e bırakılmıştı) hiç çıkmadı. Artık bekçi bir sonraki en yakın yayının bekçisini 26 saat öncesine kadar kurar; uzaktaysa ~5 saat uyur ve kendini yeni çalıştırmaya devreder (`BEKCI_ZINCIR_SAAT`). Aynı anda tek bekçi. Cron sadece zincir koparsa yedek.
 
+## GÜNDE TEK SERİ, 19:00 (11 Ara 2026, kullanıcı)
+- "Günde 1 seri paylaş; hiç bilinmedik sahabeler yapınca kimse izlemiyor, bilindik kişiler yap; Alparslan'da iyi etkileşim aldık, Türk komutanlarını, Osmanlı padişahlarını yükle; saatini de iyi seç."
+- Bölüm başı ortalama izlenme (11 Ara): Alparslan 6.200, Tarık 1.800, Yavuz 1.600, Regaip 1.300, az bilinen sahabeler 700–1.100, Ebu Hanife 32 (!).
+- `config.SLOTS["1"] = "19:00"` (rakip analizi: en güçlü ve tutarlı saat 19:00), `ANA_BLOK = "1"`, `AKTIF_BLOKLAR = ("1",)`. Blok "2" (20:00) sadece eski kayıtlar için duruyor; yeni plan oraya konmaz. Canlı Omni sahnesi artık blok 1'in 1. bölümünde.
+- Stratejist: ~%70 Türk komutanları/hükümdarları ve Osmanlı padişahları, ~%30 herkesin bildiği büyük isimler (dört halife, Hz. Hamza, Halid bin Velid, Selahaddin…); az bilinen sahabe/kahraman yok.
+- 12–15 Ara yeniden düzenlendi: 12 Barbaros ve Preveze, 13 II. Murad, 14 Kosova, 15 Hz. Osman ve Rume Kuyusu. Biruni, Talas, Nesibe Hatun, Uluğ Bey serileri `iptal` (az bilinen). Run klasörleri ve kuyruk kayıtları (kimlikler aynı) taşındı.
+

@@ -11,7 +11,11 @@ ASSETS = ROOT / "assets"
 SECRETS_DIR = Path.home() / ".config" / "huzur-notlar"
 
 TZ = "Europe/Istanbul"
-SLOTS = {"1": "16:00", "2": "20:00"}          # publish times (TR); 10 Dec 2026: 12:00 -> 16:00 (rival analysis)
+SLOTS = {"1": "19:00", "2": "20:00"}          # publish times (TR)
+# 11 Dec 2026, owner: ONE series a day, at 19:00 (rival analysis: 19:00 is the strongest, most consistent hour).
+# Block "2" stays only so older queue items keep a time; nothing new is planned there.
+ANA_BLOK = "1"
+AKTIF_BLOKLAR = ("1",)
 
 
 def block(slot) -> str:

@@ -70,7 +70,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
     upcoming = sorted({s["series_title"] for s in existing if s["date"] >= now().date().isoformat()})
     task = json.dumps({
         "start_date": start.isoformat(),
-        "dates": [(start + dt.timedelta(d)).isoformat() for d in range(4)],  # 2 series/day ≈ 18 videos
+        "dates": [(start + dt.timedelta(d)).isoformat() for d in range(4)],  # 1 series/day (11 Dec 2026)
         "insights": load_json(INSIGHTS, {}).get("summary", []),
         "history": hist, "open_series": open_series,
         "already_planned_not_published": upcoming,
@@ -1025,6 +1025,9 @@ def bekci_kur():
             at = _slot_dt(d, blk)
             if not (t < at <= t + dt.timedelta(hours=BEKCI_ZINCIR_SAAT)):
                 continue
+            from config import AKTIF_BLOKLAR
+            if blk not in AKTIF_BLOKLAR and not _bekci_ogeleri(d, blk):
+                continue   # an old block with nothing in it
             k = f"bekci-{d.isoformat()}-{blk}"
             st = load_json(STATE, {})
             if st.get(k):
