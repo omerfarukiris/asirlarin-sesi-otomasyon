@@ -886,6 +886,16 @@ def _bekci_ogeleri(date, blk):
                    and i["state"] in ("approved", "sent", "produced")), key=lambda i: int(i.get("part") or 1))
 
 
+IS_SURESI = dt.timedelta(hours=5, minutes=10)   # GitHub kills a job at 6 h (our timeout 350 min): hand over before
+
+
+def _devret(komut, arg):
+    """Start a fresh run of the same watcher (same concurrency group: it waits until this one ends)."""
+    r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", f"komut={komut}", "-f", f"arg={arg}"],
+                       cwd=ROOT, capture_output=True, text=True)
+    log(f"{komut} devretti ({arg})" if r.returncode == 0 else f"{komut} devredemedi: {r.stderr[-200:]}")
+
+
 def on_yukle(item_id):
     """Upload one approved video to Instagram now and keep the container for the publish minute."""
     from publish import instagram
@@ -916,7 +926,7 @@ def bekle(arg):
     log(f"bekçi başladı: {date_s} {SLOTS[blk]}")
     # far away (e.g. tomorrow 16:00 after tonight's 20:00): sleep up to ~5 h, then hand over to a fresh run
     # (GitHub stops a job after 6 h, and its own cron triggers mostly never come; 11 Dec 2026)
-    bitis = now() + dt.timedelta(hours=5)
+    bitis = now() + IS_SURESI
     while at - now() > dt.timedelta(hours=BEKCI_ILERI_SAAT):
         if now() >= bitis:
             r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle", "-f", f"arg={arg}"],
@@ -953,6 +963,11 @@ def bekle(arg):
             if not [i for i in _bekci_ogeleri(date, blk) if i["state"] == "approved"]:
                 yayinlandi = True
                 break
+        if now() >= bitis:   # still waiting / retrying when the job is about to be killed
+            _uretim_yaz(key, uretiliyor_at=now().isoformat())
+            _veri("push")
+            _devret("bekle", arg)
+            return
         gap = (at - now()).total_seconds()
         time.sleep(300 if gap > 300 else max(20, gap) if gap > 0 else 180)
     _veri("pull")
@@ -970,7 +985,7 @@ def zamanli(arg):
     at = dt.datetime.fromisoformat(when).replace(tzinfo=TZI)
     os.environ["HUZUR_BEKCI"] = "zamanli"
     log(f"zamanlı yayın bekliyor: {ids} {at:%d.%m %H:%M}")
-    bitis = now() + dt.timedelta(hours=5)
+    bitis = now() + IS_SURESI
     while at - now() > dt.timedelta(hours=BEKCI_ILERI_SAAT):   # GitHub stops a job after 6 h: hand over
         if now() >= bitis:
             subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=zamanli", "-f", f"arg={arg}"],
@@ -979,6 +994,9 @@ def zamanli(arg):
             return
         time.sleep(600)
     while now() < at - dt.timedelta(minutes=BEKCI_ONCE_DK):
+        if now() >= bitis:
+            _devret("zamanli", arg)
+            return
         time.sleep(min(300, max(20, (at - dt.timedelta(minutes=BEKCI_ONCE_DK) - now()).total_seconds())))
     _veri("pull")
     for iid in ids:
@@ -989,6 +1007,9 @@ def zamanli(arg):
             log(f"zamanlı: {iid} önceden yüklenemedi: {redact(str(e))[:200]}")
     _veri("push")
     while now() < at:
+        if now() >= bitis:
+            _devret("zamanli", arg)
+            return
         time.sleep(min(60, max(5, (at - now()).total_seconds())))
     son = at + dt.timedelta(minutes=90)
     for iid in ids:
