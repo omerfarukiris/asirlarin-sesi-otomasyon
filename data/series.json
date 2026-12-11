@@ -221,7 +221,11 @@
   "title": "Biruni Dünyayı Ölçüyor",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Özgür bir âlim, bir sultanın sarayında nasıl dünyayı ölçmeye kadar gitti? 1017'de bir gece Gazneli Mahmud'un ordusu Harezm'e girer. Âlimleri hazine gibi gören sultan onları sarayında istemektedir; İbn Sina gibi bazıları kaçmış, Biruni kalmıştır. Şehir düşünce Biruni öteki âlimlerle sultanın başkentine götürülür; esir mi, saray âlimi mi olarak gittiği tartışmalıdır. Çalışmayı bırakmaz, sultanın Hindistan seferine katılır, Hint bilginlerini anlamak için Sanskritçe öğrenir ve notlarından Kitâbü'l-Hind'i yazar. Bölüm, yanında ölçü aletleriyle yolu dağ başındaki bir kaleye düşen Biruni'nin o dağın tepesinde neyi ölçeceği sorusuyla biter.",
+   "2": "Ana soru: Bir adam tek başına, bir dağın tepesinden Dünya'nın büyüklüğünü nasıl ölçtü? Bir öğle vakti, Gazneli sarayından gelen Biruni Nandana kalesinin önünde, ovanın kenarındaki tek bir dağa bakıyor. İki asır önce Dünya'yı ölçmek için ekipler çölde günlerce yürümüştü; Biruni'nin ise yalnızca bir usturlabı var. Önce ovadaki iki noktadan bakarak dağın yüksekliğini hesaplıyor. Sonra zirveye çıkıyor ve ufkun ne kadar aşağıda kaldığını usturlapla ölçüyor. İki sayıyı üçgen hesabıyla birleştirip Dünya'nın yarıçapını yaklaşık 6.340 km buluyor (bugün 6.371 km) ve bunu el-Kânûnü'l-Mes'ûdî'ye yazıyor. Seri, çölde günlerce yürüyen ekiplerle tek bir dağa tırmanan âlimin karşıtlığıyla kapanıyor. Ölçümün yılı kesin olmadığı için tarih verilmedi. Kilometre değeri Arap mili çevirisine bağlı olduğu için 'yaklaşık' dendi ve sayı kartı kullanılmadı. Açının derece değeri planda olmadığı için anlatılmadı."
+  }
  },
  "murad-varna": {
   "id": "murad-varna",

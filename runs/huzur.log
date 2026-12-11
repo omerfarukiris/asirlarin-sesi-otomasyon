@@ -744,3 +744,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 06:55:28 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-11 06:56:15 canlı resim: 8 sahne, 2 kervan/gemi
 2026-12-11 07:22:34 sent for approval: 2026-12-12-2p2
+2026-12-11 07:23:41 youtube upload failed 2026-12-09-2b (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2', '--clobber']' returned non-zero exit status 1.
+2026-12-11 07:25:51 flow edit: Toplam yaklaşık 174 kelime, sınır 170. Cümleler kısaltıldı, yaklaşık 165 kelimeye indi.; Giriş: kahraman ancak 3. sahnede tanıtılıyor. Bu kabul edilebilir, çünkü 1–3. sahneler zaman-yer → durum → kahraman sırasıyla sakin bir giriş kuruyor. Sadece 1. sahnedeki zaman-yer cümlesi 'bir gecesi' diye görü
+2026-12-11 07:27:04 bank: voiced 2026-12-13 slot1 (Biruni Dünyayı Ölçüyor 1/2)
+2026-12-11 07:28:40 flow edit: Giriş yeterli: zaman-yer (öğle, Nandana, ova, dağ), durum (ölçümler çölde günlerce yürüyerek yapılıyor), kahraman (Biruni) ve merak cümlesi var. Yapı korunuyor.; Uzunluk: toplam ~172 kelime, sınır 170. 3., 6. ve 8. sahneler kısaltıldı; yeni toplam ~155 kelime.; Yeni bilgi: 'bir derecenin yarısından 
+2026-12-11 07:29:49 bank: voiced 2026-12-13 slot1p2 (Biruni Dünyayı Ölçüyor 2/2)
