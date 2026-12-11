@@ -1,137 +1,17 @@
 {
- "title": "KENDİ KUYUSUNA SUSADI",
+ "title": "RÜZGÂR DURUNCA",
  "badge": "BÖLÜM 2/2",
  "hook_type": "celiski",
  "structure": "karar_ani",
- "palette": "teal_gece",
- "mood": "huzun",
+ "palette": "kizil_savas",
+ "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] Medine, hicretin otuz beşinci yılı. Gece çökmüş, dar sokakta meşaleler yanıyor. Bir evin kapısında kalabalık bekliyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, 7th-century Medina at night, deep teal and dark blue palette with warm torchlight accents. A modest two-story mud-brick house with a heavy wooden gate and a small lattice window on the upper floor. In front of the gate, a crowd of robed men holding spears and torches, all seen from behind, faces not visible. Palm trees silhouetted against a starry teal sky, thin mist along the dusty street, flat-roofed houses in the distance. Wide shot, slightly low angle toward the gate. No text, no writing, no flags.",
+   "narration": "[calm] Yirmi sekiz Eylül sabahı, Preveze açıkları. Deniz cam gibi parlıyor. Haçlı amirali Andrea Doria'nın dev yelkenlileri ufka dağılmış, ağır ağır ilerliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, wide aerial view of a calm glassy sea at early morning off a rocky Greek coastline, a large 16th-century Christian war fleet of tall multi-masted galleons and carracks scattered loosely across the horizon, sails half-filled, deep crimson and burnt orange sky reflecting on still water, thin haze, small distant Ottoman galleys with long oars emerging from a narrow bay mouth on the left, detailed rigging, cannons ports, wooden hulls, no text, no writing on flags, kizil palette of crimson, ember orange, dark teal water",
    "motion": "push_in",
    "focus": [
-    0.5,
-    0.55
-   ],
-   "fx": [
-    "mist",
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "meşaleler"
-   ],
-   "headline": "MEDİNE | KAPIDA KALABALIK",
-   "accent": "red"
-  },
-  {
-   "narration": "Bu ev, on iki yıldır halife olan Hz. Osman'ın evi. Uzak şehirlerden gelen gruplar onun valilerinden şikâyetçi. Şimdi ellerinde silahlarla halifenin evini kuşatıyorlar.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.45,
-    0.6
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "kuşatıyorlar"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kuşatanlar bir karar veriyor: Eve su girmeyecek. Yıllar önce bütün şehre parasız su açan adam, şimdi kendi evinde susuz. Bu iyilik nasıl unutuldu?",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, interior of a simple upper room in a 7th-century Medina house at night, deep teal shadows with warm amber lamplight. In the foreground on the floor, an empty clay water jug tipped on its side and a dry wooden cup. A small oil lamp glows beside an open Quran resting on a carved wooden stand, no visible writing. In the background, a dignified robed man in a white turban stands at an open wooden lattice window, seen from behind, face not visible, looking down at faint torchlight of a crowd outside. Medium-wide shot, calm and somber atmosphere. No text, no letters.",
-   "motion": "drift",
-   "focus": [
-    0.3,
-    0.75
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.55,
-     0.6
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "vurgu": [
-    "susuz"
-   ],
-   "headline": "HALİFE | SUSUZ",
-   "accent": "red"
-  },
-  {
-   "narration": "Hz. Osman evin üst katına çıkıyor. Pencereden aşağıdaki kalabalığa sesleniyor. Rume kuyusunu kimin satın aldığını onlara soruyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.7,
-    0.35
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.55,
-     0.6
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s3.png",
-   "vurgu": [
-    "Rume kuyusunu"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Sözünün özü şu: O kuyuyu kendi malımla alıp herkese açtım. [pause] Bugün ise suyundan içmeyi bana yasaklıyorsunuz. Kalabalıktan bazıları bunu doğruluyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.6,
-    0.7
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "yasaklıyorsunuz"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Evin içinde onu savunmak isteyen sahabeler var. Hz. Osman onları geri çeviriyor. Kendisi için Müslüman kanı dökülsün istemiyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
+    0.55,
     0.45
    ],
    "fx": [
@@ -142,44 +22,146 @@
    "veo_prompt": "",
    "image": "s1.png",
    "vurgu": [
-    "kanı"
+    "Preveze"
+   ],
+   "headline": "1538 | PREVEZE AÇIKLARI",
+   "accent": "gold"
+  },
+  {
+   "narration": "O günlerde denizde iki tür savaş gemisi var. Yelkenli rüzgârla gider, kadırga ise kürekle. Barbaros kadırgalarıyla açıkta bekliyor. Gözü düşmanın yelkenlerinde.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.2,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kürekle"
    ],
    "headline": "",
    "accent": "gold"
   },
   {
-   "narration": "Kuşatma sürüyor ve sonunda saldırganlar içeri giriyor. Rivayete göre o gün oruçlu ve Kur'an okuyor. [pause] Hz. Osman, kendi evinde şehit ediliyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_left",
+   "narration": "Öğleye doğru rüzgâr birden kesiliyor. [pause] Yelkenler boş bez gibi direklerden sarkıyor. Doria'nın en büyük gemileri olduğu yerde çakılıp kalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a huge 16th-century European galleon completely becalmed on a mirror-flat sea at noon, enormous sails hanging slack and limp from tall masts, flags drooping, heavy wooden hull with rows of cannon ports, tiny sailors seen from far away on deck, other motionless galleons scattered behind, hot hazy crimson and amber sky, still reflections on dark teal water, no text, no writing on flags",
+   "motion": "pull_out",
    "focus": [
-    0.55,
-    0.62
+    0.5,
+    0.35
    ],
    "fx": [
-    "candle"
+    "dust"
    ],
-   "lights": [
-    [
-     0.55,
-     0.6
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
    "image": "s3.png",
    "vurgu": [
-    "şehit"
+    "rüzgâr",
+    "kesiliyor"
    ],
-   "headline": "KENDİ EVİNDE | ŞEHİT",
+   "headline": "RÜZGÂR | BİRDEN KESİLİYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kadırgaların ise rüzgâra ihtiyacı yok. Barbaros kürek emrini veriyor. Yüzlerce kürek aynı anda suya iniyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "ihtiyacı yok"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[excited] Kadırgalar hareketsiz yelkenlileri tek tek kuşatıyor. Dev gemi dönemiyor, toplarını çeviremiyor. Kürekliler istedikleri yerden yaklaşıp vuruyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dramatic naval battle at afternoon, several sleek Ottoman galleys with long rows of oars and red banners without any writing surrounding a single massive becalmed galleon, cannon smoke billowing, flashes of fire, splashing oars, an Ottoman admiral with a white turban and red kaftan seen from behind standing at the prow of the nearest galley pointing forward, face not visible, crimson smoke-filled sky, embers in the air, dark teal water, no text",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "kuşatıyor"
+   ],
+   "headline": "",
    "accent": "red"
   },
   {
-   "narration": "[sad] Kuşatanlar ona suyu yasakladı. Onun vakfettiği kuyu ise kimseye kapanmadı. Rume kuyusu bugün hâlâ Medine'de duruyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, an old stone well in a quiet palm grove at dawn, soft teal sky turning pale gold at the horizon. Clear water glimmers inside the well, a wooden pulley and rope above it, a simple clay bucket resting on the stone rim with droplets of water. Date palms around, gentle morning mist over the ground, peaceful and timeless mood. No people. Medium shot, eye level. No text, no writing.",
-   "motion": "rise",
+   "narration": "Doria gemilerine yardım göndermek istiyor. Ama rüzgâr yokken yardım da yetişemiyor. Akşama doğru bazı gemiler ele geçiyor, bazıları batıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
-    0.5,
+    0.7,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Karanlık çöküyor. Rivayete göre Doria, görülmemek için gemilerinin fenerlerini söndürtüyor. Kalan donanmasını sessizce geri çekiyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "fenerlerini"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[calm] Sabah körfezde yalnızca Osmanlı sancakları dalgalanıyor. Kaynaklara göre Barbaros tek gemi bile kaybetmiyor. Daha büyük donanmayı, rüzgârın durduğu anı bekleyen kadırgalar yeniyor. Akdeniz uzun yıllar Osmanlı'nın denizi oluyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.2,
     0.55
    ],
    "fx": [
@@ -188,33 +170,30 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png",
+   "image": "s1.png",
    "vurgu": [
-    "hâlâ"
+    "tek gemi"
    ],
-   "headline": "",
+   "headline": "TEK GEMİ | KAYBETMİYOR",
    "accent": "gold"
   }
  ],
- "caption": "Herkese parasız su veren adam, kendi evinde neden susuz kaldı?\n\nHz. Osman, halifeliğinin son yılında Medine'deki evinde kuşatıldı ve eve su sokulmadı. Üst kattan kalabalığa seslenip Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlattı. Onu savunmak isteyenleri kan dökülmesin diye geri çevirdi ve hicretin otuz beşinci yılında evinde şehit edildi. Vakfettiği kuyu bugün hâlâ Medine'de duruyor.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Sahabe #İslamTarihi #Medine #Vakıf #AsırlarınSesi",
+ "caption": "Sayıca çok daha büyük bir donanma, rüzgâr durduğu için nasıl yenildi?\n\n28 Eylül 1538'de Preveze açıklarında rüzgâr kesilince Andrea Doria'nın büyük yelkenlileri hareketsiz kaldı. Barbaros Hayreddin Paşa'nın kürekli kadırgaları onları tek tek kuşattı. Haçlı donanması gece çekildi ve Akdeniz'de Osmanlı üstünlüğü uzun yıllar sürdü.\n\nSeri: Barbaros ve Preveze — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Preveze #BarbarosHayreddinPaşa #OsmanlıDonanması #Akdeniz #OsmanlıTarihi #DenizSavaşı #İslamTarihi",
  "sources": [
-  "Tirmizî, Menâkıb (Hz. Osman'ın kuşatmada Rume kuyusunu hatırlatması)",
-  "Nesâî, Ahbâs (Rume kuyusu rivayeti)",
-  "İbn Sa'd, et-Tabakâtü'l-kübrâ, Osman b. Affân bölümü",
-  "TDV İslâm Ansiklopedisi, 'Osman' maddesi"
+  "TDV İslâm Ansiklopedisi, \"Preveze Deniz Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Barbaros Hayreddin Paşa\" maddesi",
+  "Kâtib Çelebi, Tuhfetü'l-kibâr fî esfâri'l-bihâr"
  ],
- "summary": "Ana soru: Herkese su veren adam kendi evinde neden susuz kaldı? Hicretin otuz beşinci yılında Medine'de, on iki yıldır halife olan Hz. Osman'ın evi, valilerinden şikâyetçi olan ve uzak şehirlerden gelen gruplarca kuşatılıyor. Kuşatanlar eve su girmesini engelliyor. Hz. Osman üst kattan, Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlatıyor; kalabalıktan bazıları bunu doğruluyor. Kan dökülmesin diye onu savunmak isteyen sahabeleri geri çeviriyor. Rivayete göre oruçlu ve Kur'an okurken evinde şehit ediliyor. Kuyu ise kimseye kapanmadı, bugün hâlâ Medine'de duruyor. Kuşatanların kimliğine ve fitnenin siyasi ayrıntılarına bilerek girilmedi. Konuşma birebir alıntı olarak değil, sözün özü olarak aktarıldı. Seri burada kapanıyor.",
+ "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor.",
  "_factcheck": {
-  "changes": [
-   "Sahne 8: 'Rume kuyusu bugün hâlâ vakıf olarak duruyor.' → 'Rume kuyusu bugün hâlâ Medine'de duruyor.' Kuyunun bugün de vakıf olarak işletildiği bilgisi yaygın ama güvenilir kaynakta net değil. Kesin olan, kuyunun Medine'de hâlâ durduğu.",
-   "Caption: 'Vakfettiği kuyu bugün hâlâ vakıf.' → 'Vakfettiği kuyu bugün hâlâ Medine'de duruyor.' (aynı sebeple)",
-   "Summary: son bilgi aynı şekilde düzeltildi.",
-   "Diğer bilgiler kontrol edildi, değişiklik gerekmedi: Hz. Osman 23/644'te halife oldu, 35/656'da şehit edildi (yaklaşık 12 yıl). Kuşatmada eve su sokulmadı. Üst kattan Rume kuyusunu hatırlattı (Tirmizî, Menâkıb; Nesâî, Ahbâs). Onu savunmak isteyenleri geri çevirdi. Oruçlu olması ve Kur'an okuması 'rivayete göre' diye verilmiş, doğru.",
-   "Teknik kontroller tamam, değişiklik gerekmedi: anlatım yaklaşık 156 kelime. Tek isimli kişi var. İlk cümle 5 kelime ve zamanı/yeri veriyor. Bölüm 2 olduğu için veo yok. Yeni resim 3 tane (sahne 1, 3, 8). Reuse sahneleri öncekilere bağlı ve close_* hareketli. Başlık 21 karakter. Erkek sahabe 'seen from behind, face not visible' ile çizilmiş. Kalabalığın yüzü görünmüyor. Konuşma tırnaksız, 'sözünün özü' olarak aktarılmış. Seri son bölüm, kapanış doğru."
-  ],
-  "sources": []
+  "changes": [],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/preveze-deniz-savasi",
+   "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa",
+   "https://www.britannica.com/event/Battle-of-Preveza"
+  ]
  },
- "_plan_key": "osman-rume-kuyusu-2",
+ "_plan_key": "barbaros-preveze-2",
  "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }
