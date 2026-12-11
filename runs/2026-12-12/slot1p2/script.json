@@ -20,7 +20,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "meşaleler"
+   ],
+   "headline": "MEDİNE | KAPIDA KALABALIK",
+   "accent": "red"
   },
   {
    "narration": "Bu ev, on iki yıldır halife olan Hz. Osman'ın evi. Uzak şehirlerden gelen gruplar onun valilerinden şikâyetçi. Şimdi ellerinde silahlarla halifenin evini kuşatıyorlar.",
@@ -36,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kuşatıyorlar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kuşatanlar bir karar veriyor: Eve su girmeyecek. Yıllar önce bütün şehre parasız su açan adam, şimdi kendi evinde susuz. Bu iyilik nasıl unutuldu?",
@@ -56,7 +68,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "susuz"
+   ],
+   "headline": "HALİFE | SUSUZ",
+   "accent": "red"
   },
   {
    "narration": "Hz. Osman evin üst katına çıkıyor. Pencereden aşağıdaki kalabalığa sesleniyor. Rume kuyusunu kimin satın aldığını onlara soruyor.",
@@ -77,7 +95,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Rume kuyusunu"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sözünün özü şu: O kuyuyu kendi malımla alıp herkese açtım. [pause] Bugün ise suyundan içmeyi bana yasaklıyorsunuz. Kalabalıktan bazıları bunu doğruluyor.",
@@ -93,7 +117,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yasaklıyorsunuz"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Evin içinde onu savunmak isteyen sahabeler var. Hz. Osman onları geri çeviriyor. Kendisi için Müslüman kanı dökülsün istemiyor.",
@@ -109,7 +139,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kanı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kuşatma sürüyor ve sonunda saldırganlar içeri giriyor. Rivayete göre o gün oruçlu ve Kur'an okuyor. [pause] Hz. Osman, kendi evinde şehit ediliyor.",
@@ -130,7 +166,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "şehit"
+   ],
+   "headline": "KENDİ EVİNDE | ŞEHİT",
+   "accent": "red"
   },
   {
    "narration": "[sad] Kuşatanlar ona suyu yasakladı. Onun vakfettiği kuyu ise kimseye kapanmadı. Rume kuyusu bugün hâlâ Medine'de duruyor.",
@@ -145,7 +187,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "hâlâ"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Herkese parasız su veren adam, kendi evinde neden susuz kaldı?\n\nHz. Osman, halifeliğinin son yılında Medine'deki evinde kuşatıldı ve eve su sokulmadı. Üst kattan kalabalığa seslenip Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlattı. Onu savunmak isteyenleri kan dökülmesin diye geri çevirdi ve hicretin otuz beşinci yılında evinde şehit edildi. Vakfettiği kuyu bugün hâlâ Medine'de duruyor.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Sahabe #İslamTarihi #Medine #Vakıf #AsırlarınSesi",

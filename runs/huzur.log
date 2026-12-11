@@ -730,3 +730,8 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 05:39:25 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-11 05:40:10 canlı resim: 6 sahne, 1 kervan/gemi
 2026-12-11 06:02:07 sent for approval: 2026-12-12-1
+2026-12-11 06:02:10 produce 2026-12-12 slot1p2: Hz. Osman ve Rume Kuyusu 2/2
+2026-12-11 06:02:10 reusing existing script
+2026-12-11 06:02:31 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-11 06:03:02 canlı resim: 8 sahne, 0 kervan/gemi
+2026-12-11 06:25:46 sent for approval: 2026-12-12-1p2

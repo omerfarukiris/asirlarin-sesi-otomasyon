@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-12-1p2",
+ "date": "2026-12-12",
+ "slot": "1p2",
+ "publish_at": "2026-12-12 16:00",
+ "slot_label": "12.12 16:00",
+ "title": "Hz. Osman ve Rume Kuyusu 2/2",
+ "series_id": "osman-rume-kuyusu",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-12/slot1p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nHerkese parasız su veren adam, kendi evinde neden susuz kaldı?\n\nHz. Osman, halifeliğinin son yılında Medine'deki evinde kuşatıldı ve eve su sokulmadı. Üst kattan kalabalığa seslenip Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlattı. Onu savunmak isteyenleri kan dökülmesin diye geri çevirdi ve hicretin otuz beşinci yılında evinde şehit edildi. Vakfettiği kuyu bugün hâlâ Medine'de duruyor.\n\nSeri: Hz. Osman ve Rume Kuyusu — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#HzOsman #RumeKuyusu #Sahabe #İslamTarihi #Medine #Vakıf #AsırlarınSesi",
+ "music": {
+  "audio_id": "718752731950127",
+  "title": "Warrior – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "kudüm"
+   ],
+   "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+  },
+  "start": 79.1,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 21.67
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 60.9
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 70.41
+   }
+  ],
+  "amb": "nehir.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 81.8,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-12",
+  "slot": "1p2",
+  "series_id": "osman-rume-kuyusu",
+  "series_title": "Hz. Osman ve Rume Kuyusu",
+  "part": 2,
+  "parts": 2,
+  "topic": "Medine, 656 (h. 35): Halife Osman evinde kuşatılıyor ve kendi vakfettiği kuyunun suyundan içmesi engelleniyor.",
+  "ana_soru": "Herkese su veren adam kendi evinde neden susuz kaldı?",
+  "beats": "1) Yıllar geçmiş, Osman artık halife. Valilerinden şikâyetçi gruplar Medine'ye gelip evini kuşatıyor. 2) Kuşatanlar eve su girmesini engelliyor. 3) Osman evin üst katından kalabalığa sesleniyor: Rume'yi kimin satın aldığını hatırlatıyor ve şimdi onun suyunu kendisine yasakladıklarını söylüyor. Kalabalıktaki bazıları bunu doğruluyor. 4) Karar: Sahabeden savunmak isteyenler var, ama Osman Müslüman kanı dökülmesin diye onları geri çeviriyor. 5) Sonuç: Kuşatma sürüyor ve Osman evinde Kur'an okurken şehit ediliyor (rivayete göre oruçluydu). Kuyu ise bugüne kadar vakıf olarak kalıyor. Seri burada kapanıyor.",
+  "baglam": "Osman on iki yıl halifelik yaptı. Son yıllarında bazı valilerine karşı çıkan gruplar Mısır, Kûfe ve Basra'dan Medine'ye geldi.",
+  "quote": "Osman'ın kuşatmada Rume kuyusunu hatırlatan konuşması Tirmizî'de (Menâkıb) geçer. Ayrıntılı kelimeler uydurulmaz, sözün özü aktarılır.",
+  "kesin_rivayet": "Kesin: kuşatma, Osman'ın kuyuyu hatırlatması (Tirmizî), şehadeti (h. 35). Rivayet: oruçlu olması, şehit edilirken Kur'an okuduğu ayet. Katillerin kimliği ve fitnenin siyasi ayrıntıları tartışmalı; bunlara girilmez, taraf tutulmaz.",
+  "question": "İyiliği unutturan şey ne olabilir?",
+  "baslangic_ani": "Kuyunun vakfedilmesinden yıllar sonra: Halifenin evinin kapısında kalabalık var, içeriye su girmiyor.",
+  "bitis_ani": "Halife şehit oluyor; kuyu bugün hâlâ akıyor. Seri burada kapanıyor.",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "celiski",
+  "structure": "sondan_basla",
+  "palette": "teal_gece",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzun",
+  "title": "KENDİ KUYUSUNA SUSADI",
+  "summary": "Ana soru: Herkese su veren adam kendi evinde neden susuz kaldı? Hicretin otuz beşinci yılında Medine'de, on iki yıldır halife olan Hz. Osman'ın evi, valilerinden şikâyetçi olan ve uzak şehirlerden gelen gruplarca kuşatılıyor. Kuşatanlar eve su girmesini engelliyor. Hz. Osman üst kattan, Rume kuyusunu kendi malıyla alıp herkese açtığını hatırlatıyor; kalabalıktan bazıları bunu doğruluyor. Kan dökülmesin diye onu savunmak isteyen sahabeleri geri çeviriyor. Rivayete göre oruçlu ve Kur'an okurken evinde şehit ediliyor. Kuyu ise kimseye kapanmadı, bugün hâlâ Medine'de duruyor. Kuşatanların kimliğine ve fitnenin siyasi ayrıntılarına bilerek girilmedi. Konuşma birebir alıntı olarak değil, sözün özü olarak aktarıldı. Seri burada kapanıyor."
+ },
+ "video_asset": "2026-12-12-1p2.mp4",
+ "images_asset": "2026-12-12-1p2_gorseller.tar",
+ "tg_message_id": 223
+}
