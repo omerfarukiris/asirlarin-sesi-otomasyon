@@ -882,3 +882,5 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-12 19:00:42 published 2026-12-10-2p2 -> https://www.instagram.com/reel/Dg2owNFCq_s/
 2026-12-12 19:01:06 bekçi bitti: 2026-12-12 19:00 (yayınlandı)
 2026-12-12 19:01:09 bekçi kuruldu: 2026-12-13 19:00
+2026-12-12 23:45:14 publish slot1: nothing approved
+2026-12-12 23:45:14 publish slot2: nothing approved
