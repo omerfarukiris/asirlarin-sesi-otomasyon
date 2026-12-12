@@ -843,3 +843,4 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-12 11:35:33 bekçi devretti: 2026-12-12 19:00
 2026-12-12 11:37:00 bekçi başladı: 2026-12-12 19:00
 2026-12-12 16:16:05 youtube upload failed 2026-12-09-2p2b (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.
+2026-12-12 16:47:17 bekle devretti (2026-12-12-1)
