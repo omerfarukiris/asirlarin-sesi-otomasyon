@@ -837,3 +837,5 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-11 20:01:13 bekçi kuruldu: 2026-12-12 16:00
 2026-12-11 20:02:43 bekçi başladı: 2026-12-12 19:00
 2026-12-12 01:12:45 bekçi devretti: 2026-12-12 19:00
+2026-12-12 01:14:08 bekçi başladı: 2026-12-12 19:00
+2026-12-12 06:24:10 bekçi devretti: 2026-12-12 19:00
