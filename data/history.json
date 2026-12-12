@@ -425,5 +425,37 @@
   "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
   "music_start": 0.0,
   "media_id": "17920051539470988"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "1",
+  "series_id": "kanuni-zigetvar",
+  "part": 1,
+  "title": "KİMSE BİLMEYECEK",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "music_id": "315821023972649",
+  "music_start": null,
+  "media_id": "18160031215478129"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "1p2",
+  "series_id": "kanuni-zigetvar",
+  "part": 2,
+  "title": "SULTANIN SIRRI",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "az_bilinen",
+  "structure": "az_bilinen_detay",
+  "palette": "teal_gece",
+  "mood": "huzun",
+  "music_id": "315821023972649",
+  "music_start": 77.6,
+  "media_id": "17898430026437521"
  }
 ]
