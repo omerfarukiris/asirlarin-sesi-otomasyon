@@ -457,5 +457,37 @@
   "music_id": "315821023972649",
   "music_start": 77.6,
   "media_id": "17898430026437521"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "1",
+  "series_id": "barbaros-preveze",
+  "part": 1,
+  "title": "KÖRFEZDEKİ SABIR",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "gerilim",
+  "music_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 57.0,
+  "media_id": "18006538991806605"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "1p2",
+  "series_id": "barbaros-preveze",
+  "part": 2,
+  "title": "RÜZGÂR DURUNCA",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 19.0,
+  "media_id": "17955315834084386"
  }
 ]
