@@ -37,7 +37,25 @@
   "hata": null,
   "yuklendi_at": "2026-12-12T11:00:23.027764+03:00"
  },
- "2026-12-07-1p2": {
+ "2026-12-10-1p2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-13T17:06:55.958168+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-13T17:36:55.958034+03:00"
+ },
+ "2026-12-10-1p3": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-12T11:00:39.042613+03:00",
+  "video_id": "FuQixOMJ9Ss",
+  "url": "https://youtube.com/shorts/FuQixOMJ9Ss",
+  "hata": null,
+  "yuklendi_at": "2026-12-12T11:00:39.042521+03:00"
+ },
+ "2026-12-07-2": {
   "deneme": 1,
   "yukleniyor_at": null,
   "eski": true,
