@@ -1009,6 +1009,17 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 31981,
     "ig_reels_video_view_total_time": 1055380
+   },
+   "72": {
+    "views": 45,
+    "reach": 25,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 29406,
+    "ig_reels_video_view_total_time": 1058626
    }
   },
   "17945104572384311": {
@@ -1054,6 +1065,17 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 23684,
     "ig_reels_video_view_total_time": 781603
+   },
+   "72": {
+    "views": 46,
+    "reach": 23,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 23929,
+    "ig_reels_video_view_total_time": 861468
    }
   },
   "18030788816923578": {
@@ -1099,6 +1121,17 @@
     "total_interactions": 64,
     "ig_reels_avg_watch_time": 13507,
     "ig_reels_video_view_total_time": 15871335
+   },
+   "72": {
+    "views": 1356,
+    "reach": 1155,
+    "likes": 48,
+    "comments": 1,
+    "shares": 7,
+    "saved": 4,
+    "total_interactions": 64,
+    "ig_reels_avg_watch_time": 13477,
+    "ig_reels_video_view_total_time": 15876316
    }
   },
   "18160031215478129": {
@@ -1133,6 +1166,17 @@
     "mood": "huzun",
     "title": "KİMSE BİLMEYECEK",
     "summary": "Ana soru: Kanuni son seferinde neyi göremedi? 1566'da Osmanlı ordusu Zigetvar kalesini kuşatıyor. Kırk altı yıldır tahtta olan yaşlı ve hasta Kanuni, on üçüncü seferinde. Komutan Zrinyi teslim olmuyor, kuşatma bir aydır sürüyor. Sultanın hastalığı ağırlaşıyor ve kale düşmeden bir iki gün önce otağında vefat ediyor; beklediği zaferi göremiyor. Veziriazam Sokullu Mehmed Paşa, haber yayılırsa ordunun dağılacağını bildiği için ölümü gizlemeye karar veriyor ve otağın perdesini kapatıyor. Bölüm, sırrın koca bir ordudan nasıl saklanacağı sorusuyla bitiyor."
+   },
+   "24": {
+    "views": 164,
+    "reach": 140,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 20024,
+    "ig_reels_video_view_total_time": 2883495
    }
   },
   "17898430026437521": {
@@ -1167,6 +1211,17 @@
     "mood": "huzun",
     "title": "SULTANIN SIRRI",
     "summary": "Ana soru: Bir sultanın ölümü haftalarca nasıl saklandı? Kanuni otağında ölü yatarken ordu hiçbir şey bilmiyor. Sokullu sırrı birkaç kişiyle paylaşıyor, kâtip Feridun Bey sultan adına fermanlar yazıyor ve Zigetvar sultanın adıyla alınıyor. Gizli bir ulakla haber alan Selim, İstanbul'da tahta oturup Belgrad'a, ordunun yoluna çıkıyor. Ölüm ancak Belgrad yakınında açıklanıyor ve ordu yasa bürünüyor. Gizleme süresi kaynaklarda farklı olduğu için 'haftalarca' denildi. Sultanın arabada oturur gibi taşınması rivayet olarak verildi."
+   },
+   "24": {
+    "views": 160,
+    "reach": 121,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 21536,
+    "ig_reels_video_view_total_time": 2842770
    }
   },
   "17983333556924940": {
@@ -1348,6 +1403,74 @@
     "ig_reels_avg_watch_time": 26626,
     "ig_reels_video_view_total_time": 1144935
    }
+  },
+  "18006538991806605": {
+   "title": "Barbaros ve Preveze 1/2",
+   "plan": {
+    "date": "2026-12-13",
+    "series_id": "barbaros-preveze",
+    "series_title": "Barbaros ve Preveze",
+    "parts": 2,
+    "category": "fetih",
+    "era": "Osmanlı",
+    "quote": "",
+    "slot": "1",
+    "part": 1,
+    "topic": "Preveze Körfezi, Eylül 1538: Andrea Doria'nın komutasındaki Haçlı donanması, sayıca çok daha az olan Barbaros'un gemilerini körfeze kıstırıyor",
+    "ana_soru": "Sayıca yarı yarıya az olan Osmanlı donanması körfezde neden beklemeyi seçti?",
+    "beats": "1) Papa, Venedik, İspanya ve diğerlerinin kurduğu Kutsal İttifak donanmasının Preveze önüne gelmesi → 2) Barbaros'un gemilerinin dar körfezin içinde olması → 3) Doria'nın karaya asker çıkarıp kaleyi alma denemesi ve bunun geri püskürtülmesi → 4) Osmanlı kaptanlarının karaya çıkıp savaşmak istemesi, Barbaros'un kıyıyı tutup açığa çıkmama kararı → 5) Doria'nın günlerce bekledikten sonra geri çekilmeye başlaması → 6) Barbaros'un 'şimdi' emri: gemiler körfezden çıkıyor",
+    "baglam": "Barbaros Hayreddin, Kanuni'nin kaptan-ı deryasıydı ve Akdeniz'in en tecrübeli denizcisiydi. Karşısındaki Andrea Doria da çağının en ünlü amiraliydi; iki usta ilk kez karşı karşıya geliyordu.",
+    "kesin_rivayet": "Kesin: Preveze Deniz Savaşı (28 Eylül 1538), Kutsal İttifak donanmasının Osmanlı'dan sayıca üstün olması, Barbaros ve Doria'nın komutanlığı (Kâtip Çelebi, Tuhfetü'l-Kibâr). Gemi sayıları kaynaklara göre değişir; kesin rakam verilmez, 'kat kat fazla' denir. Rivayet: savaş öncesi konuşmaların ayrıntıları.",
+    "question": "Doria geri çekilirken Barbaros neden peşine düştü?",
+    "baslangic_ani": "Dar bir körfezin ağzını kapatan yüzlerce yelken; sabah sisi, kıyıda bir kale",
+    "bitis_ani": "Osmanlı kadırgaları körfezden açık denize çıkıyor. Açık soru: rüzgâr kimden yana dönecek?",
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "teal_gece",
+    "mood": "gerilim"
+   },
+   "meta": {
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "teal_gece",
+    "mood": "gerilim",
+    "title": "KÖRFEZDEKİ SABIR",
+    "summary": "Ana soru: Sayıca çok daha az olan Osmanlı donanması körfezde neden beklemeyi seçti? Eylül 1538'de Andrea Doria komutasındaki Haçlı donanması Preveze körfezinin ağzını kapattı. Haçlıların karaya asker çıkarıp kaleyi alma denemesi Osmanlı kuvvetlerince püskürtüldü. Rivayete göre bazı Osmanlı kaptanları karada savaşmak istedi; Barbaros kıyıyı bırakmadı. Çünkü dar körfezde düşmanın büyük gemileri dönemeyecek ve kale toplarının altında kalacaktı; açık denizde ise sayı üstünlüğü onlara yarayacaktı. Günlerce bekleyen Doria körfeze giremeyip çekilmeye başlayınca Barbaros çıkış emri verdi. Bölüm, kadırgaların açık denize çıkmasıyla ve rüzgârın kimden yana döneceği sorusuyla biter."
+   }
+  },
+  "17955315834084386": {
+   "title": "Barbaros ve Preveze 2/2",
+   "plan": {
+    "date": "2026-12-13",
+    "series_id": "barbaros-preveze",
+    "series_title": "Barbaros ve Preveze",
+    "parts": 2,
+    "category": "fetih",
+    "era": "Osmanlı",
+    "quote": "",
+    "slot": "1p2",
+    "part": 2,
+    "topic": "Preveze, 28 Eylül 1538: Rüzgâr kesilince Doria'nın büyük yelkenlileri hareketsiz kalıyor; kürekli Osmanlı kadırgaları saldırıyor ve Haçlı donanması geri çekiliyor",
+    "ana_soru": "Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi?",
+    "beats": "1) Doria'nın donanmasının açıkta dağınık halde ilerlemesi → 2) Rüzgârın kesilmesi; büyük yelkenlilerin olduğu yerde kalması → 3) Osmanlı kadırgalarının kürekle yaklaşıp yelkenlileri tek tek kuşatması → 4) Doria'nın akşam karanlığında gemilerinin fenerlerini söndürüp çekilmesi → 5) Osmanlı'nın hiç gemi kaybetmemesi, düşman gemilerinin ele geçmesi ya da batması → 6) Zaferin ardından Akdeniz'de Osmanlı üstünlüğünün yerleşmesi",
+    "baglam": "Preveze'de beklemek bir kaçış değildi. Barbaros açık denizde, rüzgârın yelkenlilere değil kürekli kadırgalara yaradığı anı kolluyordu.",
+    "kesin_rivayet": "Kesin: Osmanlı zaferi, Doria'nın gece çekilmesi, savaşın Akdeniz'de Osmanlı üstünlüğünü pekiştirmesi. Kaynaklara göre değişen: ele geçirilen/batırılan gemi sayıları ('kaynaklara göre' denir). Rivayet: Doria'nın fenerleri söndürmesinin ayrıntısı.",
+    "question": "Senin hayatında da beklemenin bir hamle olduğu an oldu mu?",
+    "baslangic_ani": "Rüzgârsız, cam gibi bir deniz; hareketsiz duran dev yelkenliler",
+    "bitis_ani": "Gece, fenerleri sönmüş gemiler ufukta kayboluyor; körfezde Osmanlı sancakları. Seri burada kapanıyor.",
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "RÜZGÂR DURUNCA",
+    "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor."
+   }
   }
  },
  "summary": [
@@ -1517,8 +1640,8 @@
    "title": "İmam Ebu Hanife'nin Hayır'ı 1/2",
    "category": "alim",
    "hook": "soru",
-   "views": 42,
-   "avg_watch_s": 32.0,
+   "views": 45,
+   "avg_watch_s": 29.4,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -1526,8 +1649,8 @@
    "title": "İmam Ebu Hanife'nin Hayır'ı 2/2",
    "category": "alim",
    "hook": "alinti",
-   "views": 42,
-   "avg_watch_s": 23.7,
+   "views": 46,
+   "avg_watch_s": 23.9,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -1535,10 +1658,28 @@
    "title": "Regaip Kandili 1/1",
    "category": "kandil",
    "hook": "tarih_yer",
-   "views": 1352,
+   "views": 1356,
    "avg_watch_s": 13.5,
    "shares_per_reach": 0.0061,
    "saves_per_reach": 0.0035
+  },
+  {
+   "title": "Kanuni'nin Son Seferi 1/2",
+   "category": "fetih",
+   "hook": "tarih_yer",
+   "views": 164,
+   "avg_watch_s": 20.0,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "Kanuni'nin Son Seferi 2/2",
+   "category": "fetih",
+   "hook": "az_bilinen",
+   "views": 160,
+   "avg_watch_s": 21.5,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
   },
   {
    "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
