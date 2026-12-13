@@ -891,3 +891,21 @@ RuntimeError: gorsel_kontrol returned invalid JSON: Extra data: line 1 column 55
 2026-12-13 10:36:11 bekçi başladı: 2026-12-13 19:00
 2026-12-13 15:46:20 bekle devretti (2026-12-13-1)
 2026-12-13 15:47:39 bekçi başladı: 2026-12-13 19:00
+2026-12-13 17:06:57 youtube upload failed 2026-12-10-1p2 (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.
+2026-12-13 17:07:00 job bank FAILED: senarist failed: 
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1636, in run_jobs
+    voice_bank(CLOUD_BANK_PER_DAY if CLOUD else BANK_PER_DAY)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1835, in voice_bank
+    script = get_script(sp, run)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 542, in get_script
+    script = write_script(sp, prev)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 217, in write_script
+    script = edit_flow(run_role("senarist", task, timeout=900), sp, prev_summary)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/agents/llm.py", line 20, in run_role
+    raise RuntimeError(f"{role} failed: {r.stderr[-400:]}")
+RuntimeError: senarist failed: 
+
