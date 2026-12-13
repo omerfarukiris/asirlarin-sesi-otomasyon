@@ -3980,7 +3980,12 @@
   },
   "media_id": "18006538991806605",
   "permalink": "https://www.instagram.com/reel/Dg5MI17SU3f/",
-  "published_at": "2026-12-13T19:00:10.989673+03:00"
+  "published_at": "2026-12-13T19:00:10.989673+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-13T21:55:27.620411+03:00"
+  }
  },
  {
   "id": "2026-12-12-2p2",
@@ -4139,6 +4144,11 @@
   },
   "media_id": "17955315834084386",
   "permalink": "https://www.instagram.com/reel/Dg5La3mRwJV/",
-  "published_at": "2026-12-13T19:00:48.383883+03:00"
+  "published_at": "2026-12-13T19:00:48.383883+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-13T21:55:27.809929+03:00"
+  }
  }
 ]
