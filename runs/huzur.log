@@ -924,3 +924,4 @@ RuntimeError: senarist failed:
 2026-12-13 18:22:03 ig: container 18089938991557701: uploading 4 MB (720p tier 1)
 2026-12-13 18:22:39 ig: upload complete, Instagram is processing
 2026-12-13 18:22:39 bekçi: 2026-12-12-2 önceden yüklendi (18089938991557701)
+2026-12-13 18:26:46 youtube upload failed 2026-12-10-1p2 (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.
