@@ -4125,6 +4125,10 @@
   },
   "video_asset": "2026-12-12-2p2.mp4",
   "images_asset": "2026-12-12-2p2_gorseller.tar",
-  "tg_message_id": 225
+  "tg_message_id": 225,
+  "pending_container": {
+   "id": "18089938094557701",
+   "at": "2026-12-13T18:16:21.457985+03:00"
+  }
  }
 ]
