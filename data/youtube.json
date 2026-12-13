@@ -121,10 +121,10 @@
  },
  "2026-12-09-2p2b": {
   "deneme": 3,
-  "yukleniyor_at": "2026-12-13T06:59:20.869356+03:00",
+  "yukleniyor_at": null,
   "eski": false,
-  "guncel": "2026-12-13T06:59:20.869409+03:00",
+  "guncel": "2026-12-13T06:59:23.169710+03:00",
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-13T00:17:01.496386+03:00"
+  "sonraki": "2026-12-13T07:29:23.169586+03:00"
  }
 }
