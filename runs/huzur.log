@@ -920,3 +920,19 @@ Traceback (most recent call last):
 RuntimeError: gorsel_kontrol failed: 
 
 2026-12-13 09:12:57 youtube upload failed 2026-12-09-2p2b (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.
+2026-12-13 09:13:00 produce 2026-12-14 slot1: II. Murad Tahta Dönüyor 1/2
+2026-12-13 09:13:00 reusing existing script
+2026-12-13 09:13:04 produce slot1 FAILED: gorsel_kontrol failed: 
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 819, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 610, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 342, in make_images
+    qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/agents/llm.py", line 20, in run_role
+    raise RuntimeError(f"{role} failed: {r.stderr[-400:]}")
+RuntimeError: gorsel_kontrol failed: 
+
