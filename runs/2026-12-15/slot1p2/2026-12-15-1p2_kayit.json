@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-15-1p2",
+ "date": "2026-12-15",
+ "slot": "1p2",
+ "publish_at": "2026-12-15 19:00",
+ "slot_label": "15.12 19:00",
+ "title": "Kosova: Zaferin Bedeli 2/2",
+ "series_id": "kosova-1389",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-15/slot1p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nSavaşı kazanan bir sultan, zaferinin olduğu gün nasıl hayatını kaybetti?\n\nKosova Savaşı kazanıldıktan sonra Sultan I. Murad, kendisine yaklaşan bir Sırp asker tarafından hançerlendi. Savaş meydanında şehit düşen tek Osmanlı padişahı oldu. Tahta oğlu Bayezid geçti; Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor.\n\nSeri: Kosova: Zaferin Bedeli — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kosova #SultanMurad #YıldırımBayezid #OsmanlıTarihi #Osmanlı #İslamTarihi #TarihHikayeleri",
+ "music": {
+  "audio_id": "u-keskin-bcak-fon-muzigi",
+  "title": "Keskin bıçak fon müziği",
+  "mood": "destan",
+  "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+  "starts": [
+   0
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 25,
+    "tur": "enstrümantal",
+    "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+   },
+   {
+    "bas": 25,
+    "bit": 51,
+    "tur": "mırıltı/koro",
+    "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+   }
+  ],
+  "length": 51,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "kanun",
+    "bendir"
+   ],
+   "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 25.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 28.74
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 67.3
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 29.99
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 79.6,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-15",
+  "slot": "1p2",
+  "series_id": "kosova-1389",
+  "series_title": "Kosova: Zaferin Bedeli",
+  "part": 2,
+  "parts": 2,
+  "topic": "Kosova, 1389: Zaferden hemen sonra Sultan Murad bir Sırp asker tarafından hançerleniyor; Bayezid tahta çıkıyor.",
+  "ana_soru": "Savaşı kazanan bir sultan nasıl hayatını kaybetti?",
+  "beats": "1) Savaş bitmiş; Murad meydanı dolaşıyor ya da çadırında (kaynaklar farklı söylüyor). 2) Ölüler arasından kalkan ya da teslim olur gibi yaklaşan bir Sırp asker (Sırp geleneğinde Miloš Obilić) sultanın yanına sokuluyor. 3) Hançerle Murad'ı yaralıyor ve asker hemen öldürülüyor. 4) Murad yaralı hâlde ölüyor; savaş meydanında şehit olan tek Osmanlı padişahı sayılıyor. 5) Karar: Bayezid tahta çıkıyor ve taht kavgası çıkmasın diye kardeşi Yakub'u öldürtüyor. 6) Sonuç: Kosova'da Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor. Seri burada kapanıyor.",
+  "baglam": "Osmanlı'da tahtın kime geçeceğine dair yazılı bir kural yoktu. Bir sultanın ölümü çoğu zaman kardeşler arasında savaş demekti.",
+  "quote": "Uydurma söz yok.",
+  "kesin_rivayet": "Kesin: Murad'ın savaş günü bir Sırp tarafından öldürülmesi, Bayezid'in tahta çıkışı, Yakub'un öldürülmesi, Meşhed türbesi. Tartışmalı: suikastın savaş sırasında mı sonrasında mı olduğu ve suikastçının kimliği (Miloš Obilić adı Sırp geleneğinden; Osmanlı kaynaklarında isimsiz). Hassas konu: Yakub'un ölümü yargısız, kısa ve olgu olarak anlatılır.",
+  "question": "Bir zafer, bir sultanın en büyük kaybı olabilir mi?",
+  "baslangic_ani": "Zaferin hemen ardından: Sessiz bir meydan, yerde düşmüş bir asker kıpırdıyor.",
+  "bitis_ani": "Kosova'da tek başına duran bir türbe. Seri kapanıyor.",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "title": "ZAFERİN BEDELİ",
+  "summary": "Ana soru: Savaşı kazanan bir sultan nasıl hayatını kaybetti? Kosova zaferinin akşamında yaralıların arasından kalkan bir Sırp asker teslim olur gibi Sultan Murad'a yaklaşıp onu hançerliyor ve muhafızlar tarafından öldürülüyor. Murad, savaş meydanında şehit düşen tek Osmanlı padişahı oluyor. Oğlu Bayezid tahta çıkıyor, taht kavgası çıkmasın diye kardeşi Yakub'u öldürtüyor. Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor. Suikastın yeri ve zamanı tartışmalı olduğu için kaynakların farklılığı açıkça söylendi. Suikastçının adı verilmedi."
+ },
+ "video_asset": "2026-12-15-1p2.mp4",
+ "images_asset": "2026-12-15-1p2_gorseller.tar",
+ "tg_message_id": 258
+}

@@ -940,3 +940,8 @@ RuntimeError: senarist failed:
 2026-12-14 06:24:08 flow edit: Toplam anlatım ~178 kelimeydi (sınır 170); 1., 2., 7. ve 9. sahneler kısaltıldı, yeni bilgi eklenmedi.; 2. sahnede kitap kelimesi 'ilerleyiş' vardı; 'onu durdurmak istiyor' diye sohbet diline çevrildi.; 1. sahnede tarih cümlesi sonda ve uzundu ('aylardan haziran'); zaman-yer görüntüsüyle birlikte kı
 2026-12-14 06:26:06 canlı resim: 8 sahne, 0 kervan/gemi
 2026-12-14 06:48:48 sent for approval: 2026-12-15-1
+2026-12-14 06:48:50 produce 2026-12-15 slot1p2: Kosova: Zaferin Bedeli 2/2
+2026-12-14 06:50:24 flow edit: Toplam yaklaşık 170 kelimeydi, üst sınırdaydı; ana soruya hizmet etmeyen cümleler kısaltıldı (yaklaşık 150 kelime).; 2. sahnenin ilk cümlesi ('O günlerde zafer, tehlikenin bittiği anlamına gelmiyor') açıklama gibiydi; sohbet diline çevrildi. Önceki bölümün son anına ('yaralıların arasından kalkan ad
+2026-12-14 06:51:16 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-14 06:51:52 canlı resim: 6 sahne, 2 kervan/gemi
+2026-12-14 07:15:06 sent for approval: 2026-12-15-1p2

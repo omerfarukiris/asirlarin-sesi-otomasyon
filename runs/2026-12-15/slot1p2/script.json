@@ -1,0 +1,216 @@
+{
+ "title": "ZAFERİN BEDELİ",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "soru",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] Kosova Ovası'nda akşam yaklaşıyor. Savaş kazanılmış, toz yavaş yavaş yere iniyor. Sultan Murad, zaferin ilk sessizliğini yaşıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide shot of a vast plain just after a medieval battle in late afternoon, golden dusty sunlight, palette of sand gold, ochre and pale sky blue. In the middle ground an elderly Ottoman sultan in a white turban and long dark kaftan stands seen from behind, face not visible, beside a large ornate Ottoman tent with a tall pole. Around him a few guards with spears seen from behind. Across the field: fallen shields, broken spears, scattered helmets, resting horses, drifting dust; far away a lone wounded soldier slowly getting up among the fallen. Calm, quiet, melancholic atmosphere, no text, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "zaferin"
+   ],
+   "headline": "1389 | ZAFERİN SESSİZLİĞİ",
+   "accent": "gold"
+  },
+  {
+   "narration": "Ama meydan henüz güvenli değil. Yerde hâlâ yaralılar ve silahlar var. Yaralıların arasından kalkan adam, sultana doğru yürüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.8,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "güvenli"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kaynaklar bu anı farklı anlatıyor. Kimine göre sultan meydanda, kimine göre çadırında. Adam teslim olur gibi yaklaşıyor ve önünde eğiliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "eğiliyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Birden elinde bir hançer parlıyor. Bu Sırp asker, sultanı hançerliyor. Muhafızlar onu oracıkta öldürüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "hançer"
+   ],
+   "headline": "SULTAN | HANÇERLENİYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "[sad] Sultanın yarası ağır. Zaferi kazandığı gün hayatını kaybediyor. Savaş meydanında şehit düşen tek Osmanlı padişahı o olacak.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.35,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "şehit"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Şimdi bütün gözler oğlu Bayezid'de. O zamanlar tahtın kime geçeceğine dair yazılı bir kural yok. Sultanın ölümü, çoğu zaman kardeşler arasında savaş demek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of a large Ottoman campaign tent at dusk, palette of warm ochre, sand gold and deep brown shadows. A young broad-shouldered Ottoman prince in armor and a white turban stands seen from behind, face not visible, looking down at a low wooden table with a folded kaftan, a curved sword in its scabbard and an oil lamp. Behind him several commanders stand in a half circle in deep shadow, faces not visible. Tent flap open showing a dusty battlefield and orange sky outside. Tense, heavy, quiet atmosphere, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kardeşler"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bayezid hızlı karar veriyor. Taht kavgası çıkmasın diye, sol kanadı yöneten kardeşi Yakub'u öldürtüyor. Yeni sultan, daha savaş meydanındayken belli oluyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "Yakub'u"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Sultanın iç organları öldüğü yere gömülüyor. Bugün orada Meşhed-i Hüdavendigâr türbesi duruyor. [pause] Kosova'yı kazanan sultan, Kosova'da kalıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a small solitary Ottoman stone tomb with a lead-covered dome standing alone on a wide green-golden plain under a soft late afternoon sky, palette of sand gold, ochre and pale blue. A low stone wall, a few old trees beside it, tall grass moving in the wind, distant low hills. No people. Peaceful, melancholic, timeless atmosphere, no text, no inscriptions visible.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "Kosova'da"
+   ],
+   "headline": "KOSOVA'DA | KALAN SULTAN",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Savaşı kazanan bir sultan, zaferinin olduğu gün nasıl hayatını kaybetti?\n\nKosova Savaşı kazanıldıktan sonra Sultan I. Murad, kendisine yaklaşan bir Sırp asker tarafından hançerlendi. Savaş meydanında şehit düşen tek Osmanlı padişahı oldu. Tahta oğlu Bayezid geçti; Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor.\n\nSeri: Kosova: Zaferin Bedeli — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Kosova #SultanMurad #YıldırımBayezid #OsmanlıTarihi #Osmanlı #İslamTarihi #TarihHikayeleri",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Kosova Savaşı\" ve \"Murad I\" maddeleri",
+  "TDV İslâm Ansiklopedisi, \"Bayezid I\" maddesi",
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300-1600)",
+  "Meşhed-i Hüdavendigâr Türbesi (Priştine yakınları) — Kültür ve Turizm Bakanlığı / TİKA kayıtları"
+ ],
+ "summary": "Ana soru: Savaşı kazanan bir sultan nasıl hayatını kaybetti? Kosova zaferinin akşamında yaralıların arasından kalkan bir Sırp asker teslim olur gibi Sultan Murad'a yaklaşıp onu hançerliyor ve muhafızlar tarafından öldürülüyor. Murad, savaş meydanında şehit düşen tek Osmanlı padişahı oluyor. Oğlu Bayezid tahta çıkıyor, taht kavgası çıkmasın diye kardeşi Yakub'u öldürtüyor. Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor. Suikastın yeri ve zamanı tartışmalı olduğu için kaynakların farklılığı açıkça söylendi. Suikastçının adı verilmedi.",
+ "_factcheck": {
+  "changes": [],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/murad-i",
+   "https://islamansiklopedisi.org.tr/kosova-savasi",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://islamansiklopedisi.org.tr/meshed-i-hudavendigar",
+   "https://www.britannica.com/event/Battle-of-Kosovo-1389"
+  ]
+ },
+ "_plan_key": "kosova-1389-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
