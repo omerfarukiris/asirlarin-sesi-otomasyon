@@ -20,7 +20,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Varna"
+   ],
+   "headline": "1444 | VARNA SABAHI",
+   "accent": "gold"
   },
   {
    "narration": "Bir yanda barışı bozan yirmi yaşındaki Kral Vladislav'ın Haçlı ordusu var. Sırtları denize dayalı, kaçacak yerleri yok. Karşılarında tahta geri dönen Sultan Murad bekliyor. Bu sabah tek bir karar, savaşın kaderini değiştirecek.",
@@ -36,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "barışı bozan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Savaş başlıyor. Haçlı atlıları Osmanlı kanatlarına yükleniyor. Kanatlar geri çekiliyor, ortalık karışıyor. Sultan'ın merkezi neredeyse tek başına kalıyor.",
@@ -53,7 +65,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "tek başına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Rivayete göre Murad, bozulan antlaşmayı bir mızrağın ucuna taktırıp havaya kaldırtıyor. Çiğnenen söz, iki ordunun gözü önünde dalgalanıyor.",
@@ -69,7 +87,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "antlaşmayı"
+   ],
+   "headline": "ÇİĞNENEN SÖZ | MIZRAĞIN UCUNDA",
+   "accent": "red"
   },
   {
    "narration": "Merkezde yeniçeriler yerinden kıpırdamıyor. Sultan da kaçmıyor, sancağının altında kalıyor.",
@@ -85,7 +109,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "kıpırdamıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[excited] Kanatları dağıtan genç kral, savaşı kazandığını düşünüyor. Zaferi kendi eliyle bitirmek istiyor. Atlılarıyla doğrudan Sultan'ın merkezine dalıyor.",
@@ -101,7 +131,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yeniçeriler geri adım atmıyor. Kralın atı vuruluyor. [pause] Genç kral yere düşüyor. Orada başı kesiliyor.",
@@ -117,7 +151,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "başı kesiliyor"
+   ],
+   "headline": "GENÇ KRAL | YERE DÜŞÜYOR",
+   "accent": "red"
   },
   {
    "narration": "Kralını kaybeden ordu dağılıyor. Büyük Haçlı seferi bozguna dönüyor.",
@@ -134,7 +174,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "bozguna"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kanatları dağılan ordu, merkezi sağlam durduğu için kazanıyor. Antlaşmayı bozan kral Varna'dan dönemiyor. Bu zaferle Balkanlarda Osmanlı'nın yolu açılıyor.",
@@ -150,7 +196,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Balkanlarda"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Kanatları dağılan bir ordu, savaşı nasıl kazandı?\nVarna Savaşı 10 Kasım 1444'te Karadeniz kıyısında yapıldı. Barışı bozan Haçlı ordusu, Kral Vladislav'ın Osmanlı merkezine yaptığı hücumda ölmesiyle dağıldı. Rivayete göre II. Murad, bozulan antlaşmayı bir mızrağın ucuna taktırmıştı.\nSeri: II. Murad Tahta Dönüyor — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#varna #2murad #osmanlı #osmanlıtarihi #yeniçeri #tarih #islamtarihi #asırlarınsesi",
