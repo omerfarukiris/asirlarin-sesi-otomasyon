@@ -29,7 +29,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "antlaşmaya"
+   ],
+   "headline": "1444 | YORGUN SULTAN",
+   "accent": "gold"
   },
   {
    "narration": "Osmanlı yıllardır Macarlarla savaşıyor. Murad bu savaşı bir sözle bitirmek istiyor. Peki karşı taraf o sözü tutacak mı?",
@@ -45,7 +51,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "sözle"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Macarlarla on yıllık barış imzalanıyor. İki taraf da yemin ediyor. Murad ise büyük oğlunu daha yeni kaybetmiş.",
@@ -66,7 +78,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kaybetmiş"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu acıyla tahtı on iki yaşındaki oğlu Mehmed'e bırakıyor. Kendisi sessizce Manisa'ya çekiliyor.",
@@ -82,7 +100,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "tahtı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu sırada Papa'nın temsilcisi Macar kralının yanına geliyor. Ona şunu söylüyor: Müslümanlara verilen yemin geçerli değil.",
@@ -98,7 +122,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "geçerli değil"
+   ],
+   "headline": "YEMİN | GEÇERLİ DEĞİL",
+   "accent": "red"
   },
   {
    "narration": "Genç Kral Vladislav ikna oluyor. Antlaşma bozuluyor ve Haçlı ordusu Osmanlı topraklarına giriyor.",
@@ -114,7 +144,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "bozuluyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Edirne'de korku büyüyor, çünkü tahtta bir çocuk var. Sadrazam, Manisa'ya ulak yollayıp sultanı geri çağırıyor.",
@@ -135,7 +171,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "korku"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[whispers] Rivayete göre genç Mehmed de babasına yazıyor: Padişah sizseniz, gelin ordunuzun başına geçin. Murad yola çıkıyor.",
@@ -157,7 +199,11 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[excited] Ama Haçlı gemileri boğazı tutuyor. Kaynaklara göre Murad, Anadolu ordusunu gemilerin tutamadığı bir yerden karşıya geçiriyor.",
@@ -173,7 +219,14 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the strait at night. Dark water ripples softly, torch flames flicker on the boats, thin mist drifts across the water, the horse's mane and the banner move slightly in the wind. The rider stays seen from behind, no faces turn, no new people appear. No text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in toward the strait at night. Dark water ripples softly, torch flames flicker on the boats, thin mist drifts across the water, the horse's mane and the banner move slightly in the wind. The rider stays seen from behind, no faces turn, no new people appear. No text, no dialogue, no music.",
+   "image": "s9.png",
+   "veo_file": "s9_veo.mp4",
+   "vurgu": [
+    "boğazı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bozulan bir yemin, tahtı bırakan sultanı geri getirdi. Murad şimdi ordusuyla Haçlıların üstüne yürüyor. [pause] Sözünü bozan orduyla karşılaşınca ne olacak? Devamı profilde.",
@@ -189,7 +242,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "yemin"
+   ],
+   "headline": "SULTAN | GERİ GELDİ",
+   "accent": "gold"
   }
  ],
  "caption": "Barış yapıp tahtı bırakan bir sultan, neden birkaç ay sonra ordusunun başına dönmek zorunda kaldı?\n\nII. Murad 1444 yazında Macarlarla on yıllık barış yaptı ve tahtı 12 yaşındaki oğlu Mehmed'e bırakarak Manisa'ya çekildi. Papa'nın temsilcisi Kardinal Cesarini, Müslümanlara verilen yeminin bağlayıcı olmadığını söyleyince Kral Vladislav antlaşmayı bozdu ve Haçlı ordusu yola çıktı. Edirne'nin çağrısıyla Murad geri döndü ve Anadolu ordusunu boğazdan Rumeli'ye geçirdi.\n\nSeri: II. Murad Tahta Dönüyor — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#osmanlı #2murad #fatihsultanmehmed #varna #osmanlıtarihi #islamtarihi #tarih #asırlarınsesi",

@@ -940,3 +940,8 @@ RuntimeError: senarist failed:
 2026-12-14 15:46:52 youtube upload failed 2026-12-11-1 (try 5): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 15:48:24 bekçi başladı: 2026-12-14 19:00
 2026-12-14 16:37:23 planned 38 slots from 2026-12-17
+2026-12-14 16:39:17 produce 2026-12-14 slot1: II. Murad Tahta Dönüyor 1/2
+2026-12-14 16:39:18 reusing existing script
+2026-12-14 16:41:31 canlı resim: 2 sahne, 1 kervan/gemi
+2026-12-14 16:43:18 flow edit: "Rivayete göre" iki kez geçiyordu (temizlenme ve tekbir). Temizlenmede kaldı; tekbir cümlesi "Anlatılır ki… sokaklara kadar" diye yumuşatıldı. Abartı yok, kesin bilgi gibi de sunulmuyor.; Habbab'ın kim olduğu söylenmiyordu. 'Onlara Tâhâ suresini öğretiyor' diyerek rolü belli edildi.; 5. sahnede 'Cev
+2026-12-14 17:00:43 sent for approval: 2026-12-14-1

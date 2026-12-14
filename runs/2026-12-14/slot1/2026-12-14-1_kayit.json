@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-14-1",
+ "date": "2026-12-14",
+ "slot": "1",
+ "publish_at": "2026-12-14 19:00",
+ "slot_label": "14.12 19:00",
+ "title": "II. Murad Tahta Dönüyor 1/2",
+ "series_id": "murad-varna",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-14/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nBarış yapıp tahtı bırakan bir sultan, neden birkaç ay sonra ordusunun başına dönmek zorunda kaldı?\n\nII. Murad 1444 yazında Macarlarla on yıllık barış yaptı ve tahtı 12 yaşındaki oğlu Mehmed'e bırakarak Manisa'ya çekildi. Papa'nın temsilcisi Kardinal Cesarini, Müslümanlara verilen yeminin bağlayıcı olmadığını söyleyince Kral Vladislav antlaşmayı bozdu ve Haçlı ordusu yola çıktı. Edirne'nin çağrısıyla Murad geri döndü ve Anadolu ordusunu boğazdan Rumeli'ye geçirdi.\n\nSeri: II. Murad Tahta Dönüyor — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#osmanlı #2murad #fatihsultanmehmed #varna #osmanlıtarihi #islamtarihi #tarih #asırlarınsesi",
+ "music": {
+  "audio_id": "u-keskin-bcak-fon-muzigi",
+  "title": "Keskin bıçak fon müziği",
+  "mood": "destan",
+  "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+  "starts": [
+   0
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 25,
+    "tur": "enstrümantal",
+    "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+   },
+   {
+    "bas": 25,
+    "bit": 51,
+    "tur": "mırıltı/koro",
+    "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+   }
+  ],
+  "length": 51,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "kanun",
+    "bendir"
+   ],
+   "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 0.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "baslik.mp3",
+    "t": 0.3
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 32.19
+   },
+   {
+    "f": "baslik.mp3",
+    "t": 73.44
+   },
+   {
+    "f": "vurgu.mp3",
+    "t": 76.52
+   }
+  ],
+  "amb": "deniz.mp3"
+ },
+ "state": "sent",
+ "test": false,
+ "checks": {
+  "duration": 87.1,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-14",
+  "slot": "1",
+  "series_id": "murad-varna",
+  "series_title": "II. Murad Tahta Dönüyor",
+  "part": 1,
+  "parts": 2,
+  "topic": "Edirne, 1444: II. Murad barış antlaşması yapıp tahtı 12 yaşındaki oğlu Mehmed'e bırakıyor; Haçlılar antlaşmayı bozup yola çıkıyor.",
+  "ana_soru": "Barış yapıp tahtı bırakan bir sultan neden geri dönmek zorunda kaldı?",
+  "beats": "1) 1444 yazında II. Murad Macarlarla on yıllık barış antlaşması yapıyor (Edirne-Segedin). 2) Oğlu Alaeddin'i yeni kaybetmiş Murad, tahtı 12 yaşındaki Mehmed'e bırakıp Manisa'ya çekiliyor. 3) Karşılık: Papa'nın temsilcisi, Müslümanlara verilen yeminin geçerli olmadığını söylüyor. Kral Vladislav antlaşmayı bozup Haçlı ordusuyla yola çıkıyor. 4) Edirne'de panik var ve Çandarlı Halil Paşa, Murad'ı geri çağırıyor. 5) Karar: Rivayete göre genç Mehmed babasına 'Padişah sizseniz gelin ordunuzun başına geçin' diye yazıyor. Murad geri dönüyor ve Anadolu ordusunu, Haçlı donanmasının tuttuğu Çanakkale'yi aşarak Rumeli'ye geçiriyor. Açık soru: Bozulan bir yeminin karşısına çıkan sultan savaş alanında ne yapacak?",
+  "baglam": "Osmanlı o yıllarda Balkanlarda Macarlarla ağır savaşlar vermişti. Avrupa, Türkleri Balkanlardan atmak için yeni bir Haçlı seferi hazırlıyordu.",
+  "quote": "Mehmed'in mektubundaki söz meşhurdur ama zayıf/geç bir rivayettir; mutlaka 'rivayete göre' denir.",
+  "kesin_rivayet": "Kesin: 1444 barışı, Murad'ın tahtı bırakması, Haçlıların antlaşmayı bozması, Murad'ın dönüşü. Rivayet: Mehmed'in mektubu ve sözü. Boğazdan geçişin ayrıntıları (Ceneviz gemileri) tartışmalı.",
+  "question": "Sözünü tutan bir sultan, sözünü bozan bir orduya karşı ne yapar?",
+  "baslangic_ani": "Manisa: Tahtı bırakmış bir sultanın kapısına Edirne'den bir ulak geliyor.",
+  "bitis_ani": "Murad ordusunu Karadeniz kıyısında Varna'ya doğru sürüyor. Açık soru: Savaşta ne olacak?",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan",
+  "title": "SÖZÜNÜ TUTAN SULTAN",
+  "summary": "Ana soru: Barış yapıp tahtı bırakan bir sultan neden geri dönmek zorunda kaldı? 1444 yazında II. Murad Macarlarla on yıllık barış yapar. Büyük oğlunu kaybetmenin acısıyla tahtı 12 yaşındaki Mehmed'e bırakıp Manisa'ya çekilir. Papa'nın temsilcisi Müslümanlara verilen yeminin geçersiz olduğunu söyler; Kral Vladislav antlaşmayı bozar ve Haçlı ordusu Osmanlı topraklarına girer. Edirne'de korku büyür; sadrazam ulak yollar, rivayete göre Mehmed de babasını çağırır. Murad, Haçlı gemilerinin tuttuğu boğazı gemilerin tutamadığı bir yerden aşarak ordusunu karşıya geçirir ve Haçlıların üstüne yürür. Çandarlı Halil Paşa isim sınırı yüzünden 'sadrazam' olarak anıldı. Geçişin yeri ve Ceneviz gemileri ayrıntısı tartışmalı olduğu için 'kaynaklara göre' diye genel tutuldu. Balkanlar ve Avrupa adları yer adı sınırı için çıkarıldı."
+ },
+ "video_asset": "2026-12-14-1.mp4",
+ "images_asset": "2026-12-14-1_gorseller.tar",
+ "tg_message_id": 260
+}

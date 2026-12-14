@@ -332,7 +332,10 @@
   "title": "Hz. Ömer'in Müslüman Oluşu",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Kılıcını kuşanıp öldürmeye çıkan Ömer, aynı gün nasıl Müslüman oldu? Yolda Müslümanlığını saklayan bir akrabası (Nuaym), kız kardeşi Fâtıma ile eniştesinin Müslüman olduğunu söyleyip Ömer'i onların evine yönlendirir. Orada Ömer, Habbab'ın onlara Tâhâ suresini öğrettiğini duyar ve kardeşine vurur. Fâtıma'nın kanı ve kararlılığı karşısında durulur, Tâhâ'nın ilk ayetlerini okuyup yumuşar. Sonra Erkam'ın evine gider, Hz. Hamza'nın izniyle içeri girer ve şehadet getirir. Anlatımda 4 isimli kişi var (Ömer, Hamza, Fâtıma, Habbab). Yaklaşık 205 kelime, 12 sahne, 5 yeni resim."
+  }
  },
  "yildirim-ankara": {
   "id": "yildirim-ankara",
@@ -370,13 +373,6 @@
   "id": "halid-yermuk",
   "title": "Halid bin Velid ve Yermük",
   "parts": 2,
-  "done": 0,
-  "summaries": {}
- },
- "yildirim-ankara": {
-  "id": "yildirim-ankara",
-  "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar",
-  "parts": 1,
   "done": 0,
   "summaries": {}
  }
