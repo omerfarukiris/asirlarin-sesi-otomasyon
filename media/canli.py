@@ -257,7 +257,7 @@ def auto(sb, base, prompts, cache=None):
         a, p = seen[img], (prompts.get(img) or "").lower()
         wide = not str(sc.get("motion", "")).startswith("close")
         inside = any(k in p for k in ICERI)
-        c = {"su": 1} if a["water"].mean() > 0.03 else {}
+        c = {}   # water glints ("su") off, 14 Dec 2026: drew a regular dash pattern, even on clothes
         if not inside:
             c["isik"] = 1
             if wide and a["sky_top"] > 0.25:

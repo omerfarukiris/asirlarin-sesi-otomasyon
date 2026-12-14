@@ -89,6 +89,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 
 ### Sahneler
 - **Sahne sayısı (9 Ara 2026, kullanıcı: "çok hızlı, bir anda her şey değişiyor"):** yaklaşık **her 8–10 saniyeye 1 sahne** (60 sn → 7, 75 sn → 8, 90 sn → 10). Her sahnenin `narration` alanı hikâyenin **2–3 cümlesidir** ve tek bir anı anlatır; izleyici o resmin içinde biraz kalır. Sahne sınırı cümle sınırına denk gelir. Önemli eylemler kendi resmini alır; ara anlar yakın çekimle (`reuse`) anlatılır.
+- **Dönem hatası yok (14 Ara 2026):** `image_prompt` olayın tarihine uysun. Örnek: 1453'ten önceki İstanbul'da Ayasofya'nın minaresi ve cami yoktur; prompta "Hagia Sophia with a plain dome, no minarets, no mosques" yaz.
 - Sahnelerin anlatımları art arda okunduğunda tam metni oluşturur.
 - **Bütçe kuralı: en fazla `yeni_resim_hakki` kadar sahne yeni resimdir** (`image_prompt` dolu; görevde verilir, şu sıralar ~4). Bu yüzden her yeni resmi zengin tarif et: içinde birden çok yakın çekime uygun ayrıntı olsun (kişi, nesne, yapı, manzara). Diğer sahneler önceki bir resmin
   **yakın çekimidir**:
