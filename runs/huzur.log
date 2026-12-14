@@ -968,9 +968,5 @@ RuntimeError: senarist failed:
 2026-12-14 19:32:35 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
 2026-12-14 19:32:40 youtube upload failed 2026-12-10-1 (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 19:32:43 bekçi kuruldu: 2026-12-15 19:00
-2026-12-14 20:31:49 bekçi bitti: 2026-12-14 19:00 (yayınlanacak onaylı video yoktu ya da olmadı)
-2026-12-14 20:47:32 publish slot2: nothing approved
-2026-12-14 20:47:37 youtube upload failed 2026-12-10-1 (try 3): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-14 22:02:31 youtube upload failed 2026-12-10-1 (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-14 22:02:33 analytics: 29 videos
-2026-12-14 23:16:30 yedek tetikleme (son çalıştırma 4506s önce)
+2026-12-14 19:33:59 bekçi başladı: 2026-12-15 19:00
+2026-12-15 00:44:01 bekçi devretti: 2026-12-15 19:00
