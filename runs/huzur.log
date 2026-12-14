@@ -939,3 +939,4 @@ RuntimeError: senarist failed:
 2026-12-14 15:46:44 bekle devretti (2026-12-14-1)
 2026-12-14 15:46:52 youtube upload failed 2026-12-11-1 (try 5): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 15:48:24 bekçi başladı: 2026-12-14 19:00
+2026-12-14 16:37:23 planned 38 slots from 2026-12-17
