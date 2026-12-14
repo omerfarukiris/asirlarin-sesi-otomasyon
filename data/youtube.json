@@ -1,14 +1,4 @@
 {
- "2026-12-06-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:16.029354+03:00",
-  "video_id": "DLpgSO1HXww",
-  "url": "https://youtube.com/shorts/DLpgSO1HXww",
-  "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
- },
  "2026-12-07-1": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -46,14 +36,6 @@
   "url": "https://youtube.com/shorts/DLpgSO1HXww",
   "hata": null,
   "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
- },
- "2026-12-11-1": {
-  "deneme": 5,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-14T15:46:50.447910+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-14T16:16:50.447775+03:00"
  },
  "2026-12-05-1": {
   "deneme": 1,
@@ -101,8 +83,8 @@
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
   "sonraki": "2026-12-14T17:32:48.721881+03:00"
  },
- "2026-12-09-2b": {
-  "deneme": 5,
+ "2026-12-06-2": {
+  "deneme": 1,
   "yukleniyor_at": null,
   "eski": true,
   "guncel": "2026-12-09T22:06:16.029354+03:00",
