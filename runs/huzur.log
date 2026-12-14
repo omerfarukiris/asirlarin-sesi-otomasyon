@@ -968,3 +968,4 @@ RuntimeError: senarist failed:
 2026-12-14 19:32:35 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
 2026-12-14 19:32:40 youtube upload failed 2026-12-10-1 (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 19:32:43 bekçi kuruldu: 2026-12-15 19:00
+2026-12-14 20:31:49 bekçi bitti: 2026-12-14 19:00 (yayınlanacak onaylı video yoktu ya da olmadı)
