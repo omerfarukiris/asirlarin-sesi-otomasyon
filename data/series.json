@@ -343,14 +343,39 @@
  },
  "tugrul-dandanakan": {
   "id": "tugrul-dandanakan",
-  "title": "Tuğrul Bey: Dandanakan'da Susuz Ordu",
-  "parts": 1,
+  "title": "Tuğrul Bey ve Dandanakan",
+  "parts": 2,
   "done": 0,
   "summaries": {}
  },
  "halid-gorevden-alinma": {
   "id": "halid-gorevden-alinma",
   "title": "Halid bin Velid Görevden Alındığı Gün",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
+ },
+ "yildirim-nigbolu": {
+  "id": "yildirim-nigbolu",
+  "title": "Yıldırım Bayezid ve Niğbolu",
+  "parts": 2,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: İstanbul önündeki Bayezid, Niğbolu'ya neden ve nasıl bu kadar hızlı yetişti? 1396 yazında Bayezid İstanbul'u kuşatırken Sigismund'un çağırdığı, Fransız şövalyeleriyle dolu Haçlı ordusu nehri geçiyor, yoldaki kaleleri alıp Niğbolu'yu kuşatıyor. Kale komutanı Doğan Bey teslim olmuyor. Bayezid, Niğbolu düşerse Tuna boyundaki kalelerin tehlikeye gireceği için İstanbul kuşatmasını kaldırıyor ve hızla kuzeye yürüyor; yolda Sırp birlikleri de ona katılıyor. Bu kadar çabuk bir karşılık beklemeyen Haçlıların karşısında, kale hâlâ direnirken Osmanlı sancakları tepelerde beliriyor. Bölüm, şövalyelerin nasıl saldıracağı sorusuyla bitiyor. Ordu sayıları tartışmalı olduğu için verilmedi; 'gök düşse mızraklarımızla tutarız' sözü kullanılmadı.",
+   "2": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396 eylülünde Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıya. Sigismund önce hafif piyadeyi göndermek istiyor. Şeref peşindeki Fransız şövalyeleri ise onu dinlemeden hücum ediyor. Öndeki hafif Osmanlı birliklerini dağıtıyorlar, kazıklara takılınca attan inip ağır zırhla yokuşu tırmanıyorlar ve tepeye yorgun varıyorlar. Orada Bayezid'in dinç süvarileri onları yeniyor. Arkadan gelen Macar ordusunu da Sırp süvarileri yandan vuruyor. Haçlı ordusu dağılıyor, Sigismund Tuna'dan gemiyle kaçıyor. Kapanış: sabırsızlık kaybettirdi, Bayezid'in düzeni bozulmadı. Asker sayıları kaynaklara göre verildi. Kayıp ve esir sayıları ile kazıkların kesin yeri tartışmalı olduğu için verilmedi."
+  }
+ },
+ "halid-yermuk": {
+  "id": "halid-yermuk",
+  "title": "Halid bin Velid ve Yermük",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "yildirim-ankara": {
+  "id": "yildirim-ankara",
+  "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar",
   "parts": 1,
   "done": 0,
   "summaries": {}
