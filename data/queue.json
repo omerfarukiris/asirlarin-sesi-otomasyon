@@ -4150,5 +4150,130 @@
    "matches": [],
    "checked": "2026-12-13T21:55:27.809929+03:00"
   }
+ },
+ {
+  "id": "2026-12-15-1",
+  "date": "2026-12-15",
+  "slot": "1",
+  "publish_at": "2026-12-15 19:00",
+  "slot_label": "15.12 19:00",
+  "title": "Kosova: Zaferin Bedeli 1/2",
+  "series_id": "kosova-1389",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-15/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nBalkan beyleri tek bir orduda birleşti; Kosova Ovası'nda kazanan taraf kim oldu?\n15 Haziran 1389'da Sultan I. Murad, Sırp Knezi Lazar'ın kurduğu Balkan ittifakıyla Kosova'da karşı karşıya geldi. Sağ kanadı oğlu Bayezid'e verdi. Bayezid'in sıkışan kanada hızla yetişmesi savaşın gidişini değiştirdi. İttifak ordusu dağıldı, Lazar esir düştü.\nSeri: Kosova: Zaferin Bedeli — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#Kosova #SultanMurad #YıldırımBayezid #Osmanlı #OsmanlıTarihi #İslamTarihi #Tarih #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-keskin-bcak-fon-muzigi",
+   "title": "Keskin bıçak fon müziği",
+   "mood": "destan",
+   "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+   "starts": [
+    0
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 25,
+     "tur": "enstrümantal",
+     "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+    },
+    {
+     "bas": 25,
+     "bit": 51,
+     "tur": "mırıltı/koro",
+     "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+    }
+   ],
+   "length": 51,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "kanun",
+     "bendir"
+    ],
+    "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 0.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "baslik.mp3",
+     "t": 0.3
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 51.83
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 68.04
+    },
+    {
+     "f": "vurgu.mp3",
+     "t": 74.06
+    }
+   ],
+   "amb": "ates.mp3"
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 79.6,
+   "lufs": -14.6,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-15",
+   "slot": "1",
+   "series_id": "kosova-1389",
+   "series_title": "Kosova: Zaferin Bedeli",
+   "part": 1,
+   "parts": 2,
+   "topic": "Kosova Ovası, 15 Haziran 1389: Sultan I. Murad, Balkan ittifakına karşı meydan savaşına giriyor.",
+   "ana_soru": "Osmanlı ordusu Balkan ittifakını Kosova'da nasıl yendi?",
+   "beats": "1) Sırp Knezi Lazar, Balkan beylerini Osmanlı'ya karşı birleştiriyor. 2) I. Murad, oğulları Bayezid ve Yakub ile Kosova Ovası'na geliyor. 3) Savaştan önceki gece Murad'ın dua ettiği aktarılıyor (rivayet). 4) Karar: Sağ kanat Bayezid'e, sol kanat Yakub'a veriliyor. 5) Karşılık: Lazar'ın saldırısı bir kanadı zorluyor ve Bayezid süratle oraya yetişiyor; bu hızından ötürü sonradan 'Yıldırım' diye anılıyor. 6) Sonuç: İttifak ordusu dağılıyor ve Lazar esir düşüyor. Zafer kazanılmış. Açık soru: Savaş bitti, sultanın çadırına yaklaşan adam kim?",
+   "baglam": "14. yüzyılın sonunda Osmanlı Balkanlarda hızla ilerliyordu. Sırp, Bosna ve diğer Balkan beyleri onu durdurmak için ortak ordu kurmuştu.",
+   "quote": "Uydurma söz yok. Murad'ın duası rivayet olarak, sözsüz bir sahneyle verilir.",
+   "kesin_rivayet": "Kesin: 15 Haziran 1389, Murad ve Lazar, Osmanlı zaferi, Bayezid'in kanattaki rolü. Rivayet: savaş öncesi gece dua. Ordu sayıları tartışmalı, sayı verilmez. Başka millet aşağılanmaz.",
+   "question": "Zaferin bedeli bazen savaştan sonra mı ödenir?",
+   "baslangic_ani": "Kosova Ovası, şafak: Rüzgâr tozu ovanın üstüne savuruyor, iki ordu karşı karşıya.",
+   "bitis_ani": "Zafer kazanılmış; yaralılar arasından bir adam sultanın çadırına doğru yürüyor. Açık soru: Kim?",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "ZAFERİN GÖLGESİNDE",
+   "summary": "Ana soru: Osmanlı ordusu Balkan ittifakını Kosova'da nasıl yendi? 1389'da şafak vakti Kosova Ovası'nda Lazar'ın topladığı ittifak ordusu Sultan Murad'ın karşısına çıkıyor. Rivayete göre gece dua eden sultan sağ kanadı Bayezid'e, sol kanadı küçük oğluna veriyor. Lazar'ın süvarileri bir kanadı zorlarken Bayezid oraya hızla yetişiyor (sonradan 'Yıldırım' diye anılacak), saflar kapanıyor, ittifak dağılıyor ve Lazar esir düşüyor. Bölüm, savaştan sonra yaralıların arasından kalkıp sultana doğru yürüyen adamla, açık soruyla bitiyor."
+  },
+  "video_asset": "2026-12-15-1.mp4",
+  "images_asset": "2026-12-15-1_gorseller.tar",
+  "tg_message_id": 257
  }
 ]

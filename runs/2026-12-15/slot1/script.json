@@ -1,0 +1,256 @@
+{
+ "title": "ZAFERİN GÖLGESİNDE",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Şafak vakti, Kosova Ovası. Yıl bin üç yüz seksen dokuz. Rüzgâr, karşı karşıya duran iki ordunun arasına toz savuruyor.",
+   "image_prompt": "Vast open plain at dawn in the Balkans, two great medieval armies facing each other from a distance, Ottoman tents and plain unmarked red banners on the near side, a dense line of armored knights with lances on the far side, wind lifting golden dust across the grass between them, low red-orange sun on the horizon, crimson and deep amber sky, warm hand-painted 2D storybook illustration, wide establishing shot from a low hill behind the Ottoman lines, all soldiers small and seen from behind, faces not visible, no text, no letters, no writing on banners",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera drift across the plain, wind blowing dust across the grass, banners fluttering softly, tent fabric moving in the breeze, warm dawn light shimmering. No faces turning, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "vurgu": [
+    "Kosova"
+   ],
+   "headline": "1389 | KOSOVA OVASI",
+   "accent": "gold"
+  },
+  {
+   "narration": "Osmanlı birkaç yıldır Balkanlarda durmadan ilerliyor. Sırp Knezi Lazar onu durdurmak istiyor. Bunun için çevredeki beyleri tek bir orduda topluyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.72,
+    0.42
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "durdurmak"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Bu ordunun karşısında yaşlı Sultan Murad var. Yanında iki oğlu duruyor; büyüğünün adı Bayezid. Bu ovada kazanan taraf, Balkanların kimde kalacağını belirleyecek.",
+   "image_prompt": "Ottoman military camp at night on a wide plain, a large open sultan's tent in the center lit warmly by candles and oil lamps, inside an elderly sultan in a white turban and dark kaftan kneeling on a prayer rug seen from behind, face not visible, a curved sword and a pointed helmet resting on a wooden chest beside him, outside the tent two young princes in armor standing guard seen from behind, campfires glowing across the dark plain, deep crimson and dark blue night palette with amber candlelight, warm hand-painted 2D storybook illustration, medium-wide shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle",
+    "embers"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.48
+    ],
+    [
+     0.58,
+     0.46
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Balkanların"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Rivayete göre o gece sultan, çadırında uzun uzun dua ediyor. Sabah olunca kararını veriyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.48
+    ],
+    [
+     0.58,
+     0.46
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "dua"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Sağ kanadı Bayezid'e, sol kanadı küçük oğluna veriyor. Kendisi de merkezde, askerlerinin arasında kalıyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[excited] Savaş başlıyor. Lazar'ın ağır süvarileri Osmanlı'nın bir kanadına yükleniyor. Saflar geri itiliyor, hat kopmak üzere.",
+   "image_prompt": "Fierce medieval battle on a dusty plain under a blood-red sky, a young Ottoman prince in gleaming armor and a red cloak galloping on a dark horse at the head of a cavalry charge, seen from behind, face not visible, curved sword raised, riders with lances and round shields following him, clouds of dust and sparks, in the distance a line of armored knights pressing against Ottoman infantry ranks, plain unmarked banners, crimson, rust and gold palette, warm hand-painted 2D storybook illustration, dynamic low-angle wide shot, no gore, no text, no letters",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kopmak"
+   ],
+   "headline": "",
+   "accent": "red"
+  },
+  {
+   "narration": "Bayezid bunu görüyor ve atını hemen oraya sürüyor. Bu baş döndüren hızı yüzünden sonradan ona Yıldırım diyecekler.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "Yıldırım"
+   ],
+   "headline": "BAYEZİD | YILDIRIM OLUYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Gelen kuvvetle saflar yeniden kapanıyor. İttifak ordusu dağılıyor, Lazar esir düşüyor. [pause] Kosova kazanılmış.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kazanılmış"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[whispers] Savaş alanı henüz susmamış. Yaralıların arasından bir adam kalkıyor ve yavaş yavaş sultana doğru yürüyor. Kimdi bu adam? Devamı profilde.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.68,
+    0.55
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.58,
+     0.46
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "sultana"
+   ],
+   "headline": "BİR ADAM | SULTANA YÜRÜYOR",
+   "accent": "red"
+  }
+ ],
+ "caption": "Balkan beyleri tek bir orduda birleşti; Kosova Ovası'nda kazanan taraf kim oldu?\n15 Haziran 1389'da Sultan I. Murad, Sırp Knezi Lazar'ın kurduğu Balkan ittifakıyla Kosova'da karşı karşıya geldi. Sağ kanadı oğlu Bayezid'e verdi. Bayezid'in sıkışan kanada hızla yetişmesi savaşın gidişini değiştirdi. İttifak ordusu dağıldı, Lazar esir düştü.\nSeri: Kosova: Zaferin Bedeli — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#Kosova #SultanMurad #YıldırımBayezid #Osmanlı #OsmanlıTarihi #İslamTarihi #Tarih #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Kosova Savaşı\" ve \"Murad I\" maddeleri",
+  "TDV İslâm Ansiklopedisi, \"Bayezid I\" maddesi (Yıldırım lakabı)",
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300-1600)",
+  "Âşıkpaşazâde, Tevârîh-i Âl-i Osman (savaş öncesi dua rivayeti)"
+ ],
+ "summary": "Ana soru: Osmanlı ordusu Balkan ittifakını Kosova'da nasıl yendi? 1389'da şafak vakti Kosova Ovası'nda Lazar'ın topladığı ittifak ordusu Sultan Murad'ın karşısına çıkıyor. Rivayete göre gece dua eden sultan sağ kanadı Bayezid'e, sol kanadı küçük oğluna veriyor. Lazar'ın süvarileri bir kanadı zorlarken Bayezid oraya hızla yetişiyor (sonradan 'Yıldırım' diye anılacak), saflar kapanıyor, ittifak dağılıyor ve Lazar esir düşüyor. Bölüm, savaştan sonra yaralıların arasından kalkıp sultana doğru yürüyen adamla, açık soruyla bitiyor.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 7: 'Yıldırım' lakabını yalnızca bu savaşa bağlayan kesin ifade yumuşatıldı. Lakap genel olarak Bayezid'in hızına bağlanır, onu Kosova'ya bağlamak tartışmalıdır. Yeni cümle: 'Bu baş döndüren hızı yüzünden sonradan ona Yıldırım diyecekler.'",
+   "Sahne 9: 'sultanın çadırına yürüyor' yerine 'sultana doğru yürüyor' yazıldı. Kaynaklar suikastın yeri konusunda ayrılıyor: Osmanlı kroniklerine göre sultan savaş alanını dolaşıyordu, başka anlatılara göre adam çadıra geldi. Böylece iki anlatı birbirine karıştırılmıyor.",
+   "Caption: 'Balkanların bütün beyleri' abartılı bulundu, 'Balkan beyleri' yapıldı. İttifakta Sırp, Bosna ve bazı başka kuvvetler vardı, bütün Balkan beyleri yoktu."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kosova-savasi",
+   "https://islamansiklopedisi.org.tr/murad-i",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://www.britannica.com/event/Battle-of-Kosovo-1389"
+  ]
+ },
+ "_plan_key": "kosova-1389-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
