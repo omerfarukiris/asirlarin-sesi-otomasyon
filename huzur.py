@@ -55,7 +55,7 @@ def notify(text):
 
 
 # ------------------------------------------------------------------ strategy
-def plan_week(start: dt.date | None = None, quiet=False):
+def plan_week(start: dt.date | None = None, quiet=False, istek=""):
     from agents.llm import run_role
     start = start or now().date()
     hist = load_json(HISTORY, [])[-40:]
@@ -74,6 +74,7 @@ def plan_week(start: dt.date | None = None, quiet=False):
         "insights": load_json(INSIGHTS, {}).get("summary", []),
         "history": hist, "open_series": open_series,
         "already_planned_not_published": upcoming,
+        "kullanici_istegi": istek,
         "rejected_never_plan_again": rejected,
         "topic_pool": (DATA / "konu_havuzu.md").read_text()[:12000],
         "ozel_gunler": [g for g in load_json(DATA / "ozel_gunler.json", {}).get("gunler", [])
@@ -516,7 +517,7 @@ def auto_checks(video: Path):
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", ebu)
     lufs = float(m[-1]) if m else -99
     problems = []
-    if not 25 <= dur <= 100:  # story-led length (research 6 Dec 2026: top history reels run 70-110 s)
+    if not 25 <= dur <= 125:  # 14 Dec 2026: one complete event per video may run ~115 s; story-led length (research 6 Dec 2026: top history reels run 70-110 s)
         problems.append(f"süre {dur:.1f}s")
     if (w, h) not in ((1080, 1920), (720, 1280)):  # 720p = the Instagram upload copy (remixes in the cloud)
         problems.append(f"boyut {w}x{h}")

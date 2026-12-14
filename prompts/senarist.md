@@ -83,6 +83,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 
 ### Süre ve teknik
 - **Süre hikâyeye göre: çoğunlukla 120–160 kelime (yaklaşık 60–85 sn), en fazla 170.** Basit tek sahnelik bir an 90 kelimeyle bitebilir. Sayıyı doldurmak için cümle ekleme; sığmıyorsa yan olayı çıkar.
+- **Tek bölümlük olay (`parts: 1`, 14 Ara 2026, kullanıcı: "bazı şeyleri atlamayalım, olay olay ilerleyelim"):** `beats` içindeki **her halkayı** anlat, hiçbirini atlama ya da tek yan cümlede geçme. 160–220 kelime (yaklaşık 80–115 sn), en fazla 12 sahne, olayı değiştiren en fazla 4 isimli kişi. Kim kime ne dedi, karşısındaki ne yaptı: sırayla. Kendi sonucuyla biter; "devamı", "sonraki bölüm" yok. Kandil gibi özel bölümlerde halka azsa kısa kalabilir.
 - **Seslendirme etiketleri:** ElevenLabs v3 etiketleri en fazla 4 tane: `[calm]` `[sad]` `[excited]` `[whispers]` `[pause]`. Vurucu sözden önce `[pause]`, duygulu anda `[whispers]` ya da `[sad]` iyi çalışır.
 - Rakamları **yazıyla** yaz ("bin dört yüz elli üç"). İstisna: `title` alanında rakam kullanılabilir.
 

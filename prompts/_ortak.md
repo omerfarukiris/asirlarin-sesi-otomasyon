@@ -2,7 +2,7 @@
 
 **Kanal:** Asırların Sesi (@asirlarin.sesi)
 **Konu:** İslam tarihinin önemli olayları, sultanlar, komutanlar, askerler, sahabe, âlimler, şehirler.
-**Format:** Türkçe, hikâyeye göre 45–90 sn dikey Reels (çok kısa video yok). Her video 2–4 bölümlük bir serinin bölümüdür.
+**Format:** Türkçe, hikâyeye göre 45–115 sn dikey Reels (çok kısa video yok). 17 Ara 2026'dan itibaren her video tek başına tamamlanan bir olaydır (`parts: 1`); eski planlardaki videolar 2–4 bölümlük serilerin bölümüdür.
 
 ## Değişmez kurallar
 

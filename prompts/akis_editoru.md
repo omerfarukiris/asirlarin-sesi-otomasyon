@@ -29,6 +29,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - "Rivayete göre" en fazla 1 kez kalsın; rivayet olan bilgiyi kesinmiş gibi yazma.
 - **Görsel yapıyı bozma:** sahne sayısı, sıra, `image_prompt`, `reuse`, `motion`, `focus`, `fx`, `lights`, `veo`, `veo_prompt` aynı kalır. Her sahnenin anlatımı, o sahnenin resminde görülen anla uyumlu kalmalı; cümleleri komşu sahneler arasında kaydırabilirsin.
 - Toplam çoğunlukla 120–160 kelime (en fazla 170); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
+- Bölüm planında `parts: 1` ise: 160–220 kelime, en fazla 12 sahne, en fazla 4 isimli kişi. `beats` içindeki her halka metinde var mı, tek tek say; eksik halkayı ekle. Kısaltmak için halka atma.
 - Kapanış: ana sorunun cevabı; seri devam ediyorsa tek açık soru ve "Devamı profilde." Genel nasihat yok.
 - `summary` alanını yeni anlatıma göre güncelle. `title` ve `caption` gerekiyorsa düzelt.
 

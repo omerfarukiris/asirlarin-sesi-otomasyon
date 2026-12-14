@@ -163,3 +163,10 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - **İş süresi sınırı (11 Ara 2026):** GitHub bir işi 6 saatte öldürür (bizim timeout 350 dk). `bekle` ve `zamanli` 5 sa 10 dk dolunca kendini aynı argümanla yeni çalıştırmaya devreder (`IS_SURESI`, `_devret`). 11 Ara'da 14:53'te başlayan Kanuni zamanlayıcısı 20:43'te ölecekti; yedek çalıştırma kuyruğa alındı.
 - **Yayın saati kendini ayarlar (11 Ara 2026):** her pazartesi `saat_analizi()` Instagram "online_followers" (takipçilerin saat saat çevrimiçi olması) verisine bakar; 12–22 arası en yoğun saatin 1 saat öncesi, mevcut saati %15+ geçiyorsa `state.yayin_saati` olur (Telegram'a haber). `config.slot_time` ana blok için bunu okur. Instagram bu veriyi henüz vermiyor (takipçi az) → 19:00 (rakip analizi) geçerli.
 
+
+## TEK VİDEO = TEK OLAY denemesi (14 Ara 2026, kullanıcı; 17–23 Aralık)
+- Kullanıcı: "tek videolu haftayı deneyelim ama bazı şeyleri atlamayalım, olay olay ilerleyelim" (örneği: Hz. Ömer'in Müslüman oluşu, bütün halkalarıyla).
+- Her gün 19:00'da tek, kendi içinde biten video (`parts: 1`); olayın hiçbir halkası atlanmaz: 160–220 kelime, 80–115 sn, en fazla 12 sahne, 4 isim. `auto_checks` üst sınırı 125 sn. Kurallar `prompts/stratejist.md` (başta), `senarist.md`, `akis_editoru.md`, `dogrulayici.md`.
+- Sebep: 29 videonun 11'i 350 izlenmeyi geçemedi, hepsi çok bölümlü serilerden. **24 Aralık'ta karşılaştır:** ortalama izleme süresi 35 sn'yi, izlenme 2.000'i geçiyor mu? Geçmiyorsa serilere dönmeyi kullanıcıya sor.
+- `budget.json` `videos_per_day` 4.5 → 2 (günde 1 video + pay); video başı yeni resim 5.
+- 15 ve 16 Aralık serileri (Kosova, Hz. Osman) olduğu gibi kaldı.
