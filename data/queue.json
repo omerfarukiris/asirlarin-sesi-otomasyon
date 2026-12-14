@@ -4525,5 +4525,130 @@
   "video_asset": "2026-12-14-1.mp4",
   "images_asset": "2026-12-14-1_gorseller.tar",
   "tg_message_id": 260
+ },
+ {
+  "id": "2026-12-14-1p2",
+  "date": "2026-12-14",
+  "slot": "1p2",
+  "publish_at": "2026-12-14 19:00",
+  "slot_label": "14.12 19:00",
+  "title": "II. Murad Tahta Dönüyor 2/2",
+  "series_id": "murad-varna",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-14/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nKanatları dağılan bir ordu, savaşı nasıl kazandı?\nVarna Savaşı 10 Kasım 1444'te Karadeniz kıyısında yapıldı. Barışı bozan Haçlı ordusu, Kral Vladislav'ın Osmanlı merkezine yaptığı hücumda ölmesiyle dağıldı. Rivayete göre II. Murad, bozulan antlaşmayı bir mızrağın ucuna taktırmıştı.\nSeri: II. Murad Tahta Dönüyor — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#varna #2murad #osmanlı #osmanlıtarihi #yeniçeri #tarih #islamtarihi #asırlarınsesi",
+  "music": {
+   "audio_id": "u-keskin-bcak-fon-muzigi",
+   "title": "Keskin bıçak fon müziği",
+   "mood": "destan",
+   "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+   "starts": [
+    0
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 25,
+     "tur": "enstrümantal",
+     "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+    },
+    {
+     "bas": 25,
+     "bit": 51,
+     "tur": "mırıltı/koro",
+     "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+    }
+   ],
+   "length": 51,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "kanun",
+     "bendir"
+    ],
+    "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 25.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "baslik.mp3",
+     "t": 0.3
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 35.95
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 62.1
+    },
+    {
+     "f": "vurgu.mp3",
+     "t": 66.8
+    }
+   ],
+   "amb": "deniz.mp3"
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 87.1,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-14",
+   "slot": "1p2",
+   "series_id": "murad-varna",
+   "series_title": "II. Murad Tahta Dönüyor",
+   "part": 2,
+   "parts": 2,
+   "topic": "Varna, 10 Kasım 1444: II. Murad bozulan antlaşmayı mızrağına takıyor (rivayet); Kral Vladislav savaş alanında ölüyor.",
+   "ana_soru": "Sırtı denize dayalı bir ordu, kanatları dağılınca nasıl kazandı?",
+   "beats": "1) İki ordu Varna önünde karşılaşıyor ve Haçlıların sırtı denize dayalı. 2) Savaşın başında Osmanlı kanatları geri çekiliyor ve ortalık karışıyor. 3) Rivayete göre Murad, bozulan antlaşma metnini bir mızrağın ucuna taktırıp yukarı kaldırıyor. 4) Karar: Genç Kral Vladislav zaferi kendisi bitirmek için atlılarıyla doğrudan Murad'ın merkezine saldırıyor. 5) Karşılık: Yeniçeriler direniyor ve kralın atı vuruluyor. Kral düşüyor, başı kesiliyor. 6) Sonuç: Kralsız kalan ordu dağılıyor. Haçlıların bu büyük seferi bozguna dönüyor ve Balkanlarda Osmanlı'nın yolu açılıyor. Seri burada kapanıyor.",
+   "baglam": "Kral Vladislav 20 yaşındaydı ve hem Macaristan'ın hem Lehistan'ın kralıydı. Haçlı ordusunu tecrübeli komutan Hunyadi Yanoş yönetiyordu.",
+   "quote": "Antlaşmanın mızrağa takılması bazı kroniklerde geçer; 'rivayete göre' diye verilir.",
+   "kesin_rivayet": "Kesin: 10 Kasım 1444, Vladislav'ın ölümü, Osmanlı zaferi. Rivayet: antlaşmanın mızrağa takılması, Murad'ın dua ettiği an. Ordu büyüklükleri tartışmalı, sayı verilmez.",
+   "question": "Bir kralın tek bir hızlı kararı savaşın kaderini nasıl değiştirir?",
+   "baslangic_ani": "Varna kıyısı, sabah: Murad'ın ordusu Haçlıların karşısında saf tutuyor.",
+   "bitis_ani": "Kralın sancağı yere düşüyor; Haçlı ordusu dağılıyor. Seri kapanıyor.",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "alinti",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "tarih_yer",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "MIZRAKTAKİ ANTLAŞMA",
+   "summary": "Ana soru: Sırtı denize dayalı bir ordu, kanatları dağılınca nasıl kazandı? 1444 kasımında Varna kıyısında iki ordu karşılaşır; Haçlıların sırtı denize dayalıdır. Haçlı atlıları Osmanlı kanatlarını geri çekilmeye zorlar ve merkez yalnız kalır. Rivayete göre Murad, bozulan antlaşmayı mızrağa taktırır; yeniçeriler ve Sultan yerinden kıpırdamaz. Savaşı kazandığını sanan Kral Vladislav atlılarıyla merkeze dalar, atı vurulur, düşer ve başı kesilir. Kralsız kalan Haçlı ordusu dağılır, Balkanlarda Osmanlı'nın yolu açılır. Hunyadi Yanoş isim sınırı ve tek iplik için anlatılmadı. Ordu büyüklükleri tartışmalı olduğu için sayı verilmedi."
+  },
+  "video_asset": "2026-12-14-1p2.mp4",
+  "images_asset": "2026-12-14-1p2_gorseller.tar",
+  "tg_message_id": 261
  }
 ]

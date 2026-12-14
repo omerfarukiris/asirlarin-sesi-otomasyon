@@ -952,3 +952,8 @@ RuntimeError: senarist failed:
 2026-12-14 17:01:23 image 1 QA fail: ["Osmanlı saflarının arasında ABD bayrağına benzeyen kırmızı-beyaz çizgili iki bayrak var. 1444 için dönem hatası ve tarifteki 'düz kırmızı sancak' ile çelişiyor.", "Solda hilal ve yıldızlı modern Türk bayrağı var. 1444'te bu bayrak yoktu; tarif de bayraklarda sembol olmamasını istiyordu.", 'Sağdaki Haçlı tarafında çok renkli flamalar var. Bu sorun değil, ama Osmanlı tarafındaki bayraklar tarifteki gibi düz kırmızı değil.']
 2026-12-14 17:01:53 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-14 17:03:10 canlı resim: 9 sahne, 3 kervan/gemi
+2026-12-14 17:12:03 produce 2026-12-14 slot1p2: II. Murad Tahta Dönüyor 2/2
+2026-12-14 17:12:03 reusing existing script
+2026-12-14 17:12:03 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-14 17:12:06 canlı resim: 9 sahne, 3 kervan/gemi
+2026-12-14 17:21:49 sent for approval: 2026-12-14-1p2
