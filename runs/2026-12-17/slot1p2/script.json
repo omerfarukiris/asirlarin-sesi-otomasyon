@@ -1,0 +1,192 @@
+{
+ "title": "ŞEREF UĞRUNA HÜCUM",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bin üç yüz doksan altı, bir eylül sabahı. Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıya. Ovada ağır zırhlı Haçlı şövalyeleri, karşı tepelerde Osmanlı sancakları.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, wide establishing shot at early autumn dawn: a broad plain beside a wide river (the Danube) with a few wooden river boats moored at the bank on the left; in the foreground rows of heavily armored medieval European knights on caparisoned horses, seen from behind, faces not visible, lances raised, plain colored pennants without any writing or symbols; across the plain a line of low hills where distant Ottoman cavalry and plain crimson banners without writing stand in disciplined ranks, tiny silhouettes; a stone fortress on a cliff by the river in the far background; crimson and deep orange sunrise sky, dust hanging in the air, dramatic long shadows, palette of deep reds, burnt orange and dark steel, low camera angle",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kaynaklara göre Haçlı ordusu daha kalabalık. Başında Macar kralı Sigismund var. Tepede ise Sultan Bayezid bekliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlı çadırında tartışma çıkıyor. Sigismund önce hafif piyadeyi öne sürmek istiyor. Fransız şövalyeleri ise ilk vuruşun şerefini kimseye bırakmak istemiyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, interior of a large medieval command tent at dawn: a king in a fur-trimmed cloak and simple crown stands at a wooden table with a rough map, seen from behind, face not visible; around him several French knights in shining plate armor with plumed helmets held under their arms, gesturing impatiently, faces turned away or in deep shadow; a sword lying across the table, a helmet with red plume, flickering oil lamps, the tent flap open showing the reddish morning plain outside; palette of deep crimson, warm amber lamplight and dark steel, no text anywhere",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.8,
+     0.28
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Kralı dinlemiyorlar, hücum kararını kendileri veriyorlar. Bu inat, koca bir orduya neye mal olacak?",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.28
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Şövalyeler atlarını tepeye sürüyor. Öndeki hafif Osmanlı birliklerini dağıtıyorlar. Ama önlerine sivri kazıklar çıkıyor. Atlarından inip ağır zırhlarla yokuşu tırmanıyorlar.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dramatic side view of a steep dusty hillside: rows of sharpened wooden stakes driven into the slope, riderless horses behind them, dismounted European knights in heavy plate armor climbing the slope on foot, seen from behind and from a distance, faces not visible, shoulders bent with exhaustion, swords and shields dragging; at the top of the hill a calm, disciplined line of Ottoman infantry and cavalry with tall plain crimson banners without writing, small distant figures seen from far away, faces not visible; harsh late-morning sun, thick dust clouds, palette of crimson, ochre and dark steel, low dramatic camera angle",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Zırhların altında nefes nefese kalıyorlar. Tepeye vardıklarında artık çok yorgunlar.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tepede onları Bayezid'in dinç ve düzenli süvarileri karşılıyor. Yorgun şövalyeler kuşatılıp yeniliyor. Arkadan gelen Macar ordusunu da Osmanlı safındaki Sırp süvarileri yandan vuruyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Öncülerinin yenildiğini gören Haçlı ordusu dağılıyor. Sigismund canını Tuna'daki bir gemiye atarak kurtarıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.15,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kalabalık ordu bir günde dağıldı, çünkü şövalyeler sabredemedi. Bayezid'in düzeni ise hiç bozulmadı. Yıldırım adının ona neden yakıştığını artık herkes görüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.3
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Daha kalabalık ve zırhlı bir ordu neden tek günde dağıldı?\n\n25 Eylül 1396'da Niğbolu önünde Fransız şövalyeleri, Kral Sigismund'un planını dinlemeden ilk hücumu yaptı. Yokuşu yorgun tırmanan şövalyeler tepede Yıldırım Bayezid'in disiplinli ordusuna yenildi; arkadan gelen Macar kuvvetlerini de Osmanlı safındaki Sırp süvarileri yandan vurdu. Haçlı ordusu dağıldı, Sigismund Tuna'dan gemiyle kaçtı.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #Osmanlı #TarihHikayeleri #Haçlılar #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Bayezid I\" maddesi",
+  "Encyclopaedia Britannica, \"Battle of Nicopolis\"",
+  "Johann Schiltberger, Reisebuch (savaşa katılmış görgü tanığı)",
+  "Aziz S. Atiya, The Crusade of Nicopolis (1934)"
+ ],
+ "summary": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396 eylülünde Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıya. Sigismund önce hafif piyadeyi göndermek istiyor. Şeref peşindeki Fransız şövalyeleri ise onu dinlemeden hücum ediyor. Öndeki hafif Osmanlı birliklerini dağıtıyorlar, kazıklara takılınca attan inip ağır zırhla yokuşu tırmanıyorlar ve tepeye yorgun varıyorlar. Orada Bayezid'in dinç süvarileri onları yeniyor. Arkadan gelen Macar ordusunu da Sırp süvarileri yandan vuruyor. Haçlı ordusu dağılıyor, Sigismund Tuna'dan gemiyle kaçıyor. Kapanış: sabırsızlık kaybettirdi, Bayezid'in düzeni bozulmadı. Asker sayıları kaynaklara göre verildi. Kayıp ve esir sayıları ile kazıkların kesin yeri tartışmalı olduğu için verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 7: Sırp süvarilerinin (Stefan Lazareviç) yandan vurduğu birlik Fransız şövalyeleri değil, onların arkasından gelen Sigismund'un Macar ana kuvvetiydi. 'İki ateş arasında kalıyor' ifadesi çıkarıldı. Önce şövalyelerin tepedeki dinç Osmanlı süvarilerine yenildiği, sonra Sırpların Macar ordusunu yandan vurduğu anlatıldı.",
+   "Sahne 2: İki ordunun asker sayısı kaynaklarda tartışmalı. Bu yüzden 'Haçlı ordusu daha kalabalık' cümlesi 'Kaynaklara göre Haçlı ordusu daha kalabalık' oldu.",
+   "Açıklama (caption) ve özet, sahne 7'deki düzeltmeye göre güncellendi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://www.britannica.com/event/Battle-of-Nicopolis"
+  ]
+ },
+ "_plan_key": "yildirim-nigbolu-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

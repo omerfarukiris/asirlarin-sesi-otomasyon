@@ -1,0 +1,184 @@
+{
+ "title": "YILDIRIM YETİŞİYOR",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "karli_mavi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bin üç yüz doksan altı yazı. İstanbul'un kalın surları önünde Osmanlı çadırları uzanıyor. Şehir iki yıldır kuşatma altında.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide establishing shot of a vast Ottoman army camp spread before the massive double land walls of medieval Constantinople, late summer dusk, cool palette of misty blues, silver and soft white with small warm lantern glows, rows of white and pale blue tents, tethered horses, plain unmarked banners fluttering, smoke rising from cooking fires, in the foreground a sultan in a white turban and dark blue kaftan seated on a grey horse on a small rise, seen from behind, face not visible, distant towers of the city walls on the horizon, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in over the army camp at dusk, banners and tent fabric moving softly in the wind, thin smoke drifting from campfires, faint mist over the walls, horses shifting slightly, the rider stays still seen from behind, no faces turning, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Ordunun başında Sultan Bayezid var. Hızı yüzünden ona Yıldırım diyorlar. Bu kez tehlike kuzeyden geliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Macar Kralı Sigismund, Osmanlı'yı bu topraklardan atmak için Avrupa'yı çağırmış. Fransız şövalyeleriyle dolu bir Haçlı ordusu büyük nehri geçiyor. Yoldaki kaleleri alıp Niğbolu önüne dayanıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide shot of a stone fortress perched on a high rocky cliff above a broad river in early autumn morning, cool palette of misty blues, steel grey and pale white, in the foreground a large crusader siege camp with striped pavilion tents, plain colored pennants without any symbols or text, armored knights and horses seen from behind, faces not visible, the fortress gates firmly closed, small defenders on the battlements far away, gentle rolling hills to the left on the horizon, morning fog over the river, no text, no letters",
+   "motion": "pan_left",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kale, nehrin kıyısında yüksek bir kayalıkta. Komutanı Doğan Bey kapıları kapatıyor, teslim olmuyor. Haçlılar kaleyi sarıp erzakın bitmesini bekliyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Haber, İstanbul önündeki sultan çadırına ulaşıyor. Bayezid seçmek zorunda. Ya iki yıldır sıktığı şehri bırakacak, ya Niğbolu'yu kaybedecek.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kuşatmayı kaldırıyor. Çünkü Niğbolu düşerse, Tuna boyundaki kaleler tehlikeye girecek. Ordu hızla kuzeye yürüyor. Yolda Sırp birlikleri de ona katılıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "NİĞBOLU'YA YÜRÜYÜŞ",
+    "alt": "1396",
+    "noktalar": [
+     {
+      "ad": "İstanbul",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Edirne",
+      "yil": "",
+      "lon": 26.56,
+      "lat": 41.68
+     },
+     {
+      "ad": "Niğbolu",
+      "yil": "1396",
+      "lon": 24.9,
+      "lat": 43.7
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Haçlı kampında ise kimse bu kadar çabuk bir karşılık beklemiyor. Sultanın İstanbul'u bırakıp geleceğine ihtimal veren yok.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.7
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Çok geçmeden kalenin yakınındaki tepelerde Osmanlı sancakları beliriyor. Kale hâlâ direniyor ve Bayezid tam zamanında yetişmiş. Şövalyeler bu orduya nasıl saldıracak? Devamı profilde.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.15,
+    0.35
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "İstanbul'u kuşatan bir sultan, yüzlerce kilometre ötedeki kaleyi kurtarmaya yetişebilir mi?\n\n1396'da Macar Kralı Sigismund'un çağrısıyla Fransız şövalyelerinin de katıldığı büyük bir Haçlı ordusu Tuna'yı geçip Niğbolu kalesini kuşattı. Kale komutanı Doğan Bey teslim olmadı. Yıldırım Bayezid İstanbul kuşatmasını bırakıp ordusuyla hızla kuzeye yürüdü ve Haçlıların beklediğinden çok önce Niğbolu'ya vardı.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #Osmanlı #Haçlılar #Tarih #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\" ve \"Bayezid I\" maddeleri",
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300-1600)",
+  "Aziz S. Atiya, The Crusade of Nicopolis (1934)",
+  "Johann Schiltberger'in seyahatnamesi (Niğbolu'da esir düşen görgü tanığı)",
+  "Britannica, \"Battle of Nicopolis\""
+ ],
+ "summary": "Ana soru: İstanbul önündeki Bayezid, Niğbolu'ya neden ve nasıl bu kadar hızlı yetişti? 1396 yazında Bayezid İstanbul'u kuşatırken Sigismund'un çağırdığı, Fransız şövalyeleriyle dolu Haçlı ordusu nehri geçiyor, yoldaki kaleleri alıp Niğbolu'yu kuşatıyor. Kale komutanı Doğan Bey teslim olmuyor. Bayezid, Niğbolu düşerse Tuna boyundaki kalelerin tehlikeye gireceği için İstanbul kuşatmasını kaldırıyor ve hızla kuzeye yürüyor; yolda Sırp birlikleri de ona katılıyor. Bu kadar çabuk bir karşılık beklemeyen Haçlıların karşısında, kale hâlâ direnirken Osmanlı sancakları tepelerde beliriyor. Bölüm, şövalyelerin nasıl saldıracağı sorusuyla bitiyor. Ordu sayıları tartışmalı olduğu için verilmedi; 'gök düşse mızraklarımızla tutarız' sözü kullanılmadı.",
+ "_factcheck": {
+  "changes": [
+   "6. sahne: 'Sırp müttefik birlikleri' → 'Sırp birlikleri' (Stefan Lazareviç Osmanlı'ya tabi bir beydi, eşit bir müttefik değildi; Sırp birlikleri yolda orduya katılıyor)",
+   "6. sahne: Kuşatmayı kaldırma sebebi kesin hüküm gibi duruyordu; 'Niğbolu düşerse Tuna boyundaki kaleler tehlikeye girecek' diye somutlaştırıldı"
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://www.britannica.com/event/Battle-of-Nicopolis"
+  ]
+ },
+ "_plan_key": "yildirim-nigbolu-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

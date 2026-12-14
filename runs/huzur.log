@@ -945,3 +945,8 @@ RuntimeError: senarist failed:
 2026-12-14 06:51:16 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-14 06:51:52 canlı resim: 6 sahne, 2 kervan/gemi
 2026-12-14 07:15:06 sent for approval: 2026-12-15-1p2
+2026-12-14 09:01:51 youtube upload failed 2026-12-11-1 (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-14 09:03:49 flow edit: İlk sahne zaman-yer görüntüsüyle açılıyor, kahraman 2. sahnede tanıtılıyor; giriş yapısı doğru, korundu.; Yer adı fazlası: İstanbul, Niğbolu ve Balkanlar anlatımda geçiyordu. 'Balkanlar' iki yerden çıkarıldı ('bu topraklar' ve 'o bölgedeki bütün kaleler' yapıldı); harita sahnesindeki Edirne yalnızca
+2026-12-14 09:04:55 bank: voiced 2026-12-17 slot1 (Yıldırım Bayezid ve Niğbolu 1/2)
+2026-12-14 09:06:45 flow edit: 4. sahnede 'Şövalyeler atlarını tepeye doğru sürüyor' cümlesi çadır resmiyle (reuse 3) uyuşmuyordu. Hücum cümlesi tepe resmindeki 5. sahneye taşındı. 4. sahnede karar ve merak sorusu kaldı.; Giriş sağlam: zaman ve yer, durum, kahraman, merak sırası doğru. Tuna 1. sahnede kıyı olarak anıldı; Sigismun
+2026-12-14 09:07:51 bank: voiced 2026-12-17 slot1p2 (Yıldırım Bayezid ve Niğbolu 2/2)
