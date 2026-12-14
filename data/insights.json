@@ -1267,6 +1267,17 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 11936,
     "ig_reels_video_view_total_time": 1157874
+   },
+   "72": {
+    "views": 116,
+    "reach": 96,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 11247,
+    "ig_reels_video_view_total_time": 1180997
    }
   },
   "18028960886928829": {
@@ -1312,6 +1323,17 @@
     "total_interactions": 20,
     "ig_reels_avg_watch_time": 16830,
     "ig_reels_video_view_total_time": 17773398
+   },
+   "72": {
+    "views": 1216,
+    "reach": 1038,
+    "likes": 18,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 19,
+    "ig_reels_avg_watch_time": 16704,
+    "ig_reels_video_view_total_time": 17806799
    }
   },
   "18122514764046980": {
@@ -1357,6 +1379,17 @@
     "total_interactions": 42,
     "ig_reels_avg_watch_time": 15731,
     "ig_reels_video_view_total_time": 17508695
+   },
+   "72": {
+    "views": 1268,
+    "reach": 1116,
+    "likes": 36,
+    "comments": 1,
+    "shares": 0,
+    "saved": 4,
+    "total_interactions": 42,
+    "ig_reels_avg_watch_time": 15781,
+    "ig_reels_video_view_total_time": 17816769
    }
   },
   "17920051539470988": {
@@ -1402,6 +1435,17 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 26626,
     "ig_reels_video_view_total_time": 1144935
+   },
+   "72": {
+    "views": 71,
+    "reach": 47,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 26671,
+    "ig_reels_video_view_total_time": 1573638
    }
   },
   "18006538991806605": {
@@ -1436,6 +1480,17 @@
     "mood": "gerilim",
     "title": "KÖRFEZDEKİ SABIR",
     "summary": "Ana soru: Sayıca çok daha az olan Osmanlı donanması körfezde neden beklemeyi seçti? Eylül 1538'de Andrea Doria komutasındaki Haçlı donanması Preveze körfezinin ağzını kapattı. Haçlıların karaya asker çıkarıp kaleyi alma denemesi Osmanlı kuvvetlerince püskürtüldü. Rivayete göre bazı Osmanlı kaptanları karada savaşmak istedi; Barbaros kıyıyı bırakmadı. Çünkü dar körfezde düşmanın büyük gemileri dönemeyecek ve kale toplarının altında kalacaktı; açık denizde ise sayı üstünlüğü onlara yarayacaktı. Günlerce bekleyen Doria körfeze giremeyip çekilmeye başlayınca Barbaros çıkış emri verdi. Bölüm, kadırgaların açık denize çıkmasıyla ve rüzgârın kimden yana döneceği sorusuyla biter."
+   },
+   "24": {
+    "views": 1337,
+    "reach": 1141,
+    "likes": 25,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 28,
+    "ig_reels_avg_watch_time": 24668,
+    "ig_reels_video_view_total_time": 28121957
    }
   },
   "17955315834084386": {
@@ -1470,6 +1525,17 @@
     "mood": "destan",
     "title": "RÜZGÂR DURUNCA",
     "summary": "Ana soru: Daha büyük donanma bir rüzgârsızlık yüzünden nasıl yenildi? 28 Eylül 1538 sabahı Doria'nın yelkenlileri Preveze açıklarında dağınık halde ilerlerken Barbaros kadırgalarıyla açıkta bekliyordu. Öğleye doğru rüzgâr kesildi ve büyük yelkenliler olduğu yerde kaldı. Rüzgâra ihtiyacı olmayan kadırgalar kürekle yaklaşıp onları tek tek kuşattı. Yardım yetişemedi; bazı gemiler ele geçti, bazıları battı. Doria karanlıkta (rivayete göre fenerlerini söndürterek) kalan gemilerini geri çekti. Kaynaklara göre Osmanlı tek gemi kaybetmedi; zafer Akdeniz'de Osmanlı üstünlüğünü uzun yıllar için pekiştirdi. Seri burada kapanıyor."
+   },
+   "24": {
+    "views": 1590,
+    "reach": 1299,
+    "likes": 50,
+    "comments": 1,
+    "shares": 1,
+    "saved": 3,
+    "total_interactions": 56,
+    "ig_reels_avg_watch_time": 27606,
+    "ig_reels_video_view_total_time": 37269290
    }
   }
  },
@@ -1685,8 +1751,8 @@
    "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
    "category": "alim",
    "hook": "celiski",
-   "views": 108,
-   "avg_watch_s": 11.9,
+   "views": 116,
+   "avg_watch_s": 11.2,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -1694,17 +1760,17 @@
    "title": "İbnü'l-Heysem ve Nil'in Sırrı 2/2",
    "category": "alim",
    "hook": "soru",
-   "views": 1207,
-   "avg_watch_s": 16.8,
+   "views": 1216,
+   "avg_watch_s": 16.7,
    "shares_per_reach": 0.001,
-   "saves_per_reach": 0.001
+   "saves_per_reach": 0.0
   },
   {
    "title": "Ukbe bin Nâfi: Okyanusun Kıyısında 1/2",
    "category": "fetih",
    "hook": "tarih_yer",
-   "views": 1251,
-   "avg_watch_s": 15.7,
+   "views": 1268,
+   "avg_watch_s": 15.8,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0036
   },
@@ -1712,10 +1778,28 @@
    "title": "Ukbe bin Nâfi: Okyanusun Kıyısında 2/2",
    "category": "fetih",
    "hook": "duygusal_an",
-   "views": 53,
-   "avg_watch_s": 26.6,
+   "views": 71,
+   "avg_watch_s": 26.7,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
+  },
+  {
+   "title": "Barbaros ve Preveze 1/2",
+   "category": "fetih",
+   "hook": "tarih_yer",
+   "views": 1337,
+   "avg_watch_s": 24.7,
+   "shares_per_reach": 0.0009,
+   "saves_per_reach": 0.0009
+  },
+  {
+   "title": "Barbaros ve Preveze 2/2",
+   "category": "fetih",
+   "hook": "celiski",
+   "views": 1590,
+   "avg_watch_s": 27.6,
+   "shares_per_reach": 0.0008,
+   "saves_per_reach": 0.0023
   }
  ]
 }
