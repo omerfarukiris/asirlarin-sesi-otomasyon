@@ -964,3 +964,4 @@ RuntimeError: senarist failed:
 2026-12-14 17:35:33 sent for approval: 2026-12-17-1
 2026-12-14 18:18:24 ig: story 18090141482557701: uploading 6 MB (tier 0)
 2026-12-14 18:19:18 hikaye 2026-12-10-2 -> 17901127257413657
+2026-12-14 18:19:22 youtube upload failed 2026-12-10-1 (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
