@@ -4662,25 +4662,59 @@
   "part": 1,
   "parts": 1,
   "video": "runs/2026-12-17/slot1/reel.mp4",
-  "caption": "Kılıcını kuşanıp öldürmeye çıkan adam, aynı gün o evin kapısında bambaşka biri olarak duruyordu.\n\nHattab oğlu Ömer, Mekke döneminin ortalarında Peygamber Efendimiz'i öldürmeye niyetlenerek yola çıktı. Yolda Nuaym bin Abdullah onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirdi. Orada Tâhâ suresini okudu ve aynı gün Erkam'ın evinde Müslüman oldu (r.a.).\n\nTek bölüm: Hz. Ömer'in Müslüman Oluşu\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #İslamTarihi #Sahabe #Mekke #AsrıSaadet #Siyer #TâhâSuresi",
+  "caption": "Kılıcını kuşanıp öldürmeye çıkan adam, aynı gün o evin kapısında bambaşka biri olarak duruyordu.\n\nHattab oğlu Ömer, Mekke döneminin ortalarında Peygamber Efendimiz'i öldürmeye niyetlenerek yola çıktı. Yolda Nuaym bin Abdullah onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirdi. Orada Tâhâ suresini okudu ve Erkam'ın evine gitti. Kapıda Hz. Hamza'nın \"Açın kapıyı!\" sözüyle içeri alındı ve o gün Müslüman oldu (r.a.).\n\nTek bölüm: Hz. Ömer'in Müslüman Oluşu\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #İslamTarihi #Sahabe #Mekke #AsrıSaadet #Siyer #TâhâSuresi",
   "music": {
-   "audio_id": "749796038706480",
-   "title": "Huseyni Nakis – Mike Block (Producer)",
-   "mood": "huzur",
-   "heard": "ney, keman (yaylılar), bendir, def, darbuka",
-   "source": "ig_audio katalog (titiz seçim)",
-   "approved": true,
-   "n": 5,
-   "blocked": {
-    "by": "kullanıcı",
-    "reason": "yabancı katalog müziği istenmiyor"
-   },
+   "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
+   "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
+   "mood": "huzun",
+   "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
+   "starts": [
+    0,
+    32,
+    102,
+    164,
+    205
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 32,
+     "tur": "giriş",
+     "not": "Yavaş, derin ve duygusal Ney taksimi"
+    },
+    {
+     "bas": 32,
+     "bit": 102,
+     "tur": "enstrümantal",
+     "not": "Hüzünlü ve huzur verici Ney melodisi"
+    },
+    {
+     "bas": 102,
+     "bit": 164,
+     "tur": "enstrümantal",
+     "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
+    },
+    {
+     "bas": 164,
+     "bit": 225,
+     "tur": "mırıltı/koro",
+     "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
+    },
+    {
+     "bas": 225,
+     "bit": 282,
+     "tur": "çıkış",
+     "not": "Tempolu enstrümantal ve ritmik final"
+    }
+   ],
+   "length": 282,
+   "source": "kullanıcı",
    "priority": true,
-   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "approved": true,
    "soz_tarama": {
     "sozlu": false,
     "diller": [],
-    "dini_icerik": "yok",
+    "dini_icerik": "islami",
     "kilise_havasi": false,
     "anlasilan_sozler": ""
    },
@@ -4689,41 +4723,22 @@
     "bati_havasi": false,
     "noel_kilise_havasi": false,
     "ana_calgilar": [
+     "ney",
      "ud",
-     "kanun",
-     "bendir",
-     "vokal"
+     "bendir"
     ],
-    "neden": "Parça baştan sona ud, kanun, geleneksel ritimler ve doğu tarzı vokalizasyon ile geleneksel makam/tasavvuf müziği karakterindedir. Batı orkestrasyonu veya kilise/Noel havası içermemektedir."
+    "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
    },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 0.0,
    "embedded": true
   },
-  "sfx": {
-   "ev": [
-    {
-     "f": "baslik.mp3",
-     "t": 0.3
-    },
-    {
-     "f": "baslik.mp3",
-     "t": 60.74
-    },
-    {
-     "f": "baslik.mp3",
-     "t": 96.92
-    },
-    {
-     "f": "vurgu.mp3",
-     "t": 99.44
-    }
-   ],
-   "amb": "ruzgar.mp3"
-  },
+  "sfx": null,
   "state": "sent",
   "test": false,
   "checks": {
-   "duration": 109.5,
-   "lufs": -14.3,
+   "duration": 125.4,
+   "lufs": -14.2,
    "problems": []
   },
   "plan": {
@@ -4758,6 +4773,6 @@
   },
   "video_asset": "2026-12-17-1.mp4",
   "images_asset": "2026-12-17-1_gorseller.tar",
-  "tg_message_id": 262
+  "tg_message_id": 263
  }
 ]
