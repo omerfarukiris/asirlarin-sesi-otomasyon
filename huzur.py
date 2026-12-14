@@ -321,6 +321,7 @@ def make_images(script, run: Path):
     palette = script.get("palette", "")
     scenes = script["scenes"]
     for i, sc in enumerate(scenes):
+        qa = {}
         reuse = sc.get("reuse")
         if reuse and 1 <= int(reuse) <= i and scenes[int(reuse) - 1].get("image"):
             sc["image"] = scenes[int(reuse) - 1]["image"]  # close-up from an earlier painting, no cost
@@ -349,6 +350,17 @@ def make_images(script, run: Path):
         else:
             if not out.exists():
                 raise RuntimeError(f"image {i + 1} failed")
+            # 14 Dec 2026: a picture refused twice (flags like the modern US/Turkish ones in 1444) was used as it
+            # was. Now only the faulty spots are repainted on that same picture.
+            try:
+                fixed = out.with_name("_duzeltme.png")
+                gemini.image("Fix ONLY these problems in this picture: " + "; ".join(map(str, qa.get("problems") or []))
+                             + f"\n{qa.get('fix_hint', '')}\n{SACRED_RULES}\nEverything else stays pixel-identical: same "
+                             "composition, people, colors, style and framing. No text.", fixed, refs=[out])
+                fixed.replace(out)
+                log(f"image {i + 1}: hatalı yerler aynı resim üstünde düzeltildi")
+            except Exception as e:  # noqa: BLE001
+                log(f"image {i + 1} düzeltilemedi, önceki hâli kaldı: {e}")
         sc["image"] = out.name
 
 
