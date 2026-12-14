@@ -810,7 +810,7 @@
   "mood": "huzur",
   "heard": "ney, keman (yaylılar), bendir, def, darbuka",
   "source": "ig_audio katalog (titiz seçim)",
-  "approved": true,
+  "approved": false,
   "n": 5,
   "blocked": {
    "by": "kullanıcı",
@@ -836,7 +836,8 @@
     "vokal"
    ],
    "neden": "Parça baştan sona ud, kanun, geleneksel ritimler ve doğu tarzı vokalizasyon ile geleneksel makam/tasavvuf müziği karakterindedir. Batı orkestrasyonu veya kilise/Noel havası içermemektedir."
-  }
+  },
+  "neden_kapali": "kullanıcı beğenmedi, 14 Ara 2026 (Hz. Ömer)"
  },
  {
   "audio_id": "1887807918199300",

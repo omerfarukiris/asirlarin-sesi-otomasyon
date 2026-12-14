@@ -1,8 +1,8 @@
 """Sound effects under the narration (owner, 10 Dec 2026: "diğerleri güzel olmuş", no transition whoosh).
 
-- a short swoosh when a headline appears,
+- (14 Dec 2026: the headline swoosh is gone too, it sounded like a sudden gust of wind)
 - one deep drum hit on the last headline's second line (the climax),
-- a very soft ambience bed chosen from the story (river, sea, fire or desert wind).
+- a very soft ambience bed chosen from the story (river, sea or fire; otherwise none).
 
 The sounds were made once with earshot (free, MIT, no licence issues) and live in assets/sfx.
 `events()` turns a storyboard into a small list; mix.mix() lays it under the voice and the music.
@@ -18,7 +18,7 @@ AMB = (("nehir.mp3", (" nil", "nehir", "ırmak", "fırat", "dicle", " çay ", " 
        ("deniz.mp3", ("deniz", "gemi", "kıyı", "okyanus", "liman", "donanma", "dalga", "boğaz", "haliç", " sea",
                       "ship", "ocean", "shore", "waves", "harbor", "fleet")),
        ("ates.mp3", (" gece", "ateş", "kamp", "çadır", " mum ", "karanlık", "night", "campfire", "candle", " tent")),
-       ("ruzgar.mp3", ()))                            # default: desert wind
+       (None, ()))   # no match -> silence (owner, 14 Dec 2026: "bir anda anlamsız rüzgar sesi"; wind removed)
 
 
 def _norm(w):  # Turkish-aware: "PLANI" -> "planı", not "plani"
@@ -42,7 +42,6 @@ def events(sb_path, extra=""):
             continue
         st = sc["start"] + 0.05 if i else 0.25
         en = sb["scenes"][i + 1]["start"] if i + 1 < len(sb["scenes"]) else 1e9
-        ev.append({"f": "baslik.mp3", "t": round(max(0.3, st), 2)})
         bottom = hl.partition("|")[2].strip()
         key = _norm(bottom.split()[0]) if bottom else ""
         t2 = next((w["s"] + off for w in words if key and st <= w["s"] + off < en and _norm(w["w"]).startswith(key[:5])),

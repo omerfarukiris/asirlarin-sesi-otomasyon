@@ -4,11 +4,10 @@
  "hook_type": "celiski",
  "structure": "kronolojik",
  "palette": "altin_safak",
- "mood": "umut",
+ "mood": "huzun",
  "scenes": [
   {
-   "narration": "[calm] Mekke, altı yüz on altı yılı. Dar sokaklarda bir adam kılıcını kuşanmış, hızla yürüyor.",
-   "image_prompt": "Seventh-century Mecca, a narrow dusty alley between low stone and mudbrick houses with flat roofs, warm late-morning golden light, long amber shadows, palette of gold, amber, warm sand and soft dusty rose. A tall broad-shouldered man in a dark brown cloak and white head wrap walks away from the camera with determined steps, a sheathed sword hanging at his belt, seen from behind, face not visible. Wooden doors, clay water jars by the walls, palm fronds over a rooftop, distant barren rocky hills. Low camera angle from behind, warm hand-painted 2D storybook illustration, no text, no letters.",
+   "narration": "[calm] Altı yüz on altı yılı, Mekke. Dar bir sokakta bir adam yürüyor. Belinde kılıcı var. Adı, Hattab oğlu Ömer.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -21,21 +20,20 @@
    "veo": true,
    "veo_prompt": "Slow gentle push-in down the alley behind the walking cloaked man, his cloak and head wrap moving slightly in a warm breeze, fine dust drifting in golden sunlight, shadows still; he stays seen from behind, face never turns, no new people, no text, no dialogue, no music.",
    "image": "s1.png",
-   "veo_file": "s1_veo.mp4",
    "vurgu": [
-    "kılıcını"
+    "kılıcı"
    ],
-   "headline": "616 | KILIÇLI ADAM",
-   "accent": "red"
+   "headline": "616 | MEKKE",
+   "accent": "gold",
+   "image_prompt": "Seventh-century Mecca, a narrow dusty alley between low stone and mudbrick houses with flat roofs, warm late-morning golden light, long amber shadows, palette of gold, amber, warm sand and soft dusty rose. A tall broad-shouldered man in a dark brown cloak and white head wrap walks away from the camera with determined steps, a sheathed sword hanging at his belt, seen from behind, face not visible. Wooden doors, clay water jars by the walls, palm fronds over a rooftop, distant barren rocky hills. Low camera angle from behind, warm hand-painted 2D storybook illustration, no text, no letters.",
+   "veo_file": "s1_veo.mp4"
   },
   {
-   "narration": "Mekke'de Müslümanlar az, baskı her gün artıyor. Birkaç gün önce Peygamber Efendimiz'in amcası Hz. Hamza da Müslüman olmuş.",
-   "reuse": 1,
-   "image_prompt": "",
+   "narration": "Müslümanlar o günlerde çok az ve baskı altında. Ömer ise onların en sert karşıtı. Bugün kararını vermiş. [pause] Peygamber Efendimiz'i öldürecek.",
    "motion": "close_in",
    "focus": [
-    0.75,
-    0.35
+    0.5,
+    0.62
    ],
    "fx": [
     "dust"
@@ -45,34 +43,15 @@
    "veo_prompt": "",
    "image": "s1.png",
    "vurgu": [
-    "baskı"
+    "öldürecek"
    ],
    "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kılıçlı adam Hattab oğlu Ömer, Kureyş'in en sert gençlerinden. Niyeti, Peygamber Efendimiz'i öldürmek. Ama yarı yolda biri önüne çıkıyor.",
-   "reuse": 1,
+   "accent": "gold",
    "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.5,
-    0.62
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s1.png",
-   "vurgu": [
-    "öldürmek"
-   ],
-   "headline": "",
-   "accent": "gold"
+   "reuse": 1
   },
   {
-   "narration": "Bu, Müslümanlığını saklayan bir akrabası. Ömer'e nereye gittiğini soruyor.",
-   "image_prompt": "A corner of a seventh-century Meccan street at midday, two men in simple robes and head wraps stand in the shade of a stone wall: one tall in a dark brown cloak with a sword at his belt, seen from behind, face not visible; the other slimmer in a pale robe, his face fully hidden in deep shadow under his head wrap, face not visible. One man's raised open hand stops the other. Sunlit sand, a wooden doorway, a tethered camel far down the street, warm palette of gold, amber and dusty rose. Medium-wide shot, warm hand-painted 2D storybook illustration, no text, no letters.",
+   "narration": "Yolda bir akrabası önüne çıkıyor. Bu adam gizlice Müslüman olmuş. Ömer'i durdurmak istiyor: [serious] “Sen önce kendi ailene bak. Kız kardeşin Fâtıma da, enişten de Müslüman oldu.”",
    "motion": "drift",
    "focus": [
     0.45,
@@ -85,17 +64,18 @@
    "veo": false,
    "veo_prompt": "",
    "image": "s4.png",
-   "vurgu": [],
+   "vurgu": [
+    "kendi ailene"
+   ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image_prompt": "A corner of a seventh-century Meccan street at midday, two men in simple robes and head wraps stand in the shade of a stone wall: one tall in a dark brown cloak with a sword at his belt, seen from behind, face not visible; the other slimmer in a pale robe, his face fully hidden in deep shadow under his head wrap, face not visible. One man's raised open hand stops the other. Sunlit sand, a wooden doorway, a tethered camel far down the street, warm palette of gold, amber and dusty rose. Medium-wide shot, warm hand-painted 2D storybook illustration, no text, no letters."
   },
   {
-   "narration": "Adam şöyle diyor: Önce kendi ailene bak. Kız kardeşin Fâtıma ile enişten Müslüman oldu. Ömer öfkeyle kardeşinin evine dönüyor.",
-   "reuse": 4,
-   "image_prompt": "",
+   "narration": "Ömer öfkeyle kardeşinin evine dönüyor. Kapıda bir ses duyuyor. İçeride Habbab adında bir sahabe, onlara Tâhâ suresini öğretiyor.",
    "motion": "close_right",
    "focus": [
-    0.4,
+    0.65,
     0.45
    ],
    "fx": [],
@@ -103,15 +83,14 @@
    "veo": false,
    "veo_prompt": "",
    "image": "s4.png",
-   "vurgu": [
-    "Müslüman oldu"
-   ],
+   "vurgu": [],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image_prompt": "",
+   "reuse": 3
   },
   {
-   "narration": "Kapıda içeriden Kur'an sesi geliyor. Habbab bin Eret onlara Tâhâ suresini öğretiyor. Ömer içeri girince Habbab saklanıyor, sayfa gizleniyor.",
-   "image_prompt": "Interior of a modest seventh-century Meccan house, mudbrick walls, woven mats and cushions, a small clay oil lamp glowing on the floor. A single parchment page is half-hidden under a cushion. Near the wall floats a small soft warm amber light orb (no human figure). A man in simple robes kneels with his back to the camera, face not visible. Behind a hanging cloth curtain in deep shadow, the outline of another hiding man, face not visible. In the bright doorway a tall man in a dark cloak with a sword at his belt is backlit as a dark silhouette, face not visible. Warm palette of gold, amber and dusty rose, wide interior shot, hand-painted 2D storybook illustration, no text, no letters.",
+   "narration": "[tense] Ömer kapıya vuruyor. Habbab saklanıyor, Fâtıma sayfayı gizliyor. Ömer eniştesinin üzerine yürüyor. Araya giren kardeşine de vuruyor. Fâtıma'nın yüzü kanıyor.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -131,76 +110,21 @@
    "veo_prompt": "",
    "image": "s6.png",
    "vurgu": [
-    "Kur'an sesi"
+    "kanıyor"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image_prompt": "Interior of a modest seventh-century Meccan house, mudbrick walls, woven mats and cushions, a small clay oil lamp glowing on the floor. A single parchment page is half-hidden under a cushion. Near the wall floats a small soft warm amber light orb (no human figure). A man in simple robes kneels with his back to the camera, face not visible. Behind a hanging cloth curtain in deep shadow, the outline of another hiding man, face not visible. In the bright doorway a tall man in a dark cloak with a sword at his belt is backlit as a dark silhouette, face not visible. Warm palette of gold, amber and dusty rose, wide interior shot, hand-painted 2D storybook illustration, no text, no letters."
   },
   {
-   "narration": "Ömer eniştesinin üzerine yürüyor. Araya giren kardeşine vuruyor, Fâtıma'nın yüzü kanıyor. [pause] Fâtıma geri adım atmıyor: Elinden geleni yap, biz Müslüman olduk.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Ama Fâtıma geri çekilmiyor: [defiant] “Evet, Müslüman olduk. Elinden geleni yap!” [pause] Ömer kanı görünce duruyor. Okudukları sayfayı istiyor.",
+   "motion": "close_left",
    "focus": [
-    0.62,
+    0.3,
     0.5
    ],
    "fx": [
     "amber_light"
-   ],
-   "lights": [
-    [
-     0.62,
-     0.5
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "vurgu": [
-    "kanıyor"
-   ],
-   "headline": "",
-   "accent": "gold"
-  },
-  {
-   "narration": "Kanı görünce Ömer duruluyor, sayfayı istiyor. Rivayete göre Fâtıma önce temizlenmesini söylüyor. Ömer Tâhâ'nın ilk ayetlerini okuyor: [whispers] Bu söz ne güzel!",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.45,
-    0.78
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.3,
-     0.75
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": "",
-   "image": "s6.png",
-   "vurgu": [
-    "güzel"
-   ],
-   "headline": "BU SÖZ | NE GÜZEL",
-   "accent": "gold"
-  },
-  {
-   "narration": "Saklandığı yerden Habbab sevinçle çıkıyor. Ömer tek şey soruyor: Peygamber Efendimiz nerede? Cevap: Safa'daki Erkam'ın evi.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.8,
-    0.45
-   ],
-   "fx": [
-    "candle"
    ],
    "lights": [
     [
@@ -213,11 +137,33 @@
    "image": "s6.png",
    "vurgu": [],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image_prompt": "",
+   "reuse": 5
   },
   {
-   "narration": "Ömer o kapıyı çalıyor. Aralıktan kılıcı görenler çekiniyor. İçeride Hz. Hamza da var.",
-   "image_prompt": "Late afternoon at the foot of the rocky Safa hill in seventh-century Mecca, a simple stone house with a heavy wooden door slightly ajar, warm golden light glowing through the narrow gap. A tall man in a dark brown cloak stands at the door, one hand raised to knock, the other resting on a sheathed sword hilt, seen from behind, face not visible. Long golden shadows, palm tree, clay jars beside the door, warm palette of gold, amber and dusty rose. Low angle medium shot, hand-painted 2D storybook illustration, no text, no letters.",
+   "narration": "[calm] Önce temizleniyor. Sonra Tâhâ suresinin ilk ayetlerini okuyor. Öfkesi diniyor. [in awe] “Bu söz ne kadar güzel!” Ve Peygamber Efendimiz'in yerini soruyor.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s21.png",
+   "vurgu": [
+    "ne kadar güzel"
+   ],
+   "headline": "BU SÖZ | NE KADAR GÜZEL",
+   "accent": "gold",
+   "image_prompt": "Close view inside a modest seventh-century Meccan house: two strong weathered hands of a man in a dark brown cloak hold one worn parchment page near a small clay oil lamp, seen over his shoulder from behind, face not visible, the page shows only faint blurred lines with no readable writing. A sheathed sword lies set aside on the woven mat. Deep in the room, a small soft warm amber light glows (no human figure). Warm lamplight, gold, amber and dusty rose, hand-painted 2D storybook illustration, no text, no letters."
+  },
+  {
+   "narration": "Safa Tepesi'nin eteği, Erkam'ın evi. Ömer kapıyı çalıyor. Sahabeden biri aralıktan bakıyor, telaşla geri dönüyor: [alarmed] “Gelen Ömer! Kılıcını kuşanmış!”",
    "motion": "rise",
    "focus": [
     0.55,
@@ -235,38 +181,79 @@
    "veo": false,
    "veo_prompt": "",
    "image": "s10.png",
-   "vurgu": [],
+   "vurgu": [
+    "Gelen Ömer"
+   ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image_prompt": "Late afternoon at the foot of the rocky Safa hill in seventh-century Mecca, a simple stone house with a heavy wooden door slightly ajar, warm golden light glowing through the narrow gap. A tall man in a dark brown cloak stands at the door, one hand raised to knock, the other resting on a sheathed sword hilt, seen from behind, face not visible. Long golden shadows, palm tree, clay jars beside the door, warm palette of gold, amber and dusty rose. Low angle medium shot, hand-painted 2D storybook illustration, no text, no letters."
   },
   {
-   "narration": "[pause] Hamza diyor ki: Açın. İyilik için geldiyse iyilik buluruz. Kötülük için geldiyse onu kendi kılıcıyla öldürürüz.",
-   "reuse": 10,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Kimse kapıyı açmaya yanaşmıyor. [pause] O sırada biri öne çıkıyor. Hz. Hamza. Mekke'nin en güçlü savaşçılarından. O da birkaç gün önce Müslüman olmuş.",
+   "motion": "push_in",
    "focus": [
-    0.62,
-    0.48
+    0.5,
+    0.45
    ],
-   "fx": [],
-   "lights": [
-    [
-     0.62,
-     0.48
-    ]
+   "fx": [
+    "candle"
    ],
+   "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s10.png",
+   "image": "s22.png",
+   "vurgu": [
+    "Hamza"
+   ],
+   "headline": "",
+   "accent": "gold",
+   "image_prompt": "Interior of a simple seventh-century Meccan stone house lit by two clay oil lamps. In the center a very tall, powerful, broad-shouldered man in a deep indigo-blue cloak and cream turban steps forward toward a closed heavy wooden door, his right hand on the hilt of his sheathed sword, seen fully from behind, face not visible. On both sides about six men in simple pale robes and turbans have drawn back against the walls, seen from behind or in deep shadow, faces not visible. A thin line of golden daylight comes through the crack of the door. Low heroic camera angle, warm gold, amber and dusty rose palette, hand-painted 2D storybook illustration, no text, no letters, no women."
+  },
+  {
+   "narration": "[firm] “Açın kapıyı! İyilik için geldiyse, iyilik görür. Kötülük için geldiyse... onu kendi kılıcıyla öldürürüz.”",
+   "motion": "close_in",
+   "focus": [
+    0.52,
+    0.42
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s22.png",
    "vurgu": [
     "kendi kılıcıyla"
    ],
-   "headline": "",
-   "accent": "gold"
+   "headline": "HAMZA | AÇIN KAPIYI",
+   "accent": "gold",
+   "image_prompt": "",
+   "reuse": 9
   },
   {
-   "narration": "Kapı açılıyor, Ömer şehadet getiriyor. Anlatılır ki evdekilerin tekbiri sokaklara kadar duyuluyor. Öldürmeye çıktığı gün, Müslümanların safına geçiyor.",
-   "image_prompt": "Wide view over the flat rooftops of seventh-century Mecca at golden dusk, warm light spilling from the open door of one small stone house at the foot of a rocky hill, distant tiny townspeople in the streets seen from behind turning toward the sound, faces not visible. Soft haze, first evening stars, barren hills on the horizon, simple houses only, no minarets, no domes, no mosques. Warm palette of gold, amber and dusty rose, hand-painted 2D storybook illustration, no text, no letters.",
+   "narration": "Peygamber Efendimiz de izin veriyor. Kapı açılıyor. Ömer'i kendisi karşılıyor, elbisesinden kuvvetle çekip soruyor: Neden geldin? [pause] [softly] “Allah'a ve Resulüne iman etmek için geldim.”",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s23.png",
+   "vurgu": [
+    "iman etmek"
+   ],
+   "headline": "",
+   "accent": "gold",
+   "image_prompt": "Seventh-century Meccan stone house, the heavy wooden door now wide open, seen from inside the dark entrance hall. A tall man in a dark brown cloak and white head wrap stands on the threshold with bowed head, his sheathed sword lowered at his side, seen from behind, face not visible. In front of him the inner room is filled with soft white-gold light pouring out like a calm glow, no figure in the light. On the side, partly in shadow, a broad man in an indigo-blue cloak seen from behind. Dust motes in the light, warm gold, amber and dusty rose palette, hand-painted 2D storybook illustration, no text, no letters."
+  },
+  {
+   "narration": "[calm] Evdekiler tekbir getiriyor. Rivayete göre sesleri Mekke sokaklarından duyuluyor. Öldürmek için yola çıkan Ömer, o evde Müslüman oluyor.",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -284,18 +271,18 @@
    "veo": false,
    "veo_prompt": "",
    "image": "s12.png",
-   "vurgu": [
-    "şehadet"
-   ],
-   "headline": "ÖMER | ŞEHADET GETİRİYOR",
-   "accent": "gold"
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold",
+   "image_prompt": "Wide view over the flat rooftops of seventh-century Mecca at golden dusk, warm light spilling from the open door of one small stone house at the foot of a rocky hill, distant tiny townspeople in the streets seen from behind turning toward the sound, faces not visible. Soft haze, first evening stars, barren hills on the horizon, simple houses only, no minarets, no domes, no mosques. Warm palette of gold, amber and dusty rose, hand-painted 2D storybook illustration, no text, no letters."
   }
  ],
  "caption": "Kılıcını kuşanıp öldürmeye çıkan adam, aynı gün o evin kapısında bambaşka biri olarak duruyordu.\n\nHattab oğlu Ömer, Mekke döneminin ortalarında Peygamber Efendimiz'i öldürmeye niyetlenerek yola çıktı. Yolda Nuaym bin Abdullah onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirdi. Orada Tâhâ suresini okudu ve aynı gün Erkam'ın evinde Müslüman oldu (r.a.).\n\nTek bölüm: Hz. Ömer'in Müslüman Oluşu\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #İslamTarihi #Sahabe #Mekke #AsrıSaadet #Siyer #TâhâSuresi",
  "sources": [
   "İbn Hişam, es-Sîretü'n-Nebeviyye (İbn İshak rivayeti): Hz. Ömer'in Müslüman oluşu, Nuaym bin Abdullah, Fâtıma bint Hattab, Said bin Zeyd, Habbab bin Eret, Tâhâ suresi, 'Bu söz ne güzel', temizlenme şartı, Erkam'ın evi, Hz. Hamza'nın sözü",
   "İbn Sa'd, et-Tabakâtü'l-Kübrâ, Ömer bin Hattab maddesi: Erkam'ın evindeki tekbirin Mekke'de duyulması (rivayet)",
-  "TDV İslâm Ansiklopedisi, 'Ömer' ve 'Erkam b. Ebü'l-Erkam' maddeleri"
+  "TDV İslâm Ansiklopedisi, 'Ömer' ve 'Erkam b. Ebü'l-Erkam' maddeleri",
+  "Siyer rivayetleri: kapıyı kimsenin açmaya cesaret edememesi, Hz. Hamza'nın sözü (metni karşılaştırılan: sorularlaislamiyet.com/node/174355, hadithunlocked.com/history/2/17)"
  ],
  "summary": "Ana soru: Kılıcını kuşanıp öldürmeye çıkan Ömer, aynı gün nasıl Müslüman oldu? Yolda Müslümanlığını saklayan bir akrabası (Nuaym), kız kardeşi Fâtıma ile eniştesinin Müslüman olduğunu söyleyip Ömer'i onların evine yönlendirir. Orada Ömer, Habbab'ın onlara Tâhâ suresini öğrettiğini duyar ve kardeşine vurur. Fâtıma'nın kanı ve kararlılığı karşısında durulur, Tâhâ'nın ilk ayetlerini okuyup yumuşar. Sonra Erkam'ın evine gider, Hz. Hamza'nın izniyle içeri girer ve şehadet getirir. Anlatımda 4 isimli kişi var (Ömer, Hamza, Fâtıma, Habbab). Yaklaşık 205 kelime, 12 sahne, 5 yeni resim.",
  "_factcheck": {

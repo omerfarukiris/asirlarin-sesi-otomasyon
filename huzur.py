@@ -529,7 +529,7 @@ def auto_checks(video: Path):
     m = re.findall(r"I:\s+(-?[\d.]+) LUFS", ebu)
     lufs = float(m[-1]) if m else -99
     problems = []
-    if not 25 <= dur <= 125:  # 14 Dec 2026: one complete event per video may run ~115 s; story-led length (research 6 Dec 2026: top history reels run 70-110 s)
+    if not 25 <= dur <= 135:  # 14 Dec 2026: one complete event per video may run ~130 s; story-led length (research 6 Dec 2026: top history reels run 70-110 s)
         problems.append(f"süre {dur:.1f}s")
     if (w, h) not in ((1080, 1920), (720, 1280)):  # 720p = the Instagram upload copy (remixes in the cloud)
         problems.append(f"boyut {w}x{h}")

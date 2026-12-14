@@ -178,7 +178,7 @@ def phrases(words, max_words=5, gap=0.35):
     for i, w in enumerate(words):
         cur.append(w)
         nxt = words[i + 1] if i + 1 < len(words) else None
-        brk = (len(cur) >= max_words or w["w"][-1:] in ".,!?;:…" or
+        brk = (len(cur) >= max_words or w["w"].rstrip('"”’»')[-1:] in ".,!?;:…" or
                (nxt and nxt["s"] - w["e"] > gap) or nxt is None)
         if brk:
             out.append(cur)

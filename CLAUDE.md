@@ -170,3 +170,8 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Sebep: 29 videonun 11'i 350 izlenmeyi geçemedi, hepsi çok bölümlü serilerden. **24 Aralık'ta karşılaştır:** ortalama izleme süresi 35 sn'yi, izlenme 2.000'i geçiyor mu? Geçmiyorsa serilere dönmeyi kullanıcıya sor.
 - `budget.json` `videos_per_day` 4.5 → 2 (günde 1 video + pay); video başı yeni resim 5.
 - 15 ve 16 Aralık serileri (Kosova, Hz. Osman) olduğu gibi kaldı.
+
+## Anlatım ölçüsü Barbaros + rüzgâr sesi yok (14 Ara 2026, kullanıcı)
+- Hz. Ömer videosu beğenilmedi (anlatım sıkışık, müzik Huseyni Nakis kötü, "bir anda anlamsız rüzgâr sesi"). Ölçü: "Barbaros ve Preveze" serisi. Kurallar `senarist.md` → "Ölçü: Barbaros…".
+- `media/sfx.py`: varsayılan çöl rüzgârı ve başlıktaki "vuuş" kaldırıldı. Nehir/deniz/ateş sadece hikâyede geçiyorsa; doruk davulu kaldı.
+- `auto_checks` üst sınırı 135 sn.

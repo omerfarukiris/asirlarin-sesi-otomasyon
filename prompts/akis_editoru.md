@@ -40,3 +40,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
   "script": { "...düzeltilmiş senaryonun tamamı, aynı şemayla..." }
 }
 ```
+
+
+## Ölçü: Barbaros anlatımı (14 Ara 2026, kullanıcı beğendi)
+Senaryoyu `senarist.md`'deki "Ölçü: Barbaros ve Preveze serisi" maddelerine göre düzelt: önce görüntü ve durum, sonra hamle; cümle başına tek eylem; kişi rolüyle tanıtılır; doruk sözü kendi sahnesini alır; konuşmalar “tırnak” içinde ve tek duygu etiketiyle. Olay listesi gibi akan yerleri aç; gerekirse yan ayrıntıyı çıkar, ana halkayı asla.

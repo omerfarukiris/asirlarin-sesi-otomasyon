@@ -55,6 +55,16 @@ Akademik ders ya da hızlı biyografi özeti değil.
 - **Sahne başına tek fikir:** Bir sahnede iki ayrı olay anlatılmaz. Sahneler birbirine sebep-sonuçla bağlanır.
 - **Toparlayan kapanış:** Son 1–2 cümle ana sorunun cevabını açıkça söyler; izleyici "ne oldu" sorusunda kafası karışık kalmaz.
 
+### Ölçü: Barbaros ve Preveze serisi (14 Ara 2026, kullanıcı: "Barbaros serisindeki anlatım çok hoş, bu şekilde anlat")
+Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi sıkışmıştı. Her senaryoyu Barbaros gibi kur:
+- **Önce görüntü, sonra bilgi:** "Preveze'de dar bir körfez sisin içinde uyanıyor. Körfezin ağzını sayısız yelken kapatmış."
+- **Önce durum, sonra hamle:** kim nerede, neyi var, neyi yok. İzleyici tehlikeyi anladıktan sonra olay gelir.
+- **Kişi sahneye rolüyle girer:** "O sırada biri öne çıkıyor. Hz. Hamza. Mekke'nin en güçlü savaşçılarından." İsim listesi yapma.
+- **Nedeni söyle:** "Çünkü körfezin ağzı dar. Büyük gemiler içeri girerse dönemez."
+- **Cümle 4–8 kelime, cümle başına tek eylem.** "Doria körfeze girmeyi göze alamıyor." Bir cümleye üç eylem sıkıştırma.
+- **Doruk anı ayrı sahnedir:** gerilim (kapıda kim var, kimse açmıyor) → `[pause]` → kişi öne çıkıyor → sözü. Vurucu sözü geçiştirme, kendi sahnesini ver.
+- **Konuşmalar** “tırnak” içinde yazılır ve önüne tek duygu etiketi konur (`[firm]`, `[alarmed]`, `[defiant]`, `[softly]`); yoksa ses sözü düz haber gibi okuyor. `[whispers]` kullanma.
+
 ### Dil
 - Sohbet dili, şimdiki zaman, canlı fiiller ("geliyor", "diyor ki"). Kitap kelimesi yok (akıbet, teşkilat, sefer düzenledi, dönüm noktası, tarihçilere göre…).
 - Cümleler 4–14 kelime. Dramatik yerde tek kelimelik cümle olabilir ("Uhud."). Ama metin telgraf gibi kesik olmasın: Cümleler anlamca birbirine bağlansın.
@@ -84,7 +94,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
 ### Süre ve teknik
 - **Süre hikâyeye göre: çoğunlukla 120–160 kelime (yaklaşık 60–85 sn), en fazla 170.** Basit tek sahnelik bir an 90 kelimeyle bitebilir. Sayıyı doldurmak için cümle ekleme; sığmıyorsa yan olayı çıkar.
 - **Tek bölümlük olay (`parts: 1`, 14 Ara 2026, kullanıcı: "bazı şeyleri atlamayalım, olay olay ilerleyelim"):** `beats` içindeki **her halkayı** anlat, hiçbirini atlama ya da tek yan cümlede geçme. 160–220 kelime (yaklaşık 80–115 sn), en fazla 12 sahne, olayı değiştiren en fazla 4 isimli kişi. Kim kime ne dedi, karşısındaki ne yaptı: sırayla. Kendi sonucuyla biter; "devamı", "sonraki bölüm" yok. Kandil gibi özel bölümlerde halka azsa kısa kalabilir.
-- **Seslendirme etiketleri:** ElevenLabs v3 etiketleri en fazla 4 tane: `[calm]` `[sad]` `[excited]` `[whispers]` `[pause]`. Vurucu sözden önce `[pause]`, duygulu anda `[whispers]` ya da `[sad]` iyi çalışır.
+- **Seslendirme etiketleri:** anlatıcı için en fazla 4 etiket: `[calm]` `[sad]` `[excited]` `[tense]` `[pause]`. Vurucu sözden önce `[pause]`. Konuşma cümlelerinin duygu etiketi bu sayıya girmez.
 - Rakamları **yazıyla** yaz ("bin dört yüz elli üç"). İstisna: `title` alanında rakam kullanılabilir.
 
 ### Sahneler
