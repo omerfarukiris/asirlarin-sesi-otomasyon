@@ -945,3 +945,4 @@ RuntimeError: senarist failed:
 2026-12-14 16:41:31 canlı resim: 2 sahne, 1 kervan/gemi
 2026-12-14 16:43:18 flow edit: "Rivayete göre" iki kez geçiyordu (temizlenme ve tekbir). Temizlenmede kaldı; tekbir cümlesi "Anlatılır ki… sokaklara kadar" diye yumuşatıldı. Abartı yok, kesin bilgi gibi de sunulmuyor.; Habbab'ın kim olduğu söylenmiyordu. 'Onlara Tâhâ suresini öğretiyor' diyerek rolü belli edildi.; 5. sahnede 'Cev
 2026-12-14 17:00:43 sent for approval: 2026-12-14-1
+2026-12-14 17:02:50 youtube upload failed 2026-12-10-1p2 (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.
