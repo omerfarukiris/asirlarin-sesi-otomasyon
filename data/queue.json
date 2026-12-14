@@ -4734,7 +4734,7 @@
    "embedded": true
   },
   "sfx": null,
-  "state": "sent",
+  "state": "approved",
   "test": false,
   "checks": {
    "duration": 125.4,
@@ -4773,6 +4773,7 @@
   },
   "video_asset": "2026-12-17-1.mp4",
   "images_asset": "2026-12-17-1_gorseller.tar",
-  "tg_message_id": 263
+  "tg_message_id": 263,
+  "approved_at": "2026-12-14T23:37:54.777465+03:00"
  }
 ]

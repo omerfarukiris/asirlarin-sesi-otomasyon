@@ -973,4 +973,4 @@ RuntimeError: senarist failed:
 2026-12-14 20:47:37 youtube upload failed 2026-12-10-1 (try 3): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 22:02:31 youtube upload failed 2026-12-10-1 (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 22:02:33 analytics: 29 videos
-2026-12-14 23:18:23 youtube upload failed 2026-12-10-1 (try 5): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-14 23:16:30 yedek tetikleme (son çalıştırma 4506s önce)
