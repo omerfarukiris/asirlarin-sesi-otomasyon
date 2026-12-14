@@ -966,3 +966,4 @@ RuntimeError: senarist failed:
 2026-12-14 18:19:18 hikaye 2026-12-10-2 -> 17901127257413657
 2026-12-14 18:19:22 youtube upload failed 2026-12-10-1 (try 1): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-14 19:32:35 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-14 19:32:40 youtube upload failed 2026-12-10-1 (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.
