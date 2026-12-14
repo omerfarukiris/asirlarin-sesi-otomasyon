@@ -4650,5 +4650,114 @@
   "video_asset": "2026-12-14-1p2.mp4",
   "images_asset": "2026-12-14-1p2_gorseller.tar",
   "tg_message_id": 261
+ },
+ {
+  "id": "2026-12-17-1",
+  "date": "2026-12-17",
+  "slot": "1",
+  "publish_at": "2026-12-17 19:00",
+  "slot_label": "17.12 19:00",
+  "title": "Hz. Ömer'in Müslüman Oluşu 1/1",
+  "series_id": "omer-musluman-olusu",
+  "part": 1,
+  "parts": 1,
+  "video": "runs/2026-12-17/slot1/reel.mp4",
+  "caption": "Kılıcını kuşanıp öldürmeye çıkan adam, aynı gün o evin kapısında bambaşka biri olarak duruyordu.\n\nHattab oğlu Ömer, Mekke döneminin ortalarında Peygamber Efendimiz'i öldürmeye niyetlenerek yola çıktı. Yolda Nuaym bin Abdullah onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirdi. Orada Tâhâ suresini okudu ve aynı gün Erkam'ın evinde Müslüman oldu (r.a.).\n\nTek bölüm: Hz. Ömer'in Müslüman Oluşu\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #İslamTarihi #Sahabe #Mekke #AsrıSaadet #Siyer #TâhâSuresi",
+  "music": {
+   "audio_id": "749796038706480",
+   "title": "Huseyni Nakis – Mike Block (Producer)",
+   "mood": "huzur",
+   "heard": "ney, keman (yaylılar), bendir, def, darbuka",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 5,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ud",
+     "kanun",
+     "bendir",
+     "vokal"
+    ],
+    "neden": "Parça baştan sona ud, kanun, geleneksel ritimler ve doğu tarzı vokalizasyon ile geleneksel makam/tasavvuf müziği karakterindedir. Batı orkestrasyonu veya kilise/Noel havası içermemektedir."
+   },
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "baslik.mp3",
+     "t": 0.3
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 60.74
+    },
+    {
+     "f": "baslik.mp3",
+     "t": 96.92
+    },
+    {
+     "f": "vurgu.mp3",
+     "t": 99.44
+    }
+   ],
+   "amb": "ruzgar.mp3"
+  },
+  "state": "sent",
+  "test": false,
+  "checks": {
+   "duration": 109.5,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-17",
+   "slot": "1",
+   "series_id": "omer-musluman-olusu",
+   "series_title": "Hz. Ömer'in Müslüman Oluşu",
+   "part": 1,
+   "parts": 1,
+   "topic": "Mekke, risaletin 6. yılı (616). Hz. Ömer, Peygamber Efendimiz'i öldürmek için kılıcını kuşanıp yola çıkar; aynı gün Erkam'ın evinde Müslüman olur.",
+   "ana_soru": "Kılıcını kuşanıp öldürmeye çıkan Ömer, aynı gün nasıl Müslüman oldu?",
+   "baglam": "Mekke'de Müslümanlar az, baskı her gün artıyor; birkaç gün önce Hz. Hamza Müslüman olmuş. Kureyş'in en sert, en korkulan gençlerinden biri Hattab oğlu Ömer. Mekke'yi bölen bu davayı kökünden bitirmeye karar veriyor.",
+   "beats": "1) Ömer kılıcını kuşanıp Safa tarafına, Müslümanların toplandığı eve yürür; amacı Peygamber Efendimiz'i öldürmektir. 2) Yolda Nuaym bin Abdullah onu durdurur ve nereye gittiğini sorar. 3) Nuaym şöyle der: 'Önce kendi ailene bak. Kız kardeşin Fâtıma ile eniştenin Said Müslüman oldu.' Öfkesi yön değiştirir, kız kardeşinin evine döner. 4) Kapıya geldiğinde içeriden Kur'an okunduğunu duyar; Habbab bin Eret onlara Tâhâ suresini okutmaktadır. İçeri girince Habbab saklanır, sayfa gizlenir. 5) Ömer eniştesinin üzerine yürür. Araya giren kız kardeşine vurur, yüzü kanar. Fâtıma geri adım atmaz: 'Elinden geleni yap, biz Müslüman olduk.' 6) Kardeşinin kanını görünce Ömer durulur ve sayfayı ister. Fâtıma önce temizlenmesini söyler (rivayet). Ömer Tâhâ'nın ilk ayetlerini okur ve 'Bu söz ne güzel!' der. 7) Saklandığı yerden çıkan Habbab sevinir. Ömer, Peygamber Efendimiz'in yerini sorar: Safa'daki Erkam'ın evi. 8) Ömer kapıyı çalar. Aralıktan kılıcı görenler çekinir. Hz. Hamza 'Açın. İyilik için geldiyse iyilik buluruz, kötülük için geldiyse onu kendi kılıcıyla öldürürüz' der. 9) Ömer içeride şehadet getirir; evdeki Müslümanların tekbiri Mekke sokaklarına kadar duyulur.",
+   "quote": "Hz. Hamza: 'Bırakın girsin; hayır için geldiyse hayır buluruz, şer için geldiyse onu kendi kılıcıyla öldürürüz.' (İbn İshak / İbn Hişam rivayeti). Ömer'in Tâhâ'yı okuyunca 'Bu söz ne güzel, ne değerli!' demesi de aynı kaynakta.",
+   "kesin_rivayet": "Kesin olanlar: olayın Mekke döneminde, risaletin 5. ya da 6. yılında geçmesi; Ömer'in Peygamber Efendimiz'i öldürmeye çıkması; Nuaym'ın onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirmesi; Habbab'ın onlara Tâhâ suresini okutması; Ömer'in Erkam'ın evinde Müslüman olması (İbn İshak / İbn Hişam). Rivayet olanlar: Fâtıma'nın 'önce temizlen' demesi, Hz. Hamza'nın sözünün tam ifadesi, tekbirin bütün Mekke'den duyulması (abartı olmadan 'sokaklara kadar' denmeli), Hamza'nın 3 gün önce Müslüman olması. Okunan sure konusunda başka bir rivayet de var (Hâkka suresi); burada İbn İshak'ın Tâhâ rivayeti kullanılır. Peygamber Efendimiz çizilmez, Erkam'ın evi yalnız kapı ve ışık olarak gösterilir. Fâtıma (kadın sahabe) yalnız amber ışıktır. Ömer ve Hamza'nın yüzü görünmez. Kullanıcı istediği için isimli kişi sayısı 3'ü geçebilir; her biri tek cümleyle tanıtılmalı.",
+   "question": "Öldürmeye giden bir adamı yarı yolda ne durdurabilir?",
+   "category": "sahabe",
+   "era": "Asr-ı Saadet",
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "umut"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "altin_safak",
+   "mood": "umut",
+   "title": "KILIÇLA GİTTİ",
+   "summary": "Ana soru: Kılıcını kuşanıp öldürmeye çıkan Ömer, aynı gün nasıl Müslüman oldu? Yolda Müslümanlığını saklayan bir akrabası (Nuaym), kız kardeşi Fâtıma ile eniştesinin Müslüman olduğunu söyleyip Ömer'i onların evine yönlendirir. Orada Ömer, Habbab'ın onlara Tâhâ suresini öğrettiğini duyar ve kardeşine vurur. Fâtıma'nın kanı ve kararlılığı karşısında durulur, Tâhâ'nın ilk ayetlerini okuyup yumuşar. Sonra Erkam'ın evine gider, Hz. Hamza'nın izniyle içeri girer ve şehadet getirir. Anlatımda 4 isimli kişi var (Ömer, Hamza, Fâtıma, Habbab). Yaklaşık 205 kelime, 12 sahne, 5 yeni resim."
+  },
+  "video_asset": "2026-12-17-1.mp4",
+  "images_asset": "2026-12-17-1_gorseller.tar",
+  "tg_message_id": 262
  }
 ]

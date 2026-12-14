@@ -957,3 +957,8 @@ RuntimeError: senarist failed:
 2026-12-14 17:12:03 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
 2026-12-14 17:12:06 canlı resim: 9 sahne, 3 kervan/gemi
 2026-12-14 17:21:49 sent for approval: 2026-12-14-1p2
+2026-12-14 17:22:13 produce 2026-12-17 slot1: Hz. Ömer'in Müslüman Oluşu 1/1
+2026-12-14 17:22:13 reusing existing script
+2026-12-14 17:22:57 image 6 QA fail: ['Perde yanında saklanan adam, duvara çizilmiş yarı saydam bir hayalet gibi duruyor. Gerçek bir gölge değil, eskiz çizgisine benziyor ve göze tuhaf geliyor.', "Parşömen sayfası minderin altına gizlenmemiş; halının ortasında açıkça duruyor. Anlatımdaki 'sayfa gizleniyor' anı görünmüyor.", 'Diz çökmüş adamın (sahabe Said) başı yana dönük; yanağı ve kulağı biraz seçiliyor. Yüzü tamamen arkaya dönük olmalı.']
+2026-12-14 17:25:07 canlı resim: 7 sahne, 1 kervan/gemi
+2026-12-14 17:35:33 sent for approval: 2026-12-17-1

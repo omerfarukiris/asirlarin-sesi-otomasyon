@@ -1,6 +1,6 @@
 {
  "title": "KILIÇLA GİTTİ",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "celiski",
  "structure": "kronolojik",
  "palette": "altin_safak",
@@ -19,7 +19,14 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in down the alley behind the walking cloaked man, his cloak and head wrap moving slightly in a warm breeze, fine dust drifting in golden sunlight, shadows still; he stays seen from behind, face never turns, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in down the alley behind the walking cloaked man, his cloak and head wrap moving slightly in a warm breeze, fine dust drifting in golden sunlight, shadows still; he stays seen from behind, face never turns, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "vurgu": [
+    "kılıcını"
+   ],
+   "headline": "616 | KILIÇLI ADAM",
+   "accent": "red"
   },
   {
    "narration": "Mekke'de Müslümanlar az, baskı her gün artıyor. Birkaç gün önce Peygamber Efendimiz'in amcası Hz. Hamza da Müslüman olmuş.",
@@ -35,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "baskı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kılıçlı adam Hattab oğlu Ömer, Kureyş'in en sert gençlerinden. Niyeti, Peygamber Efendimiz'i öldürmek. Ama yarı yolda biri önüne çıkıyor.",
@@ -49,7 +62,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "öldürmek"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu, Müslümanlığını saklayan bir akrabası. Ömer'e nereye gittiğini soruyor.",
@@ -64,7 +83,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Adam şöyle diyor: Önce kendi ailene bak. Kız kardeşin Fâtıma ile enişten Müslüman oldu. Ömer öfkeyle kardeşinin evine dönüyor.",
@@ -78,7 +101,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Müslüman oldu"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kapıda içeriden Kur'an sesi geliyor. Habbab bin Eret onlara Tâhâ suresini öğretiyor. Ömer içeri girince Habbab saklanıyor, sayfa gizleniyor.",
@@ -99,7 +128,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "Kur'an sesi"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ömer eniştesinin üzerine yürüyor. Araya giren kardeşine vuruyor, Fâtıma'nın yüzü kanıyor. [pause] Fâtıma geri adım atmıyor: Elinden geleni yap, biz Müslüman olduk.",
@@ -120,7 +155,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "kanıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kanı görünce Ömer duruluyor, sayfayı istiyor. Rivayete göre Fâtıma önce temizlenmesini söylüyor. Ömer Tâhâ'nın ilk ayetlerini okuyor: [whispers] Bu söz ne güzel!",
@@ -141,7 +182,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "güzel"
+   ],
+   "headline": "BU SÖZ | NE GÜZEL",
+   "accent": "gold"
   },
   {
    "narration": "Saklandığı yerden Habbab sevinçle çıkıyor. Ömer tek şey soruyor: Peygamber Efendimiz nerede? Cevap: Safa'daki Erkam'ın evi.",
@@ -162,7 +209,11 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ömer o kapıyı çalıyor. Aralıktan kılıcı görenler çekiniyor. İçeride Hz. Hamza da var.",
@@ -182,7 +233,11 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Hamza diyor ki: Açın. İyilik için geldiyse iyilik buluruz. Kötülük için geldiyse onu kendi kılıcıyla öldürürüz.",
@@ -201,7 +256,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "kendi kılıcıyla"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kapı açılıyor, Ömer şehadet getiriyor. Anlatılır ki evdekilerin tekbiri sokaklara kadar duyuluyor. Öldürmeye çıktığı gün, Müslümanların safına geçiyor.",
@@ -221,7 +282,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "şehadet"
+   ],
+   "headline": "ÖMER | ŞEHADET GETİRİYOR",
+   "accent": "gold"
   }
  ],
  "caption": "Kılıcını kuşanıp öldürmeye çıkan adam, aynı gün o evin kapısında bambaşka biri olarak duruyordu.\n\nHattab oğlu Ömer, Mekke döneminin ortalarında Peygamber Efendimiz'i öldürmeye niyetlenerek yola çıktı. Yolda Nuaym bin Abdullah onu kız kardeşi Fâtıma ve eniştesi Said bin Zeyd'e yönlendirdi. Orada Tâhâ suresini okudu ve aynı gün Erkam'ın evinde Müslüman oldu (r.a.).\n\nTek bölüm: Hz. Ömer'in Müslüman Oluşu\nYapay zekâ ile görselleştirilmiştir.\n\n#HzÖmer #İslamTarihi #Sahabe #Mekke #AsrıSaadet #Siyer #TâhâSuresi",
