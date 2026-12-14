@@ -935,6 +935,4 @@ RuntimeError: senarist failed:
 2026-12-14 05:23:48 bekçi devretti: 2026-12-14 19:00
 2026-12-14 05:25:23 bekçi başladı: 2026-12-14 19:00
 2026-12-14 10:35:25 bekçi devretti: 2026-12-14 19:00
-2026-12-14 12:00:15 youtube upload failed 2026-12-11-1 (try 2): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-14 13:15:54 youtube upload failed 2026-12-11-1 (try 3): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-14 14:31:25 youtube upload failed 2026-12-11-1 (try 4): Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-14 10:36:34 bekçi başladı: 2026-12-14 19:00
