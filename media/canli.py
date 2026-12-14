@@ -268,7 +268,7 @@ def auto(sb, base, prompts, cache=None):
                 y = yerler(base / img, cache)
                 iw, ih = Image.open(base / img).size
                 g = _place(y.get("gemi"), "gemi", iw, ih) if any(k in p for k in SU) else None
-                kv = None if g else _place(y.get("kervan"), "kervan", iw, ih)
+                kv = None   # caravan off, 14 Dec 2026: in a street scene it walked across a house wall
                 if g:
                     c["gemi"] = g
                 elif kv:

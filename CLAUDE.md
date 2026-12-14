@@ -137,7 +137,7 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - `media/canli.py` (render.Scene'e takılır, storyboard `canli` bloğu):
   - derinlik hareketi (ön plan arka plandan çok kayar, OpenCV remap);
   - kuş sürüsü (gökyüzü varsa, geniş planda), ışık huzmesi (dış mekân), ~~suda parıltı~~ (14 Ara 2026 kapatıldı: düzenli çizgi deseni yapıyordu, kıyafete bile taşıyordu);
-  - kodla çizilen kervan / yelkenli: her resmin ilk geniş planında bir tane; yerini Gemini flash söyler (`canli_yer.json`, resim başı ~kuruş).
+  - kodla çizilen yelkenli (kervan 14 Ara 2026 kapatıldı: sokak sahnesinde ev duvarında yürüyordu): her resmin ilk geniş planında bir tane; yerini Gemini flash söyler (`canli_yer.json`, resim başı ~kuruş).
 - `produce_one` render'dan önce hazırlar; hata olursa video canlı efektsiz devam eder. Yerel deneme: 81 sn video ~8 dk.
 - Actions `timeout-minutes: 300` (render uzadı; depo herkese açık, dakika sınırı yok).
 
