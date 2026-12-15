@@ -103,8 +103,10 @@
  },
  "2026-12-11-1p2": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-15T12:35:49.634690+03:00",
+  "yukleniyor_at": null,
   "eski": false,
-  "guncel": "2026-12-15T12:35:49.634719+03:00"
+  "guncel": "2026-12-15T12:35:51.489374+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-15T13:05:51.489235+03:00"
  }
 }
