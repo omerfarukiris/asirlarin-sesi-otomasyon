@@ -201,3 +201,8 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - Banka, yenilemeye kadar sesi olmayan bütün bölümlerin kredisini ayırdıktan sonra kalanı yenilemeden sonraki bölümlere harcar. Planı gerektikçe kendisi uzatır (`plan_week quiet`). Böylece Ocak'ın büyük kısmının sesi önceden hazır olur.
   - Resimler yine yayından 2 gün önce yapılır.
 - **YouTube/Facebook müziği de ilahi kuralına bağlı:** yalnızca sözsüz ney/ud/kanun/tasavvuf tınısı. Gitar, piyano, synth, pop/lofi ritim ve mırıltılı şarkı olmaz. Her parça Gemini'ye dinletilerek seçilir.
+- **Sünni ilahiler serbest (15 Ara 2026, kullanıcı: "Saad gibi beğenilen ilahiler olsun, Şii propagandası olmasın, hak mezhepten olsun"):**
+  - `muzik_ekle.soz_yasak` sözlü parçayı yalnız şu şartlarla kabul eder: sözler İslami, mezhep `sunni`, Şii unsur ve siyasi söz yok, dil Türkçe/Arapça. Kabul edilen parça `soz_izin` + `ilahi` alır; altta 2 dB daha kısık çalar.
+  - Şii unsur sayılanlar: ya Hüseyin/Kerbela matemi, latmiye, noha, mersiye, "Ali madad", Ya Ali merkezli yakarış, sahabeye olumsuz söz, imamet övgüsü. Hz. Ali ve Ehl-i Beyt sevgisi Sünni çizgide sayılır, reddedilmez.
+  - Mevcut iki sözlü parça (Saad Bagdade, Seyyid Ahmed Rifai zikri) dinletildi: ikisi de Rifai methiyesi, Sünni, sorun yok.
+  - Aday ilahi bağlantıları `~/Codex/mp3download/baglantilar.txt` dosyasında. Kullanıcı Baslat.command ile indirir; parça Mac'te otomatik içeri alınır. YouTube/Facebook'ta yine telifsiz parçalar çalar.

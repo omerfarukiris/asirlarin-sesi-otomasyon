@@ -34,7 +34,11 @@ PROMPT = (
     '{"mood":"huzun|huzur|destan","tarz":"kısa tarif (çalgılar, vokal var mı)",'
     '"bolumler":[{"bas":saniye,"bit":saniye,"tur":"giriş|enstrümantal|mırıltı/koro|nakarat|sözlü kıta|çıkış","not":"kısa"}],'
     '"baslangiclar":[saniye,...],"sozlu":true|false,"diller":["..."],"dini_icerik":"yok|islami|hristiyan|diger",'
-    '"kilise_havasi":true|false,"uygun":true|false}\n'
+    '"kilise_havasi":true|false,"uygun":true|false,"mezhep":"sunni|sii|belirsiz|yok","sii_unsur":"yok ya da ne",'
+    '"siyasi":"yok ya da ne","sozler_ozet":"kısa"}\n'
+    "mezhep: sözlü ilahiyse sözlerine göre. ŞİİLİĞE ÖZGÜ: Ya Hüseyin/Kerbela matemi, latmiye, noha, mersiye, 'Ali madad', "
+    "Ya Ali merkezli yakarış, Hz. Ebubekir/Ömer/Osman/Aişe'ye olumsuz söz, imamet/12 imam övgüsü. Hz. Ali ve Ehl-i Beyt'e "
+    "Sünni çizgide sevgi Şii sayılmaz. siyasi: parti, lider ya da siyasi slogan var mı.\n"
     "uygun: parça ağırlıkla ilahi/ney/ud/kanun/makam tınısında mı (Türk ya da Arap geleneksel)? Piyano, Batı orkestrası, "
     "epik film müziği, gitar, synth, pop ya da Noel havası öndeyse false.\n"
     "sozlu: anlaşılır kelimeli şarkı sözü var mı (sözsüz mırıltı/vokaliz = false). kilise_havasi: Latince/Gregoryen "
@@ -51,8 +55,16 @@ def soz_yasak(a):
         return "kilise/Hristiyan havası"
     if a.get("uygun") is False:   # 9 Dec 2026 owner: only ilahi / ney / ud / makam music, no Western or Christmas feel
         return "ilahi/ney tarzı değil"
-    if a.get("sozlu"):   # 10 Dec 2026 owner: no lyrics at all, in any language
-        return "sözlü parça: " + ", ".join(sorted(a.get("diller") or []))
+    if a.get("sozlu"):
+        # 15 Dec 2026 owner: beloved ilahis are welcome (like the Saad Bagdade zikir), but only Ehl-i Sünnet:
+        # never Shia propaganda, matem or politics; only Turkish/Arabic Islamic lyrics
+        if a.get("mezhep") == "sii" or (a.get("sii_unsur") or "yok").strip().lower() not in ("yok", "", "none"):
+            return "Şii unsur: " + str(a.get("sii_unsur") or "mezhep şii")
+        if (a.get("siyasi") or "yok").strip().lower() not in ("yok", "", "none"):
+            return "siyasi içerik: " + str(a.get("siyasi"))
+        diller = {d.lower() for d in (a.get("diller") or [])}
+        if a.get("dini_icerik") != "islami" or a.get("mezhep") != "sunni" or not diller <= {"türkçe", "arapça", "turkish", "arabic", "osmanlıca"}:
+            return "sözlü parça (Sünni Türkçe/Arapça ilahi değil): " + ", ".join(sorted(diller))
     return None
 
 
@@ -157,6 +169,8 @@ def main():
         lib.append({"audio_id": sid, "title": title, "mood": a["mood"], "heard": a.get("tarz", ""),
                     "starts": a["baslangiclar"], "sections": a.get("bolumler", []), "length": round(length),
                     "source": "kullanıcı", "priority": True, "approved": not yasak,
+                    **({"soz_izin": True, "ilahi": True, "mezhep": a.get("mezhep"), "sozler": a.get("sozler_ozet", "")}
+                       if a.get("sozlu") and not yasak else {}),
                     **({"blocked": {"by": "otomatik", "why": yasak}} if yasak else {})})
         shutil.move(str(src), DONE / src.name)
         print(f"✓ {title}: {round(length)} sn, {a['mood']}, başlangıçlar {a['baslangiclar']} | {a.get('tarz', '')[:60]}")

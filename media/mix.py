@@ -146,7 +146,7 @@ def mix(voice_video: Path, music: dict, out: Path, sfx=None):
     start = music.get("start", 12.0)
     start = min(start, max(0.0, trk_len - vid_len - 1)) if trk_len > vid_len + 5 else 0.0
     fade_out = max(0.0, vid_len - 2.5)
-    bed = BED_LUFS - (2 if music.get("priority") else 0)  # songs with vocals sit a little lower
+    bed = BED_LUFS - (2 if music.get("priority") else 0) - (2 if music.get("ilahi") else 0)  # sung ilahis lower still: words must not fight the narration
     fc = (f"[1:a]atrim=0:{vid_len:.2f},asetpts=PTS-STARTPTS,"
           f"loudnorm=I={bed}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5[bed];"
           f"[0:a][bed]amix=inputs=2:duration=first:normalize=0[vm]")
