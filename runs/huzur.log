@@ -972,3 +972,4 @@ RuntimeError: senarist failed:
 2026-12-15 00:44:01 bekçi devretti: 2026-12-15 19:00
 2026-12-15 00:45:50 bekçi başladı: 2026-12-15 19:00
 2026-12-15 05:55:52 bekçi devretti: 2026-12-15 19:00
+2026-12-15 08:02:50 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
