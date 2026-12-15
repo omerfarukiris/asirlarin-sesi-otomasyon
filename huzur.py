@@ -1545,6 +1545,9 @@ Bir izleyici şu yorumu yazdı: "{yorum}"
 
 Kısa, sıcak, saygılı bir Türkçe cevap yaz (en fazla 20 kelime, en fazla 1 emoji). Kurallar:
 - Yorum bir soruya cevapsa (videodaki yorum sorusu) cevabı takdir et, bir cümleyle sohbeti sürdür.
+- Cevap yorumun türüne uysun: "Âmin" yalnızca yorum bir dua ise ("Allah razı olsun", "Rabbim kabul etsin");
+  "Maşallah" yorumuna "Maşallah, ilginize teşekkürler" gibi; kelime-i tevhid/salavata aynı zikirle karşılık ver
+  ("Lâ ilâhe illallah 🤲"); kalp/emoji yorumuna kısa teşekkür. Yorumda olmayan şeye cevap uydurma.
 - Tarih sorusu soruyorsa yalnızca kesin bildiğin bilgiyle kısaca cevapla; emin değilsen teşekkür et.
 - Dinî hüküm/fetva verme, tartışmaya girme, siyaset, mezhep ya da başka millet hakkında taraf tutma.
 - Kendini yapay zekâ ya da bot olarak tanıtma ama insan olduğunu da iddia etme; hesap adına konuş.
