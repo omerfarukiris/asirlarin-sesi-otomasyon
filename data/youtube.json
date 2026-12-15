@@ -1,4 +1,12 @@
 {
+ "2026-12-10-1": {
+  "deneme": 5,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-14T23:18:22.306907+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-14T23:48:22.306785+03:00"
+ },
  "2026-12-09-2b": {
   "deneme": 5,
   "yukleniyor_at": null,
@@ -17,14 +25,6 @@
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
   "sonraki": "2026-12-15T11:33:22.065257+03:00"
  },
- "2026-12-11-1": {
-  "deneme": 5,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-14T15:46:50.447910+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-14T16:16:50.447775+03:00"
- },
  "2026-12-10-1p3": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -34,44 +34,6 @@
   "url": "https://youtube.com/shorts/twCNZaL41XQ",
   "hata": null,
   "yuklendi_at": "2026-12-12T11:00:39.042521+03:00"
- },
- "2026-12-05-1": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-12T13:39:03.142671+03:00",
-  "video_id": "ddklJrIJn_M",
-  "url": "https://youtube.com/shorts/ddklJrIJn_M",
-  "hata": null,
-  "yuklendi_at": "2026-12-12T13:39:03.142557+03:00"
- },
- "2026-12-10-1": {
-  "deneme": 5,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-14T23:18:22.306907+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-14T23:48:22.306785+03:00"
- },
- "2026-12-11-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-12T13:38:48.409688+03:00",
-  "video_id": "RCT_kCStavk",
-  "url": "https://youtube.com/shorts/RCT_kCStavk",
-  "hata": null,
-  "yuklendi_at": "2026-12-12T13:38:48.409569+03:00"
- },
- "2026-12-07-1": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:30.552017+03:00",
-  "video_id": "aCZ0drC1V84",
-  "url": "https://youtube.com/shorts/aCZ0drC1V84",
-  "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
  },
  "2026-12-09-2p2b": {
   "deneme": 5,
@@ -91,6 +53,16 @@
   "hata": null,
   "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
  },
+ "2026-12-11-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-12T13:38:48.409688+03:00",
+  "video_id": "RCT_kCStavk",
+  "url": "https://youtube.com/shorts/RCT_kCStavk",
+  "hata": null,
+  "yuklendi_at": "2026-12-12T13:38:48.409569+03:00"
+ },
  "2026-12-07-2": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -100,5 +72,33 @@
   "url": "https://youtube.com/shorts/DLpgSO1HXww",
   "hata": null,
   "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
+ },
+ "2026-12-07-1": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:30.552017+03:00",
+  "video_id": "aCZ0drC1V84",
+  "url": "https://youtube.com/shorts/aCZ0drC1V84",
+  "hata": null,
+  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "2026-12-11-1": {
+  "deneme": 5,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-14T15:46:50.447910+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-14T16:16:50.447775+03:00"
+ },
+ "2026-12-05-1": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-12T13:39:03.142671+03:00",
+  "video_id": "ddklJrIJn_M",
+  "url": "https://youtube.com/shorts/ddklJrIJn_M",
+  "hata": null,
+  "yuklendi_at": "2026-12-12T13:39:03.142557+03:00"
  }
 }
