@@ -1347,6 +1347,11 @@ def yt_muzik_sec(item):
     lib = [m for m in load_json(YT_MUZIK, []) if m.get("approved")]
     if not lib:
         return None
+    seri = _yt_seri(item)
+    once = [r.get("muzik") for r in load_json(YOUTUBE, {}).values() if r.get("seri") == seri and r.get("muzik")]
+    for m in lib:   # the series already has a track on YouTube: every part keeps it
+        if once and m["audio_id"] == once[0]:
+            return dict(m, start=float(m.get("start", 0)))
     mood = (item.get("script_meta") or {}).get("mood") or (item.get("plan") or {}).get("mood") or "huzun"
     yakin = {"huzun": ("huzun", "huzur"), "huzur": ("huzur", "huzun"), "destan": ("destan", "gerilim"),
              "gerilim": ("gerilim", "destan")}.get(mood, (mood,))
@@ -1502,7 +1507,8 @@ def youtube_sync():
                     src, gecici = _yt_video(item)
                 desc = item.get("caption", "").replace("profilde", "kanalda")
                 if muzik:
-                    desc += f"\n\nMüzik: {muzik.get('baslik')} – {muzik.get('sanatci')} (Pixabay)"
+                    sanatci = f" – {muzik['sanatci']}" if muzik.get("sanatci") not in (None, "", "Pixabay") else ""
+                    desc += f"\n\nMüzik: {muzik.get('baslik')}{sanatci} (Pixabay)"
                 vid = youtube.upload(src, _yt_baslik(item), desc, privacy="public",
                                      tags=["İslam tarihi", "tarih", "Osmanlı", "Türk tarihi", "Asırların Sesi"])
             except Exception as e:  # noqa: BLE001
@@ -1517,7 +1523,7 @@ def youtube_sync():
                 if gecici and src:
                     Path(src).unlink(missing_ok=True)
             _yt_kayit(key, video_id=vid, url=f"https://youtube.com/shorts/{vid}", yukleniyor_at=None, hata=None,
-                      yuklendi_at=now().isoformat())
+                      yuklendi_at=now().isoformat(), muzik=(muzik or {}).get("audio_id"))
             _veri("push")
             if item.get("video_asset") and not gecici:
                 asset_del(item["video_asset"])
