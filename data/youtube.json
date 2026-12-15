@@ -44,6 +44,13 @@
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
   "sonraki": "2026-12-15T13:04:17.828715+03:00"
  },
+ "m:17912179644333817": {
+  "deneme": 1,
+  "yukleniyor_at": "2026-12-15T19:41:02.838837+03:00",
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p3",
+  "guncel": "2026-12-15T19:41:02.838964+03:00"
+ },
  "2026-12-10-1": {
   "deneme": 5,
   "yukleniyor_at": null,
