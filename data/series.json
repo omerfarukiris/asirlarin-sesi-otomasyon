@@ -342,14 +342,20 @@
   "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü? Bayezid İstanbul'u kuşatırken Timur'un meydan okuyan mektupları gelir. Sultan kuşatmayı bırakıp doğuya yürür. Timur karşısına çıkmaz, güneyden dolaşıp Ankara önlerine geçer. Yorgun ordu sıcakta geri döner ve ovada susuz kalır. Sırp hükümdarı Stefan Lazareviç'in süvarileri yiğitçe çarpışır, ama Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safta eski beylerini görünce Timur'un tarafına geçer; kanatlar çöker. Şehzadeler çekilir, Bayezid bir tepede yeniçerilerle akşama kadar direnir, karanlıkta atı düşünce esir olur ve birkaç ay sonra esir olarak vefat eder. Demir kafes ve ölüm sebebi rivayetleri bilerek kullanılmadı; ordu sayısı verilmedi."
+  }
  },
  "tugrul-dandanakan": {
   "id": "tugrul-dandanakan",
   "title": "Tuğrul Bey ve Dandanakan",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı."
+  }
  },
  "halid-gorevden-alinma": {
   "id": "halid-gorevden-alinma",

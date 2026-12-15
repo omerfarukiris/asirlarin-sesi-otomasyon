@@ -1,0 +1,218 @@
+{
+ "title": "SAFLAR DÖNÜNCE",
+ "badge": "",
+ "hook_type": "tarih_yer",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "huzun",
+ "scenes": [
+  {
+   "narration": "[calm] Bin dört yüz iki yazı. Ankara'nın yakınında geniş bir ova kavruluyor. Toprak çatlamış, dereler zayıf akıyor.",
+   "image_prompt": "Wide establishing shot of a vast sun-scorched plain near medieval Ankara in July 1402, cracked dry earth, a thin weak stream with a few green reeds, a lone rocky hill in the middle distance, a large army camp of tents and banners without any writing far on the horizon beside the water, the old Ankara citadel on a distant rocky ridge, heat haze, deep crimson and burnt orange sky, warm hand-painted 2D storybook illustration, high angle, no text",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Osmanlı'nın başında hiç yenilmemiş bir sultan var. Adı Yıldırım Bayezid. Haçlı ordusunu dağıtmış. Şimdi İstanbul'u kuşatıyor.",
+   "image_prompt": "An Ottoman sultan on a dark warhorse seen from behind, face not visible, wearing a large white turban and red kaftan with gold trim, on a hill overlooking the massive land walls of Constantinople in 1402, Hagia Sophia with a plain dome, no minarets, no mosques, Ottoman siege camp with tents, horse-tail standards without writing, marching columns of soldiers below, evening crimson light, warm hand-painted 2D storybook illustration, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Doğudan bir haber geliyor. Timur Anadolu'ya girmiş. Sultana meydan okuyan mektuplar yolluyor. Bayezid'in askerlerinin bir kısmı, birkaç hafta sonra karşı safta olacak.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bayezid kuşatmayı bırakıyor. Ordusunu doğuya sürüyor. Timur'u karşılamak istiyor. Timur ise karşısına çıkmıyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.75
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Güneyden dolaşıyor. Osmanlı ordusunun arkasına, Ankara önlerine geçiyor. Bayezid geri dönmek zorunda. Yorgun askerler kavurucu sıcakta yeniden yürüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.75,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordular bu ovada karşılaşıyor. Kaynakların çoğuna göre su başlarını Timur tutmuş. Osmanlı askeri susuz.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.68
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Savaş başlıyor. Sultanın yanında Sırp hükümdarı Stefan Lazareviç var. Zırhlı süvarileri büyük bir yiğitlikle çarpışıyor.",
+   "image_prompt": "Battle scene on a dusty plain in 1402, heavily armored Serbian knights in plate armor on armored horses charging forward, seen from behind and the side, faces hidden by helmets, lances and swords raised, clouds of dust, Ottoman soldiers alongside them, crimson and dark red sky, dramatic low angle, warm hand-painted 2D storybook illustration, banners without writing, no text",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Derken kanatlarda bir kıpırdanma oluyor. Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safa bakıyor. Orada eski beylerini görüyorlar.",
+   "image_prompt": "Wing of a medieval army on a dusty battlefield, rows of light horsemen with bows and fur-trimmed caps seen from behind, faces not visible, pausing and looking across the field toward an opposing line of riders under different colored banners without writing, tension in the air, horses restless, dust drifting, crimson evening light, wide shot, warm hand-painted 2D storybook illustration, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push forward over the rows of horsemen seen from behind, banners and horse manes moving in hot wind, dust drifting across the field, horses shifting restlessly, no faces turning toward camera, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "[pause] Atlarını çeviriyorlar. Timur'un tarafına geçiyorlar. Osmanlı ordusunun kanatları çöküyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şehzadeler savaş alanından çekiliyor. Bayezid ise kaçmıyor. Bir tepede, yeniçerileriyle akşama kadar direniyor.",
+   "image_prompt": "An Ottoman sultan seen from behind, face not visible, white turban and red kaftan, standing on a rocky hilltop at dusk surrounded by a tight ring of janissaries with tall white caps, shields and swords, faces not visible, the vast battlefield below covered in dust and smoke, setting sun, deep crimson and dark purple sky, wide shot, warm hand-painted 2D storybook illustration, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karanlık çöküyor. Sultan çekilmeye çalışıyor. Atı düşüyor. Timur'a esir oluyor.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Birkaç ay sonra esir olarak vefat ediyor. Hiç yenilmemiş sultanı, Timur'dan önce kendi saflarının dönüşü yendi.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Hiç yenilmemiş bir sultan, tek günde nasıl esir düştü?\n\n28 Temmuz 1402'de Yıldırım Bayezid ile Timur, Ankara yakınlarındaki Çubuk Ovası'nda karşılaştı. Savaşın ortasında Kara Tatar birlikleri ve Anadolu beyliklerinin askerleri Timur'un safına geçti. Bayezid bir tepede akşama kadar direndi; çekilirken esir düştü ve Mart 1403'te Akşehir'de vefat etti.\n\nTek bölüm: Yıldırım Bayezid — Ankara'da Dönen Saflar\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #AnkaraSavaşı #Timur #OsmanlıTarihi #Osmanlı #Tarih #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Bayezid I\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Ankara Savaşı\" maddesi",
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300-1600)",
+  "Encyclopaedia Britannica, \"Battle of Ankara\""
+ ],
+ "summary": "Ana soru: Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü? Bayezid İstanbul'u kuşatırken Timur'un meydan okuyan mektupları gelir. Sultan kuşatmayı bırakıp doğuya yürür. Timur karşısına çıkmaz, güneyden dolaşıp Ankara önlerine geçer. Yorgun ordu sıcakta geri döner ve ovada susuz kalır. Sırp hükümdarı Stefan Lazareviç'in süvarileri yiğitçe çarpışır, ama Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safta eski beylerini görünce Timur'un tarafına geçer; kanatlar çöker. Şehzadeler çekilir, Bayezid bir tepede yeniçerilerle akşama kadar direnir, karanlıkta atı düşünce esir olur ve birkaç ay sonra esir olarak vefat eder. Demir kafes ve ölüm sebebi rivayetleri bilerek kullanılmadı; ordu sayısı verilmedi.",
+ "_factcheck": {
+  "changes": [],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://islamansiklopedisi.org.tr/ankara-savasi",
+   "https://www.britannica.com/event/Battle-of-Ankara"
+  ]
+ },
+ "_plan_key": "yildirim-ankara-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

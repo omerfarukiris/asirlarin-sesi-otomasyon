@@ -1,0 +1,200 @@
+{
+ "title": "SUSUZ KALAN ORDU",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "sasirtici_rakam",
+ "structure": "kronolojik",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bin kırk yılı, mayıs ayı. Horasan'ın sıcak çölünde dev filler yürüyor. Arkalarında uçsuz bucaksız bir ordu var.",
+   "image_prompt": "Vast sun-baked desert steppe at midday, a huge medieval Ghaznavid army marching in a long column toward the horizon, several armored war elephants with wooden howdahs in front, thousands of cavalry and infantry behind raising golden dust, plain colored banners without any writing, warm ochre, sand and pale blue sky palette, wide high-angle establishing shot, hand-painted warm 2D storybook illustration, figures small and distant, faces not visible, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle aerial drift over the marching army, dust rising softly from the ground, banners fluttering in hot wind, heat haze shimmering on the horizon, elephants walking slowly, no new characters, no faces turning, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Bu, Gazneli Sultan Mesud'un ordusu. Selçuklu Türkmenleri onun Horasan topraklarına yerleşmiş. Mesud onları oradan atmak istiyor. Hedefi Merv.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karşısında iki kardeş var: Tuğrul Bey ve Çağrı Bey. Atlıları az ama çok hızlı. Bu az atlı, fillere nasıl karşı koyacak?",
+   "image_prompt": "Two Seljuk Turkic commanders on horseback seen from behind on top of a sand dune at late afternoon, fur-trimmed caps and bows on their backs, a small group of light horse archers waiting behind them, in the distance below a lone stone well in the desert and the faint dust cloud of a large army on the horizon, warm ochre and amber palette, long shadows, hand-painted warm 2D storybook illustration, seen from behind, faces not visible, no text",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kardeşler açık savaşa girmiyor. Kalabalık bir orduyu meydanda yenmek zor. Onlar ordudan önce davranıyor. Yol üstündeki kuyuları tek tek kullanılmaz hâle getiriyorlar.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.75
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Sonra akınlar başlıyor. Gece gündüz atlılar ansızın beliriyor. Ok atıyorlar, sonra kayboluyorlar. Gazneli ordusu bir an bile dinlenemiyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordu günlerce susuz yürüyor. Atlar yere çöküyor. Askerler bitkin düşüyor. Sonunda Dandanakan Kalesi'nin önüne varıyorlar.",
+   "image_prompt": "A small mud-brick desert fortress with low towers under a blazing white sky, in front of it an exhausted medieval army resting on the sand, horses lying down, soldiers sitting with heads bowed, empty water skins on the ground, a dry stone well in the foreground with cracked earth around it, an elephant standing tiredly in the middle distance, pale ochre, dusty yellow and faded blue palette, wide shot, hand-painted warm 2D storybook illustration, figures seen from behind or far away, faces not visible, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Burada da içecek su yok. Kalabalık ordu artık düşmandan önce susuzlukla savaşıyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.25,
+    0.78
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Sonunda çarpışma başlıyor. Selçuklu atlıları her yandan saldırıyor. Susuz ordu saflarını tutamıyor. Bazı birlikler savaştan çekiliyor.",
+   "image_prompt": "Morning battle in the desert near a mud-brick fortress, Seljuk light horse archers charging from several directions across the sand, arrows in the air, a large tired army with war elephants in the center breaking formation, clouds of golden dust, plain banners without any writing, dynamic wide shot from a low hill, ochre, burnt orange and sand palette, hand-painted warm 2D storybook illustration, figures distant, faces not visible, no gore, no text",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mesud bir süre direniyor. Ama ordusu dağılıyor. Sultan canını kurtarmak için atını geri çeviriyor. Bütün ordugâh Selçukluların eline geçiyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Savaşın bittiği yerde bir taht kuruluyor. Rivayete göre beyler etrafında toplanıyor. Ve Tuğrul Bey sultan ilan ediliyor.",
+   "image_prompt": "Late afternoon on a quiet desert battlefield, a simple wooden throne set on carpets in the open air, Seljuk Turkic beys in long kaftans and fur caps gathered around it in a circle seen from behind, one commander standing beside the throne seen from behind, captured tents and plain banners without writing in the background, soft golden light and long shadows, warm amber, ochre and sand palette, hand-painted warm 2D storybook illustration, faces not visible, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selçuklu Devleti o gün doğuyor. Bir sarayda değil, bir savaş meydanında. Filleri olan orduyu önce susuzluk ve yorgunluk yendi. Kılıç sonra geldi.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Filleri ve kalabalık ordusu olan bir sultan, küçük bir atlı birliğine nasıl yenildi?\n\nBin kırk yılında Gazneli Sultan Mesud, Selçuklu Türkmenlerini Horasan'dan atmak için büyük ordusuyla çöle girdi. Tuğrul ve Çağrı Bey açık savaş yerine kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu yıprattı. Dandanakan'daki zaferden sonra Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu.\n\nSeri: Tuğrul Bey: Dandanakan'da Susuz Ordu — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#Dandanakan #TuğrulBey #ÇağrıBey #Selçuklu #TürkTarihi #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "Beyhakî, Târîh-i Beyhakî (Dandanakan savaşı anlatımı)",
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, 431 H. yılı olayları",
+  "TDV İslâm Ansiklopedisi, \"Dandanakan Savaşı\" ve \"Tuğrul Bey\" maddeleri (8 Ramazan 431 / 23 Mayıs 1040; savaştan sonra Tuğrul Bey'in sultan ilan edilmesi)",
+  "TDV İslâm Ansiklopedisi, \"Gazneliler\" maddesi (savaşın üç gün sürmesi)",
+  "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti"
+ ],
+ "summary": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı.",
+ "_factcheck": {
+  "changes": [
+   "2. sahne: 'topraklarının sınırına yerleşmiş' → 'Horasan topraklarına yerleşmiş' (Selçuklular 1040'tan önce Horasan'ın içine yerleşmişti, Nişabur'u bile almışlardı)",
+   "8. sahne: 'Kuşluk vakti' çıkarıldı, yerine 'Sonunda çarpışma başlıyor' yazıldı. Kaynaklar savaşın birkaç gün sürdüğünü ve belirleyici günün 8 Ramazan 431 Cuma (23 Mayıs 1040) olduğunu söylüyor, ama günün saatini kesin vermiyor."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/dandanakan-savasi",
+   "https://islamansiklopedisi.org.tr/tugrul-bey",
+   "https://islamansiklopedisi.org.tr/mesud-b-mahmud-i-gaznevi",
+   "https://islamansiklopedisi.org.tr/gazneliler"
+  ]
+ },
+ "_plan_key": "tugrul-dandanakan-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
