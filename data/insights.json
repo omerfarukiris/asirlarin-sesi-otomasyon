@@ -1177,6 +1177,17 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 20024,
     "ig_reels_video_view_total_time": 2883495
+   },
+   "72": {
+    "views": 187,
+    "reach": 154,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 20777,
+    "ig_reels_video_view_total_time": 3345109
    }
   },
   "17898430026437521": {
@@ -1222,6 +1233,17 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 21536,
     "ig_reels_video_view_total_time": 2842770
+   },
+   "72": {
+    "views": 185,
+    "reach": 136,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 23066,
+    "ig_reels_video_view_total_time": 3483056
    }
   },
   "17983333556924940": {
@@ -1537,6 +1559,74 @@
     "ig_reels_avg_watch_time": 27606,
     "ig_reels_video_view_total_time": 37269290
    }
+  },
+  "18095700758235303": {
+   "title": "Kosova: Zaferin Bedeli 1/2",
+   "plan": {
+    "date": "2026-12-15",
+    "slot": "1",
+    "series_id": "kosova-1389",
+    "series_title": "Kosova: Zaferin Bedeli",
+    "part": 1,
+    "parts": 2,
+    "topic": "Kosova Ovası, 15 Haziran 1389: Sultan I. Murad, Balkan ittifakına karşı meydan savaşına giriyor.",
+    "ana_soru": "Osmanlı ordusu Balkan ittifakını Kosova'da nasıl yendi?",
+    "beats": "1) Sırp Knezi Lazar, Balkan beylerini Osmanlı'ya karşı birleştiriyor. 2) I. Murad, oğulları Bayezid ve Yakub ile Kosova Ovası'na geliyor. 3) Savaştan önceki gece Murad'ın dua ettiği aktarılıyor (rivayet). 4) Karar: Sağ kanat Bayezid'e, sol kanat Yakub'a veriliyor. 5) Karşılık: Lazar'ın saldırısı bir kanadı zorluyor ve Bayezid süratle oraya yetişiyor; bu hızından ötürü sonradan 'Yıldırım' diye anılıyor. 6) Sonuç: İttifak ordusu dağılıyor ve Lazar esir düşüyor. Zafer kazanılmış. Açık soru: Savaş bitti, sultanın çadırına yaklaşan adam kim?",
+    "baglam": "14. yüzyılın sonunda Osmanlı Balkanlarda hızla ilerliyordu. Sırp, Bosna ve diğer Balkan beyleri onu durdurmak için ortak ordu kurmuştu.",
+    "quote": "Uydurma söz yok. Murad'ın duası rivayet olarak, sözsüz bir sahneyle verilir.",
+    "kesin_rivayet": "Kesin: 15 Haziran 1389, Murad ve Lazar, Osmanlı zaferi, Bayezid'in kanattaki rolü. Rivayet: savaş öncesi gece dua. Ordu sayıları tartışmalı, sayı verilmez. Başka millet aşağılanmaz.",
+    "question": "Zaferin bedeli bazen savaştan sonra mı ödenir?",
+    "baslangic_ani": "Kosova Ovası, şafak: Rüzgâr tozu ovanın üstüne savuruyor, iki ordu karşı karşıya.",
+    "bitis_ani": "Zafer kazanılmış; yaralılar arasından bir adam sultanın çadırına doğru yürüyor. Açık soru: Kim?",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "ZAFERİN GÖLGESİNDE",
+    "summary": "Ana soru: Osmanlı ordusu Balkan ittifakını Kosova'da nasıl yendi? 1389'da şafak vakti Kosova Ovası'nda Lazar'ın topladığı ittifak ordusu Sultan Murad'ın karşısına çıkıyor. Rivayete göre gece dua eden sultan sağ kanadı Bayezid'e, sol kanadı küçük oğluna veriyor. Lazar'ın süvarileri bir kanadı zorlarken Bayezid oraya hızla yetişiyor (sonradan 'Yıldırım' diye anılacak), saflar kapanıyor, ittifak dağılıyor ve Lazar esir düşüyor. Bölüm, savaştan sonra yaralıların arasından kalkıp sultana doğru yürüyen adamla, açık soruyla bitiyor."
+   }
+  },
+  "18085753823358076": {
+   "title": "Kosova: Zaferin Bedeli 2/2",
+   "plan": {
+    "date": "2026-12-15",
+    "slot": "1p2",
+    "series_id": "kosova-1389",
+    "series_title": "Kosova: Zaferin Bedeli",
+    "part": 2,
+    "parts": 2,
+    "topic": "Kosova, 1389: Zaferden hemen sonra Sultan Murad bir Sırp asker tarafından hançerleniyor; Bayezid tahta çıkıyor.",
+    "ana_soru": "Savaşı kazanan bir sultan nasıl hayatını kaybetti?",
+    "beats": "1) Savaş bitmiş; Murad meydanı dolaşıyor ya da çadırında (kaynaklar farklı söylüyor). 2) Ölüler arasından kalkan ya da teslim olur gibi yaklaşan bir Sırp asker (Sırp geleneğinde Miloš Obilić) sultanın yanına sokuluyor. 3) Hançerle Murad'ı yaralıyor ve asker hemen öldürülüyor. 4) Murad yaralı hâlde ölüyor; savaş meydanında şehit olan tek Osmanlı padişahı sayılıyor. 5) Karar: Bayezid tahta çıkıyor ve taht kavgası çıkmasın diye kardeşi Yakub'u öldürtüyor. 6) Sonuç: Kosova'da Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor. Seri burada kapanıyor.",
+    "baglam": "Osmanlı'da tahtın kime geçeceğine dair yazılı bir kural yoktu. Bir sultanın ölümü çoğu zaman kardeşler arasında savaş demekti.",
+    "quote": "Uydurma söz yok.",
+    "kesin_rivayet": "Kesin: Murad'ın savaş günü bir Sırp tarafından öldürülmesi, Bayezid'in tahta çıkışı, Yakub'un öldürülmesi, Meşhed türbesi. Tartışmalı: suikastın savaş sırasında mı sonrasında mı olduğu ve suikastçının kimliği (Miloš Obilić adı Sırp geleneğinden; Osmanlı kaynaklarında isimsiz). Hassas konu: Yakub'un ölümü yargısız, kısa ve olgu olarak anlatılır.",
+    "question": "Bir zafer, bir sultanın en büyük kaybı olabilir mi?",
+    "baslangic_ani": "Zaferin hemen ardından: Sessiz bir meydan, yerde düşmüş bir asker kıpırdıyor.",
+    "bitis_ani": "Kosova'da tek başına duran bir türbe. Seri kapanıyor.",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "soru",
+    "structure": "karar_ani",
+    "palette": "col_oglesi",
+    "mood": "huzun"
+   },
+   "meta": {
+    "hook_type": "soru",
+    "structure": "karar_ani",
+    "palette": "col_oglesi",
+    "mood": "huzun",
+    "title": "ZAFERİN BEDELİ",
+    "summary": "Ana soru: Savaşı kazanan bir sultan nasıl hayatını kaybetti? Kosova zaferinin akşamında yaralıların arasından kalkan bir Sırp asker teslim olur gibi Sultan Murad'a yaklaşıp onu hançerliyor ve muhafızlar tarafından öldürülüyor. Murad, savaş meydanında şehit düşen tek Osmanlı padişahı oluyor. Oğlu Bayezid tahta çıkıyor, taht kavgası çıkmasın diye kardeşi Yakub'u öldürtüyor. Murad'ın iç organlarının gömüldüğü yerde bugün Meşhed-i Hüdavendigâr türbesi duruyor. Suikastın yeri ve zamanı tartışmalı olduğu için kaynakların farklılığı açıkça söylendi. Suikastçının adı verilmedi."
+   }
   }
  },
  "summary": [
@@ -1733,8 +1823,8 @@
    "title": "Kanuni'nin Son Seferi 1/2",
    "category": "fetih",
    "hook": "tarih_yer",
-   "views": 164,
-   "avg_watch_s": 20.0,
+   "views": 187,
+   "avg_watch_s": 20.8,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -1742,8 +1832,8 @@
    "title": "Kanuni'nin Son Seferi 2/2",
    "category": "fetih",
    "hook": "az_bilinen",
-   "views": 160,
-   "avg_watch_s": 21.5,
+   "views": 185,
+   "avg_watch_s": 23.1,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
