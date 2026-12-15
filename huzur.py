@@ -1338,6 +1338,129 @@ def _yt_video(item):
     return str(out), True
 
 
+YT_MUZIK = DATA / "music" / "youtube.json"   # royalty-free tracks for YouTube only (15 Dec 2026, owner)
+
+
+def yt_muzik_sec(item):
+    """A royalty-free track for the YouTube copy: same mood as the episode; one track per series (all its
+    parts sound alike); spread over the series so the channel does not hear the same tune every day."""
+    lib = [m for m in load_json(YT_MUZIK, []) if m.get("approved")]
+    if not lib:
+        return None
+    mood = (item.get("script_meta") or {}).get("mood") or (item.get("plan") or {}).get("mood") or "huzun"
+    yakin = {"huzun": ("huzun", "huzur"), "huzur": ("huzur", "huzun"), "destan": ("destan", "gerilim"),
+             "gerilim": ("gerilim", "destan")}.get(mood, (mood,))
+    pool = [m for m in lib if m.get("mood") == mood] or [m for m in lib if m.get("mood") in yakin] or lib
+    import zlib
+    m = dict(pool[zlib.crc32(_yt_seri(item).encode()) % len(pool)])
+    m["start"] = float(m.get("start", 0))
+    return m
+
+
+def yt_surumu(item):
+    """The video for YouTube with the Instagram music swapped for a royalty-free track (Instagram's catalogue
+    music is not licensed on YouTube; Content ID would take the revenue). Narration-only copy + new bed + the
+    same sound effects. Returns (path, track) or (None, None) when it cannot be made safely."""
+    from media import mix
+    m = yt_muzik_sec(item)
+    if not m:
+        return None, None
+    # the narration-only copy by this exact id, in its own file: run folders are shared by reshuffled ids
+    # ("2026-12-07-2" and "2026-12-07-2b"), so a file found lying in the folder may belong to another video
+    run = RUNS / item["date"] / f"slot{item['slot']}"
+    run.mkdir(parents=True, exist_ok=True)
+    ses = run / f"{item['id']}__ses.mp4"
+    try:
+        for deneme in range(3):   # downloads drop now and then (15 Dec 2026)
+            if ses.exists():
+                break
+            try:
+                _gh("download", ASSET_TAG, "-p", f"{item['id']}_voice.mp4", "-D", str(run), "--clobber")
+                (run / f"{item['id']}_voice.mp4").rename(ses)
+            except Exception:  # noqa: BLE001
+                if deneme == 2:
+                    raise
+                time.sleep(20)
+    except Exception as e:  # noqa: BLE001
+        log(f"youtube: anlatım kopyası yok ({item['id']}): {e}")
+        return None, None
+    ig = (item.get("checks") or {}).get("duration")
+    if ig and abs(mix.duration(ses) - float(ig)) > 1.5:   # a neighbour's file (ids were reshuffled once): never
+        log(f"youtube: anlatım kopyası bu videoya ait değil ({item['id']}: {mix.duration(ses):.1f} sn ≠ {ig} sn)")
+        return None, None
+    out = run / f"{item['id']}__youtube.mp4"
+    try:
+        mix.mix(ses, m, out, sfx=item.get("sfx"))
+    finally:
+        ses.unlink(missing_ok=True)
+    return out, m
+
+
+RAPOR = DATA / "aylik_rapor.json"   # owner, 15 Dec 2026: "1 ayın sonunda ne olduğunu Telegram'dan paylaş"
+RAPOR_TARIHI = "2027-01-15T20:30"
+
+
+def _kanal_ozeti():
+    from publish import instagram, youtube
+    o = {"at": now().isoformat()}
+    try:
+        tok, ig = instagram._env()
+        import requests
+        j = requests.get(f"https://graph.facebook.com/{instagram.GV}/{ig}", timeout=30, params={
+            "fields": "followers_count,media_count", "access_token": tok}).json()
+        o["ig_takipci"], o["ig_video"] = j.get("followers_count"), j.get("media_count")
+    except Exception as e:  # noqa: BLE001
+        o["ig_hata"] = str(e)[:120]
+    try:
+        import requests
+        h = {"Authorization": f"Bearer {youtube.access_token()}"}
+        st = requests.get(f"{youtube.API}/channels", params={"part": "statistics", "mine": "true"}, headers=h,
+                          timeout=30).json()["items"][0]["statistics"]
+        o["yt_abone"], o["yt_izlenme"], o["yt_video"] = int(st["subscriberCount"]), int(st["viewCount"]), int(st["videoCount"])
+    except Exception as e:  # noqa: BLE001
+        o["yt_hata"] = str(e)[:120]
+    return o
+
+
+def aylik_rapor():
+    """Snapshot on the first run, the report on RAPOR_TARIHI (once): followers, views, best videos, YouTube,
+    Facebook, comments, problems. Sent to Telegram."""
+    r = load_json(RAPOR, {})
+    if not r.get("baslangic"):
+        r["baslangic"] = _kanal_ozeti()
+        save_json(RAPOR, r)
+        return
+    if r.get("gonderildi") or now().isoformat() < RAPOR_TARIHI:
+        return
+    b, s = r["baslangic"], _kanal_ozeti()
+    bas = b["at"][:10]
+    q = [i for i in load_json(QUEUE, []) if i.get("state") == "published" and i.get("published_at", "")[:10] >= bas]
+    vids = load_json(DATA / "insights.json", {}).get("videos", {})
+    ist = []
+    for i in q:
+        v = vids.get(i.get("media_id"), {})
+        m = v.get("72") or v.get("24") or {}
+        ist.append((m.get("views") or 0, (m.get("ig_reels_avg_watch_time") or 0) / 1000, i["title"]))
+    ist.sort(reverse=True)
+    top = "\n".join(f"  • {t} — {v:,} izlenme, {w:.0f} sn".replace(",", ".") for v, w, t in ist[:5])
+    ort = sum(v for v, _, _ in ist) / len(ist) if ist else 0
+    yt = load_json(YOUTUBE, {})
+    yt_n = sum(1 for x in yt.values() if (x.get("yuklendi_at") or "")[:10] >= bas)
+    fb_n = sum(1 for x in load_json(FACEBOOK, {}).values() if x.get("video_id"))
+    yr_n = sum(1 for x in load_json(YORUMLAR, {}).values() if x.get("cevap") and x.get("at", "")[:10] >= bas)
+    fark = lambda a, k: (s.get(k) or 0) - (b.get(k) or 0)  # noqa: E731
+    metin = (f"📊 <b>1 aylık rapor</b> ({bas} → {now().date().isoformat()})\n\n"
+             f"<b>Instagram</b>: {s.get('ig_takipci')} takipçi ({fark(0, 'ig_takipci'):+d}), {len(q)} video yayınlandı, "
+             f"video başı ortalama {ort:,.0f} izlenme\n{top}\n\n".replace(",", ".")
+             + f"<b>YouTube</b>: {s.get('yt_abone')} abone ({fark(0, 'yt_abone'):+d}), toplam {s.get('yt_izlenme'):,} izlenme "
+               f"({fark(0, 'yt_izlenme'):+,}), bu ay {yt_n} Short yüklendi (telifsiz müzikli)\n".replace(",", ".")
+             + f"<b>Facebook</b>: {fb_n} Reels\n<b>Yorum cevabı</b>: {yr_n}\n\n"
+               f"Para kazanma şartı (YouTube): 1.000 abone + 90 günde 10 milyon Shorts izlenmesi.")
+    notify(metin)
+    r.update(bitis=s, gonderildi=now().isoformat())
+    save_json(RAPOR, r)
+
+
 def youtube_sync():
     """One series a day goes to the YouTube channel as public Shorts (owner, 15 Dec 2026), oldest missing series
     first, all its parts in order. The channel's own upload list is checked before every upload, so a video
@@ -1369,10 +1492,17 @@ def youtube_sync():
                 continue
             _yt_kayit(key, deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat(), seri=seri, kuyruk_id=item["id"])
             _veri("push")
-            gecici, src = False, None
+            gecici, src, muzik = False, None, None
             try:
-                src, gecici = _yt_video(item)
+                src, muzik = yt_surumu(item)
+                gecici = bool(src)
+                if not src:
+                    if load_json(YT_MUZIK, []):   # a YouTube copy with Instagram's music would only earn for others
+                        raise RuntimeError("telifsiz müzikli YouTube sürümü yapılamadı")
+                    src, gecici = _yt_video(item)
                 desc = item.get("caption", "").replace("profilde", "kanalda")
+                if muzik:
+                    desc += f"\n\nMüzik: {muzik.get('baslik')} – {muzik.get('sanatci')} (Pixabay)"
                 vid = youtube.upload(src, _yt_baslik(item), desc, privacy="public",
                                      tags=["İslam tarihi", "tarih", "Osmanlı", "Türk tarihi", "Asırların Sesi"])
             except Exception as e:  # noqa: BLE001
@@ -2136,6 +2266,12 @@ def tick():
         yorum_cevapla()
     except Exception as e:  # noqa: BLE001
         log(f"yorum cevaplama olmadı: {e}")
+
+    # 3d3) one-month report to Telegram (snapshot now, report on RAPOR_TARIHI)
+    try:
+        aylik_rapor()
+    except Exception as e:  # noqa: BLE001
+        log(f"aylık rapor olmadı: {e}")
 
     # 3e) YouTube Shorts: every new Instagram post also goes to the YouTube channel
     try:
