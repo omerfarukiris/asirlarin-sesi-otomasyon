@@ -196,3 +196,8 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - Sağlık raporu bunları kontrol eder ve sorunu Telegram'a bildirir: bulutta `claude -p` gerçekten çalışıyor mu, YouTube bağlı mı, plan en az 2 gün ileriye uzanıyor mu.
   - İş akışı claude-code'u `--allow-scripts` ile kurar. Yeni npm, paketin kurulum betiğini bu izin olmadan engelliyor.
   - Kodla çizilen "Osman Gazi'nin Rüyası" denemesi yayınlanmadı; kullanıcı senaryoyu beğenmedi. Dosyalar `~/Claude/shorts/deneme_kod/` klasöründe.
+- **ElevenLabs kredisi 5 Ocak'tan önce harcanır (15 Ara 2026, kullanıcı: "ay sonu 0 olsun, ileride yayınlanacak videoları da düşün"):**
+  - Ses bankası bulutta günde 4 ses kaydeder (`CLOUD_BANK_PER_DAY`). Ses başına ~1.700 kredi sayılır (`VOICE_CREDITS`); yedek olarak 2.500 kredi kalır.
+  - Banka, yenilemeye kadar sesi olmayan bütün bölümlerin kredisini ayırdıktan sonra kalanı yenilemeden sonraki bölümlere harcar. Planı gerektikçe kendisi uzatır (`plan_week quiet`). Böylece Ocak'ın büyük kısmının sesi önceden hazır olur.
+  - Resimler yine yayından 2 gün önce yapılır.
+- **YouTube/Facebook müziği de ilahi kuralına bağlı:** yalnızca sözsüz ney/ud/kanun/tasavvuf tınısı. Gitar, piyano, synth, pop/lofi ritim ve mırıltılı şarkı olmaz. Her parça Gemini'ye dinletilerek seçilir.

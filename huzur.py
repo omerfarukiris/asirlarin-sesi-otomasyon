@@ -1985,8 +1985,8 @@ def health_report(send=True):
 
 BANK = DATA / "bank.json"
 BANK_PER_DAY = 5          # voices recorded in advance per day
-CLOUD_BANK_PER_DAY = 2    # cloud minutes are limited (GitHub Actions free tier)
-VOICE_CREDITS = 1100      # ~1 min narration (eleven_v3 ≈ 1 credit per character)
+CLOUD_BANK_PER_DAY = 4    # 15 Dec 2026 owner: spend the ElevenLabs credits before the 5 Jan reset (repo is public: no minute limit)
+VOICE_CREDITS = 1700      # one complete-event video (Dec 2026: 1,450-1,800 characters; eleven_v3 ≈ 1 credit per character)
 
 
 JOBS = []  # cloud mode: heavy work queued here and run in this same process after tick
@@ -2179,9 +2179,9 @@ def voice_bank(limit=BANK_PER_DAY):
         done, d = 0, today + dt.timedelta(days=2)   # today/tomorrow: normal production
         left, reset = voice.subscription()
 
-        def unvoiced(day):  # unplanned days: 2 series ≈ 4 videos
+        def unvoiced(day):  # unplanned days: one series a day, ≈ 2 videos
             sl = planned_slots(day.isoformat())
-            return sum(1 for x in sl if not (RUNS / day.isoformat() / f"slot{x}" / "voice.mp3").exists()) if sl else 4
+            return sum(1 for x in sl if not (RUNS / day.isoformat() / f"slot{x}" / "voice.mp3").exists()) if sl else 2
         while done < limit and d <= today + dt.timedelta(days=75):
             plan = load_json(PLAN, {"slots": []})
             if not any(s["date"] == d.isoformat() for s in plan["slots"]):
@@ -2203,7 +2203,7 @@ def voice_bank(limit=BANK_PER_DAY):
                     stop = True
                     break
                 unvoiced_in_cycle = sum(unvoiced(today + dt.timedelta(k)) for k in range((reset - today).days))
-                spare = left - unvoiced_in_cycle * VOICE_CREDITS - 4000
+                spare = left - unvoiced_in_cycle * VOICE_CREDITS - 2500   # owner: end the cycle near 0 (one redo kept)
                 if left < VOICE_CREDITS + 1000 or (d >= reset and spare < VOICE_CREDITS):
                     log(f"bank: stop at {d} (left {left}, spare {spare})")
                     stop = True
