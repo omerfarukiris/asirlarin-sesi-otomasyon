@@ -64,5 +64,74 @@
   "kaynak": "https://pixabay.com/music/arabic-arabic-sufi-ney-background-586137/",
   "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
   "dinleme": "Gemini: sözsüz, ney/ud, hafif yaylı dron; gitar yok"
+ },
+ {
+  "audio_id": "yt-pixabay-312765",
+  "baslik": "Rüzgarların Dansı",
+  "sanatci": "28469480",
+  "mood": "huzun",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/adventure-rüzgarların-dansı-312765/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: sözsüz, ney/ud/kanun/makam, Batı öğesi yok"
+ },
+ {
+  "audio_id": "yt-pixabay-532238",
+  "baslik": "Turkish Drama Epic Soundtrack 01",
+  "sanatci": "vjgalaxy",
+  "mood": "huzun",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/world-turkish-drama-epic-soundtrack-01-532238/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: sözsüz, ney/ud/kanun/makam, Batı öğesi yok"
+ },
+ {
+  "audio_id": "yt-pixabay-600989",
+  "baslik": "Turkish Maqam Soundscape",
+  "sanatci": "vjgalaxy",
+  "mood": "huzun",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/world-turkish-maqam-soundscape-600989/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: sözsüz, ney/ud/kanun/makam, Batı öğesi yok"
+ },
+ {
+  "audio_id": "yt-pixabay-402790",
+  "baslik": "Rumi – The Trance Within",
+  "sanatci": "sounovamusic",
+  "mood": "huzur",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/meditationspiritual-rumi-the-trance-within-402790/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: sözsüz, ney/ud/kanun/makam, Batı öğesi yok"
+ },
+ {
+  "audio_id": "yt-pixabay-499769",
+  "baslik": "Background Nasheed 60",
+  "sanatci": "i_read_quran",
+  "mood": "destan",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/choir-copyright-free-background-nasheed-60-499769/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: sözsüz, ney/ud/kanun/makam, Batı öğesi yok"
+ },
+ {
+  "audio_id": "yt-pixabay-592449",
+  "baslik": "Allahu Akbar – Takbeer",
+  "sanatci": "abu_sira",
+  "mood": "destan",
+  "start": 0,
+  "approved": true,
+  "kaynak": "https://pixabay.com/music/instrumental-allahu-akbar-powerful-200-person-group-islamic-chant-takbeer-592449/",
+  "lisans": "Pixabay Content License; Content ID kaydı yok (15 Ara 2026 kontrol)",
+  "dinleme": "Gemini: Sünni tekbir ilahisi (yalnız 'Allahu Ekber'), Şii/siyasi unsur yok, Batı öğesi yok",
+  "ilahi": true,
+  "mezhep": "sunni",
+  "sozler": "Allahu Ekber (tekbir)"
  }
 ]
