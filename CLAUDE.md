@@ -175,3 +175,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Hz. Ömer videosu beğenilmedi (anlatım sıkışık, müzik Huseyni Nakis kötü, "bir anda anlamsız rüzgâr sesi"). Ölçü: "Barbaros ve Preveze" serisi. Kurallar `senarist.md` → "Ölçü: Barbaros…".
 - `media/sfx.py`: varsayılan çöl rüzgârı ve başlıktaki "vuuş" kaldırıldı. Nehir/deniz/ateş sadece hikâyede geçiyorsa; doruk davulu kaldı.
 - `auto_checks` üst sınırı 135 sn.
+
+## YouTube düzeni (15 Ara 2026, kullanıcı: "bazıları birbirinin aynısı, bazıları yarım kalmış; her gün 1 seri at; ileride para kazanmak istiyorum")
+- Sebep: kayıtlar kuyruk kimliğine bağlıydı; 11 Ara'daki yeniden düzenlemede kimlikler değişince Ayn Calut 1/2 ve Hz. Ömer Kudüs'te 2/2 ikişer kez yüklendi. 12 Ara'dan sonra video asset'i silindiği için yüklemeler düştü; 6 seri hiç gitmedi.
+- Şimdi `youtube_sync`: **günde 1 seri** (`YT_GUNLUK_SERI`), saat 18'den sonra, en eski eksik seriden başlayarak ve bütün bölümleriyle. Kayıt Instagram media id'sine bağlı (`m:<media_id>`). Her yüklemeden önce kanalın kendi listesine bakılır (`youtube.uploads()`); aynı başlık varsa yüklenmez. Kopya yoksa video Instagram'dan indirilir.
+- Kanaldaki fazla kopyalar (aCZ0drC1V84 Ayn Calut 1/2, TS0u9dW-XPU Hz. Ömer 2/2) silinmeli. API anahtarında silme izni yok, bu yüzden kullanıcı Studio'dan siler.
+- Para kazanma: IG kataloğundaki müzik YouTube için lisanslı değil, Content ID'ye takılır. YPP için YouTube sürümüne telifsiz müzik gerekecek.

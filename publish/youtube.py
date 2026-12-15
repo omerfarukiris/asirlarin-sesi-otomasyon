@@ -100,6 +100,25 @@ def upload(video_path, title, description, privacy="private", tags=None, made_fo
     raise RuntimeError("yükleme bitmedi")
 
 
+def uploads():
+    """Every video on our channel: [{id, title, privacy}] (the channel itself is the record of what is up)."""
+    h = {"Authorization": f"Bearer {access_token()}"}
+    ch = requests.get(f"{API}/channels", params={"part": "contentDetails", "mine": "true"}, headers=h, timeout=30)
+    ch.raise_for_status()
+    pl = ch.json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    out, tok = [], None
+    while True:
+        r = requests.get(f"{API}/playlistItems", headers=h, timeout=30, params={
+            "part": "snippet,status", "playlistId": pl, "maxResults": 50, "pageToken": tok})
+        r.raise_for_status()
+        j = r.json()
+        out += [{"id": i["snippet"]["resourceId"]["videoId"], "title": i["snippet"]["title"],
+                 "privacy": (i.get("status") or {}).get("privacyStatus")} for i in j.get("items", [])]
+        tok = j.get("nextPageToken")
+        if not tok:
+            return out
+
+
 def status(video_id):
     r = requests.get(f"{API}/videos", params={"part": "status,processingDetails", "id": video_id},
                      headers={"Authorization": f"Bearer {access_token()}"}, timeout=30)
