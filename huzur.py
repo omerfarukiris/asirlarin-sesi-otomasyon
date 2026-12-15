@@ -822,6 +822,31 @@ def uretim_bitti(item_id, ok, hata=""):
                "Bir sonraki çalışmada bir kez daha denenecek.")
 
 
+OTO_ONAY_BITIS = "2027-01-15T23:59"   # owner, 15 Dec 2026: "1 ay boyunca onaylama işini sana veriyorum"
+
+
+def oto_onay(item):
+    """Until OTO_ONAY_BITIS a new video is approved by itself when the automatic checks found nothing (length,
+    loudness). The owner still gets the preview and can cancel it with ❌ until it airs. Never for a video whose
+    day has already passed (it would air at an odd hour) and never when a check failed."""
+    if now().isoformat() >= OTO_ONAY_BITIS or item.get("state") not in ("sent", "produced"):
+        return item
+    sorun = (item.get("checks") or {}).get("problems") or []
+    if item.get("date", "") < now().date().isoformat():
+        return item
+    try:
+        from publish import telegram
+        if sorun:
+            telegram._update_caption(item, "⚠️ Otomatik onaylanmadı: " + "; ".join(sorun)[:200])
+            return item
+        item["state"], item["oto_onay"] = "approved", now().isoformat()
+        telegram._update_caption(item, f"🤖 Otomatik onaylandı — {item['publish_at']} yayında. İstemezsen ❌ İptal'e bas.")
+        log(f"otomatik onay: {item['id']}")
+    except Exception as e:  # noqa: BLE001  the approval itself still stands
+        log(f"otomatik onay notu yazılamadı {item['id']}: {e}")
+    return item
+
+
 def produce(date: dt.date, slots=("1", "2"), test=False):
     from publish import telegram
     for slot in slots:
@@ -838,6 +863,8 @@ def produce(date: dt.date, slots=("1", "2"), test=False):
                 item = telegram.send_for_approval(item)
                 if not test:
                     _uretim_yaz(item["id"], onizleme_msg=item["tg_message_id"])
+            if not test:
+                item = oto_onay(item)
             q = load_json(QUEUE, [])
             for i, x in enumerate(q):
                 if x["id"] == item["id"]:

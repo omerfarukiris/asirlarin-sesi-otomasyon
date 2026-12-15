@@ -55,7 +55,9 @@ def omni_allowed(part=1, today=None, slot="2"):
     if part != 1 or str(slot).split("p")[0] != "1":   # 11 Dec 2026: one series a day (block "1", 19:00)
         return False
     c = cfg()
-    spare = gemini_left() - c["reserve_usd"] - 7 * c["videos_per_day"] * c["image_cost_per_video"]
+    # 15 Dec 2026 (owner: one month fully automatic, no new money): a live scene only while the pictures of
+    # every video up to horizon_end stay paid for (was: one week)
+    spare = gemini_left() - c["reserve_usd"] - videos_left(today) * c["image_cost_per_video"]
     return spare >= c["omni_cost"]
 
 

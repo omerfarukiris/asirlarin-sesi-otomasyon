@@ -185,3 +185,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - Parçalar ney/ud/kanun tınılı ve sözsüz olmalı, Content ID kaydı bulunmamalı; Gemini ile dinlenip seçildi. Release `muzik` içinde şifreli `yt-pixabay-*.mp3` olarak duruyor; asıl dosyalar `~/Claude/shorts/music_youtube`.
   - Telifsiz sürüm yapılamazsa YouTube'a yükleme yapılmaz, Instagram müzikli kopyayla da gönderilmez.
 - **Aylık rapor:** `aylik_rapor()` başlangıç rakamlarını kaydeder (`data/aylik_rapor.json`). Rapor 15 Ocak 2027 20:30'da Telegram'a gider ve şunları içerir: Instagram/YouTube takipçi ve izlenme farkı, en iyi 5 video, Facebook, yorum cevapları.
+
+## 1 ay tam otomatik, onay Claude'da (15 Ara 2026 – 15 Oca 2027, kullanıcı)
+- Kullanıcının sözü: "30 gün boyunca ben PC'yi açmasam da her gün bir seri gelsin; onaylama işini sana veriyorum; 1 ayın sonunda bildirim yolla." Uzun videoya, belli bir abone sayısına ulaşınca geçilecek; şimdilik yok.
+- `oto_onay` (`OTO_ONAY_BITIS = 2027-01-15T23:59`): `auto_checks` sorun bulmadıysa ve videonun günü geçmediyse yeni video kendiliğinden `approved` olur. Telegram önizlemesine "🤖 Otomatik onaylandı" yazılır; kullanıcı yayından önce ❌ ile iptal edebilir (`oto_onay` alanı). Sorun bulunan video `sent` kalır ve uyarı yazılır. Tarihi geçmiş eski kayıtlar (II. Murad) kendiliğinden onaylanmaz.
+- Bütçe: `budget.json` `horizon_end = 2027-01-16`, `videos_per_day = 1.5`. Bu ayarla video başına ~4 yeni resim düşer. Canlı sahne yalnızca ay sonuna kadarki bütün resimlerin parası ayrıldıktan sonra açılır; şu an kapalı.
+- 15 Ocak 20:30'da `aylik_rapor` Telegram'a gider. Sonra otomatik onay biter ve onay yeniden kullanıcıya döner.

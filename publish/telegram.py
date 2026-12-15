@@ -113,6 +113,12 @@ def handle_callback(cb, on_music, on_redo):
     q = load_json(QUEUE, [])
     item = next((i for i in q if i["id"] == item_id), None)
     note = "Bulunamadı"
+    if item and item["state"] == "approved" and item.get("oto_onay") and action == "no":
+        # an automatically approved video can still be cancelled by the owner until it airs (15 Dec 2026)
+        item["state"] = "rejected"
+        save_json(QUEUE, q)
+        _update_caption(item, "❌ İptal edildi (otomatik onay geri alındı)")
+        return
     if item and item["state"] in ("sent", "produced"):
         if action == "ok":
             item["state"], note = "approved", f"✅ Onaylandı — {item['publish_at']} yayında"
