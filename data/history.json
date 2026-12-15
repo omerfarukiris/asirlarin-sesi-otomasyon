@@ -489,5 +489,37 @@
   "music_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
   "music_start": 19.0,
   "media_id": "17955315834084386"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "1",
+  "series_id": "kosova-1389",
+  "part": 1,
+  "title": "ZAFERİN GÖLGESİNDE",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-keskin-bcak-fon-muzigi",
+  "music_start": 0.0,
+  "media_id": "18095700758235303"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "1p2",
+  "series_id": "kosova-1389",
+  "part": 2,
+  "title": "ZAFERİN BEDELİ",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "music_id": "u-keskin-bcak-fon-muzigi",
+  "music_start": 25.0,
+  "media_id": "18085753823358076"
  }
 ]
