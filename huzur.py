@@ -1669,8 +1669,17 @@ def facebook_sync(limit=2):
         out = RUNS / item["date"] / f"slot{item['slot']}" / f"{item['id']}_fb.mp4"
         try:
             out.parent.mkdir(parents=True, exist_ok=True)
-            instagram.download(item["media_id"], out)
-            vid = facebook.publish_reel(out, item.get("caption", "").replace("profilde", "sayfada"))
+            desc = item.get("caption", "").replace("profilde", "sayfada")
+            # the royalty-free mix (as on YouTube): Instagram's catalogue music and the owner's own songs are not
+            # cleared for Facebook, and Rights Manager mutes or blocks such videos (15 Dec 2026, owner: "telif")
+            ytv, m = yt_surumu(item)
+            if ytv:
+                Path(ytv).replace(out)
+                s = f" – {m['sanatci']}" if m.get("sanatci") not in (None, "", "Pixabay") else ""
+                desc += f"\n\nMüzik: {m['baslik']}{s} (Pixabay)"
+            else:
+                instagram.download(item["media_id"], out)
+            vid = facebook.publish_reel(out, desc)
         except Exception as e:  # noqa: BLE001
             f = load_json(FACEBOOK, {})
             izin = _izin_bekle("facebook", e)
