@@ -44,3 +44,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 
 ## Ölçü: Barbaros anlatımı (14 Ara 2026, kullanıcı beğendi)
 Senaryoyu `senarist.md`'deki "Ölçü: Barbaros ve Preveze serisi" maddelerine göre düzelt: önce görüntü ve durum, sonra hamle; cümle başına tek eylem; kişi rolüyle tanıtılır; doruk sözü kendi sahnesini alır; konuşmalar “tırnak” içinde ve tek duygu etiketiyle. Olay listesi gibi akan yerleri aç; gerekirse yan ayrıntıyı çıkar, ana halkayı asla.
+
+## İlk 2 saniye ve yorum sorusu (15 Ara 2026)
+- İlk cümle en fazla 8 kelimelik, bölümün en çarpıcı somut unsurunu söyleyen cümle mi? Değilse planda ve senaryoda olan en çarpıcı unsurdan kur (uydurma yok); sonra sakin giriş devam eder.
+- Son sahne, hikâyeden çıkan tek kısa yorum sorusuyla bitiyor mu ("… Yorumlara yaz.")? Yoksa ekle; varsa sade tut. Caption'da aynı soru "💬" ile var mı?

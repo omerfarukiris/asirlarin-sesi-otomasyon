@@ -30,6 +30,12 @@ Kullanıcı: "Tek videolu haftayı deneyelim, ama bazı şeyleri atlamayalım; o
   - **Az bilinen sahabe ya da az bilinen kahraman SEÇME** (Nesibe Hatun, Abdullah bin Huzâfe gibi). İsim tanınmıyorsa izleyici kaydırıyor.
   - Tanınan bir ismin **az bilinen ama çarpıcı anı** iyi çalışır ("Alparslan'ın Malazgirt öncesi beyaz kefen giymesi").
   - Varsa "tarihte bugün" konusu, tarihine denk gelecek şekilde yerleştirilir.
+- **ALPARSLAN TİPİ KONU (15 Ara 2026, kullanıcı: "çok yavaş ilerliyoruz, abone nasıl artar?")** — bu ölçü yukarıdakilerden önce gelir.
+  - Kanıt (29 video, 72 saat): Alparslan 1/3 **6.857** izlenme / 38 sn ortalama izleme, 3/3 **9.475** / 48 sn. Geri kalanların çoğu 1.200–2.100 izlenme / 13–25 sn. Kanuni'nin Son Seferi 160, İbnü'l-Heysem 116, Ebu Hanife 45.
+  - Tutan formül: **Türk/İslam kimliğine dokunan büyük bir zafer ya da onur anı + güçlü olana karşı az olan + akılda kalan tek bir söz ya da jest** (beyaz kefen, "Ben senin elinde olsaydım ne yapardın?").
+  - Ağırlık **~%80 Türk hükümdarları, komutanları ve meydan savaşları**, ~%20 herkesin bildiği büyük İslam isimleri (dört halife, Hz. Hamza, Halid bin Velid).
+  - Öncelikli havuz (henüz yapılmamışlar): Osman Gazi'nin rüyası ve Bilecik, Ertuğrul Gazi ve Söğüt, II. Kılıçarslan ve Miryokefalon, Fatih'in İstanbul'a girişi, Mohaç'ta iki saat, Çaldıran, Mercidabık, Niğbolu'da Yıldırım, Turgut Reis ve Malta, Piri Reis'in haritası, IV. Murad ve Bağdat, Çanakkale (1915, tek olay), Gazi Osman Paşa ve Plevne, Melikşah, Tuğrul Bey'in Bağdat'a girişi.
+  - Kaçın: yenilgi, ölüm ya da sessiz son ile biten "sönük" konular üst üste gelmesin (Kanuni'nin ölümü, Ankara yenilgisi gibi konular haftada en fazla 1).
 - **Çeşitlilik**
   - Aynı dönem (Emevi, Abbasi, Selçuklu, Endülüs, Memlük, Osmanlı, Kurtuluş) art arda gelmez.
   - Aynı kanca türü, aynı palet ve aynı anlatı yapısı art arda gelmez.

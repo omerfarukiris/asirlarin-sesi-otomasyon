@@ -1466,6 +1466,162 @@ def hikaye_sync(limit=2):
         log(f"hikaye {item['id']} -> {res['media_id']}")
 
 
+FACEBOOK = DATA / "facebook.json"
+FB_BASLANGIC = "2026-12-15T12:00"   # owner approved 15 Dec 2026: posts from then on also go to the Facebook page
+YORUMLAR = DATA / "yorumlar.json"
+YORUM_GUNLUK = 40                    # at most this many answers a day (looks human, stays inside API limits)
+IG_KULLANICI = "asirlarin.sesi"
+
+
+def _izin_bekle(ad, e):
+    """A missing Meta permission (owner has to grant it): log it, then try again only the next day."""
+    from publish import facebook
+    if not facebook.izin_hatasi(e):
+        return False
+    st = load_json(STATE, {})
+    st[f"izin-yok-{ad}"] = now().date().isoformat()
+    save_json(STATE, st)
+    log(f"{ad}: Meta izni yok, yarın tekrar denenecek ({redact(str(e))[:160]})")
+    return True
+
+
+def _izin_bugun_yok(ad):
+    return load_json(STATE, {}).get(f"izin-yok-{ad}") == now().date().isoformat()
+
+
+def facebook_sync(limit=2):
+    """Every Instagram post from FB_BASLANGIC on also goes to the Facebook page as a Reel, once.
+    The file is taken from Instagram itself (the stored copy may already be gone after YouTube)."""
+    from publish import facebook, instagram
+    if _izin_bugun_yok("facebook"):
+        return
+    q = load_json(QUEUE, [])
+    todo = sorted((i for i in q if i.get("state") == "published" and not i.get("test") and i.get("media_id")
+                   and i.get("published_at", "") >= FB_BASLANGIC
+                   and not load_json(FACEBOOK, {}).get(i["id"], {}).get("video_id")),
+                  key=lambda i: (i.get("published_at", ""), int(i.get("part") or 1)))
+    if not todo:
+        return
+    _veri("pull")
+    for item in todo[:limit]:
+        r = load_json(FACEBOOK, {}).get(item["id"], {})
+        at = r.get("yukleniyor_at")
+        if r.get("video_id") or r.get("deneme", 0) >= 3 or (at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=2)):
+            continue
+        f = load_json(FACEBOOK, {})
+        f[item["id"]] = dict(r, deneme=r.get("deneme", 0) + 1, yukleniyor_at=now().isoformat(), guncel=now().isoformat())
+        save_json(FACEBOOK, f)
+        _veri("push")
+        out = RUNS / item["date"] / f"slot{item['slot']}" / f"{item['id']}_fb.mp4"
+        try:
+            out.parent.mkdir(parents=True, exist_ok=True)
+            instagram.download(item["media_id"], out)
+            vid = facebook.publish_reel(out, item.get("caption", "").replace("profilde", "sayfada"))
+        except Exception as e:  # noqa: BLE001
+            f = load_json(FACEBOOK, {})
+            izin = _izin_bekle("facebook", e)
+            rec = dict(f.get(item["id"], {}), yukleniyor_at=None, hata=redact(str(e))[:200], guncel=now().isoformat())
+            if izin:   # waiting for the owner is not a failed attempt
+                rec["deneme"] = max(0, rec.get("deneme", 1) - 1)
+            f[item["id"]] = rec
+            save_json(FACEBOOK, f)
+            _veri("push")
+            if not izin:
+                log(f"facebook olmadı {item['id']}: {e}")
+            return
+        finally:
+            out.unlink(missing_ok=True)
+        f = load_json(FACEBOOK, {})
+        f[item["id"]] = dict(f.get(item["id"], {}), video_id=vid, yukleniyor_at=None, hata=None,
+                             at=now().isoformat(), guncel=now().isoformat())
+        save_json(FACEBOOK, f)
+        _veri("push")
+        log(f"facebook {item['id']} -> {vid}")
+
+
+YORUM_ISTEM = """Sen "Asırların Sesi" adlı İslam ve Türk tarihi Instagram hesabının yöneticisisin.
+Videonun konusu: {baslik}
+Bir izleyici şu yorumu yazdı: "{yorum}"
+
+Kısa, sıcak, saygılı bir Türkçe cevap yaz (en fazla 20 kelime, en fazla 1 emoji). Kurallar:
+- Yorum bir soruya cevapsa (videodaki yorum sorusu) cevabı takdir et, bir cümleyle sohbeti sürdür.
+- Tarih sorusu soruyorsa yalnızca kesin bildiğin bilgiyle kısaca cevapla; emin değilsen teşekkür et.
+- Dinî hüküm/fetva verme, tartışmaya girme, siyaset, mezhep ya da başka millet hakkında taraf tutma.
+- Kendini yapay zekâ ya da bot olarak tanıtma ama insan olduğunu da iddia etme; hesap adına konuş.
+- Şu durumlarda cevap verme ("atla": true): hakaret, küfür, spam, reklam, bağlantı, siyasi kavga, anlamsız
+  karakterler, başka dilde ve anlaşılmaz yorum, yalnızca tek emoji ya da etiket.
+Sadece JSON: {{"atla": true|false, "cevap": "..."}}"""
+
+
+def _yorum_cevabi(baslik, yorum):
+    import requests
+    from config import secrets
+    body = {"contents": [{"parts": [{"text": YORUM_ISTEM.format(baslik=baslik, yorum=yorum[:500].replace('"', "'"))}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.6}}
+    r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
+                      params={"key": secrets()["GEMINI_API_KEY"]}, json=body, timeout=60).json()
+    j = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+    j = j[0] if isinstance(j, list) else j
+    cevap = (j.get("cevap") or "").strip()
+    if j.get("atla") or not cevap or len(cevap) > 220 or "http" in cevap:
+        return None
+    return cevap
+
+
+def yorum_cevapla(gun=14, limit=8):
+    """Answer viewers' comments under our recent Reels (15 Dec 2026, owner approved: comments are the signal
+    Instagram rewards most and we had 10 in 29 videos). One answer per comment, never to ourselves or replies."""
+    from publish import instagram
+    if _izin_bugun_yok("yorum"):
+        return
+    kayit = load_json(YORUMLAR, {})
+    bugun = now().date().isoformat()
+    if sum(1 for v in kayit.values() if v.get("cevap_id") and v.get("at", "").startswith(bugun)) >= YORUM_GUNLUK:
+        return
+    since = (now() - dt.timedelta(days=gun)).isoformat()
+    items = [i for i in load_json(QUEUE, []) if i.get("state") == "published" and i.get("media_id")
+             and not i.get("test") and i.get("published_at", "") >= since]
+    yapilan = 0
+    for item in sorted(items, key=lambda i: i.get("published_at", ""), reverse=True):
+        try:
+            yorumlar = instagram.comments(item["media_id"])
+        except Exception as e:  # noqa: BLE001
+            if not _izin_bekle("yorum", e):
+                log(f"yorumlar okunamadı {item['id']}: {e}")
+            return
+        for c in yorumlar:
+            cid = c["id"]
+            if (c.get("username") or "").lower() == IG_KULLANICI or cid in kayit:
+                continue
+            if any((r.get("username") or "").lower() == IG_KULLANICI for r in (c.get("replies") or {}).get("data", [])):
+                kayit[cid] = {"cevap_id": "elle", "guncel": now().isoformat()}
+                continue
+            try:
+                cevap = _yorum_cevabi(item.get("title", ""), c.get("text", ""))
+            except Exception as e:  # noqa: BLE001
+                log(f"yorum cevabı yazılamadı: {e}")
+                return
+            if not cevap:
+                kayit[cid] = {"atla": True, "guncel": now().isoformat()}
+                save_json(YORUMLAR, kayit)
+                continue
+            try:
+                rid = instagram.reply(cid, cevap)
+            except Exception as e:  # noqa: BLE001
+                save_json(YORUMLAR, kayit)
+                if not _izin_bekle("yorum", e):
+                    log(f"yorum cevaplanamadı {cid}: {e}")
+                return
+            kayit[cid] = {"cevap_id": rid, "video": item["id"], "yorum": c.get("text", "")[:200], "cevap": cevap,
+                          "at": now().isoformat(), "guncel": now().isoformat()}
+            save_json(YORUMLAR, kayit)
+            log(f"yorum cevaplandı ({item['id']}): {cevap}")
+            yapilan += 1
+            if yapilan >= limit:
+                return
+    save_json(YORUMLAR, kayit)
+
+
 def copyright_watch():
     """After each post: read Instagram's copyright scan. A song that gets matched is taken out of the
     library (so the account does not pile up strikes) and the owner is told on Telegram."""
@@ -1949,6 +2105,16 @@ def tick():
         hikaye_sync()
     except Exception as e:  # noqa: BLE001
         log(f"hikaye sync failed: {e}")
+
+    # 3d2) Facebook page Reels and answers to comments (15 Dec 2026, owner approved; wait for the Meta permission)
+    try:
+        facebook_sync()
+    except Exception as e:  # noqa: BLE001
+        log(f"facebook sync failed: {e}")
+    try:
+        yorum_cevapla()
+    except Exception as e:  # noqa: BLE001
+        log(f"yorum cevaplama olmadı: {e}")
 
     # 3e) YouTube Shorts: every new Instagram post also goes to the YouTube channel
     try:

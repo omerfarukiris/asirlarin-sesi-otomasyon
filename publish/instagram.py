@@ -255,3 +255,18 @@ def recent_media(limit=30):
                             params={"fields": "id,caption,permalink,timestamp,media_product_type",
                                     "limit": limit, "access_token": tok}, timeout=30))
     return j.get("data", [])
+
+
+def comments(media_id, limit=50):
+    """Top-level comments of our Reel with our own replies (needs instagram_manage_comments)."""
+    tok, _ = _env()
+    j = _check(requests.get(f"https://graph.facebook.com/{GV}/{media_id}/comments", timeout=30, params={
+        "fields": "id,text,username,timestamp,replies{username}", "limit": limit, "access_token": tok}))
+    return j.get("data", [])
+
+
+def reply(comment_id, text):
+    """Answer a comment under our Reel (needs instagram_manage_comments)."""
+    tok, _ = _env()
+    return _check(requests.post(f"https://graph.facebook.com/{GV}/{comment_id}/replies", timeout=30,
+                                data={"message": text, "access_token": tok}))["id"]

@@ -34,6 +34,7 @@ Akademik ders ya da hızlı biyografi özeti değil.
    - **Kahraman:** kim, o an nerede, ne istiyor ya da neyle karşı karşıya. Tek cümleyle tanıt.
    - **Merak cümlesi:** girişin sonunda bölümün ana sorusuna işaret eden tek cümle. "Ama bu sefer bir şey farklıydı." gibi boş kalıplar yasak; somut bir merak kur.
    Giriş sakin ve akıcıdır, telgraf gibi kesik değil. Biyografi listesi yasak (köle oldu → satıldı → asker oldu → sultan oldu). İlk cümle yine de merak uyandıran bir görüntü olsun; sıradan bir tarih bilgisi ("1453 yılında Osmanlılar…") değil.
+   - **İLK 2 SANİYE (15 Ara 2026, kullanıcı onayı: büyüme için):** İzleyici ilk 2 saniyede kalmaya ya da kaydırmaya karar veriyor. Alparslan videoları 40+ sn izlendi, diğerleri 15–25 sn. Bu yüzden girişin **ilk cümlesi** (en fazla 8 kelime) bölümün en çarpıcı **somut** unsurunu söyler: bir tehlike, bir karşıtlık ya da şaşırtan bir eylem. Örnekler: "Bir sultan savaşa kefen giyerek çıkıyor." / "Gemiler denizden değil, karadan yürüyor." / "Elli bin askere karşı on beş bin atlı." Sonra giriş sakin hâliyle sürer (zaman-yer → durum → kahraman). İlk sahnenin `image_prompt`'u da bu cümleyi gösterir (tek, net, güçlü bir görüntü). Yasak: "Tarihte öyle anlar vardır ki", "Hiç düşündünüz mü", "Bu hikâye…" gibi boş açılışlar; uydurma ya da abartılı iddia.
 3. **Olaya geçiş:** Girişten sonra olay zinciri başlar. Ayrı bir "bağlam" bloğu ekleme; bağlam girişin içinde verilmiştir.
 4. **Olay zinciri:** 3–5 halka (az olay, her biri daha uzun anlatılır). Her halkada sırasıyla şunlar olur:
    - **Neden:** ne oldu / ne istendi
@@ -74,6 +75,11 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 - "Hz." ve saygı ifadeleri doğru yazılır. Seslendirmede "(r.a.)" okunmaz (otomatik silinir). "(s.a.v.)" yerine anlatımda "Peygamber Efendimiz" de.
 - **Uydurma yok:** Kaynakta olmayan konuşma, iç düşünce, duygu ya da ayrıntı ekleme. Doğrudan alıntı sadece kaynakta geçiyorsa olur ve `sources` alanına yazılır. Tartışmalı gerekçeyi kesin gibi söyleme: "kaynaklara göre" / "rivayete göre" de. Kesin olanı kesin söyle.
 - Merakı uydurma ayrıntıyla değil, olayların sırasıyla ve saklanan sonuçla kur.
+
+### Yorum sorusu (15 Ara 2026, kullanıcı onayı: büyüme için)
+29 videoda toplam 10 yorum var; Instagram yorumu ve paylaşımı beğeniden güçlü sayıyor.
+- **Seslendirmede:** hikâyenin son cümlesinden sonra (varsa "Devamı profilde."den önce) **tek kısa soru** sorulur ve izleyici yoruma çağrılır. Soru hikâyenin kendisinden çıkar, cevabı tek kelime ya da kısa bir cümle olabilir, tartışma ya da kavga çıkarmaz. Örnekler: "Sen Alparslan'ın yerinde olsan imparatoru bırakır mıydın? Yorumlara yaz." / "Bu hikâyeyi daha önce duymuş muydun? Yorumlarda söyle." Soru `[calm]` ile, son sahnenin anlatımının sonuna eklenir; nasihat değildir, kelime sınırına sayılmaz.
+- Yasak: siyasi, mezhep ya da başka milletlere karşı taraf tutturan sorular; "beğen, takip et" dilenmesi.
 
 ### Seri bölümleri
 - Serinin bütün bölümleri aynı saatte, 1. bölümden başlayarak birlikte yayınlanır. "Yarın / bu akşam" deme.
@@ -147,6 +153,7 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 - **`caption`** şu sırayla yazılır:
   1. Merak uyandıran 1 cümle.
   2. 2–3 cümlelik bilgi notu.
+  2b. Seslendirmedeki yorum sorusu, başına "💬 " konarak (ör. "💬 Sen olsan ne yapardın? Yorumlara yaz.").
   3. "Seri: X — Bölüm n/N"
   4. "Yapay zekâ ile görselleştirilmiştir."
   5. 5–8 hashtag.

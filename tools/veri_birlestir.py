@@ -89,6 +89,21 @@ def merge(ours, theirs):
             hk[k] = r
     out["hikaye.json"] = hk
 
+    # Facebook Reels per queue id (same rule as stories: the record with a video id wins, never post twice);
+    # comment answers per comment id: an answered record (reply id) wins, so a comment is never answered twice
+    for name, done in (("facebook.json", "video_id"), ("yorumlar.json", "cevap_id")):
+        f1, f2 = load(ours, name, {}), load(theirs, name, {})
+        fb = {}
+        for k in set(f1) | set(f2):
+            a, c = f1.get(k, {}), f2.get(k, {})
+            if bool(a.get(done)) != bool(c.get(done)):
+                fb[k] = a if a.get(done) else c
+            else:
+                r = dict(a if a.get("guncel", "") >= c.get("guncel", "") else c)
+                r["deneme"] = max(a.get("deneme", 0), c.get("deneme", 0))
+                fb[k] = r
+        out[name] = fb
+
     s1, s2 = load(ours, "spend.json", {}), load(theirs, "spend.json", {})
     spend = {}
     for month in set(s1) | set(s2):
