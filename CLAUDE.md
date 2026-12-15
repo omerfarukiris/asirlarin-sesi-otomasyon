@@ -191,3 +191,8 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - `oto_onay` (`OTO_ONAY_BITIS = 2027-01-15T23:59`): `auto_checks` sorun bulmadıysa ve videonun günü geçmediyse yeni video kendiliğinden `approved` olur. Telegram önizlemesine "🤖 Otomatik onaylandı" yazılır; kullanıcı yayından önce ❌ ile iptal edebilir (`oto_onay` alanı). Sorun bulunan video `sent` kalır ve uyarı yazılır. Tarihi geçmiş eski kayıtlar (II. Murad) kendiliğinden onaylanmaz.
 - Bütçe: `budget.json` `horizon_end = 2027-01-16`, `videos_per_day = 1.5`. Bu ayarla video başına ~4 yeni resim düşer. Canlı sahne yalnızca ay sonuna kadarki bütün resimlerin parası ayrıldıktan sonra açılır; şu an kapalı.
 - 15 Ocak 20:30'da `aylik_rapor` Telegram'a gider. Sonra otomatik onay biter ve onay yeniden kullanıcıya döner.
+- **Bir ay sorunsuz (15 Ara 2026, kullanıcı: "1 aylık süreçte kesinlikle sorun istemiyorum"):**
+  - Videolar yayından **2 gün önce** üretilir (tick 3. adım: bugün + 2 gün). Bir üretim aksarsa düzeltmek için bir gün kalır.
+  - Sağlık raporu bunları kontrol eder ve sorunu Telegram'a bildirir: bulutta `claude -p` gerçekten çalışıyor mu, YouTube bağlı mı, plan en az 2 gün ileriye uzanıyor mu.
+  - İş akışı claude-code'u `--allow-scripts` ile kurar. Yeni npm, paketin kurulum betiğini bu izin olmadan engelliyor.
+  - Kodla çizilen "Osman Gazi'nin Rüyası" denemesi yayınlanmadı; kullanıcı senaryoyu beğenmedi. Dosyalar `~/Claude/shorts/deneme_kod/` klasöründe.

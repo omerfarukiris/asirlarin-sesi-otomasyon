@@ -1958,9 +1958,26 @@ def health_report(send=True):
     days = (meta_exp - now().date()).days
     if days <= 14:
         problems.append(f"Meta veri erişimi {days} gün içinde yenilenmeli (Graph API Explorer)")
+    # 15 Dec 2026 (owner: one month with no trouble): the script writer, YouTube and the plan horizon too
+    try:
+        r = subprocess.run(["claude", "-p", "Sadece OK yaz."], capture_output=True, text=True, timeout=180)
+        if r.returncode != 0 or "OK" not in r.stdout:
+            raise RuntimeError((r.stderr or r.stdout).strip()[:120] or f"çıkış {r.returncode}")
+        info.append("Claude (senaryo yazarı): çalışıyor")
+    except Exception as e:  # noqa: BLE001
+        problems.append(f"Claude çalışmıyor; senaryo ve plan yazılamaz: {redact(str(e))[:120]}")
+    if youtube_hazir():
+        try:
+            from publish import youtube
+            youtube.access_token()
+            info.append("YouTube: bağlı")
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"YouTube bağlantısı: {redact(str(e))[:120]}")
     plan = load_json(PLAN, {"slots": []})
     last = max((s["date"] for s in plan["slots"]), default="")
     info.append(f"Plan son tarihi: {last or 'yok'}")
+    if not last or last < (now().date() + dt.timedelta(days=2)).isoformat():
+        problems.append(f"Plan {last or 'yok'} tarihinde bitiyor; yeni hafta planlanamamış olabilir")
     if send and problems:
         notify("🚨 <b>Sistem uyarısı</b>\n" + "\n".join(f"• {p}" for p in problems))
     return problems, info
@@ -2261,7 +2278,7 @@ def tick():
 
     # 3) production: as soon as the Mac is on, make tomorrow's videos (and today's if missing)
     due = []
-    for d in (t.date(), t.date() + dt.timedelta(days=1)):
+    for d in (t.date(), t.date() + dt.timedelta(days=1), t.date() + dt.timedelta(days=2)):   # 15 Dec 2026: a day of slack
         if d == t.date() and t.strftime("%H:%M") >= SLOTS["2"]:
             continue
         key = f"prod-{d.isoformat()}"
