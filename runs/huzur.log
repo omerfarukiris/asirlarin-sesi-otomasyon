@@ -978,3 +978,4 @@ RuntimeError: senarist failed:
 2026-12-15 08:05:55 bank: voiced 2026-12-18 slot1 (Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1)
 2026-12-15 08:07:33 flow edit: Ses etiketi sayısı 5 (calm, tense, pause, excited, pause); en fazla 4 olmalı. Son sahnedeki [pause] çıkarıldı.; Giriş: yer adı söylenmiyor. 'Horasan' eklendi; zaman, yer, ordu ve kahraman sırası korunarak sakin giriş tamamlandı.; Sahne 2: 'Sınırına yerleşen' ifadesinde kimin sınırı olduğu belirsiz. 
 2026-12-15 08:08:54 bank: voiced 2026-12-19 slot1 (Tuğrul Bey: Dandanakan'da Susuz Ordu 1/1)
+2026-12-15 09:18:03 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
