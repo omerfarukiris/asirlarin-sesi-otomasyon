@@ -8,8 +8,8 @@
  },
  "2026-12-11-2": {
   "deneme": 2,
-  "yukleniyor_at": "2026-12-15T12:35:45.401516+03:00",
-  "guncel": "2026-12-15T12:35:45.401533+03:00",
+  "yukleniyor_at": null,
+  "guncel": "2026-12-15T12:35:47.767362+03:00",
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned n"
  },
  "2026-12-11-1": {
