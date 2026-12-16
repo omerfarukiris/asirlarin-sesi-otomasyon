@@ -1,0 +1,256 @@
+{
+ "title": "GEÇİTTEKİ BARIŞ",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "alinti",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Dev bir ordu Konya'ya yürüyor. Yıl bin yüz yetmiş altı. Anadolu'nun yolları toz içinde.",
+   "image_prompt": "Epic wide shot of a vast medieval Byzantine army marching across a dusty Anatolian plain at golden dawn, endless columns of armored cavalry and infantry seen from a distance, faces not visible, long train of heavy ox-drawn wagons and wooden siege engines (trebuchets, battering rams) stretching to the horizon, plain banners without any symbols or text, a richly dressed emperor on a white horse near the front seen from behind, warm amber and gold light, rolling dust clouds, distant brown mountains, warm hand-painted 2D storybook illustration, palette golden dawn amber ochre soft rose, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push forward over the marching army, dust drifting in the warm dawn wind, banners softly fluttering, wagons slowly rolling, no faces turning to camera, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Ordunun başında Bizans İmparatoru Manuel var. Amacı Türkleri Anadolu'dan atmak.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Konya'da Selçuklu Sultanı İkinci Kılıçarslan bekliyor. Onun ordusu daha küçük. İmparatora bir elçi gönderiyor. Barış istiyor.",
+   "image_prompt": "Inside a large Seljuk sultan's tent near the walls of medieval Konya at golden afternoon, the Seljuk sultan in a turban and embroidered kaftan seated on cushions seen from behind and side in shadow, an envoy kneeling and receiving a sealed scroll seen from behind, faces not visible, a curved sword and a quiver resting on a carpet, brass lamp, tent opening showing the city walls and a modest Seljuk army camp with horses, warm hand-painted 2D storybook illustration, palette golden dawn amber ochre deep red, no text, no letters",
+   "motion": "pull_out",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Manuel teklifi geri çeviriyor. Ordu yürümeye devam ediyor. Küçük bir ordu bu kalabalığı nasıl durduracak?",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [],
+   "lights": [
+    [
+     0.7,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kılıçarslan açık ovada savaşmıyor. Çünkü ovada kalabalık ordu kazanır. Askerlerini dağlara çekiyor. Yolları ve otlakları kullanılmaz hâle getiriyor.",
+   "image_prompt": "High rugged Anatolian mountain ridges at golden hour, Seljuk horse archers in turbans and light armor hiding among rocks on both slopes seen from behind, faces not visible, below them a long narrow winding mountain pass, scorched and trampled pastures with thin smoke in the valley, a stone-blocked road, warm hand-painted 2D storybook illustration, palette golden dawn amber ochre burnt orange, no text, no letters",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bizans atları ot bulamıyor. Ordu yorgun ilerliyor. Önünde, Miryokefalon yakınında dar bir geçit var.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.4,
+    0.75
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Geçidin iki yanı sarp tepeler. Bizans ordusu içeri giriyor. Arkasında ağır arabalar ve kuşatma makineleri uzanıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Tepelerde Türk birlikleri saklanıyor. Kol geçidin ortasına geliyor. Saldırı iki yandan birden başlıyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Uzun kol ortadan bölünüyor. Arabalar dar yolda sıkışıyor. Kuşatma makineleri ne ileri gidebiliyor ne geri. Konya için getirilen makineler geçitte kalıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gece çöküyor. İmparatorun ordugâhı sıkışmış durumda. Kaynaklara göre Manuel geri çekilmeyi düşünüyor. Bizanslı tarihçi Khoniates'e göre bu yenilgiyi, yüz yıl önceki Malazgirt bozgununa benzetiyor.",
+   "image_prompt": "Night in a cramped Byzantine military camp inside a narrow mountain valley, a large purple and gold imperial tent glowing with lamplight, the emperor standing alone at the tent entrance seen from behind, face not visible, head lowered, broken wagons and abandoned siege engine parts scattered around, small campfires, dark cliffs on both sides with faint distant fires on the ridges, warm amber firelight against deep night, warm hand-painted 2D storybook illustration, palette golden dawn amber with deep shadow, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.25,
+     0.7
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Ertesi gün Kılıçarslan'ın elçisi geliyor. Bu kez barışı o öneriyor. Şartı, iki sınır kalesinin yıkılması. Manuel kabul ediyor ve ordusunu geri çeviriyor.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Barışı küçümseyen imparator, geçitte her şeyini kaybetmemek için barışa razı oluyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor. Anadolu artık Türk yurdu. [calm] Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Barışı küçümseyen bir imparator, birkaç gün sonra neden barışa razı oldu?\n1176'da Bizans İmparatoru Manuel Komnenos büyük bir orduyla Konya'ya yürürken II. Kılıçarslan'ın barış teklifini reddetti. Selçuklu ordusu 17 Eylül 1176'da Miryokefalon yakınındaki dar geçitte pusu kurdu; Bizans'ın ağırlıkları ve kuşatma makineleri yolda kaldı. Ertesi gün Kılıçarslan barış önerdi. Şartı Dorylaion ve Sublaion kalelerinin yıkılmasıydı; Manuel kabul edip geri döndü. Bizanslı tarihçi Niketas Khoniates'e göre Manuel bu yenilgiyi Malazgirt'e benzetti.\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #Selçuklu #TürkTarihi #İslamTarihi #Anadolu",
+ "sources": [
+  "Niketas Khoniates, Historia (O City of Byzantium, çev. H. J. Magoulias) — Miryokefalon anlatımı ve Malazgirt benzetmesi",
+  "Manuel Komnenos'un İngiltere Kralı II. Henry'ye mektubu (Roger of Howden aktarımı)",
+  "TDV İslâm Ansiklopedisi, 'Miryokefalon Savaşı' ve 'Kılıcarslan II' maddeleri",
+  "Osman Turan, Selçuklular Zamanında Türkiye"
+ ],
+ "summary": "Ana soru: Barış teklifini küçümseyen imparator, birkaç gün sonra neden barış isteyen taraf oldu? Manuel Komnenos, Kılıçarslan'ın barış teklifini reddedip Konya'ya yürüyor. Kılıçarslan ovada savaşmıyor; ordusunu dağlara çekiyor, yolları ve otlakları kullanılmaz hâle getiriyor. Bizans ordusu Miryokefalon yakınındaki dar geçitte iki yandan pusuya düşüyor; uzun kolu bölünüyor, arabaları ve kuşatma makineleri sıkışıyor. Gece Manuel geri çekilmeyi düşünüyor ve yenilgiyi Malazgirt'e benzetiyor. Ertesi gün Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor.",
+ "_factcheck": {
+  "changes": [
+   "Tarih ve olaylar kontrol edildi ve doğru bulundu. 17 Eylül 1176'da Miryokefalon (Tzivritze) geçidinde pusu kuruldu. Manuel, Kılıçarslan'ın önceki barış teklifini reddetmişti. Bizans'ın ağırlıkları ve kuşatma makineleri dar yolda sıkıştı. Manuel o gece geri çekilmeyi düşündü ve Khoniates'e göre durumunu Malazgirt'e benzetti. Ertesi gün barış Dorylaion ve Sublaion kalelerinin yıkılması şartıyla yapıldı.",
+   "Seçilen görseller daha önce de Selçuklu yolları ve otlakları kullanılmaz hâle getirdi diye anlatılıyordu; bu Khoniates'in anlatımıyla uyumlu. Anlatım değiştirilmedi.",
+   "Teknik kontroller yapıldı ve hepsi kurala uyuyor:",
+   "  • Tek bölümlük olay: yaklaşık 215 kelime ve 12 sahne. Sınır 220 kelime ve 12 sahne.",
+   "  • Üç isimli kişi var (Manuel, Kılıçarslan, Khoniates).",
+   "  • Dört yeni resim var.",
+   "  • veo yalnızca 1. sahnede.",
+   "  • reuse sahneleri hep daha önceki bir sahneye bağlı.",
+   "  • Başlık 15 karakter.",
+   "  • Rakamlar anlatımda yazıyla yazılmış.",
+   "1. sahnenin image_prompt alanına 'faces not visible' eklendi. Sebep: isimsiz kalabalığın yüzü görünmez.",
+   "3. sahnenin image_prompt alanında elçinin yüzü görünmeyecek şekilde ifade düzeltildi: 'seen from behind, faces not visible'.",
+   "10. sahnenin image_prompt alanına 'face not visible' eklendi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/miryokefalon-savasi",
+   "https://islamansiklopedisi.org.tr/kilicarslan-ii",
+   "https://www.britannica.com/event/Battle-of-Myriocephalon"
+  ]
+ },
+ "_plan_key": "kilicarslan-miryokefalon-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

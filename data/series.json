@@ -365,7 +365,10 @@
   "title": "Halid bin Velid Görevden Alındığı Gün",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı."
+  }
  },
  "yildirim-nigbolu": {
   "id": "yildirim-nigbolu",
@@ -382,6 +385,43 @@
   "id": "halid-yermuk",
   "title": "Halid bin Velid ve Yermük",
   "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "kanuni-mohac": {
+  "id": "kanuni-mohac",
+  "title": "Mohaç'ta İki Saat",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardıktan sonra savaş neden birkaç saatte bitti? Macar komutanlar, Osmanlılar yorgun ve henüz yerleşmemişken saldırmak istedi ve hücum emri verildi. Şövalyeler Rumeli birliklerini yarıp ilerleyince yeniçerilerin ve zincirle bağlı topların ateşine yakalandı. Anadolu birlikleri ile akıncılar yanlardan kuşatınca ordu yaklaşık iki saatte dağıldı. Kral Lajos kaçarken taşkın Csele deresinde boğuldu. Kapanış: zafer gibi görünen hücum, şövalyeleri topların önüne götürdü. Geri çekilişin önceden kurulmuş bir tuzak olduğu 'bazı tarihçilere göre' diye verildi. Asker ve kayıp sayıları tartışmalı olduğu için verilmedi."
+  }
+ },
+ "kilicarslan-miryokefalon": {
+  "id": "kilicarslan-miryokefalon",
+  "title": "II. Kılıçarslan ve Miryokefalon",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Barış teklifini küçümseyen imparator, birkaç gün sonra neden barış isteyen taraf oldu? Manuel Komnenos, Kılıçarslan'ın barış teklifini reddedip Konya'ya yürüyor. Kılıçarslan ovada savaşmıyor; ordusunu dağlara çekiyor, yolları ve otlakları kullanılmaz hâle getiriyor. Bizans ordusu Miryokefalon yakınındaki dar geçitte iki yandan pusuya düşüyor; uzun kolu bölünüyor, arabaları ve kuşatma makineleri sıkışıyor. Gece Manuel geri çekilmeyi düşünüyor ve yenilgiyi Malazgirt'e benzetiyor. Ertesi gün Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor."
+  }
+ },
+ "bilal-kabe-ezan": {
+  "id": "bilal-kabe-ezan",
+  "title": "Hz. Bilal Kâbe'nin Üstünde",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Mekke'de 'Ehad, Ehad' diyerek işkenceye dayanan köle, aynı şehre nasıl döndü ve o gün ne yaptı? Efendisi Ümeyye bin Halef dininden döndürmek için onu kızgın kumlara yatırır, Bilal ise yalnızca 'Ehad' der. Hz. Ebubekir onu satın alıp azat eder. Hicretten sonra Medine'de gür sesi yüzünden ezan görevi ona verilir ve ilk müezzin olur. Hicretin sekizinci yılında Mekke neredeyse kansız fethedilir, birkaç kişi dışında genel af ilan edilir, Kâbe putlardan temizlenir. Peygamber Efendimiz'in (s.a.v.) isteğiyle Bilal Kâbe'nin damına çıkıp ezan okur: bir zamanlar 'Ehad' diye inlediği şehirde, Allah'ın birliğini en yüksek yerden ilan eder."
+  }
+ },
+ "dorduncu-murad-bagdat": {
+  "id": "dorduncu-murad-bagdat",
+  "title": "IV. Murad ve Bağdat",
+  "parts": 1,
   "done": 0,
   "summaries": {}
  }

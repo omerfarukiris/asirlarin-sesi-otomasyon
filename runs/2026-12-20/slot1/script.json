@@ -1,0 +1,239 @@
+{
+ "title": "YENİLMEYEN KOMUTAN",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Suriye'de bir ordugâh. Gece, çadırlar sessiz. Hiç yenilmeyen bir komutana, onu görevden alan bir mektup geliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a vast 7th-century Arab army camp at night on rolling Syrian hills, hundreds of dark tents with small glowing fires, horses tethered in rows, spears planted in the sand, a single distant small rider on a tired horse approaching the camp carrying a rolled sealed letter, face not visible, a tall commander in dark armor and turban standing at the edge of the camp seen from behind, face not visible, deep teal night sky with silver moon and stars, faint mist over the valley, teal and dark blue palette with warm orange firelight accents, wide establishing shot, no text, no letters, no writing",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle camera push-in over the night camp, campfire flames flickering softly, thin mist drifting across the valley, the commander's cloak moving slightly in the wind, no face turning, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "İlk halife Hz. Ebubekir vefat etmiş, yerine Hz. Ömer geçmiş. Ordunun başında Halid bin Velid var. Savaşlarda hiç yenilmediği söyleniyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Medine'de Hz. Ömer bir mektup yazıyor. Başkomutanlığı Ebu Ubeyde bin Cerrah'a veriyor. Ebu Ubeyde, güvenilirliğiyle bilinen bir sahabe.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a very simple mud-brick room in 7th-century Medina at night, a humble man in a plain patched robe and turban sitting on a straw mat seen from behind, face not visible, his hand writing on a parchment with a reed pen, a small clay oil lamp beside him, a wax seal and a leather letter pouch on the mat, an open wooden window showing palm trees and a teal night sky, teal and deep blue palette with warm amber lamplight, medium shot, no text, no letters, no readable writing",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mektup çölleri geçip cepheye ulaşıyor. Rivayete göre Ebu Ubeyde haberi bir süre saklıyor. Çünkü savaş sürüyor. Ordunun düzeni bozulsun istemiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Sonunda Halid gerçeği öğreniyor. Çadırda ağır bir sessizlik var. Herkes onun ne diyeceğini bekliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, interior of a large commander's tent at night, two dignified men in armor and turbans standing facing each other in deep shadow seen from the side and behind, faces not visible, hidden in shadow under their turbans, an unrolled letter on a low wooden table, a sheathed curved sword and a war banner without any writing leaning on the tent pole, a hanging oil lamp, other soldiers seen from behind at the tent entrance, teal and dark blue palette with warm amber lamplight, medium wide shot, no text, no letters",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halid itiraz etmiyor. Komutayı Ebu Ubeyde'ye devrediyor. Artık onun emrinde bir asker.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Fetihler sürüyor. Halid yine en önde at sürüyor. Ebu Ubeyde'nin yanında, ordunun öncüsü hâlâ o.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a cavalry charge across a wide valley at dawn, a lone rider in dark armor and turban galloping at the very front on a black horse seen from behind, face not visible, raising a sword, a plain dark banner without any writing behind him, distant small lines of horsemen following through rising dust, faces not visible, distant fortified city walls on a hill, cold teal dawn sky with a thin golden horizon, teal and blue palette with golden light, dynamic wide shot, no text, no letters",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Birkaç yıl sonra Hz. Ömer onu valilikten de alıyor. Halid Medine'ye çağrılıyor. Aralarında hesap soruluyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peki neden? Hz. Ömer cevabını şehirlere yazıyor. [firm] “Halid'i ne öfkeden ne de hıyanetten azlettim.”",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“İnsanlar onunla fitneye düştü. Bilsinler ki işleri yapan Allah'tır.” Çünkü herkes zaferi Halid'den biliyordu.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.65,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Halid son yıllarını Hıms'ta geçiriyor. Kaynaklara göre vefat ettiğinde geride bir atı ve silahı kalıyor. Sen Halid'in yerinde olsan, komutayı sessizce bırakır mıydın? Yorumlara yaz.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.72,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Hiç yenilmeyen bir komutan, zaferlerinin ortasında görevden alınırsa ne yapar?\nHz. Ömer halife olunca Suriye ordusunun başkomutanlığını Ebu Ubeyde bin Cerrah'a (r.a.) verdi. Halid bin Velid (r.a.) itiraz etmeden komutayı devretti ve onun emrinde savaşmaya devam etti. Hz. Ömer gerekçesini şehirlere yazdı: Halid'i öfkeden ya da hıyanetten değil, insanlar zaferin Allah'tan olduğunu bilsin diye görevden almıştı.\n💬 Sen Halid'in yerinde olsan, komutayı sessizce bırakır mıydın? Yorumlara yaz.\nSeri: Halid bin Velid Görevden Alındığı Gün — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#HalidbinVelid #HzÖmer #EbuUbeyde #sahabe #islamtarihi #asırlarınsesi #ihlas",
+ "sources": [
+  "Taberî, Târîhu'r-Rusül ve'l-Mülûk (Hz. Ömer'in azil gerekçesi: 'Halid'i ne öfkeden ne de hıyanetten azlettim...'; Seyf b. Ömer rivayeti)",
+  "TDV İslâm Ansiklopedisi, 'Hâlid b. Velîd' maddesi",
+  "TDV İslâm Ansiklopedisi, 'Ebû Ubeyde b. Cerrâh' maddesi",
+  "İbn Sa'd, et-Tabakâtü'l-Kübrâ (Halid'in Hıms'ta vefatı ve geride bıraktıkları)",
+  "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid (Kınnesrin'den azil, Hıms'ta sorgu, Medine'ye çağrılma, Ömer'in ordulara bildirimi, 21/642'de vefat)"
+ ],
+ "summary": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: ilk cümle zamanı/yeri görüntüyle verecek şekilde öne alındı (kural: ilk cümle zaman-yer); 'görevden alınıyor' cümlesi merak cümlesine çevrilip sona kondu",
+   "1. sahne image_prompt: mektubu getiren atlı 'distant small figure, face not visible' yapıldı (isimsiz kişide yüz görünmesin)",
+   "4. sahne: mektubun cepheye ulaştığı anlatılırken Medine odası yerine mektuplu atlının ordugâha geldiği 1. sahne kullanıldı (reuse 3 → 1; focus/fx/lights buna göre)",
+   "7. sahne image_prompt: arkadaki süvari saflarına 'distant, small, faces not visible' eklendi",
+   "11. sahne: 'geride bir atı ve silahı kalıyor' bilgisi rivayet olduğu için 'Kaynaklara göre' eklendi (sözlük: 'rivayete göre' zaten 4. sahnede bir kez kullanıldı)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid",
+   "https://islamansiklopedisi.org.tr/halid-b-velid (403 döndü, erişilemedi)"
+  ]
+ },
+ "_plan_key": "halid-gorevden-alinma-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

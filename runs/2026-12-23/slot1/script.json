@@ -1,0 +1,203 @@
+{
+ "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "duygusal_an",
+ "structure": "az_bilinen_detay",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Göğsünde bir kaya, altında kızgın kum. Mekke, öğle güneşinin altında yanıyor. Kumların üstünde Habeşli bir köle yatıyor. Adı Bilal.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca at blazing noon in the early 7th century, a vast stretch of glowing orange sand outside low mud-brick houses and rocky brown hills. A dark-skinned man in a torn simple tunic lies on his back on the scorching sand, seen from his feet at a low angle, his head turned away from the viewer so the face is not visible, a large heavy rough boulder pressing on his chest, one hand clenched into the hot sand. A tall stern man in rich robes and a headscarf stands beside him, seen from behind, casting a long hard shadow. Heat haze shimmering, dust in the air, bleached white sky, palette of burning ochre, sand gold and pale blue. No text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Başında efendisi Ümeyye bin Halef bekliyor. Bilal Müslüman olmuş. Ümeyye onu dininden döndürmek istiyor. Bu yüzden onu öğle sıcağında kumlara yatırmış.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.72,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ümeyye dönmesini istiyor. Bilal'in dudaklarından tek kelime çıkıyor. [firm] “Ehad. Ehad.” Yani Allah birdir. Dönmesi istendikçe aynı sözü tekrarlıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.42,
+    0.68
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonunda Hz. Ebubekir geliyor. Bilal'i Ümeyye'den satın alıyor. Ve hemen azat ediyor. Habeşli köle artık özgür.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Müslümanlar Mekke'den Medine'ye hicret ediyor. Orada bir mescit kuruluyor. Namaza çağırmak için bir ses gerekiyor. Ezan böyle başlıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, early 7th century Medina at soft dawn, a humble mosque with mud-brick walls, rough palm-trunk pillars and a flat roof of palm fronds, date palm groves and simple flat-roofed houses around it. On a nearby rooftop a lone man in a white robe and turban stands upright with hands raised beside his ears, seen from behind, small distant silhouette against the pale sky, face not visible. Below, a few people walking toward the mosque, seen from behind. Light morning mist, warm gold sunrise on the horizon, palette of soft sand, pale gold and dusty blue. No minarets, no domes, no text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz (s.a.v.) bu görevi Bilal'e veriyor. Çünkü sesi gür. Kumlarda “Ehad” diyen ses, artık her gün ezan okuyor. Bilal İslam'ın ilk müezzini oluyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.62,
+    0.28
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Hicretin sekizinci yılı, Ramazan ayı. Müslümanların ordusu Mekke'ye yaklaşıyor. Şehre neredeyse hiç kan dökülmeden giriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a long column of thousands of riders on horses and camels descending from rocky brown hills toward the valley of Mecca in the late afternoon, seen from behind and far away, no faces visible, plain cloth banners without any writing. In the distance below, the small town of low mud-brick houses with a simple cube-shaped Kaaba at its center. Golden dust rising from the hooves, long shadows, palette of warm ochre, amber and pale sky blue. No minarets, no mosques, no text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mekkeliler korku içinde bekliyor. Yıllarca Müslümanlara eziyet ettiler. Ama genel af ilan ediliyor. Birkaç kişi dışında herkes affediliyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.72
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kâbe putlardan temizleniyor. Sonra Peygamber Efendimiz (s.a.v.) Bilal'i çağırıyor. Ondan Kâbe'nin damına çıkıp ezan okumasını istiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca in the year 630, an open sandy courtyard around a simple ancient cube-shaped Kaaba draped in plain dark cloth, no arcades, no minarets, no mosque buildings, low mud-brick houses and rocky hills around. Broken stone idols lie toppled and shattered on the ground near the base. On the flat roof of the Kaaba a lone man in a white robe and turban stands with hands raised beside his ears, seen from behind, small silhouette against a wide golden sky, face not visible. Below, a crowd of men in robes stands watching, all seen from behind, no faces visible. Warm late light, palette of sand gold, amber and soft blue. No prophet figure, no text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle camera push toward the Kaaba, the white robe of the distant figure on the roof moving softly in the wind, fine dust drifting across the courtyard, warm light flickering gently. No faces turning, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Bilal yukarı çıkıyor. Burası, bir zamanlar kumlarda işkence gördüğü şehir. Mekke'nin ileri gelenleri aşağıdan izliyor. Rivayete göre aralarında söyleniyorlar.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.78
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Ve ezan bütün şehre yayılıyor. Allahu ekber. Taşın altında “Ehad” diye inleyen köle şimdi orada. Aynı şehirde, Allah'ın birliğini en yüksek yerden ilan ediyor. Sence Bilal o an ne hissetti? Yorumlara yaz.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.22
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Göğsüne taş konan köle, aynı şehirde Kâbe'nin üstüne çıktı.\nHz. Bilal (r.a.), efendisi Ümeyye bin Halef'in işkencesine \"Ehad, Ehad\" diyerek dayandı. Hz. Ebubekir (r.a.) onu satın alıp azat etti; Medine'de İslam'ın ilk müezzini oldu. Mekke'nin fethinde (630) Peygamber Efendimiz (s.a.v.) onu Kâbe'nin damına çıkarıp ezan okuttu.\n💬 Sence Bilal o an ne hissetti? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Ezan #Sahabe #AsrıSaadet #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "İbn Hişâm, es-Sîretü'n-Nebeviyye (Bilal'in işkencesi ve 'Ehad, Ehad' sözü, azadı, fetih günü Kâbe'nin damında ezan, Kureyş ileri gelenlerinin söylenmesi)",
+  "İbn Sa'd, et-Tabakâtü'l-Kübrâ, Bilâl b. Rebâh maddesi",
+  "Ebû Dâvûd, Salât 28 (Abdullah b. Zeyd hadisi: 'Onun sesi seninkinden daha gürdür')",
+  "TDV İslâm Ansiklopedisi, \"Bilâl-i Habeşî\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Mekke\" maddesi (fetih, hicrî 8 Ramazan / Ocak 630; genel af ve istisnaları)"
+ ],
+ "summary": "Ana soru: Mekke'de 'Ehad, Ehad' diyerek işkenceye dayanan köle, aynı şehre nasıl döndü ve o gün ne yaptı? Efendisi Ümeyye bin Halef dininden döndürmek için onu kızgın kumlara yatırır, Bilal ise yalnızca 'Ehad' der. Hz. Ebubekir onu satın alıp azat eder. Hicretten sonra Medine'de gür sesi yüzünden ezan görevi ona verilir ve ilk müezzin olur. Hicretin sekizinci yılında Mekke neredeyse kansız fethedilir, birkaç kişi dışında genel af ilan edilir, Kâbe putlardan temizlenir. Peygamber Efendimiz'in (s.a.v.) isteğiyle Bilal Kâbe'nin damına çıkıp ezan okur: bir zamanlar 'Ehad' diye inlediği şehirde, Allah'ın birliğini en yüksek yerden ilan eder.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 7: 'Hicretten sekiz yıl sonra' → 'Hicretin sekizinci yılı'. Fetih hicri 8. yılın Ramazan'ında oldu (Ocak 630), hicretten yaklaşık yedi buçuk yıl sonra.",
+   "Sahne 8: 'Kimseden intikam alınmıyor' → 'Birkaç kişi dışında herkes affediliyor'. Kaynaklarda genel aftan ayrı tutulan, kanı heder edilmiş birkaç kişi var. Kesin 'kimse' ifadesi yanlış olurdu.",
+   "Sahne 9: ikinci 'Peygamber Efendimiz' ifadesine (s.a.v.) eklendi.",
+   "Kontrol edilenler, sorun yok: Bilal'in Ümeyye bin Halef'in işkencesine 'Ehad, Ehad' diyerek dayanması, Hz. Ebubekir'in onu satın alıp azat etmesi, gür sesi yüzünden ilk müezzin seçilmesi, fetih günü Kâbe'nin damında ezan okuması (İbn Hişâm). Kureyş ileri gelenlerinin söylenmesi 'rivayete göre' diye verilmiş, bu ifade bölümde bir kez geçiyor. 4 yeni resim, tek veo yeni resimli sahnede, başlık 22 karakter, 11 sahne, 4 isimli kişi, kelime sayısı 220'nin altında. Kutsal kişi kuralları da uygun: Peygamber çizilmiyor, Bilal'in yüzü görünmüyor, kalabalık arkadan."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/bilal-i-habesi",
+   "https://openaccess.marmara.edu.tr/entities/publication/529eae2a-9aab-4b8a-90ca-914e118eede6",
+   "https://dergipark.org.tr/tr/download/article-file/5300759"
+  ]
+ },
+ "_plan_key": "bilal-kabe-ezan-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

@@ -1,0 +1,224 @@
+{
+ "title": "İKİ SAATTE BİTEN SAVAŞ",
+ "badge": "",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Yirmi dokuz Ağustos, bin beş yüz yirmi altı. Macaristan'da Mohaç Ovası yağmurdan sırılsıklam.",
+   "image_prompt": "Wide cinematic establishing shot of a vast rain-soaked plain in late summer 1526, Hungary, under heavy crimson and dark grey storm clouds, warm hand-painted 2D storybook style. In the foreground a swollen muddy creek with reeds and marshy banks overflowing; in the middle distance a long line of heavily armored European knights on armored horses with lances raised, seen from behind, faces not visible, plain banners without any writing or symbols; far on the opposite low hills the tents and dark ranks of a large Ottoman army in silhouette. Wet grass glistening, puddles reflecting red sky, mist drifting low. Palette deep crimson, rust, smoky grey, gold highlights. No text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist",
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kanuni Sultan Süleyman aylardır yürüyor. Ordusu Macar topraklarının içlerine gelmiş. Karşısında genç Kral Lajos ve ağır zırhlı şövalyeleri var. Avrupa bu süvariden korkuyor. Bu güç nasıl olup da bir öğleden sonra eriyecek?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Öğleden sonra Osmanlı ordusu ovaya iniyor. Önde Rumeli birlikleri yürüyor. Arkada Sultan ve yeniçeriler duruyor. Onların önünde sıra sıra toplar.",
+   "image_prompt": "High wide view of a 1526 Ottoman army descending onto a wet plain in the afternoon, warm hand-painted 2D storybook style. Front: long ranks of Ottoman cavalry and infantry with round shields marching forward, seen from behind, faces not visible. Behind them: disciplined rows of janissaries in tall white börk caps and red-blue kaftans, seen from behind. In front of the janissaries: a long row of bronze cannons on wooden carriages, linked to each other with heavy iron chains. On a slight rise at the back, a richly dressed Ottoman sultan on a white horse under a red canopy, seen from behind at a distance, small figure. On both flanks on low hills, light horsemen (akıncı) waiting. Plain red banners and horsetail standards without writing. Wet ground, grey-crimson sky, smoke-free air. Palette crimson, bronze, ochre, smoky grey. No text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Macar komutanlar fırsatı görüyor. Osmanlılar yorgun ve henüz yerleşmemiş. Şimdi vurmak istiyorlar. Hücum emri veriliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Zırhlı şövalyeler mızraklarını indiriyor. Toprak nal sesleriyle titriyor. Rumeli birliklerine çarpıyorlar. Saflar yarılıyor.",
+   "image_prompt": "Dynamic low-angle shot of heavily armored 16th-century Hungarian knights charging at full gallop across a muddy plain, lances lowered, full plate armor and closed helmets, armored horses throwing up mud and water, seen from behind and from the side, faces hidden by closed visors. Ahead of them the front ranks of Ottoman cavalry breaking apart and scattering, seen from a distance, faces not visible. Plain banners without any writing. Dramatic crimson storm sky, flying mud, rain streaks. Warm hand-painted 2D storybook style, palette crimson, steel grey, rust, gold glints on armor. No gore, no text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rumeli birlikleri geri çekiliyor. Şövalyeler zaferi kazandıklarını sanıyor ve durmadan ileri atılıyor. Bazı tarihçilere göre bu çekiliş önceden kurulmuş bir tuzaktı.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Şimdi önlerinde yeniçeriler duruyor. Onların önünde de zincirle birbirine bağlanmış toplar.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Toplar aynı anda ateş açıyor. Duman ovayı kaplıyor. Şövalyelerin hücumu olduğu yerde duruyor.",
+   "image_prompt": "Dramatic wide shot of a long line of Ottoman bronze cannons chained together, all firing at once, bright orange muzzle flashes and huge billowing white-grey smoke rolling across a wet battlefield; janissaries behind the guns seen from behind, faces not visible; in the distance through the smoke, armored knights on horses halted and rearing in confusion, small silhouettes. Crimson sky glowing through the smoke, sparks and embers in the air. Warm hand-painted 2D storybook style, palette crimson, orange fire, smoky grey, bronze. No gore, no text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the cannon line; thick smoke billowing and drifting to the right, embers floating in the air, flashes fading, distant horses barely moving in the haze. No faces turning, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Bu sırada Anadolu birlikleri ve akıncılar yanlardan dolanıyor. Macarlar kuşatılıyor. Saflar çözülmeye başlıyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.15,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Akşam karanlığı çökmeden savaş bitiyor. Macar ordusu dağılıyor. Her şey yaklaşık iki saat sürüyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Kral Lajos atıyla kaçıyor. Önünde yağmurla taşmış Csele deresi var. Atıyla birlikte suya düşüyor. Genç kral orada boğuluyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.82
+   ],
+   "fx": [
+    "mist",
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Safları yarmak zafer gibi görünüyordu. Oysa o hücum, şövalyeleri doğruca topların önüne götürdü. Yanlardan da kuşatılınca kaçacak yer kalmadı. [calm] Sen Macar komutan olsan hücum emrini verir miydin? Yorumlara yaz.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardı, ama savaş birkaç saat içinde bitti.\n\n29 Ağustos 1526'da Mohaç Ovası'nda Kanuni Sultan Süleyman'ın ordusu Macar ağır süvarisiyle karşılaştı. Safları yaran şövalyeler yeniçerilerin ve zincirle bağlı topların önüne geldi; yanlardan kuşatılınca ordu dağıldı. Kral II. Lajos kaçarken taşkın Csele deresinde boğuldu.\n\n💬 Sen Macar komutan olsan hücum emrini verir miydin? Yorumlara yaz.\n\nMohaç'ta İki Saat (tek bölüm)\nYapay zekâ ile görselleştirilmiştir.\n\n#Mohaç #KanuniSultanSüleyman #Osmanlı #OsmanlıTarihi #Yeniçeri #Tarih #İslamTarihi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Mohaç Meydan Muharebesi\" maddesi",
+  "Feridun M. Emecen, Kanuni Sultan Süleyman ve Zamanı",
+  "Encyclopaedia Britannica, \"Battle of Mohács\" (https://www.britannica.com/event/Battle-of-Mohacs-1526)",
+  "Géza Perjés, The Fall of the Medieval Kingdom of Hungary: Mohács 1526 – Buda 1541"
+ ],
+ "summary": "Ana soru: Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardıktan sonra savaş neden birkaç saatte bitti? Macar komutanlar, Osmanlılar yorgun ve henüz yerleşmemişken saldırmak istedi ve hücum emri verildi. Şövalyeler Rumeli birliklerini yarıp ilerleyince yeniçerilerin ve zincirle bağlı topların ateşine yakalandı. Anadolu birlikleri ile akıncılar yanlardan kuşatınca ordu yaklaşık iki saatte dağıldı. Kral Lajos kaçarken taşkın Csele deresinde boğuldu. Kapanış: zafer gibi görünen hücum, şövalyeleri topların önüne götürdü. Geri çekilişin önceden kurulmuş bir tuzak olduğu 'bazı tarihçilere göre' diye verildi. Asker ve kayıp sayıları tartışmalı olduğu için verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: açılıştaki 'Osmanlı saflarını yaran şövalyeler, iki saatte dağılıyor.' cümlesi çıkarıldı; sonu başta gösterip geri dönme kuralını bozuyordu. İlk cümle artık zamanı ve yeri görüntüyle veriyor, sakin giriş korundu.",
+   "1. sahne: konum netleşsin diye 'Mohaç Ovası' yerine 'Macaristan'da Mohaç Ovası' yazıldı.",
+   "4. sahne: 'Kral Lajos hücum emrini veriyor' cümlesi 'Hücum emri veriliyor' yapıldı. Kaynaklara göre saldırı kararını sahadaki Macar komutanlar (Tomori ve Szapolyai) aldı; emri Lajos'un verdiğini söylemek kesin değil."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/mohac-meydan-muharebesi",
+   "https://www.britannica.com/event/Battle-of-Mohacs-1526",
+   "https://islamansiklopedisi.org.tr/suleyman-i"
+  ]
+ },
+ "_plan_key": "kanuni-mohac-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
