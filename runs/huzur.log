@@ -1038,3 +1038,10 @@ RuntimeError: senarist failed:
 2026-12-16 00:12:54 bekçi devretti: 2026-12-16 19:00
 2026-12-16 00:14:38 bekçi başladı: 2026-12-16 19:00
 2026-12-16 05:24:40 bekçi devretti: 2026-12-16 19:00
+2026-12-16 05:58:35 produce 2026-12-18 slot1: Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1
+2026-12-16 05:58:35 reusing existing script
+2026-12-16 05:58:35 yeni resim 5 -> 4 (bütçe sınırı 4)
+2026-12-16 05:59:09 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-16 05:59:46 canlı resim: 12 sahne, 0 kervan/gemi
+2026-12-16 06:22:44 otomatik onay: 2026-12-18-1
+2026-12-16 06:22:47 sent for approval: 2026-12-18-1

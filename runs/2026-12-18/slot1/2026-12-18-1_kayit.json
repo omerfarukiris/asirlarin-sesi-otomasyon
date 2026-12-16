@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-18-1",
+ "date": "2026-12-18",
+ "slot": "1",
+ "publish_at": "2026-12-18 19:00",
+ "slot_label": "18.12 19:00",
+ "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1",
+ "series_id": "yildirim-ankara",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2026-12-18/slot1/reel.mp4",
+ "caption": "Hiç yenilmemiş bir sultan, tek günde nasıl esir düştü?\n\n28 Temmuz 1402'de Yıldırım Bayezid ile Timur, Ankara yakınlarındaki Çubuk Ovası'nda karşılaştı. Savaşın ortasında Kara Tatar birlikleri ve Anadolu beyliklerinin askerleri Timur'un safına geçti. Bayezid bir tepede akşama kadar direndi; çekilirken esir düştü ve Mart 1403'te Akşehir'de vefat etti.\n\nTek bölüm: Yıldırım Bayezid — Ankara'da Dönen Saflar\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #AnkaraSavaşı #Timur #OsmanlıTarihi #Osmanlı #Tarih #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
+  "title": "Ney Dinletisi-Yunus Emre Dizi Müziği (Dinlendiren Ney Sesi) #neysesi #neydinletisi",
+  "mood": "huzun",
+  "heard": "Keman, akordeon, ritim ve vokal mırıltıları içeren hüzünlü ve epik enstrümantal müzik",
+  "starts": [
+   0,
+   24,
+   59,
+   84,
+   120
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 24,
+    "tur": "giriş",
+    "not": "Sakin keman solosu ve atmosferik ritim"
+   },
+   {
+    "bas": 24,
+    "bit": 59,
+    "tur": "enstrümantal",
+    "not": "Akordeon ve keman ile ana temanın sunumu"
+   },
+   {
+    "bas": 59,
+    "bit": 84,
+    "tur": "mırıltı/koro",
+    "not": "Vokal mırıltılarla birleşen duygusal melodi"
+   },
+   {
+    "bas": 84,
+    "bit": 120,
+    "tur": "nakarat",
+    "not": "Yüksek duygu yüküyle çalınan enstrümantal ana tema"
+   },
+   {
+    "bas": 120,
+    "bit": 144,
+    "tur": "enstrümantal",
+    "not": "Hüzünlü keman solosu geçişi"
+   },
+   {
+    "bas": 144,
+    "bit": 183,
+    "tur": "çıkış",
+    "not": "Vokal mırıltılı ve görkemli kapanış"
+   }
+  ],
+  "length": 184,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "keman",
+    "ud",
+    "perküsyon"
+   ],
+   "neden": "Geleneksel Türk makam müziği ve ney/keman ağırlıklı tasavvuf/ilahi yapısı İslam tarihi videoları için tamamen uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 0.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 96.87
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 105.5,
+  "lufs": -14.5,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-18",
+  "slot": "1",
+  "series_id": "yildirim-ankara",
+  "series_title": "Yıldırım Bayezid: Ankara'da Dönen Saflar",
+  "part": 1,
+  "parts": 1,
+  "topic": "Çubuk Ovası, Ankara, 28 Temmuz 1402. Yıldırım Bayezid ile Timur karşı karşıya gelir; savaşın ortasında Bayezid'in saflarındaki birlikler Timur'un tarafına geçer.",
+  "ana_soru": "Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü?",
+  "baglam": "Yıl 1402. Yıldırım Bayezid, Niğbolu'da Haçlı ordusunu dağıtmış, İstanbul'u kuşatan sultandır. Doğudan gelen Timur, Sivas'ı almış ve Osmanlı'ya meydan okuyan mektuplar yollamaktadır. Bayezid kuşatmayı bırakıp Anadolu'ya döner.",
+  "beats": "1) Bayezid, İstanbul kuşatmasını bırakıp ordusunu Timur'u karşılamak için doğuya, Sivas yönüne sürer. 2) Timur onunla karşılaşmaz, güneyden dolaşıp Osmanlı'nın arkasına, Ankara önlerine geçer. Bayezid yorgun ordusuyla sıcakta geri dönmek zorunda kalır. 3) Ordular Çubuk Ovası'nda karşılaşır. Kaynakların çoğuna göre Timur su kaynaklarını tutmuştur; Osmanlı askeri susuzdur. 4) Savaş başlar; Sırp kralı Stefan Lazareviç'in zırhlı süvarileri Bayezid'in yanında büyük bir yiğitlikle çarpışır. 5) Dönüş: Osmanlı saflarındaki Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler, karşı safta eski beylerini görünce Timur'un tarafına geçer. Ordunun kanatları çöker. 6) Şehzadeler savaş alanından çekilir. Bayezid ise bir tepede yeniçerilerle akşama kadar direnir. 7) Karanlıkta çekilmeye çalışırken atı düşer ve Timur'a esir olur; birkaç ay sonra, 1403'te Akşehir'de esir olarak vefat eder.",
+  "quote": "",
+  "kesin_rivayet": "Kesin olanlar: tarih (28 Temmuz 1402) ve yer (Çubuk Ovası); Bayezid'in İstanbul kuşatmasını bırakması; Kara Tatarların ve beylik askerlerinin taraf değiştirmesi; Stefan Lazareviç'in Bayezid saflarında savaşması; Bayezid'in esir düşmesi ve Mart 1403'te Akşehir'de vefatı. Rivayet olanlar: Timur'un suyu kesmesi ya da çayın yönünü değiştirmesi (bazı kaynaklar), ordu sayıları (çok değişken, rakam verme), 'demir kafes' hikâyesi (tartışmalı, KULLANMA), Bayezid'in ölüm sebebi (zehir ya da intihar rivayetleri, KULLANMA). Timur ve Tatarlar aşağılanmaz; olay saf değiştirme olarak, nefret dili olmadan anlatılır.",
+  "question": "Kendi ordusu savaşın ortasında yön değiştirirse bir sultan ne yapar?",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "title": "SAFLAR DÖNÜNCE",
+  "summary": "Ana soru: Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü? Bayezid İstanbul'u kuşatırken Timur'un meydan okuyan mektupları gelir. Sultan kuşatmayı bırakıp doğuya yürür. Timur karşısına çıkmaz, güneyden dolaşıp Ankara önlerine geçer. Yorgun ordu sıcakta geri döner ve ovada susuz kalır. Sırp hükümdarı Stefan Lazareviç'in süvarileri yiğitçe çarpışır, ama Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safta eski beylerini görünce Timur'un tarafına geçer; kanatlar çöker. Şehzadeler çekilir, Bayezid bir tepede yeniçerilerle akşama kadar direnir, karanlıkta atı düşünce esir olur ve birkaç ay sonra esir olarak vefat eder. Demir kafes ve ölüm sebebi rivayetleri bilerek kullanılmadı; ordu sayısı verilmedi."
+ },
+ "video_asset": "2026-12-18-1.mp4",
+ "images_asset": "2026-12-18-1_gorseller.tar",
+ "tg_message_id": 272,
+ "oto_onay": "2026-12-16T06:22:44.464844+03:00"
+}

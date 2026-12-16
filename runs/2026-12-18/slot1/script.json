@@ -19,7 +19,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kavruluyor"
+   ],
+   "headline": "1402 | ANKARA OVASI",
+   "accent": "gold"
   },
   {
    "narration": "Osmanlı'nın başında hiç yenilmemiş bir sultan var. Adı Yıldırım Bayezid. Haçlı ordusunu dağıtmış. Şimdi İstanbul'u kuşatıyor.",
@@ -34,7 +40,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "hiç yenilmemiş"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Doğudan bir haber geliyor. Timur Anadolu'ya girmiş. Sultana meydan okuyan mektuplar yolluyor. Bayezid'in askerlerinin bir kısmı, birkaç hafta sonra karşı safta olacak.",
@@ -50,7 +62,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "karşı safta"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bayezid kuşatmayı bırakıyor. Ordusunu doğuya sürüyor. Timur'u karşılamak istiyor. Timur ise karşısına çıkmıyor.",
@@ -66,7 +84,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Güneyden dolaşıyor. Osmanlı ordusunun arkasına, Ankara önlerine geçiyor. Bayezid geri dönmek zorunda. Yorgun askerler kavurucu sıcakta yeniden yürüyor.",
@@ -82,7 +104,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "arkasına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ordular bu ovada karşılaşıyor. Kaynakların çoğuna göre su başlarını Timur tutmuş. Osmanlı askeri susuz.",
@@ -98,12 +126,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "susuz"
+   ],
+   "headline": "",
+   "accent": "red"
   },
   {
    "narration": "Savaş başlıyor. Sultanın yanında Sırp hükümdarı Stefan Lazareviç var. Zırhlı süvarileri büyük bir yiğitlikle çarpışıyor.",
-   "image_prompt": "Battle scene on a dusty plain in 1402, heavily armored Serbian knights in plate armor on armored horses charging forward, seen from behind and the side, faces hidden by helmets, lances and swords raised, clouds of dust, Ottoman soldiers alongside them, crimson and dark red sky, dramatic low angle, warm hand-painted 2D storybook illustration, banners without writing, no text",
-   "motion": "handheld",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.5
@@ -114,7 +148,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 2,
+   "image": "s2.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Derken kanatlarda bir kıpırdanma oluyor. Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safa bakıyor. Orada eski beylerini görüyorlar.",
@@ -129,7 +168,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push forward over the rows of horsemen seen from behind, banners and horse manes moving in hot wind, dust drifting across the field, horses shifting restlessly, no faces turning toward camera, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle camera push forward over the rows of horsemen seen from behind, banners and horse manes moving in hot wind, dust drifting across the field, horses shifting restlessly, no faces turning toward camera, no new people, no text, no dialogue, no music",
+   "image": "s8.png",
+   "vurgu": [
+    "eski beylerini"
+   ],
+   "headline": "",
+   "accent": "red"
   },
   {
    "narration": "[pause] Atlarını çeviriyorlar. Timur'un tarafına geçiyorlar. Osmanlı ordusunun kanatları çöküyor.",
@@ -145,7 +190,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "çöküyor"
+   ],
+   "headline": "SAFLAR | DÖNÜYOR",
+   "accent": "red"
   },
   {
    "narration": "Şehzadeler savaş alanından çekiliyor. Bayezid ise kaçmıyor. Bir tepede, yeniçerileriyle akşama kadar direniyor.",
@@ -161,7 +212,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "kaçmıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Karanlık çöküyor. Sultan çekilmeye çalışıyor. Atı düşüyor. Timur'a esir oluyor.",
@@ -177,7 +234,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "esir"
+   ],
+   "headline": "",
+   "accent": "red"
   },
   {
    "narration": "[sad] Birkaç ay sonra esir olarak vefat ediyor. Hiç yenilmemiş sultanı, Timur'dan önce kendi saflarının dönüşü yendi.",
@@ -193,7 +256,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "kendi saflarının"
+   ],
+   "headline": "SULTAN | ESİR DÜŞTÜ",
+   "accent": "red"
   }
  ],
  "caption": "Hiç yenilmemiş bir sultan, tek günde nasıl esir düştü?\n\n28 Temmuz 1402'de Yıldırım Bayezid ile Timur, Ankara yakınlarındaki Çubuk Ovası'nda karşılaştı. Savaşın ortasında Kara Tatar birlikleri ve Anadolu beyliklerinin askerleri Timur'un safına geçti. Bayezid bir tepede akşama kadar direndi; çekilirken esir düştü ve Mart 1403'te Akşehir'de vefat etti.\n\nTek bölüm: Yıldırım Bayezid — Ankara'da Dönen Saflar\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #AnkaraSavaşı #Timur #OsmanlıTarihi #Osmanlı #Tarih #İslamTarihi #AsırlarınSesi",
