@@ -3714,7 +3714,11 @@
   },
   "video_asset": "2026-12-12-1.mp4",
   "images_asset": "2026-12-12-1_gorseller.tar",
-  "tg_message_id": 222
+  "tg_message_id": 222,
+  "pending_container": {
+   "id": "18090444761557701",
+   "at": "2026-12-16T18:15:16.443373+03:00"
+  }
  },
  {
   "id": "2026-12-12-1p2",
@@ -3825,7 +3829,11 @@
   },
   "video_asset": "2026-12-12-1p2.mp4",
   "images_asset": "2026-12-12-1p2_gorseller.tar",
-  "tg_message_id": 223
+  "tg_message_id": 223,
+  "pending_container": {
+   "id": "18090444890557701",
+   "at": "2026-12-16T18:15:49.233314+03:00"
+  }
  },
  {
   "id": "2026-12-12-2",

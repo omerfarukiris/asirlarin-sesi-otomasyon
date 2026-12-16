@@ -1043,3 +1043,9 @@ RuntimeError: senarist failed:
 2026-12-16 10:37:48 bekçi başladı: 2026-12-16 19:00
 2026-12-16 15:47:58 bekle devretti (2026-12-16-1)
 2026-12-16 15:49:20 bekçi başladı: 2026-12-16 19:00
+2026-12-16 18:14:45 ig: container 18090444761557701: uploading 5 MB (720p tier 0)
+2026-12-16 18:15:16 ig: upload complete, Instagram is processing
+2026-12-16 18:15:16 bekçi: 2026-12-12-1 önceden yüklendi (18090444761557701)
+2026-12-16 18:15:17 ig: container 18090444890557701: uploading 6 MB (720p tier 0)
+2026-12-16 18:15:49 ig: upload complete, Instagram is processing
+2026-12-16 18:15:49 bekçi: 2026-12-12-1p2 önceden yüklendi (18090444890557701)
