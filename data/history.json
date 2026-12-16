@@ -521,5 +521,37 @@
   "music_id": "u-keskin-bcak-fon-muzigi",
   "music_start": 25.0,
   "media_id": "18085753823358076"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "1",
+  "series_id": "osman-rume-kuyusu",
+  "part": 1,
+  "title": "SUYU PARAYLA SATTI",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "karar_ani",
+  "palette": "col_oglesi",
+  "mood": "umut",
+  "music_id": "718752731950127",
+  "music_start": 0.0,
+  "media_id": "17919237120595542"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "1p2",
+  "series_id": "osman-rume-kuyusu",
+  "part": 2,
+  "title": "KENDİ KUYUSUNA SUSADI",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzun",
+  "music_id": "718752731950127",
+  "music_start": 79.1,
+  "media_id": "18353633617283835"
  }
 ]
