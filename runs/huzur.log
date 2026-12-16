@@ -1054,3 +1054,4 @@ RuntimeError: senarist failed:
 2026-12-16 19:00:16 notify failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 2026-12-16 19:00:16 published 2026-12-12-1 -> https://www.instagram.com/reel/DhA5sGQqXLW/
 2026-12-16 19:00:48 published 2026-12-12-1p2 -> https://www.instagram.com/reel/DhA5wAhq9XO/
+2026-12-16 19:01:11 bekçi bitti: 2026-12-16 19:00 (yayınlandı)
