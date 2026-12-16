@@ -1038,19 +1038,5 @@ RuntimeError: senarist failed:
 2026-12-16 00:12:54 bekçi devretti: 2026-12-16 19:00
 2026-12-16 00:14:38 bekçi başladı: 2026-12-16 19:00
 2026-12-16 05:24:40 bekçi devretti: 2026-12-16 19:00
-2026-12-16 05:58:35 produce 2026-12-18 slot1: Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1
-2026-12-16 05:58:35 reusing existing script
-2026-12-16 05:58:35 yeni resim 5 -> 4 (bütçe sınırı 4)
-2026-12-16 05:59:09 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-16 05:59:46 canlı resim: 12 sahne, 0 kervan/gemi
-2026-12-16 06:22:44 otomatik onay: 2026-12-18-1
-2026-12-16 06:22:47 sent for approval: 2026-12-18-1
-2026-12-16 08:38:59 flow edit: "Rivayete göre" iki kez geçiyordu (mektubun saklanması ve Halid'e atfedilen söz). Kaynağı zayıf olan söz çıkarıldı; plandaki halka olan saklanma rivayeti kaldı.; Ses etiketi sayısı 9'du, sınır 4. [calm], [tense], [firm] ve [sad] kaldı; [pause] etiketleri ve yinelenen [firm]/[calm] etiketleri çıkarıl
-2026-12-16 08:40:50 bank: voiced 2026-12-20 slot1 (Halid bin Velid Görevden Alındığı Gün 1/1)
-2026-12-16 08:42:45 planned 42 slots from 2026-12-21
-2026-12-16 08:44:53 flow edit: İlk cümle ('Safları yaran ordu, iki saatte dağılıyor.') hangi ordunun safları yardığını söylemiyor; 'ordu' iki tarafa da gidebiliyor. Öznesi açık bir çelişki cümlesine çevrildi (7 kelime).; Girişte ana soruya işaret eden somut bir merak cümlesi yok. 2. sahnenin sonuna tek bir merak cümlesi eklendi.;
-2026-12-16 08:46:16 bank: voiced 2026-12-21 slot1 (Mohaç'ta İki Saat 1/1)
-2026-12-16 08:48:32 flow edit: Açılış uygun: ilk cümle 5 kelime ve en çarpıcı unsuru veriyor (dev ordu Konya'ya yürüyor). Zaman, yer ve kahraman ilk ~15 sn'de kuruluyor.; Ses etiketi 7 taneydi, en fazla 4 olmalı. Fazlası çıkarıldı. Reddetme sahnesindeki uyumsuz [calm] de kaldırıldı.; Malazgirt benzetmesi bağlamsız kalıyordu. Konu
-2026-12-16 08:49:54 bank: voiced 2026-12-22 slot1 (II. Kılıçarslan ve Miryokefalon 1/1)
-2026-12-16 08:52:11 flow edit: Ses etiketi 7 kez geçiyordu (sınır 4): [tense] ve iki [pause] çıkarıldı; [calm], [firm], [excited], [calm] kaldı.; 2. sahnedeki 'Bu sesi bir gün bütün Mekke dinleyecek' cümlesi, Bilal daha hiç konuşmadan 'bu ses' diyordu. Cümle çıkarıldı, yerine kumlara neden yatırıldığı söylendi (bağlamdan).; 3. sa
-2026-12-16 08:53:58 bank: voiced 2026-12-23 slot1 (Hz. Bilal Kâbe'nin Üstünde 1/1)
+2026-12-16 05:26:16 bekçi başladı: 2026-12-16 19:00
+2026-12-16 10:36:20 bekçi devretti: 2026-12-16 19:00
