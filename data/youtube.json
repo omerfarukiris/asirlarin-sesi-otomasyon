@@ -1,13 +1,78 @@
 {
- "2026-12-11-1": {
-  "deneme": 5,
+ "m:18009529517794514": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "musab-kefen",
+  "kuyruk_id": "2026-12-08-1",
+  "guncel": "2026-12-16T18:29:13.079960+03:00",
+  "video_id": "8LCxryHKbzk",
+  "url": "https://youtube.com/shorts/8LCxryHKbzk",
+  "hata": null,
+  "yuklendi_at": "2026-12-16T18:29:13.079815+03:00",
+  "muzik": "yt-pixabay-532238"
+ },
+ "2026-12-11-1p2": {
+  "deneme": 3,
   "yukleniyor_at": null,
   "eski": false,
   "guncel": "2026-12-14T15:46:50.447910+03:00",
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.",
   "sonraki": "2026-12-14T16:16:50.447775+03:00"
  },
- "2026-12-10-1p2": {
+ "m:17912179644333817": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p3",
+  "guncel": "2026-12-15T19:41:14.001945+03:00",
+  "video_id": "XmRhhfF60LQ",
+  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
+  "hata": null,
+  "yuklendi_at": "2026-12-15T19:41:14.001855+03:00"
+ },
+ "2026-12-05-1": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-12T13:39:03.142671+03:00",
+  "video_id": "ddklJrIJn_M",
+  "url": "https://youtube.com/shorts/ddklJrIJn_M",
+  "hata": null,
+  "yuklendi_at": "2026-12-12T13:39:03.142557+03:00"
+ },
+ "m:18651120217007101": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "musab-kefen",
+  "kuyruk_id": "2026-12-08-1p2",
+  "guncel": "2026-12-16T18:29:24.055214+03:00",
+  "video_id": "8_AA2somEY8",
+  "url": "https://youtube.com/shorts/8_AA2somEY8",
+  "hata": null,
+  "yuklendi_at": "2026-12-16T18:29:24.055047+03:00",
+  "muzik": "yt-pixabay-532238"
+ },
+ "2026-12-06-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:30.552017+03:00",
+  "video_id": "aCZ0drC1V84",
+  "url": "https://youtube.com/shorts/aCZ0drC1V84",
+  "hata": null,
+  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "2026-12-07-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:16.029354+03:00",
+  "video_id": "DLpgSO1HXww",
+  "url": "https://youtube.com/shorts/DLpgSO1HXww",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
+ },
+ "2026-12-10-1": {
   "deneme": 5,
   "yukleniyor_at": null,
   "eski": false,
