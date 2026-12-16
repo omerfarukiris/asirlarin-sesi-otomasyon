@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-19-1",
+ "date": "2026-12-19",
+ "slot": "1",
+ "publish_at": "2026-12-19 19:00",
+ "slot_label": "19.12 19:00",
+ "title": "Tuğrul Bey: Dandanakan'da Susuz Ordu 1/1",
+ "series_id": "tugrul-dandanakan",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2026-12-19/slot1/reel.mp4",
+ "caption": "Filleri ve kalabalık ordusu olan bir sultan, küçük bir atlı birliğine nasıl yenildi?\n\nBin kırk yılında Gazneli Sultan Mesud, Selçuklu Türkmenlerini Horasan'dan atmak için büyük ordusuyla çöle girdi. Tuğrul ve Çağrı Bey açık savaş yerine kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu yıprattı. Dandanakan'daki zaferden sonra Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu.\n\nSeri: Tuğrul Bey: Dandanakan'da Susuz Ordu — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#Dandanakan #TuğrulBey #ÇağrıBey #Selçuklu #TürkTarihi #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "2536578916631704",
+  "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "ud",
+    "bendir"
+   ],
+   "neden": "Baştan sona doğu/Türk makam tınılarına sahip keman melodisi, ud ve ritimde bendir eşliğinde geleneksel ve tasavvufi bir hava sunmaktadır. İslam tarihi içerikleri için oldukça uygundur."
+  },
+  "start": 0.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 96.41
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 107.1,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-19",
+  "slot": "1",
+  "series_id": "tugrul-dandanakan",
+  "series_title": "Tuğrul Bey: Dandanakan'da Susuz Ordu",
+  "part": 1,
+  "parts": 1,
+  "topic": "Dandanakan Kalesi, Merv yakınları, 23 Mayıs 1040. Tuğrul ve Çağrı Beylerin Selçukluları, Gazneli Sultan Mesud'un büyük ordusunu susuz bırakarak yener; Selçuklu Devleti savaş meydanında kurulur.",
+  "ana_soru": "Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanı nasıl yendi?",
+  "baglam": "1040 baharında Horasan'dayız. Gazneli Sultan Mesud, filleri ve büyük ordusuyla sınırına yerleşen Selçuklu Türkmenlerini bölgeden atmak için yola çıkmıştır. Karşısında iki kardeş var: Tuğrul ve Çağrı Bey. Atlıları az ama hızlıdırlar.",
+  "beats": "1) Mesud'un kalabalık ordusu Selçukluları ezmek için Merv'e doğru çöle girer. 2) Tuğrul ve Çağrı açık savaşa girmez; önce davranıp yol üstündeki kuyuları kullanılmaz hâle getirirler ve gece gündüz akınlarla ordunun peşini bırakmazlar. 3) Gazneli ordusu günlerce susuz yürür, atlar ve askerler yorgun düşer. Mesud, Dandanakan Kalesi'nin önüne gelir ve oradaki suyu da bulamaz. 4) Kuşluk vakti Selçuklu atlıları her yandan saldırır; susuz ordu dağılmaya başlar, bir kısım birlikler savaştan çekilir. 5) Mesud bir süre direnir, sonra canını kurtarmak için kaçar; ordugâh Selçukluların eline geçer. 6) Dönüş: savaşın bittiği yerde bir taht kurulur, beyler toplanır ve Tuğrul Bey sultan ilan edilir. Selçuklu Devleti o gün resmen doğar.",
+  "quote": "",
+  "kesin_rivayet": "Kesin olanlar: tarih (23 Mayıs 1040), yer (Merv yakınındaki Dandanakan), komutanlar (Tuğrul, Çağrı ve Gazneli Mesud), suyun ve yorgunluğun sonucu belirlemesi, Gaznelilerin yenilip Selçukluların Horasan'a hâkim olması (Beyhakî ve İbnü'l-Esîr). Rivayet olanlar: ordu sayıları (Gazneli ordusu 50 bin, Selçuklu 16 bin gibi rakamlar kaynağa göre değişir, kesin rakam verme), savaş alanında kurultay ve taht sahnesinin ayrıntıları (Tuğrul'un ilan edilmesi kesin, sahnenin ayrıntısı rivayet). İsimli kişiler yalnız Tuğrul, Çağrı ve Mesud; Gazneliler küçümsenmez.",
+  "question": "Bir ordu tek kılıç çekmeden yenilebilir mi?",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "sasirtici_rakam",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "sasirtici_rakam",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "title": "SUSUZ KALAN ORDU",
+  "summary": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı."
+ },
+ "video_asset": "2026-12-19-1.mp4",
+ "images_asset": "2026-12-19-1_gorseller.tar",
+ "tg_message_id": 278,
+ "oto_onay": "2026-12-17T02:13:21.829785+03:00"
+}

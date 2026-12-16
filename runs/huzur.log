@@ -1058,3 +1058,10 @@ RuntimeError: senarist failed:
 2026-12-16 19:01:15 bekçi kuruldu: 2026-12-17 19:00
 2026-12-16 19:02:36 bekçi başladı: 2026-12-17 19:00
 2026-12-17 00:12:38 bekçi devretti: 2026-12-17 19:00
+2026-12-17 01:52:31 produce 2026-12-19 slot1: Tuğrul Bey: Dandanakan'da Susuz Ordu 1/1
+2026-12-17 01:52:32 reusing existing script
+2026-12-17 01:52:32 yeni resim 5 -> 4 (bütçe sınırı 4)
+2026-12-17 01:53:02 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-17 01:54:08 canlı resim: 11 sahne, 0 kervan/gemi
+2026-12-17 02:13:22 otomatik onay: 2026-12-19-1
+2026-12-17 02:13:23 sent for approval: 2026-12-19-1
