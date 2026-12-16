@@ -1,0 +1,230 @@
+{
+ "title": "FATİH AYASOFYA'DA",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "duygusal_an",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Bin yıllık surların üstünde yeni bir sancak. Yirmi dokuz mayıs, bin dört yüz elli üç. Şafak daha yeni sökmüş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn palette (amber, honey gold, soft rose, deep ochre shadows). Massive ancient Byzantine double land walls of Constantinople with crenellated towers at first light, smoke drifting from the moat, a plain red Ottoman banner with no text or symbols raised on top of a broken tower, tiny distant soldiers seen from behind climbing the rubble, rising sun glowing behind the city domes in the far background, wide low-angle shot, dramatic but dignified, no text, no letters, no faces visible.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push toward the walls, the red banner waving softly in the dawn wind, thin smoke and mist drifting along the moat, warm sunlight slowly brightening; no new people, no faces, no text, no dialogue, no music."
+  },
+  {
+   "narration": "İstanbul bin yıldır bir imparatorluğun başkenti. Elli üç gündür kuşatma altında. Bu şafakta son hücum başarıyor, surlar aşılıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordunun başında yirmi bir yaşında bir sultan var. Sultan İkinci Mehmed. Öğleden sonra atıyla Topkapı'dan şehre giriyor. Yanında vezirleri ve âlimler yürüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon palette (amber, honey gold, deep ochre). A young Ottoman sultan in a white turban and rich kaftan riding a white horse through a great arched stone gate of the city walls, seen from behind, face not visible; behind him a small group of viziers and scholars in turbans and robes walking, all seen from behind; dust glowing in slanted sunlight, broken stones by the gate, the city's rooftops and a distant great dome ahead, medium-wide shot, no text, no letters on banners.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Herkes aynı şeyi merak ediyor. Bu kadar emek verdiği şehre genç sultan ne yapacak? Sultan önce tek bir yere gidiyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yıkık sokaklardan geçiyor. Karşısında dev bir kubbe yükseliyor. Ayasofya. Sultan kapının önünde atından iniyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden late-afternoon palette (amber, honey gold, soft rose). The Byzantine church Hagia Sophia in 1453 with its plain massive dome and buttresses, no minarets, no mosques anywhere; in front of its great bronze doors a young Ottoman sultan in white turban has just dismounted beside his white horse, seen from behind, face not visible, one hand reaching down toward the earth; quiet empty square with scattered stones, a few turbaned attendants far behind, low sun casting long shadows, wide shot looking up at the dome, no text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre yerden bir avuç toprak alıyor. Toprağı tevazuyla sarığının üstüne serpiyor. Sonra ağır adımlarla içeri giriyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.48,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İçeride bir asker yerdeki mermeri kırmaya çalışıyor. Sultan bunu görüyor. Ve onu hemen durduruyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden palette (amber, honey gold, warm marble whites). Vast interior of Hagia Sophia in 1453 under its enormous dome, beams of golden light falling through the ring of dome windows onto colored marble floor, no Islamic or Christian text visible; in the foreground a soldier seen from behind raising a hammer over a marble floor slab, and a young sultan in white turban and kaftan stepping forward with his raised hand, seen from behind, face not visible; huge columns, hanging oil lamps, dust floating in the light, wide shot, no text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ],
+    [
+     0.8,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kaynaklara göre sultanın emri açık. Ganimet askerin olabilir. Binalar ise artık sultanındır, onlara dokunulmayacak.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Sonra kubbenin altında ezan okunmasını emrediyor. Dokuz asırlık bina camiye dönüyor. Üç gün sonra burada ilk cuma namazı kılınıyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.18
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ],
+    [
+     0.8,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şehirde kalan halka aman veriliyor. Sultan, şehrin yeniden yerleşmesini emrediyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Genç sultan şehri yıkmaya değil, başkent yapmaya gelmişti. [pause] O günden sonra adı Fatih oldu. [calm] Sen o gün Ayasofya'da olsan ne hissederdin? Yorumlara yaz.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.62,
+    0.3
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Elli üç gün kuşattığı şehre giren 21 yaşındaki sultan ilk iş olarak ne yaptı?\n\n29 Mayıs 1453'te surlar aşıldı. Sultan II. Mehmed aynı gün Topkapı'dan şehre girip Ayasofya'ya gitti ve kaynaklara göre mermeri kıran bir askeri durdurdu. Ayasofya camiye çevrildi, ilk cuma namazı 1 Haziran'da kılındı; rivayete göre sultan tevazuyla sarığına toprak serpti.\n\n💬 Sen o gün Ayasofya'da olsan ne hissederdin? Yorumlara yaz.\n\nSeri: Fatih'in İstanbul'a Girdiği Gün — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Fatih #İstanbulunFethi #Ayasofya #FatihSultanMehmed #Osmanlı #İslamTarihi #1453",
+ "sources": [
+  "Dukas, Historia Turcobyzantina (Ayasofya'da mermeri kıran askerin durdurulması, 'ganimet sizin, binalar benim' sözü, ezan ve namaz)",
+  "Tursun Bey, Târîh-i Ebü'l-Feth (sultanın şehre ve Ayasofya'ya girişi)",
+  "Kritovulos, Tarih-i Sultan Mehmed Han-ı Sânî (şehrin yeniden iskânı, halka aman)",
+  "TDV İslâm Ansiklopedisi, 'Ayasofya Camii' ve 'Mehmed II (Fâtih)' maddeleri (Halil İnalcık, Semavi Eyice)",
+  "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar"
+ ],
+ "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı? 29 Mayıs 1453 şafağında surlar aşılıyor. 21 yaşındaki II. Mehmed öğleden sonra vezirleri ve âlimlerle Topkapı'dan şehre giriyor ve doğruca Ayasofya'ya gidiyor. Rivayete göre sarığına toprak serpiyor. İçeride mermeri kıran askeri durdurup ganimetin askerin, binaların ise sultanın olduğunu söylüyor, ezan okutuyor; üç gün sonra ilk cuma namazı kılınıyor. Şehirde kalan halka aman veriyor ve şehrin yeniden yerleşmesini emrediyor. Şehri yıkmaya değil, başkent yapmaya gelmişti; adı Fatih oldu.",
+ "_factcheck": {
+  "changes": [
+   "7. sahneden sonraki sahne: Dukas'a göre sultan binaların şehrin değil kendisinin olduğunu söylüyor; 'Binalar ise artık şehrindir' cümlesi 'Binalar ise artık sultanındır' yapıldı.",
+   "10. sahne: Ayasofya'ya sığınanlara can güvenliği verildiği kesin değil, kaynaklarda o kişilerin esir alındığı da geçiyor. Cümle doğrulanmış bilgiye çevrildi: şehirde kalan halka aman veriliyor, şehrin yeniden yerleşmesi emrediliyor.",
+   "Özet (summary) bu iki düzeltmeye göre güncellendi.",
+   "Kontrol edildi, doğru: 29 Mayıs 1453; kuşatma 53 gün (6 Nisan–29 Mayıs); II. Mehmed 21 yaşında (doğumu 30 Mart 1432); öğleden sonra Topkapı'dan (St. Romanos) giriş; Ayasofya yaklaşık 916 yıllık (537), yani 'dokuz asırlık'; ilk cuma namazı 1 Haziran 1453, üç gün sonra; Dukas'ta mermeri kıran askerin durdurulması ve ezan okutulması geçiyor; sarığa toprak serpme 'rivayete göre' olarak doğru verilmiş.",
+   "Teknik kontrol: yaklaşık 195 kelime ve 11 sahne (tek bölüm sınırında), 4 yeni resim, reuse sahneleri hep önceki sahneyi gösteriyor ve close_* hareketli, veo yalnız 1. sahnede, başlık 17 karakter, 'rivayete göre' tek kez geçiyor, kutsal kişi kuralına aykırı bir şey yok."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/ayasofya-camii",
+   "https://islamansiklopedisi.org.tr/mehmed-ii",
+   "https://islamansiklopedisi.org.tr/istanbul--fetih",
+   "https://www.britannica.com/event/Fall-of-Constantinople-1453",
+   "https://www.britannica.com/biography/Mehmed-II-Ottoman-sultan"
+  ]
+ },
+ "_plan_key": "fatih-istanbula-giris-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

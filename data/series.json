@@ -426,6 +426,46 @@
   "title": "IV. Murad ve Bağdat",
   "parts": 1,
   "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: İki kuşatmanın alamadığı Bağdat'ı, sadrazamını kaybettiği günün ertesinde Sultan nasıl aldı? On dört yıldır Safevi garnizonunun elindeki Bağdat'ın önüne Kasım 1638'de IV. Murad orduyu bizzat getirdi. Haftalarca top atışıyla gedikler açıldı, sultan siperleri dolaştı. Büyük hücumda en önde savaşan Sadrazam Tayyar Mehmed Paşa şehit düştü. Sultan geri çekilmedi; mührü hemen Kemankeş Kara Mustafa Paşa'ya verdi ve saldırı sürdü. Şehrin komutanı ertesi gün teslim oldu. Zaferin hatırası Topkapı'daki Bağdat Köşkü bugün hâlâ ayakta."
+  }
+ },
+ "fatih-istanbula-giris": {
+  "id": "fatih-istanbula-giris",
+  "title": "Fatih'in İstanbul'a Girdiği Gün",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı? 29 Mayıs 1453 şafağında surlar aşılıyor. 21 yaşındaki II. Mehmed öğleden sonra vezirleri ve âlimlerle Topkapı'dan şehre giriyor ve doğruca Ayasofya'ya gidiyor. Rivayete göre sarığına toprak serpiyor. İçeride mermeri kıran askeri durdurup ganimetin askerin, binaların ise sultanın olduğunu söylüyor, ezan okutuyor; üç gün sonra ilk cuma namazı kılınıyor. Şehirde kalan halka aman veriyor ve şehrin yeniden yerleşmesini emrediyor. Şehri yıkmaya değil, başkent yapmaya gelmişti; adı Fatih oldu."
+  }
+ },
+ "tugrul-halife-bagdat": {
+  "id": "tugrul-halife-bagdat",
+  "title": "Tuğrul Bey Halifenin Atını Çekti",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Tuğrul, kardeşi İbrahim Yınal'ın isyanıyla uğraşırken isyancı komutan Besasiri Bağdat'ı alıyor. Halife Kaim Âne'ye sürgün ediliyor ve Tuğrul'dan yardım istiyor. Tuğrul önce kardeşinin isyanını bastırıyor, sonra Irak'a yürüyor; Besasiri savaşmadan çekiliyor. Tuğrul halifeyi şehrin kapısında karşılıyor, atından iniyor ve kaynaklara göre bineğin yularını tutarak onu sarayına kadar yaya götürüyor. Halife bir yıllık sürgünden sonra dönüyor, Besasiri savaşta öldürülüyor. Cevap: Tuğrul halifeyi ordusuyla geri getirdi, ama akıllarda kalan bu saygı yürüyüşü oldu. Not: Kaynaklarda binek bazen katır, bazen at diye geçtiği için anlatımda \"binek\" denildi. Yular sahnesinin ayrıntısı \"kaynaklara göre\" diye verildi."
+  }
+ },
+ "hamza-musluman-olusu": {
+  "id": "hamza-musluman-olusu",
+  "title": "Hz. Hamza'nın Müslüman Oluşu",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Mekke'nin en güçlü avcısı, bir hakaret haberi yüzünden nasıl Müslüman oldu? Ebu Cehil, Safa yakınında Peygamber Efendimiz'e ağır sözler söyler ve eziyet eder; Efendimiz cevap vermez. Bunu gören bir cariye, akşam avdan dönen Hz. Hamza'nın yolunu kesip olanı anlatır. Hamza evine gitmeden Kâbe'ye yürür, Kureyş büyüklerinin arasındaki Ebu Cehil'in başına yayıyla vurur ve 'Ben de onun dinindeyim, gücün yetiyorsa karşılık ver' der. Ebu Cehil, ayağa kalkan kabilesini 'Yeğenine ağır sözler söyledim' diyerek durdurur. Rivayete göre Hamza o gece Kâbe'de dua eder; sabah Peygamber Efendimiz'in yanına gider ve kalbi huzur bulur. Mekke'nin en yiğit adamı Müslümanların safına geçince Kureyş onlara eskisi kadar rahat dokunamaz."
+  }
+ },
+ "yavuz-caldiran": {
+  "id": "yavuz-caldiran",
+  "title": "Yavuz ve Çaldıran Ovası",
+  "parts": 1,
+  "done": 0,
   "summaries": {}
  }
 }

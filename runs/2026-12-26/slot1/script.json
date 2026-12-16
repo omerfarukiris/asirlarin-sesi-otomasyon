@@ -1,0 +1,214 @@
+{
+ "title": "SULTAN YAYA YÜRÜDÜ",
+ "badge": "",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "karli_mavi",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] On birinci yüzyıl. Bağdat'ın kapısında soğuk bir kış sabahı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, cold winter morning outside the brick gates of medieval Baghdad, 11th century. A Seljuk sultan in a fur-trimmed blue kaftan and tall felt cap, seen from behind, face not visible, walks on foot holding the bridle of a white mount. On the mount sits the Abbasid caliph in plain black robes and black turban, seen from behind, face not visible. Behind them a long line of mounted Seljuk riders, faces not visible, plain black and blue banners without any writing. Frost on the road, pale blue and snow-white palette, soft golden sunrise touching the gate towers, low camera angle from behind, rich details: the bridle in the hand, the horse's hooves, the gate arch, the banners, the distant domes.",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist",
+    "snow"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in from behind, light snow drifting, banners softly moving in the wind, mist rolling along the ground, the figures walk slowly forward without turning, no faces visible, no new people, no text."
+  },
+  {
+   "narration": "Bağdat, Dicle'nin kıyısında soğuk bir kışa uyanıyor. Burada Abbasi halifesi Kaim yaşıyor. Adı büyük, gücü ise kalmamış. Peki doğunun en güçlü sultanı bu şehirde neden yaya yürüyecek?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide view of medieval Abbasid Baghdad on the Tigris river at winter dawn, round brick city walls, a caliph's palace with a green dome and arched courtyards, small boats on the cold river, palm trees dusted with frost, thin smoke from chimneys, pale icy blue sky with soft amber light on the domes, karli mavi palette of blues and whites, high wide-angle view, no text, no people faces visible.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selçuklu Sultanı Tuğrul Bey, birkaç yıl önce halifenin çağrısıyla şehre gelmiş. O günden beri halifenin koruyucusu o. Şimdi ise çok uzakta.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Doğuda kardeşi İbrahim Yınal ona isyan etmiş. Tuğrul ordusunu alıp kardeşinin peşine düşüyor. Bağdat korumasız kalıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a Seljuk army camp on a snowy Iranian plateau at dusk, round felt tents, horses with blankets, campfires glowing. In the foreground a Seljuk sultan in a fur-trimmed kaftan stands seen from behind, face not visible, holding a folded letter with a wax seal, looking toward distant snowy mountains. Plain blue banners without any writing, cold blue and white palette with warm orange campfire light, medium-wide shot, rich details: the sealed letter, the banners, the horses, the tents.",
+   "motion": "drift",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "snow",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Bu boşluğu bekleyen biri var. İsyancı bir komutan: Besasiri. Askerleriyle şehre giriyor. Camilerde hutbe artık Abbasi halifesi adına okunmuyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, night in medieval Baghdad, armed riders with torches entering through a massive brick city gate, seen from behind, faces not visible, their commander on a dark horse in front, also seen from behind. Frightened townspeople watching from distant doorways, faces in shadow, women fully covered. Cold deep blue night with flickering orange torchlight on wet stones, a mosque dome in the background, tense atmosphere, low angle, no text, no writing on banners.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halife Kaim sarayından çıkarılıyor. Fırat kıyısındaki küçük Âne kasabasına gönderiliyor. Bağdat'ın halifesi artık bir sürgün.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sürgündeki halife Tuğrul'a bir mektup yolluyor. Yardım istiyor. Tuğrul mektubu okuyor. Ama önce kardeşinin isyanını bastırıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.6
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Sonra ordusuyla Irak'a yürüyor. Besasiri bu ordunun karşısında durmuyor. Savaşmadan Bağdat'tan çekiliyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.7,
+    0.35
+   ],
+   "fx": [
+    "snow",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tuğrul, halifeyi Âne'den getirtiyor. İki adam şehrin kapısında buluşuyor. [pause] Ve Tuğrul atından iniyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halifenin bineğinin yularını eline alıyor. Kaynaklara göre onu sarayın kapısına kadar yaya götürüyor. Ordu arkalarından sessizce geliyor. Herkes görüyor: Sultan, halifenin önünde yürüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.62
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir yıllık sürgünden sonra halife sarayına dönüyor. Kısa süre sonra Selçuklu birlikleri Besasiri'ye yetişiyor. Besasiri savaşta ölüyor, isyan bitiyor. Tuğrul halifeyi ordusuyla geri getirdi. Ama akıllarda kalan, o yaya yürüyüş oldu. Sen Tuğrul'un yerinde olsan atından iner miydin? Yorumlara yaz.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.62,
+    0.38
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Doğunun en güçlü sultanı neden bir başkasının bineğini yaya çekti?\n\nBesasiri'nin isyanıyla Bağdat'tan çıkarılan Abbasi halifesi Kaim (Kāim-Biemrillâh), Fırat kıyısındaki Âne'ye sürgün edildi. Selçuklu Sultanı Tuğrul Bey önce kardeşi İbrahim Yınal'ın isyanını bastırdı, sonra Irak'a yürüdü. Besasiri savaşmadan çekildi, kısa süre sonra da savaşta öldü. Tuğrul, halifeyi şehrine geri getirirken atından indi ve onun bineğinin yularını tuttu.\n\n💬 Sen Tuğrul'un yerinde olsan atından iner miydin? Yorumlara yaz.\n\nSeri: Tuğrul Bey Halifenin Atını Çekti — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#TuğrulBey #Selçuklu #Bağdat #İslamTarihi #TürkTarihi #Abbasiler #Tarih #AsırlarınSesi",
+ "sources": [
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, h. 450–451 yılları",
+  "TDV İslâm Ansiklopedisi, \"Tuğrul Bey\" maddesi (Besâsîrî'nin Kûfe yakınında öldürülmesi)",
+  "TDV İslâm Ansiklopedisi, \"Besâsîrî\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Kāim-Biemrillâh\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Gāşiye\" maddesi (Ocak 1060, Bâbünnûbî kapısında Tuğrul'un halifenin bineğinin dizginini tutup yaya yürümesi)"
+ ],
+ "summary": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Tuğrul, kardeşi İbrahim Yınal'ın isyanıyla uğraşırken isyancı komutan Besasiri Bağdat'ı alıyor. Halife Kaim Âne'ye sürgün ediliyor ve Tuğrul'dan yardım istiyor. Tuğrul önce kardeşinin isyanını bastırıyor, sonra Irak'a yürüyor; Besasiri savaşmadan çekiliyor. Tuğrul halifeyi şehrin kapısında karşılıyor, atından iniyor ve kaynaklara göre bineğin yularını tutarak onu sarayına kadar yaya götürüyor. Halife bir yıllık sürgünden sonra dönüyor, Besasiri savaşta öldürülüyor. Cevap: Tuğrul halifeyi ordusuyla geri getirdi, ama akıllarda kalan bu saygı yürüyüşü oldu. Not: Kaynaklarda binek bazen katır, bazen at diye geçtiği için anlatımda \"binek\" denildi. Yular sahnesinin ayrıntısı \"kaynaklara göre\" diye verildi.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 1: anlatım videonun sonunu (yaya yürüyüşü) başta gösteriyordu; 'sonu başta gösterip geri dönme yok' ve 'sakin giriş' kuralı için zaman-yer görüntüsüyle açılan bir cümleye çevrildi. Sultanın yürüyüşü merak cümlesi olarak sahne 2'ye taşındı.",
+   "Sahne 2: 'On birinci yüzyıl' tekrarı çıkarıldı (artık sahne 1'de). Girişin sonuna somut bir merak cümlesi eklendi.",
+   "Sahne 9: 'şehrin dışında buluşuyor' yerine 'şehrin kapısında' yazıldı. TDV'ye göre Tuğrul halifeyi Bâbünnûbî kapısında karşıladı.",
+   "Sahne 11: Besasiri yakalanmadı, Kûfe yakınında yenilip öldürüldü (TDV, Tuğrul Bey ve Besâsîrî maddeleri). Cümle buna göre düzeltildi.",
+   "Sahne 11: 'İslam'ın koruyucusu olarak anılmasını o yaya yürüyüş sağladı' cümlesi tartışmalı bir yorumu kesin gerçek gibi veriyordu; 'akıllarda kalan o yaya yürüyüş oldu' diye yumuşatıldı.",
+   "Caption: 'savaşta öldü' bilgisi eklendi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/besasiri",
+   "https://islamansiklopedisi.org.tr/kaim-biemrillah",
+   "https://islamansiklopedisi.org.tr/tugrul-bey",
+   "https://islamansiklopedisi.org.tr/gasiye"
+  ]
+ },
+ "_plan_key": "tugrul-halife-bagdat-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

@@ -1065,3 +1065,12 @@ RuntimeError: senarist failed:
 2026-12-17 01:54:08 canlı resim: 11 sahne, 0 kervan/gemi
 2026-12-17 02:13:22 otomatik onay: 2026-12-19-1
 2026-12-17 02:13:23 sent for approval: 2026-12-19-1
+2026-12-17 02:17:27 flow edit: İlk cümle ('İki ordu eli boş döndü.') öznesi belirsiz; hangi ordu, hangi şehir olduğu ilk saniyede anlaşılmıyor. Somut kancaya çevrildi: 'Bu surlar iki Osmanlı ordusunu geri çevirdi.'; 1. ve 2. sahne aynı bilgiyi ('iki ordu geri döndü') art arda tekrarlıyor. 2. sahne yalnız bağlamı veriyor: şehrin n
+2026-12-17 02:18:58 bank: voiced 2026-12-24 slot1 (IV. Murad ve Bağdat 1/1)
+2026-12-17 02:20:16 planned 46 slots from 2026-12-25
+2026-12-17 02:22:00 flow edit: Zaman geri dönüyordu: 1. sahne sancağı (sonucu) gösteriyor, 2. sahne 'Bu sabah son hücum yapılıyor' diyerek geri dönüyordu. 2. sahne artık şafakta surların aşıldığını anlatıyor, zaman tek yöne akıyor.; 'Son hücum yapılıyor' cümlesi edilgen ve yazı diliydi; kısa ve canlı cümleye çevrildi.; 'Rivayete 
+2026-12-17 02:23:16 bank: voiced 2026-12-25 slot1 (Fatih'in İstanbul'a Girdiği Gün 1/1)
+2026-12-17 02:25:11 flow edit: Ses etiketi 5 taneydi ([calm], [tense], [excited], [pause], [calm]); sınır 4. Son sahnedeki [calm] çıkarıldı.; 7. sahnedeki 'Çünkü arkasını boş bırakırsa Bağdat'ı tutamaz' cümlesi planda olmayan bir çıkarım. Yeni bilgi sayıldığı için çıkarıldı. Sebep eksik: Tuğrul'un neden önce kardeşinin isyanını b
+2026-12-17 02:27:00 bank: voiced 2026-12-26 slot1 (Tuğrul Bey Halifenin Atını Çekti 1/1)
+2026-12-17 02:29:22 flow edit: Ses etiketi sayısı 8; en fazla 4 olmalı. [calm], [tense], [defiant] ve [calm] kaldı; [pause], [firm], [excited] ve ikinci [calm] çıkarıldı.; İlk cümle 'Bir hakaret…' soyut kalıyordu. Plandaki en somut unsurla kuruldu: 'Tek bir haber…'. Yeni bilgi eklenmedi.; 2. sahnede Hamza 'Şehrin dışında bir avcı
+2026-12-17 02:31:07 bank: voiced 2026-12-27 slot1 (Hz. Hamza'nın Müslüman Oluşu 1/1)

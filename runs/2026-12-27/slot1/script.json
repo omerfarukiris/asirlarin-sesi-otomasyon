@@ -1,0 +1,213 @@
+{
+ "title": "BİR CÜMLE YETTİ",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "soru",
+ "structure": "az_bilinen_detay",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Mekke, İslam'ın ilk yılları. Müslümanlar az, baskı her gün ağırlaşıyor. O gün tek bir haber, Mekke'nin en güçlü avcısını değiştirecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration. Late afternoon over the rocky desert valley outside ancient Mecca, 7th century. A tall powerful hunter on horseback rides toward the city, seen from behind, face not visible, a large wooden hunting bow slung over his shoulder, a red-brown cloak moving in the wind, a quiver of arrows at his side. Far ahead, the small cube of the Kaaba with a plain simple structure among low mud-brick houses, no minarets, no domes. By the dusty roadside in the middle distance, a fully veiled woman in dark robes waits, seen from behind. Harsh golden desert sunlight, ochre, sand and burnt orange palette, long shadows, dust in the air, wide cinematic angle. No text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push forward over the desert road. The rider's cloak and the horse's mane move softly in the warm wind, fine dust drifts across the ground, heat haze shimmers over the distant city. The rider keeps facing away from the camera, no face turns, no new people appear. No text, no dialogue, no music."
+  },
+  {
+   "narration": "Şehrin dışından, yayı omzunda bir avcı dönüyor: Hz. Hamza. Peygamber Efendimiz'in amcası, Kureyş'in en güçlü yiğitlerinden. Henüz Müslüman değil. Her akşam avdan gelince önce Kâbe'yi tavaf eder, sonra evine gider.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O gün Safa tepesinin yakınında İslam'ın en sert düşmanı Ebu Cehil var. Peygamber Efendimiz'e ağır sözler söylüyor, ona eziyet ediyor. Efendimiz tek kelime cevap vermiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration. The bare rocky slope of Safa hill in ancient Mecca at harsh midday, completely empty of people, scattered stones and a dusty path climbing upward, a single fallen palm-leaf basket on the ground. In the far distance below, the small plain cube of the Kaaba among low mud-brick houses, no minarets, no domes. Heavy silent atmosphere, bleached sky, ochre, sand and pale gold palette, strong shadows of rocks, low wide angle looking up the empty slope. No people, no figures, no silhouettes, no text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bunu bir cariye uzaktan görüyor. Akşam Hamza yaklaşınca yolunu kesiyor. Yeğenine yapılanları bir bir anlatıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.62
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Hamza susuyor. Evine de gitmiyor. Yayı elinde, doğruca Kâbe'ye yürüyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kâbe'nin gölgesinde Kureyş'in büyükleri oturuyor. Ebu Cehil de aralarında. Hamza kalabalığı yarıp karşısına dikiliyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration. The courtyard around the plain ancient Kaaba in Mecca at late afternoon, simple stone cube with dark cloth, no minarets, no domes, no arcades. In its long shadow, a circle of Quraysh elders in rich robes and turbans sit on mats, shown small and distant, faces not visible. In the foreground a tall powerful man stands over them, seen from behind, face not visible, gripping a large wooden hunting bow, cloak tense, shoulders broad. Dramatic golden side light, ochre, sand and burnt orange palette, dust in the air, low angle from behind the standing man. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yayını kaldırıyor, Ebu Cehil'in başına indiriyor. Sonra herkesin duyacağı sesle haykırıyor: [defiant] “Sen ona söverken ben de onun dinindeyim! Gücün yetiyorsa bana karşılık ver!”",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebu Cehil'in kabilesinden adamlar ayağa fırlıyor. Ebu Cehil onları durduruyor: “Bırakın onu. Yeğenine ağır sözler söyledim.”",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.62
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Rivayete göre o gece Hamza uyuyamıyor. Öfkeyle söylediği söz aklından çıkmıyor. Kâbe'ye gelip kalbine doğruyu göstermesi için Allah'a dua ediyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration. Night in ancient Mecca, the plain Kaaba under a deep starry sky, no minarets, no domes. A single tall man sits alone near the Kaaba wall, seen from behind, face not visible, his hunting bow resting on the ground beside him, head slightly bowed in quiet prayer. A small oil lamp glows warmly on a stone nearby. Silent empty courtyard, deep indigo sky with warm amber lamplight, soft ochre stone, calm contemplative mood, wide angle from behind. No text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.66
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gün ağarınca Peygamber Efendimiz'in yanına gidiyor. Onu dinliyor, kalbi huzur buluyor. Artık öfkeyle değil, inanarak Müslüman.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.58,
+    0.64
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.62,
+     0.66
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kureyş Müslümanlara artık eskisi kadar rahat dokunamıyor. Çünkü Mekke'nin en yiğit adamı onların safında. Bir cariyenin tek cümlesi, Mekke'nin dengesini değiştirdi. Sen Hamza'nın yerinde olsan ne yapardın? Yorumlara yaz.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir cariyenin tek cümlesi, Mekke'nin en güçlü avcısını nasıl değiştirdi?\nHz. Hamza (r.a.) avdan döndüğünde yeğeni Peygamber Efendimiz'e (s.a.v.) yapılan hakareti öğrendi. Evine gitmeden Kâbe'ye yürüdü, Ebu Cehil'in karşısına dikildi ve Müslüman olduğunu herkesin önünde ilan etti. Onun Müslüman olmasından sonra Kureyş Müslümanlara eskisi gibi rahat dokunamadı.\n💬 Sen Hamza'nın yerinde olsan ne yapardın? Yorumlara yaz.\nSeri: Hz. Hamza'nın Müslüman Oluşu — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#HzHamza #Sahabe #AsrıSaadet #İslamTarihi #Mekke #Siyer #AsırlarınSesi",
+ "sources": [
+  "İbn İshak / İbn Hişam, es-Sîretü'n-Nebeviyye — Hz. Hamza'nın Müslüman oluşu (Abdullah b. Cüd'an'ın cariyesinin haberi, avdan dönünce tavaf âdeti, yayla vuruş, 'Ona söver misin, ben de onun dinindeyim… gücün yetiyorsa bana karşılık ver' sözü, Benî Mahzum'un kalkması ve Ebu Cehil'in 'Bırakın onu, yeğenine çok çirkin sözler söyledim' cevabı; Kureyş'in bazı eziyetlerden vazgeçmesi)",
+  "TDV İslâm Ansiklopedisi, 'Hamza b. Abdülmuttalib' maddesi",
+  "O geceki tereddüt ve dua sahnesi: siyer kaynaklarında rivayet olarak geçer",
+  "https://en.wikipedia.org/wiki/Hamza_ibn_Abd_al-Muttalib"
+ ],
+ "summary": "Ana soru: Mekke'nin en güçlü avcısı, bir hakaret haberi yüzünden nasıl Müslüman oldu? Ebu Cehil, Safa yakınında Peygamber Efendimiz'e ağır sözler söyler ve eziyet eder; Efendimiz cevap vermez. Bunu gören bir cariye, akşam avdan dönen Hz. Hamza'nın yolunu kesip olanı anlatır. Hamza evine gitmeden Kâbe'ye yürür, Kureyş büyüklerinin arasındaki Ebu Cehil'in başına yayıyla vurur ve 'Ben de onun dinindeyim, gücün yetiyorsa karşılık ver' der. Ebu Cehil, ayağa kalkan kabilesini 'Yeğenine ağır sözler söyledim' diyerek durdurur. Rivayete göre Hamza o gece Kâbe'de dua eder; sabah Peygamber Efendimiz'in yanına gider ve kalbi huzur bulur. Mekke'nin en yiğit adamı Müslümanların safına geçince Kureyş onlara eskisi kadar rahat dokunamaz.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: kural gereği ilk cümle zamanı ve yeri veriyor ('Mekke, İslam'ın ilk yılları.'). 'Tek bir haber…' merak cümlesi girişin sonuna alındı ve sonucu baştan söylemesin diye geleceğe çevrildi ('değiştirecek').",
+   "11. sahne: İbn İshak'a göre Kureyş eziyetlerin yalnızca bir kısmını bıraktı. 'artık eskisi gibi dokunamıyor' sözü 'artık eskisi kadar rahat dokunamıyor' diye yumuşatıldı.",
+   "Diğer bilgiler İbn İshak / İbn Hişam rivayetiyle uyumlu, değiştirilmedi: Safa yakınında hakaret, Abdullah b. Cüd'an'ın cariyesinin haber vermesi, avdan dönünce tavaf âdeti, yayla vuruş, Hamza'nın sözü, Benî Mahzum'un ayağa kalkması ve Ebu Cehil'in 'Bırakın onu' cevabı. O geceki tereddüt ve dua 'Rivayete göre' ile verilmiş (bölümde tek kez).",
+   "Kutsal kişi kontrolü tamam: Peygamber Efendimiz hiçbir görselde yok, Hz. Hamza ve kalabalık hep arkadan ve yüzsüz çizilmiş, cariye tam örtülü ve arkadan görünüyor. Yeni resim 4, veo tek sahnede (1. sahne), sahne 11, isim sınırı aşılmıyor, kelime ~215."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamza_ibn_Abd_al-Muttalib",
+   "İbn İshak / İbn Hişam, es-Sîretü'n-Nebeviyye (Hz. Hamza'nın İslâm'a girişi)"
+  ]
+ },
+ "_plan_key": "hamza-musluman-olusu-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
