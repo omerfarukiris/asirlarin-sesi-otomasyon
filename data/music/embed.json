@@ -2033,5 +2033,45 @@
    ],
    "neden": "Geleneksel Türk/Arap makam ve tasavvuf müziği yapısında; ud, ney, kanun ve ritim çalgıları hâkimdir."
   }
+ },
+ {
+  "audio_id": "u-bu-sehir-girdap-gulum-fon-muzigi",
+  "title": "Bu şehir girdap gülüm fon müziği",
+  "mood": "huzun",
+  "heard": "Ud ve akustik gitar solo ile başlayan, ritim ve hüzünlü kadın/erkek vokal eklenen Doğu tınılı parça",
+  "starts": [
+   0,
+   20,
+   41,
+   60
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 41,
+    "tur": "enstrümantal",
+    "not": "Yavaş ud ve gitar taksimi, hüzünlü ve mistik hava"
+   },
+   {
+    "bas": 41,
+    "bit": 104,
+    "tur": "enstrümantal",
+    "not": "Orta tempolu def/perküsyonsal ritim eşliğinde enstrümantal melodi"
+   },
+   {
+    "bas": 104,
+    "bit": 146,
+    "tur": "sözlü kıta",
+    "not": "Vokal girişi ('Eleley yandım, ve ben de yandım...')"
+   }
+  ],
+  "length": 146,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": false,
+  "blocked": {
+   "by": "otomatik",
+   "why": "sözlü parça (Sünni Türkçe/Arapça ilahi değil): türkçe"
+  }
  }
 ]
