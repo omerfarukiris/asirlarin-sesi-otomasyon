@@ -1056,8 +1056,5 @@ RuntimeError: senarist failed:
 2026-12-16 19:00:48 published 2026-12-12-1p2 -> https://www.instagram.com/reel/DhA5wAhq9XO/
 2026-12-16 19:01:11 bekçi bitti: 2026-12-16 19:00 (yayınlandı)
 2026-12-16 19:01:15 bekçi kuruldu: 2026-12-17 19:00
-2026-12-16 20:23:37 publish slot1: nothing approved
-2026-12-16 20:23:37 publish slot2: nothing approved
-2026-12-16 20:24:00 facebook 2026-12-12-1 -> 4591179727822890
-2026-12-16 20:24:16 facebook 2026-12-12-1p2 -> 1220646890404341
-2026-12-16 23:50:23 analytics: 31 videos
+2026-12-16 19:02:36 bekçi başladı: 2026-12-17 19:00
+2026-12-17 00:12:38 bekçi devretti: 2026-12-17 19:00
