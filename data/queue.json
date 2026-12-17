@@ -4784,7 +4784,7 @@
    "embedded": true
   },
   "sfx": null,
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 125.4,
@@ -4826,7 +4826,22 @@
   "tg_message_id": 263,
   "approved_at": "2026-12-14T23:37:54.777465+03:00",
   "publish_tries": 5,
-  "retry_after": "2099-01-01T00:00"
+  "media_id": "18142626049742107",
+  "permalink": "https://www.instagram.com/reel/DhDvc4OAZ0Z/",
+  "published_at": "2026-12-17T20:45:45.376864+03:00",
+  "ig_parcalar": [
+   {
+    "media_id": "18142626049742107",
+    "permalink": "https://www.instagram.com/reel/DhDvc4OAZ0Z/",
+    "timestamp": "2026-12-17T17:43:51+0000"
+   },
+   {
+    "media_id": "18121218305037632",
+    "permalink": "https://www.instagram.com/reel/DhDvnQOg0Bb/",
+    "timestamp": "2026-12-17T17:45:18+0000"
+   }
+  ],
+  "not_": "Instagram ~105 sn üstünü API'de işlemedi; 57. sn'den ikiye bölünüp 1/2 ve 2/2 olarak yayınlandı (17 Ara 2026)"
  },
  {
   "id": "2026-12-18-1",
