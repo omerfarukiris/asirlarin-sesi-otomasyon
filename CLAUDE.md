@@ -207,3 +207,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - Mevcut iki sözlü parça (Saad Bagdade, Seyyid Ahmed Rifai zikri) dinletildi: ikisi de Rifai methiyesi, Sünni, sorun yok.
   - **Telifli ilahi eklenmez (15 Ara 2026 gece, kullanıcı: "telifli şarkıları ekleme, Shorts videolarına telifsiz ilahiler olsun"):** YouTube'dan ilahi indirme listesi iptal edildi (`~/Codex/mp3download/baglantilar.ilahi-iptal.txt`, eski liste geri kondu).
   - Bunun yerine `data/music/youtube.json`'a Pixabay'den 6 telifsiz parça eklendi (71 aday Gemini'ye dinletildi; Content ID kayıtlılar, gitar/synth/pop, İngilizce/Urduca, Hristiyan havası ve Şii unsurlu olanlar elendi): Rüzgarların Dansı, Turkish Drama Epic 01, Turkish Maqam Soundscape (huzun), Rumi – The Trance Within (huzur), Background Nasheed 60, Allahu Akbar – Takbeer (destan; sözlü tek parça, `ilahi: true`, 2 dB kısık). Kütüphane 12 parça; asıl dosyalar `~/Claude/shorts/music_youtube/`.
+
+## Instagram 105 sn sınırı (17 Ara 2026)
+- 17 Ara 19:00 videosu (Hz. Ömer'in Müslüman Oluşu, 125 sn) hiçbir yolla yüklenemedi: Meta API'si ~105 sn üstü Reels'i ~30 sn içinde işleyemeyip düşürüyor (bulut, Mac, 3,6 MB hafif kopya, Facebook'tan bağlantı, GitHub bağlantısı denendi). 60–105 sn geçiyor.
+- Kullanıcı onayıyla o video 57. sn'den ikiye bölünüp 1/2, 2/2 olarak ~20:45'te yayınlandı (kayıtta `ig_parcalar`).
+- Kod: `_publish_item` → 110 sn üstü doğrudan, 95–110 sn normal yükleme düşerse `_parcali_yayin` (ortaya en yakın cümle sonundan keser, 2. bölüme "2. BÖLÜM / 2" kapağı, açıklamalar 1/2 – 2/2). Yayınlanmış parça tekrar gönderilmez. YouTube/Facebook bütün videoyu alır.
+- Senaryolar artık 150–190 kelime, ~75–100 sn. Kapakta Türkçe büyük harf düzeltildi (`cover._tr_ust`: ÖMER'İN).

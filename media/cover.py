@@ -15,6 +15,11 @@ W, H = 1080, 1920
 SAFE_TOP, SAFE_BOT = 240, 1680
 
 
+def _tr_ust(s):
+    """Turkish capitals: i → İ, ı → I (str.upper() makes ÖMER'IN out of Ömer'in, 17 Dec 2026)."""
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
 def _font(size):
     return ImageFont.truetype(HEAD_FONT_PATH, size)
 
@@ -66,8 +71,8 @@ def make_cover(video: Path, out: Path, series_title: str, part=None, parts=None,
     d = ImageDraw.Draw(im)
 
     # title block anchored to the bottom of the safe band
-    ft, lines = _wrap(series_title.upper(), 118, 960)
-    fs, sub = _wrap(subtitle.upper(), 52, 940, 2) if subtitle else (None, [])
+    ft, lines = _wrap(_tr_ust(series_title), 118, 960)
+    fs, sub = _wrap(_tr_ust(subtitle), 52, 940, 2) if subtitle else (None, [])
     gap = 14
     block = len(lines) * (ft.size + gap) + (len(sub) * (fs.size + 10) + 30 if sub else 0)
     y = SAFE_BOT - 40 - block

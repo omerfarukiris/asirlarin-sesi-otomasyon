@@ -15,7 +15,7 @@ Kullanıcı: "Tek videolu haftayı deneyelim, ama bazı şeyleri atlamayalım; o
 - Her gün **tek video**: `parts: 1`, `part: 1`, slot `"1"`. Yeni çok bölümlü seri planlama.
 - Her video **bir olayı başından sonuna** anlatır. Bir hayatı, bir savaşın tamamını ya da bir saltanatı değil. Büyük konuyu olaylara ayır, en güçlü olayı seç; aynı kişinin başka olayı başka bir gün ayrı video olur (her biri tek başına anlaşılır, "devamı" denmez).
 - **Hiçbir halkayı atlama.** `beats` olayın bütün halkalarını sırayla yazar (5–9 halka): kim, neden yola çıkıyor, yolda kim ne söylüyor, kararı ne değiştiriyor, orada kim nasıl karşılıyor, nasıl bitiyor. Yan kişinin tepkisi olayı değiştiriyorsa zincirde kalır.
-- Seçim ölçüsü: içinde bir **dönüş** (beklenenin tersi) olan, 75–115 saniyede eksiksiz anlatılabilen olay. Sığmıyorsa halka atma; daha dar bir olay seç.
+- Seçim ölçüsü: içinde bir **dönüş** (beklenenin tersi) olan, 75–100 saniyede eksiksiz (Instagram 105 sn üstünü API ile kabul etmiyor, 17 Ara 2026) anlatılabilen olay. Sığmıyorsa halka atma; daha dar bir olay seç.
 - Örnek zincir (Hz. Ömer'in Müslüman oluşu): kılıcını kuşanıp yola çıkıyor → yolda Nuaym'la karşılaşıyor → "önce kendi ailene bak, kız kardeşin ve enişten Müslüman oldu" → kız kardeşinin evine dönüyor, içeride Kur'an okunuyor → vuruyor, kanı görünce duruluyor → Tâhâ suresinden okuyor, kalbi değişiyor → Erkam'ın evine gidiyor → kapıdakiler kılıcı görünce çekiniyor, Hz. Hamza'nın tepkisi → Müslüman oluyor, evde tekbir sesi.
 
 ## Kurallar

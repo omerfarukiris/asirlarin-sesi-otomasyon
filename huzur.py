@@ -947,6 +947,8 @@ def on_yukle(item_id):
         code, _ = instagram.status(pend["id"])
         if code in ("FINISHED", "IN_PROGRESS"):
             return code
+    if float((item.get("checks") or {}).get("duration") or 0) > IG_MAX_SN:
+        return "UZUN"   # split into parts at the publish minute (_parcali_yayin)
     m = item.get("music") or {}
     src = local_video(item)
     cid = instagram.start_container(src, item["caption"], audio_id=None if m.get("embedded") else m.get("audio_id"),
@@ -1244,9 +1246,21 @@ def _publish_item(q, item):
             from media import mix as _mix
             if want and abs(_mix.duration(src) - want) > 2:  # never post a cut-off video
                 raise RuntimeError(f"video eksik görünüyor: {_mix.duration(src):.1f}/{want:.1f} sn")
-            cid = instagram.start_container(src, item["caption"],
-                                            audio_id=None if m.get("embedded") else m.get("audio_id"),
-                                            thumb_offset=item.get("cover_ms"))
+            if _mix.duration(src) > IG_MAX_SN:
+                res = _parcali_yayin(q, item, src)
+                item["publish_tries"] = 0
+                return _yayinlandi(q, item, res)
+            try:
+                cid = instagram.start_container(src, item["caption"],
+                                                audio_id=None if m.get("embedded") else m.get("audio_id"),
+                                                thumb_offset=item.get("cover_ms"))
+            except Exception as e:  # noqa: BLE001
+                if _mix.duration(src) <= IG_BOL_SN:
+                    raise
+                log(f"publish: {item['id']} tek parça yüklenemedi ({redact(str(e))[:120]}); ikiye bölünüyor")
+                res = _parcali_yayin(q, item, src)
+                item["publish_tries"] = 0
+                return _yayinlandi(q, item, res)
             pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
             save_json(QUEUE, q)
             code = None
@@ -1281,14 +1295,86 @@ def _publish_item(q, item):
         save_json(QUEUE, q)
         log(f"publish failed (try {tries}): {e}")
         return
+    _yayinlandi(q, item, res)
+
+
+def _yayinlandi(q, item, res):
     if item.get("video_asset") and not youtube_hazir():  # with YouTube on, the copy is kept for the upload
         asset_del(item["video_asset"])
     item.update(state="published", media_id=res["media_id"], permalink=res["permalink"],
                 published_at=now().isoformat())
     save_json(QUEUE, q)
     record_history(item)
-    notify(f"✅ Yayında: <b>{item['title']}</b>\n{res['permalink']}")
+    linkler = "\n".join(p["permalink"] for p in item.get("ig_parcalar") or []) or res["permalink"]
+    notify(f"✅ Yayında: <b>{item['title']}</b>\n{linkler}")
     log(f"published {item['id']} -> {res['permalink']}")
+
+
+# 17 Dec 2026: Meta's API drops every Reel longer than ~105 s (rupload, lighter copies and link fetch all
+# failed for the 125 s Hz. Ömer video; 60-105 s pass). A longer video goes out as "1/2" and "2/2", cut at the
+# sentence end nearest the middle; part 2 gets its own cover. YouTube/Facebook still get the whole video.
+IG_MAX_SN = 110       # longer: split at once; 95-110 s: split only if the normal upload fails
+IG_BOL_SN = 95
+
+
+def _kesim_noktasi(item, sure):
+    run = RUNS / item["date"] / f"slot{item['slot']}"
+    w = (load_json(run / "voice.json", {}) or {}).get("words") or []
+    adaylar = [((a["e"] + b["s"]) / 2, abs((a["e"] + b["s"]) / 2 - sure / 2))
+               for a, b in zip(w, w[1:]) if a["w"].rstrip()[-1:] in '.!?"”…' and 25 < a["e"] < sure - 25]
+    if adaylar:
+        return min(adaylar, key=lambda x: x[1])[0]
+    return sure / 2
+
+
+def _parcali_yayin(q, item, src):
+    """Publish a too-long video as two Reels; parts already out are never posted again."""
+    import subprocess
+    from media import cover, mix as _mix
+    from publish import instagram
+    sure = _mix.duration(src)
+    kes = item.get("ig_kesim") or round(_kesim_noktasi(item, sure), 2)
+    item["ig_kesim"] = kes
+    item.setdefault("ig_parcalar", [])
+    save_json(QUEUE, q)
+    klasor = Path(src).parent / "bol"
+    klasor.mkdir(exist_ok=True)
+    baslik = re.sub(r"\s*\d+/\d+\s*$", "", item["title"]).strip()
+    cap = item["caption"]
+    ust, alt = (cap.split("\n\n", 1) + [""])[:2]
+    for no in (1, 2):
+        if len(item["ig_parcalar"]) >= no:
+            continue
+        out = klasor / f"{item['id']}_p{no}.mp4"
+        zaman = ["-t", f"{kes}"] if no == 1 else ["-ss", f"{kes}"]
+        ses = "afade=t=out:st=%.2f:d=0.6" % (kes - 0.6) if no == 1 else "afade=t=in:st=0:d=0.3"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", *(zaman if no == 2 else []), "-i", str(src),
+                        *(zaman if no == 1 else []), "-af", ses, "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)],
+                       check=True)
+        if no == 2:
+            cover.stamp(out, cover.make_for(out, baslik, 2, 2))
+            metin = f"{baslik} — 2. bölüm\n\n" + alt
+        else:
+            metin = ust + "\n\n" + alt
+        metin = re.sub(r"Tek bölüm: *", f"{no}. bölüm / 2: ", metin)
+        if no == 1:
+            metin = metin.replace(f"1. bölüm / 2: {baslik}", f"1. bölüm / 2: {baslik} — devamı profilde")
+        cid = instagram.start_container(out, metin, thumb_offset=item.get("cover_ms") if no == 1 else cover.COVER_MS)
+        code = None
+        for _ in range(20):
+            time.sleep(30)
+            code, _ = instagram.status(cid)
+            if code != "IN_PROGRESS":
+                break
+        if code != "FINISHED":
+            raise RuntimeError(f"bölüm {no}: container {code}")
+        item["ig_parcalar"].append(instagram.publish(cid))
+        save_json(QUEUE, q)
+        log(f"published {item['id']} part {no}/2 -> {item['ig_parcalar'][-1]['permalink']}")
+        if no == 1:
+            time.sleep(20)
+    return item["ig_parcalar"][0]
 
 
 # ------------------------------------------------------------------ YouTube Shorts
