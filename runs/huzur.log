@@ -1279,3 +1279,11 @@ RuntimeError: senarist failed:
 2026-12-17 20:29:12 bekçi: 2026-12-17-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
 2026-12-17 20:29:13 publish slot1: nothing approved
 2026-12-17 20:32:16 bekçi bitti: 2026-12-17 19:00 (yayınlanacak onaylı video yoktu ya da olmadı)
+2026-12-17 20:34:24 ig: container 18090607280557701: uploading 7 MB (720p tier 0)
+2026-12-17 20:35:03 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 20:35:04 ig: container 18090607415557701: uploading 6 MB (720p tier 1)
+2026-12-17 20:35:42 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 20:35:43 ig: container 18090607463557701: uploading 4 MB (720p tier 2)
+2026-12-17 20:36:21 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 20:36:28 ig: container 18090607475557701: Instagram fetches the file from a temporary link
+2026-12-17 20:37:01 publish failed (try 5): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}] / link: file_url 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
