@@ -1065,3 +1065,10 @@ RuntimeError: senarist failed:
 2026-12-17 10:38:19 bekçi başladı: 2026-12-17 19:00
 2026-12-17 15:48:29 bekle devretti (2026-12-17-1)
 2026-12-17 15:49:52 bekçi başladı: 2026-12-17 19:00
+2026-12-17 18:11:03 ig: container 18090590783557701: uploading 7 MB (720p tier 0)
+2026-12-17 18:11:40 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:12:23 ig: container 18090590981557701: uploading 6 MB (720p tier 1)
+2026-12-17 18:13:01 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:13:40 ig: container 18090591053557701: uploading 4 MB (720p tier 2)
+2026-12-17 18:14:17 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:14:17 bekçi: 2026-12-17-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
