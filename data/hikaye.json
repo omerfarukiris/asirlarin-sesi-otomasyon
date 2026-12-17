@@ -6,12 +6,6 @@
   "not": "elle paylaşıldı",
   "deneme": 0
  },
- "2026-12-11-1": {
-  "deneme": 3,
-  "yukleniyor_at": null,
-  "guncel": "2026-12-15T09:39:50.692678+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned n"
- },
  "2026-12-10-2": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -20,6 +14,18 @@
   "hata": null,
   "at": "2026-12-13T21:57:01.352649+03:00"
  },
+ "2026-12-11-2": {
+  "deneme": 3,
+  "yukleniyor_at": null,
+  "guncel": "2026-12-15T13:49:07.870056+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned n"
+ },
+ "2026-12-11-1": {
+  "deneme": 3,
+  "yukleniyor_at": null,
+  "guncel": "2026-12-15T09:39:50.692678+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned n"
+ },
  "2026-12-12-2": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -27,11 +33,5 @@
   "media_id": "18104065523415887",
   "hata": null,
   "at": "2026-12-13T21:57:01.352649+03:00"
- },
- "2026-12-11-2": {
-  "deneme": 3,
-  "yukleniyor_at": null,
-  "guncel": "2026-12-15T13:49:07.870056+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned n"
  }
 }
