@@ -1193,3 +1193,4 @@ RuntimeError: senarist failed:
 2026-12-18 01:08:39 ig: story 18090629240557701: uploading 4 MB (tier 1)
 2026-12-18 01:09:16 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
 2026-12-18 01:09:30 ig: story 18090629252557701: uploading 3 MB (tier 2)
+2026-12-18 01:10:20 hikaye 2026-12-15-1 -> 18133354816890624
