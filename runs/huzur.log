@@ -1102,3 +1102,10 @@ RuntimeError: senarist failed:
 2026-12-17 18:41:28 ig: container 18090593630557701: uploading 4 MB (720p tier 2)
 2026-12-17 18:42:05 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-17 18:42:05 bekçi: 2026-12-17-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
+2026-12-17 18:47:09 ig: container 18090594335557701: uploading 7 MB (720p tier 0)
+2026-12-17 18:47:47 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:47:47 ig: container 18090594677557701: uploading 6 MB (720p tier 1)
+2026-12-17 18:48:25 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:48:25 ig: container 18090595109557701: uploading 4 MB (720p tier 2)
+2026-12-17 18:49:02 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-17 18:49:03 bekçi: 2026-12-17-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
