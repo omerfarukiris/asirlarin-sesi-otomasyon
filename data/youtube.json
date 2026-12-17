@@ -152,5 +152,12 @@
   "guncel": "2026-12-13T14:38:18.370550+03:00",
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.",
   "sonraki": "2026-12-13T15:08:18.370406+03:00"
+ },
+ "m:17979127230170414": {
+  "deneme": 1,
+  "yukleniyor_at": "2026-12-17T18:22:25.291054+03:00",
+  "seri": "yavuz-hadim",
+  "kuyruk_id": "2026-12-09-1p2",
+  "guncel": "2026-12-17T18:22:25.291180+03:00"
  }
 }
