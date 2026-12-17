@@ -4841,7 +4841,12 @@
     "timestamp": "2026-12-17T17:45:18+0000"
    }
   ],
-  "not_": "Instagram ~105 sn üstünü API'de işlemedi; 57. sn'den ikiye bölünüp 1/2 ve 2/2 olarak yayınlandı (17 Ara 2026)"
+  "not_": "Instagram ~105 sn üstünü API'de işlemedi; 57. sn'den ikiye bölünüp 1/2 ve 2/2 olarak yayınlandı (17 Ara 2026)",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-17T20:56:01.752681+03:00"
+  }
  },
  {
   "id": "2026-12-18-1",

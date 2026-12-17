@@ -1,16 +1,24 @@
 {
- "m:18122514764046980": {
-  "video_id": "qn91wdJf5lw",
-  "url": "https://youtube.com/shorts/qn91wdJf5lw",
-  "seri": "ukbe-okyanus",
-  "kuyruk_id": "2026-12-11-2",
-  "yuklendi_at": "2026-12-14T23:59:00+03:00",
-  "muzik": "yt-pixabay-397424",
-  "not_": "telifsiz yeniden yükleme",
-  "guncel": "2026-12-15T19:45:12.875257+03:00",
-  "deneme": 0
+ "2026-12-10-1": {
+  "deneme": 5,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-15T12:34:17.828841+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-15T13:04:17.828715+03:00"
  },
- "2026-12-07-1": {
+ "m:18351415525281218": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p2",
+  "guncel": "2026-12-15T19:40:59.787852+03:00",
+  "video_id": "DkufZtwiorE",
+  "url": "https://youtube.com/shorts/DkufZtwiorE",
+  "hata": null,
+  "yuklendi_at": "2026-12-15T19:40:59.787743+03:00"
+ },
+ "2026-12-06-2": {
   "deneme": 1,
   "yukleniyor_at": null,
   "eski": true,
@@ -19,6 +27,25 @@
   "url": "https://youtube.com/shorts/aCZ0drC1V84",
   "hata": null,
   "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "2026-12-09-2p2b": {
+  "deneme": 5,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-13T14:38:18.370550+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-13T15:08:18.370406+03:00"
+ },
+ "m:18127683526948557": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2b",
+  "guncel": "2026-12-15T19:40:44.820478+03:00",
+  "video_id": "eEulMIBJkJI",
+  "url": "https://youtube.com/shorts/eEulMIBJkJI",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
  },
  "m:18651120217007101": {
   "deneme": 1,
@@ -32,34 +59,17 @@
   "yuklendi_at": "2026-12-16T18:29:24.055047+03:00",
   "muzik": "yt-pixabay-532238"
  },
- "m:18127683526948557": {
+ "m:18183995278454040": {
   "deneme": 1,
   "yukleniyor_at": null,
-  "seri": "alparslan-malazgirt",
-  "kuyruk_id": "2026-12-07-2b",
-  "guncel": "2026-12-15T19:40:44.820478+03:00",
-  "video_id": "eEulMIBJkJI",
-  "url": "https://youtube.com/shorts/eEulMIBJkJI",
+  "seri": "yavuz-hadim",
+  "kuyruk_id": "2026-12-09-1",
+  "guncel": "2026-12-17T18:22:11.380162+03:00",
+  "video_id": "tcch9ygj67w",
+  "url": "https://youtube.com/shorts/tcch9ygj67w",
   "hata": null,
-  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
- },
- "2026-12-11-1p2": {
-  "deneme": 3,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-15T15:04:01.085872+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1p2', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-15T15:34:01.085760+03:00"
- },
- "2026-12-06-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:30.552017+03:00",
-  "video_id": "aCZ0drC1V84",
-  "url": "https://youtube.com/shorts/aCZ0drC1V84",
-  "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+  "yuklendi_at": "2026-12-17T18:22:11.380036+03:00",
+  "muzik": "yt-pixabay-592449"
  },
  "2026-12-05-1": {
   "deneme": 1,
@@ -71,21 +81,44 @@
   "hata": null,
   "yuklendi_at": "2026-12-12T13:39:03.142557+03:00"
  },
- "2026-12-09-2p2b": {
-  "deneme": 5,
+ "2026-12-11-1p2": {
+  "deneme": 3,
   "yukleniyor_at": null,
   "eski": false,
-  "guncel": "2026-12-13T14:38:18.370550+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-09-2p2b.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-09/slot2p2', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-13T15:08:18.370406+03:00"
+  "guncel": "2026-12-15T15:04:01.085872+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-15T15:34:01.085760+03:00"
  },
- "2026-12-10-1": {
-  "deneme": 5,
+ "2026-12-07-1": {
+  "deneme": 1,
   "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-15T12:34:17.828841+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-10-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-10/slot1p2', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-15T13:04:17.828715+03:00"
+  "eski": true,
+  "guncel": "2026-12-09T22:06:30.552017+03:00",
+  "video_id": "aCZ0drC1V84",
+  "url": "https://youtube.com/shorts/aCZ0drC1V84",
+  "hata": null,
+  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "m:17912179644333817": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p3",
+  "guncel": "2026-12-15T19:41:14.001945+03:00",
+  "video_id": "XmRhhfF60LQ",
+  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
+  "hata": null,
+  "yuklendi_at": "2026-12-15T19:41:14.001855+03:00"
+ },
+ "2026-12-07-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:16.029354+03:00",
+  "video_id": "DLpgSO1HXww",
+  "url": "https://youtube.com/shorts/DLpgSO1HXww",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
  },
  "m:18009529517794514": {
   "deneme": 1,
@@ -99,27 +132,6 @@
   "yuklendi_at": "2026-12-16T18:29:13.079815+03:00",
   "muzik": "yt-pixabay-532238"
  },
- "m:18351415525281218": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "alparslan-malazgirt",
-  "kuyruk_id": "2026-12-07-2p2",
-  "guncel": "2026-12-15T19:40:59.787852+03:00",
-  "video_id": "DkufZtwiorE",
-  "url": "https://youtube.com/shorts/DkufZtwiorE",
-  "hata": null,
-  "yuklendi_at": "2026-12-15T19:40:59.787743+03:00"
- },
- "2026-12-07-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:16.029354+03:00",
-  "video_id": "DLpgSO1HXww",
-  "url": "https://youtube.com/shorts/DLpgSO1HXww",
-  "hata": null,
-  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
- },
  "m:17979127230170414": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -132,27 +144,15 @@
   "yuklendi_at": "2026-12-17T18:22:33.300472+03:00",
   "muzik": "yt-pixabay-592449"
  },
- "m:18183995278454040": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "yavuz-hadim",
-  "kuyruk_id": "2026-12-09-1",
-  "guncel": "2026-12-17T18:22:11.380162+03:00",
-  "video_id": "tcch9ygj67w",
-  "url": "https://youtube.com/shorts/tcch9ygj67w",
-  "hata": null,
-  "yuklendi_at": "2026-12-17T18:22:11.380036+03:00",
-  "muzik": "yt-pixabay-592449"
- },
- "m:17912179644333817": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "alparslan-malazgirt",
-  "kuyruk_id": "2026-12-07-2p3",
-  "guncel": "2026-12-15T19:41:14.001945+03:00",
-  "video_id": "XmRhhfF60LQ",
-  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
-  "hata": null,
-  "yuklendi_at": "2026-12-15T19:41:14.001855+03:00"
+ "m:18122514764046980": {
+  "video_id": "qn91wdJf5lw",
+  "url": "https://youtube.com/shorts/qn91wdJf5lw",
+  "seri": "ukbe-okyanus",
+  "kuyruk_id": "2026-12-11-2",
+  "yuklendi_at": "2026-12-14T23:59:00+03:00",
+  "muzik": "yt-pixabay-397424",
+  "not_": "telifsiz yeniden yükleme",
+  "guncel": "2026-12-15T19:45:12.875257+03:00",
+  "deneme": 0
  }
 }
