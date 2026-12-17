@@ -947,7 +947,7 @@ def on_yukle(item_id):
         code, _ = instagram.status(pend["id"])
         if code in ("FINISHED", "IN_PROGRESS"):
             return code
-    if float((item.get("checks") or {}).get("duration") or 0) > IG_MAX_SN:
+    if float((item.get("checks") or {}).get("duration") or 0) > IG_MAX_SN or item.get("ig_bol"):
         return "UZUN"   # split into parts at the publish minute (_parcali_yayin)
     m = item.get("music") or {}
     src = local_video(item)
@@ -1246,7 +1246,7 @@ def _publish_item(q, item):
             from media import mix as _mix
             if want and abs(_mix.duration(src) - want) > 2:  # never post a cut-off video
                 raise RuntimeError(f"video eksik görünüyor: {_mix.duration(src):.1f}/{want:.1f} sn")
-            if _mix.duration(src) > IG_MAX_SN:
+            if _mix.duration(src) > IG_MAX_SN or item.get("ig_bol") or item.get("ig_parcalar"):
                 res = _parcali_yayin(q, item, src)
                 item["publish_tries"] = 0
                 return _yayinlandi(q, item, res)
@@ -1285,7 +1285,8 @@ def _publish_item(q, item):
         tries = item.get("publish_tries", 0) + 1
         item["publish_tries"] = tries
         if tries < 8:  # Meta side hiccups: stay approved, retry in 30 min (tick), tell the user once
-            item["retry_after"] = (now() + dt.timedelta(minutes=30)).isoformat()
+            # a half-published split (part 1 out) must not leave part 2 waiting long
+            item["retry_after"] = (now() + dt.timedelta(minutes=5 if item.get("ig_parcalar") else 30)).isoformat()
             if tries == 1:
                 notify(f"⚠️ Instagram yüklemeyi şimdilik kabul etmedi ({item['title']}). "
                        "30 dakikada bir tekrar deneyeceğim.")
@@ -1327,40 +1328,47 @@ def _kesim_noktasi(item, sure):
     return sure / 2
 
 
-def _parcali_yayin(q, item, src):
-    """Publish a too-long video as two Reels; parts already out are never posted again."""
+def _parcalar(item, src):
+    """Make the two part files (once) and their captions: [(path, caption, thumb_offset), …]."""
     import subprocess
     from media import cover, mix as _mix
-    from publish import instagram
     sure = _mix.duration(src)
     kes = item.get("ig_kesim") or round(_kesim_noktasi(item, sure), 2)
     item["ig_kesim"] = kes
-    item.setdefault("ig_parcalar", [])
-    save_json(QUEUE, q)
     klasor = Path(src).parent / "bol"
     klasor.mkdir(exist_ok=True)
     baslik = re.sub(r"\s*\d+/\d+\s*$", "", item["title"]).strip()
-    cap = item["caption"]
-    ust, alt = (cap.split("\n\n", 1) + [""])[:2]
+    ust, alt = (item["caption"].split("\n\n", 1) + [""])[:2]
+    out = []
     for no in (1, 2):
-        if len(item["ig_parcalar"]) >= no:
-            continue
-        out = klasor / f"{item['id']}_p{no}.mp4"
-        zaman = ["-t", f"{kes}"] if no == 1 else ["-ss", f"{kes}"]
-        ses = "afade=t=out:st=%.2f:d=0.6" % (kes - 0.6) if no == 1 else "afade=t=in:st=0:d=0.3"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", *(zaman if no == 2 else []), "-i", str(src),
-                        *(zaman if no == 1 else []), "-af", ses, "-c:v", "libx264", "-crf", "20", "-preset", "medium",
-                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)],
-                       check=True)
-        if no == 2:
-            cover.stamp(out, cover.make_for(out, baslik, 2, 2))
-            metin = f"{baslik} — 2. bölüm\n\n" + alt
-        else:
-            metin = ust + "\n\n" + alt
+        f = klasor / f"{item['id']}_p{no}.mp4"
+        if not f.exists() or f.stat().st_size < 100_000:
+            zaman = ["-t", f"{kes}"] if no == 1 else ["-ss", f"{kes}"]
+            ses = "afade=t=out:st=%.2f:d=0.6" % (kes - 0.6) if no == 1 else "afade=t=in:st=0:d=0.3"
+            subprocess.run(["ffmpeg", "-y", "-v", "error", *(zaman if no == 2 else []), "-i", str(src),
+                            *(zaman if no == 1 else []), "-af", ses, "-c:v", "libx264", "-crf", "20", "-preset",
+                            "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                            str(f)], check=True)
+            if no == 2:
+                cover.stamp(f, cover.make_for(f, baslik, 2, 2))
+        metin = (ust if no == 1 else f"{baslik} — 2. bölüm") + "\n\n" + alt
         metin = re.sub(r"Tek bölüm: *", f"{no}. bölüm / 2: ", metin)
         if no == 1:
             metin = metin.replace(f"1. bölüm / 2: {baslik}", f"1. bölüm / 2: {baslik} — devamı profilde")
-        cid = instagram.start_container(out, metin, thumb_offset=item.get("cover_ms") if no == 1 else cover.COVER_MS)
+        out.append((f, metin, item.get("cover_ms") if no == 1 else cover.COVER_MS))
+    return out
+
+
+def _parcali_yayin(q, item, src):
+    """Publish a too-long video as two Reels; parts already out are never posted again."""
+    from publish import instagram
+    item.setdefault("ig_parcalar", [])
+    parcalar = _parcalar(item, src)
+    save_json(QUEUE, q)
+    for no, (f, metin, kapak) in enumerate(parcalar, 1):
+        if len(item["ig_parcalar"]) >= no:
+            continue
+        cid = instagram.start_container(f, metin, thumb_offset=kapak)
         code = None
         for _ in range(20):
             time.sleep(30)
@@ -1375,6 +1383,58 @@ def _parcali_yayin(q, item, src):
         if no == 1:
             time.sleep(20)
     return item["ig_parcalar"][0]
+
+
+def ig_prova():
+    """17 Dec 2026 (owner: "bir daha böyle hata çıkmasın"): every video of the next 3 days is test-uploaded to
+    Instagram once, days before its slot (a container is made, never published; it expires by itself).
+    Rejected and long → it is marked to go out in two parts, and the parts are test-uploaded too.
+    Rejected and short → Telegram warning while there is still time."""
+    from media import mix as _mix
+    from publish import instagram
+    q = load_json(QUEUE, [])
+    t = now()
+    sinir = (t.date() + dt.timedelta(days=3)).isoformat()
+    for item in q:
+        if item.get("test") or item["state"] not in ("approved", "sent") or not (t.date().isoformat() <= item["date"] <= sinir):
+            continue
+        pr = item.get("ig_prova") or {}
+        if pr.get("sonuc") == "ok" or (pr.get("at", "") > (t - dt.timedelta(hours=6)).isoformat()):
+            continue
+        try:
+            src = local_video(item)
+        except Exception as e:  # noqa: BLE001  not produced yet
+            log(f"ig prova: {item['id']} video yok ({e})")
+            continue
+        sure = _mix.duration(src)
+        pr = {"at": t.isoformat(), "sure": round(sure, 1)}
+        try:
+            if sure > IG_MAX_SN or item.get("ig_bol"):
+                raise RuntimeError("uzun")
+            instagram.start_container(src, "prova (yayınlanmayacak)")
+            pr["sonuc"] = "ok"
+            log(f"ig prova: {item['id']} ({sure:.0f} sn) Instagram kabul etti")
+        except Exception as e:  # noqa: BLE001
+            if sure > IG_BOL_SN:
+                try:
+                    for f, _, _ in _parcalar(item, src):
+                        instagram.start_container(f, "prova (yayınlanmayacak)")
+                    item["ig_bol"] = True
+                    pr["sonuc"] = "ok"
+                    log(f"ig prova: {item['id']} ({sure:.0f} sn) tek parça olmuyor; iki bölüm kabul edildi")
+                except Exception as e2:  # noqa: BLE001
+                    pr["sonuc"] = "hata"
+                    pr["hata"] = redact(str(e2))[:200]
+            else:
+                pr["sonuc"] = "hata"
+                pr["hata"] = redact(str(e))[:200]
+            if pr["sonuc"] == "hata" and not (item.get("ig_prova") or {}).get("uyarildi"):
+                pr["uyarildi"] = True
+                notify(f"⚠️ Instagram <b>{item['title']}</b> ({item['date']}) videosunu deneme yüklemesinde kabul "
+                       f"etmedi. 6 saatte bir yeniden deniyorum. Hata: {pr['hata'][:150]}")
+        item["ig_prova"] = pr
+        save_json(QUEUE, q)
+
 
 
 # ------------------------------------------------------------------ YouTube Shorts
@@ -2343,6 +2403,26 @@ def tick():
                         for j in q_all if late[0].get("series_id"))
     if late and (gap_ok or cont) and "10:00" <= t.strftime("%H:%M") <= "22:30":
         publish_slot(late[0]["slot"], dt.date.fromisoformat(late[0]["date"]))
+
+    # 1c) test-upload the coming days' videos to Instagram (17 Dec 2026)
+    try:
+        ig_prova()
+    except Exception as e:  # noqa: BLE001
+        log(f"ig prova failed: {e}")
+    # 1d) alarm: a video still not out 40 min after its time
+    try:
+        q_all = load_json(QUEUE, [])
+        for i in q_all:
+            if i.get("test") or i["state"] != "approved" or i.get("gec_alarm"):
+                continue
+            at = dt.datetime.fromisoformat(f"{i['date']}T{slot_time(i['slot'])}").replace(tzinfo=t.tzinfo)
+            if dt.timedelta(minutes=40) < t - at < dt.timedelta(hours=20):
+                i["gec_alarm"] = t.isoformat()
+                save_json(QUEUE, q_all)
+                notify(f"🚨 <b>{i['title']}</b> {slot_time(i['slot'])} yayınına çıkamadı; yeniden deniyorum "
+                       f"(deneme {i.get('publish_tries', 0)}). Gerekirse iki bölüm hâlinde çıkacak.")
+    except Exception as e:  # noqa: BLE001
+        log(f"gecikme alarmı failed: {e}")
 
     if CLOUD and not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):  # writing needs Claude: wait for the key
         if st.get("noclaude") != today:
