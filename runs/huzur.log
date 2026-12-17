@@ -1185,3 +1185,4 @@ RuntimeError: senarist failed:
 2026-12-17 19:35:33 bekçi: 2026-12-17-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
 2026-12-17 19:35:35 publish slot1: nothing approved
 2026-12-17 19:37:19 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-17 19:37:34 bekçi kuruldu: 2026-12-18 19:00
