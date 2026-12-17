@@ -1,6 +1,6 @@
 {
  "title": "YENİLMEYEN KOMUTAN",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "duygusal_an",
  "structure": "karar_ani",
  "palette": "teal_gece",
@@ -20,7 +20,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow gentle camera push-in over the night camp, campfire flames flickering softly, thin mist drifting across the valley, the commander's cloak moving slightly in the wind, no face turning, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Very slow gentle camera push-in over the night camp, campfire flames flickering softly, thin mist drifting across the valley, the commander's cloak moving slightly in the wind, no face turning, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "vurgu": [
+    "görevden"
+   ],
+   "headline": "SURİYE | GÖREVDEN ALINDI",
+   "accent": "gold"
   },
   {
    "narration": "İlk halife Hz. Ebubekir vefat etmiş, yerine Hz. Ömer geçmiş. Ordunun başında Halid bin Velid var. Savaşlarda hiç yenilmediği söyleniyor.",
@@ -36,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yenilmediği"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Medine'de Hz. Ömer bir mektup yazıyor. Başkomutanlığı Ebu Ubeyde bin Cerrah'a veriyor. Ebu Ubeyde, güvenilirliğiyle bilinen bir sahabe.",
@@ -56,7 +68,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Başkomutanlığı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Mektup çölleri geçip cepheye ulaşıyor. Rivayete göre Ebu Ubeyde haberi bir süre saklıyor. Çünkü savaş sürüyor. Ordunun düzeni bozulsun istemiyor.",
@@ -72,7 +90,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "saklıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Sonunda Halid gerçeği öğreniyor. Çadırda ağır bir sessizlik var. Herkes onun ne diyeceğini bekliyor.",
@@ -93,7 +117,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "sessizlik"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Halid itiraz etmiyor. Komutayı Ebu Ubeyde'ye devrediyor. Artık onun emrinde bir asker.",
@@ -114,7 +144,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "asker"
+   ],
+   "headline": "KOMUTAN | ARTIK ASKER",
+   "accent": "gold"
   },
   {
    "narration": "Fetihler sürüyor. Halid yine en önde at sürüyor. Ebu Ubeyde'nin yanında, ordunun öncüsü hâlâ o.",
@@ -129,7 +165,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "en önde"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Birkaç yıl sonra Hz. Ömer onu valilikten de alıyor. Halid Medine'ye çağrılıyor. Aralarında hesap soruluyor.",
@@ -145,7 +187,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "valilikten"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peki neden? Hz. Ömer cevabını şehirlere yazıyor. [firm] “Halid'i ne öfkeden ne de hıyanetten azlettim.”",
@@ -166,7 +214,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "hıyanetten"
+   ],
+   "headline": "NE ÖFKEDEN | NE HIYANETTEN",
+   "accent": "gold"
   },
   {
    "narration": "“İnsanlar onunla fitneye düştü. Bilsinler ki işleri yapan Allah'tır.” Çünkü herkes zaferi Halid'den biliyordu.",
@@ -187,7 +241,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "fitneye"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[sad] Halid son yıllarını Hıms'ta geçiriyor. Kaynaklara göre vefat ettiğinde geride bir atı ve silahı kalıyor. Sen Halid'in yerinde olsan, komutayı sessizce bırakır mıydın? Yorumlara yaz.",
@@ -208,7 +268,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "atı ve silahı"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Hiç yenilmeyen bir komutan, zaferlerinin ortasında görevden alınırsa ne yapar?\nHz. Ömer halife olunca Suriye ordusunun başkomutanlığını Ebu Ubeyde bin Cerrah'a (r.a.) verdi. Halid bin Velid (r.a.) itiraz etmeden komutayı devretti ve onun emrinde savaşmaya devam etti. Hz. Ömer gerekçesini şehirlere yazdı: Halid'i öfkeden ya da hıyanetten değil, insanlar zaferin Allah'tan olduğunu bilsin diye görevden almıştı.\n💬 Sen Halid'in yerinde olsan, komutayı sessizce bırakır mıydın? Yorumlara yaz.\nSeri: Halid bin Velid Görevden Alındığı Gün — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#HalidbinVelid #HzÖmer #EbuUbeyde #sahabe #islamtarihi #asırlarınsesi #ihlas",

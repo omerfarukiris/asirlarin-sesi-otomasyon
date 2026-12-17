@@ -5098,5 +5098,103 @@
    "sure": 107.1,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-20-1",
+  "date": "2026-12-20",
+  "slot": "1",
+  "publish_at": "2026-12-20 19:00",
+  "slot_label": "20.12 19:00",
+  "title": "Halid bin Velid Görevden Alındığı Gün 1/1",
+  "series_id": "halid-gorevden-alinma",
+  "part": 1,
+  "parts": 1,
+  "video": "runs/2026-12-20/slot1/reel.mp4",
+  "caption": "Hiç yenilmeyen bir komutan, zaferlerinin ortasında görevden alınırsa ne yapar?\nHz. Ömer halife olunca Suriye ordusunun başkomutanlığını Ebu Ubeyde bin Cerrah'a (r.a.) verdi. Halid bin Velid (r.a.) itiraz etmeden komutayı devretti ve onun emrinde savaşmaya devam etti. Hz. Ömer gerekçesini şehirlere yazdı: Halid'i öfkeden ya da hıyanetten değil, insanlar zaferin Allah'tan olduğunu bilsin diye görevden almıştı.\n💬 Sen Halid'in yerinde olsan, komutayı sessizce bırakır mıydın? Yorumlara yaz.\nSeri: Halid bin Velid Görevden Alındığı Gün — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#HalidbinVelid #HzÖmer #EbuUbeyde #sahabe #islamtarihi #asırlarınsesi #ihlas",
+  "music": {
+   "audio_id": "2173805929555185",
+   "title": "Nikriz Longa – Mike Block (Producer)",
+   "mood": "huzur",
+   "heard": "ney, bendir, kanun, kudüm, vokaliz",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 11,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ud",
+     "kanun",
+     "ney",
+     "def"
+    ],
+    "neden": "Parça ud, kanun ve ney eşliğinde tamamen geleneksel Türk makam müziği tarzındadır."
+   },
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 70.1
+    }
+   ],
+   "amb": "ates.mp3"
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 100.5,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-20",
+   "slot": "1",
+   "series_id": "halid-gorevden-alinma",
+   "series_title": "Halid bin Velid Görevden Alındığı Gün",
+   "part": 1,
+   "parts": 1,
+   "topic": "Suriye cephesi, 634–638. Hiç yenilmemiş komutan Halid bin Velid, zaferlerinin ortasında Hz. Ömer'in mektubuyla başkomutanlıktan alınır ve bir asker gibi savaşmaya devam eder.",
+   "ana_soru": "Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı?",
+   "baglam": "Hz. Ebubekir vefat etmiş, Hz. Ömer halife olmuştur. Suriye'deki İslam ordularının başında, savaşlarda hiç yenilmediği söylenen Halid bin Velid vardır ve adı her yerde zaferle birlikte anılır. Medine'den Suriye'ye bir mektup yola çıkar.",
+   "beats": "1) Hz. Ömer halife olunca Suriye ordusunun başkomutanlığını Ebu Ubeyde bin Cerrah'a verir ve Medine'den mektup yollar. 2) Mektup cepheye ulaşır. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre Halid'den saklar. 3) Halid gerçeği öğrenir; komutayı itirazsız devreder ve Ebu Ubeyde'nin emrinde savaşmaya devam eder. 4) Fetihler sürer; Halid, Ebu Ubeyde'nin yanında yine öne geçen komutandır. 5) Birkaç yıl sonra Hz. Ömer onu Kınnesrin valiliğinden de alır ve Medine'ye çağırır; aralarında hesap sorulur. 6) Dönüş: Hz. Ömer, gerekçesini şehirlere yazar. Halid'i öfkeden ya da hıyanetten değil, insanlar zaferi Halid'den bilmeye başladığı ve zaferin Allah'tan olduğunu bilsinler diye görevden almıştır. 7) Halid son yıllarını Hıms'ta geçirir; vefat ederken bütün malı, atı ve silahıdır.",
+   "quote": "Hz. Ömer'in şehirlere yazdığı söz: 'Halid'i ne öfkeden ne de hıyanetten azlettim. İnsanlar onunla fitneye düştü; bilsinler ki işleri yapan Allah'tır.' (Taberî). Halid'e atfedilen 'Ben Ömer için değil, Ömer'in Rabbi için savaşırım' sözü yaygındır ama kaynağı zayıftır; ancak 'rivayete göre' diye kullanılabilir.",
+   "kesin_rivayet": "Kesin olanlar: Hz. Ömer'in halife olunca başkomutanlığı Ebu Ubeyde'ye vermesi; Halid'in onun emrinde savaşmaya devam etmesi; 638 civarında Kınnesrin'deki azil ve Medine'deki hesap; Hz. Ömer'in gerekçe sözü (Taberî); Halid'in 642'de Hıms'ta vefatı. Tartışmalı olanlar: ilk azlin tam zamanı (634 ya da Yermük 636 sırası), mektubun savaş bitene kadar gizlenmesi (rivayet), Halid'in yaygın sözü. Yermük'ün tarihine kesin bağlama, 'Suriye cephesinde' de. Hz. Ömer, Halid ve Ebu Ubeyde sahabedir: yüzleri görünmez. Halid'in zayıf ya da küçük düşürücü bir anı çizilmez. Hz. Ömer kötü niyetli gösterilmez; konu itaat ve ihlastır.",
+   "question": "Zaferin sahibi sanılan bir komutanın kenara alınması neden gerekebilir?",
+   "category": "sahabe",
+   "era": "Hulefa-i Raşidin",
+   "hook_type": "duygusal_an",
+   "structure": "karar_ani",
+   "palette": "teal_gece",
+   "mood": "huzur"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "duygusal_an",
+   "structure": "karar_ani",
+   "palette": "teal_gece",
+   "mood": "huzur",
+   "title": "YENİLMEYEN KOMUTAN",
+   "summary": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı."
+  },
+  "video_asset": "2026-12-20-1.mp4",
+  "images_asset": "2026-12-20-1_gorseller.tar",
+  "tg_message_id": 284,
+  "oto_onay": "2026-12-18T01:28:36.026266+03:00"
  }
 ]
