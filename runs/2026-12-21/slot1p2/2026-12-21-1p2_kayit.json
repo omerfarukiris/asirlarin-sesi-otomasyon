@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-21-1p2",
+ "date": "2026-12-21",
+ "slot": "1p2",
+ "publish_at": "2026-12-21 19:00",
+ "slot_label": "21.12 19:00",
+ "title": "Mohaç'ta İki Saat 2/2",
+ "series_id": "kanuni-mohac",
+ "part": 2,
+ "parts": 2,
+ "video": "runs/2026-12-21/slot1p2/reel.mp4",
+ "caption": "◀ Önceki bölüm profilde 👆\n\nSaflarını yaran bir ordu, nasıl oldu da iki saatte dağıldı?\n\n1526'da Mohaç ovasında Macar şövalyeleri, Kanuni Sultan Süleyman'ın merkezine kadar ilerledi. Orada zincirle bağlanmış toplar ve yeniçeri tüfekleriyle karşılaştılar. Anadolu birlikleri ile akıncılar yanlardan kuşatınca savaş yaklaşık iki saatte bitti, kaçan Kral II. Lajos da taşkın Csele deresinde boğuldu.\n\n💬 Sen Lajos'un yerinde olsan bu savaşa girer miydin? Yorumlara yaz.\n\nSeri: Mohaç'ta İki Saat — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Mohaç #KanuniSultanSüleyman #Osmanlı #OsmanlıTarihi #Yeniçeri #Tarih #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+  "starts": [
+   6,
+   39,
+   56
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Derin vokal mırıltı/drone girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 39,
+    "tur": "enstrümantal",
+    "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+   },
+   {
+    "bas": 39,
+    "bit": 56,
+    "tur": "enstrümantal",
+    "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+   },
+   {
+    "bas": 56,
+    "bit": 110,
+    "tur": "enstrümantal",
+    "not": "Keman ve udun coşkulu ve tempolu uyumu"
+   },
+   {
+    "bas": 110,
+    "bit": 128,
+    "tur": "enstrümantal",
+    "not": "Ana temanın güçlendirilmiş tekrarı"
+   },
+   {
+    "bas": 128,
+    "bit": 154,
+    "tur": "çıkış",
+    "not": "Yükselen tempo ile görkemli kapanış"
+   }
+  ],
+  "length": 115,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "bağlama",
+    "ud",
+    "keman",
+    "darbuka",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 6.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 30.99
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 88.0,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-21",
+  "slot": "1p2",
+  "series_id": "kanuni-mohac",
+  "series_title": "Mohaç'ta İki Saat",
+  "part": 2,
+  "parts": 2,
+  "topic": "Mohaç: ilerleyen şövalyeler yeniçeri ve top ateşine yakalanıyor, yanlardan kuşatılıyor; ordu yaklaşık iki saatte dağılıyor, Kral Lajos Csele deresinde boğuluyor",
+  "ana_soru": "Saflarını yaran ordu nasıl oldu da birkaç saat içinde dağıldı?",
+  "beats": "1) Şövalyeler merkeze yaklaşıyor; yeniçerilerin tüfekleri ve zincirle bağlı toplar ateş açıyor, hücum duruyor. 2) Anadolu birlikleri ve akıncılar yanlardan dolaşıp Macar ordusunu kuşatıyor (karar → karşılık). 3) Sıkışan ordu çözülüyor; savaş yaklaşık iki saatte bitiyor. 4) Kral Lajos kaçarken yağmurla taşmış Csele deresini geçmeye çalışıyor ve boğuluyor. Kapanış: zafer sandıkları hücum, şövalyeleri topların önüne götürdü.",
+  "baglam": "Aynı öğleden sonra, Mohaç ovası. Macar şövalyeleri Rumeli birliklerini geride bırakmış, Kanuni'nin merkezine doğru ilerliyor.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: savaşın kısa sürmesi (kaynaklarda yaklaşık 1,5–2 saat), Osmanlı top ve tüfek ateşi, Lajos'un kaçarken Csele deresinde boğulması. Tartışmalı: tuzağın önceden planlanıp planlanmadığı, asker ve kayıp sayıları (verilmez).",
+  "question": "",
+  "baslangic_ani": "Şövalyelerin top hattına ulaştığı an",
+  "bitis_ani": "Kralın derede boğulması ve meydanın Osmanlı'ya kalması; seri biter.",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "title": "ZİNCİRLİ TOPLAR",
+  "summary": "Ana soru: Saflarını yaran ordu nasıl oldu da birkaç saat içinde dağıldı? Aynı öğleden sonra Macar şövalyeleri Osmanlı merkezine dörtnala ilerledi; Kanuni yeniçerilerin gerisindeydi. Zincirli topların ve yeniçeri tüfeklerinin ateşinde hücum durdu. Ardından Anadolu birlikleri ve akıncılar yanlardan dolaşıp orduyu çembere aldı, savaş yaklaşık iki saatte bitti. Genç Macar kralı Lajos kaçarken taşkın Csele deresinde boğuldu ve meydan Osmanlı'ya kaldı. Kapanış: zafer sanılan hücum, şövalyeleri topların önüne götürdü. Yorum sorusu: Lajos'un yerinde olsan bu savaşa girer miydin? Tuzağın önceden planlanıp planlanmadığı tartışmalı olduğu için söylenmedi; asker ve kayıp sayıları da verilmedi."
+ },
+ "video_asset": "2026-12-21-1p2.mp4",
+ "images_asset": "2026-12-21-1p2_gorseller.tar",
+ "tg_message_id": 290,
+ "oto_onay": "2026-12-19T01:53:46.762971+03:00"
+}

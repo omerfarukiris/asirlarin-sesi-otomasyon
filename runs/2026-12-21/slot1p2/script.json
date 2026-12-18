@@ -1,0 +1,233 @@
+{
+ "title": "ZİNCİRLİ TOPLAR",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Zırhlı şövalyeler, zincirli topların önünde. Mohaç ovası, aynı öğleden sonra. Macar atlıları Rumeli birliklerini geride bırakmış.",
+   "image_prompt": "Wide cinematic hand-painted 2D storybook illustration, warm painterly style, crimson and smoky orange palette with dark earth tones. Late afternoon on the vast flat Mohács plain in 1526. In the foreground, a long line of Ottoman bronze cannons chained wheel to wheel, behind them rows of janissaries in tall white börk caps holding matchlock muskets, all seen from behind, faces not visible. In the middle distance, a wave of heavily armored Hungarian knights on armored horses charging toward the cannon line, lances lowered, dust rising. Far behind, a small mounted figure in a large white turban under red banners without any writing, seen from behind. Low sun through dust, dramatic sky, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "zincirli"
+   ],
+   "headline": "MOHAÇ | ŞÖVALYELER HÜCUMDA",
+   "accent": "red"
+  },
+  {
+   "narration": "Şövalyeler şimdi Osmanlı merkezine doğru dörtnala geliyor. Kanuni Sultan Süleyman, yeniçerilerin gerisinde bekliyor. Önünde birbirine zincirle bağlanmış toplar var.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.35,
+    0.75
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "zincirle"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Şövalyeler zaferi çok yakın sanıyor. Saflarını yarabilen bu ordu, birkaç saat içinde nasıl dağılacak?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "dağılacak"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[pause] Toplar aynı anda ateş açıyor. Yeniçerilerin tüfekleri de patlıyor. Ova kalın bir dumanla kapanıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, crimson and ash-gray palette. Close battlefield view from behind a line of chained Ottoman bronze cannons firing at once, bright orange muzzle flashes and thick white-gray smoke rolling forward across the plain. Janissaries in white börk caps firing matchlock muskets, seen from behind, faces not visible. Through the smoke ahead, silhouettes of armored knights and rearing horses, falling lances, scattered broken shields on the ground. Heavy chain links between cannon wheels clearly visible. No text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "aynı anda"
+   ],
+   "headline": "TOPLAR | ATEŞ AÇIYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "Öndeki atlar yere yığılıyor. Arkadakiler durmak zorunda kalıyor. Zincirli topların arasından geçmek imkânsız. Hücum olduğu yerde duruyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "imkânsız"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Osmanlı komutanları bu anı bekliyor. Anadolu birlikleri ve akıncılar yanlardan dolaşmaya başlıyor. Amaç, Macar ordusunu çembere almak.",
+   "image_prompt": "High wide aerial-like hand-painted 2D storybook illustration, crimson and dusty gold palette. The Mohács plain seen from above at late afternoon: in the center a dense cluster of stalled Hungarian knights surrounded by smoke, while on both left and right flanks long columns of light Ottoman cavalry (akıncı riders with bows and lances) and Anatolian troops sweep around in wide curving arcs, closing a ring. Red banners without any writing, rising dust trails, distant marshes and a swollen river at the edge of the plain under a stormy sky. All figures small and distant, faces not visible. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "çembere"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Macarlar ne ileri gidebiliyor ne geri dönebiliyor. Saflar birbirine karışıyor. Ordu çözülüyor. Savaş yaklaşık iki saatte bitiyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "iki saatte"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "[sad] Genç Macar kralı Lajos atıyla kaçıyor. Yağmurlar Csele deresini taşırmış. Kral atıyla birlikte suya düşüyor. Orada boğuluyor.",
+   "image_prompt": "Melancholic hand-painted 2D storybook illustration, dark crimson dusk fading into cold gray-blue. A swollen muddy stream overflowing its banks after heavy rain, reeds bent, rushing brown water. A lone armored rider on a horse plunging into the flooded stream, seen from behind and far away, face not visible, a fallen plumed helmet floating on the current. Bare willow trees, rain falling, distant smoke of the battlefield on the horizon under a heavy sky. No text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "rain",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "boğuluyor"
+   ],
+   "headline": "KRAL LAJOS | SUDA BOĞULUYOR",
+   "accent": "red"
+  },
+  {
+   "narration": "[calm] Meydan Osmanlı'ya kalıyor. Zafer sandıkları hücum, şövalyeleri doğruca topların önüne götürdü. Sen Lajos'un yerinde olsan bu savaşa girer miydin? Yorumlara yaz.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "rain",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "topların"
+   ],
+   "headline": "",
+   "accent": "gold"
+  }
+ ],
+ "caption": "Saflarını yaran bir ordu, nasıl oldu da iki saatte dağıldı?\n\n1526'da Mohaç ovasında Macar şövalyeleri, Kanuni Sultan Süleyman'ın merkezine kadar ilerledi. Orada zincirle bağlanmış toplar ve yeniçeri tüfekleriyle karşılaştılar. Anadolu birlikleri ile akıncılar yanlardan kuşatınca savaş yaklaşık iki saatte bitti, kaçan Kral II. Lajos da taşkın Csele deresinde boğuldu.\n\n💬 Sen Lajos'un yerinde olsan bu savaşa girer miydin? Yorumlara yaz.\n\nSeri: Mohaç'ta İki Saat — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Mohaç #KanuniSultanSüleyman #Osmanlı #OsmanlıTarihi #Yeniçeri #Tarih #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Mohaç Meydan Muharebesi\" maddesi",
+  "Feridun M. Emecen, Kanuni Sultan Süleyman ve Zamanı",
+  "Géza Perjés, The Fall of the Medieval Kingdom of Hungary: Mohács 1526 – Buda 1541",
+  "Encyclopaedia Britannica, \"Battle of Mohács\""
+ ],
+ "summary": "Ana soru: Saflarını yaran ordu nasıl oldu da birkaç saat içinde dağıldı? Aynı öğleden sonra Macar şövalyeleri Osmanlı merkezine dörtnala ilerledi; Kanuni yeniçerilerin gerisindeydi. Zincirli topların ve yeniçeri tüfeklerinin ateşinde hücum durdu. Ardından Anadolu birlikleri ve akıncılar yanlardan dolaşıp orduyu çembere aldı, savaş yaklaşık iki saatte bitti. Genç Macar kralı Lajos kaçarken taşkın Csele deresinde boğuldu ve meydan Osmanlı'ya kaldı. Kapanış: zafer sanılan hücum, şövalyeleri topların önüne götürdü. Yorum sorusu: Lajos'un yerinde olsan bu savaşa girer miydin? Tuzağın önceden planlanıp planlanmadığı tartışmalı olduğu için söylenmedi; asker ve kayıp sayıları da verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "2. sahne: Kanuni'nin 'bir tepede' beklediği kesin değil; Osmanlı kaynaklarına göre merkezde, yeniçerilerin ve topların gerisinde duruyordu. Cümle 'Kanuni Sultan Süleyman, yeniçerilerin gerisinde bekliyor.' yapıldı.",
+   "Teknik kontroller geçti: yaklaşık 162 kelime (170 sınırının altında), 2 isimli kişi (Kanuni, Lajos), 2 yer adı (Mohaç, Csele), bölüm 2 olduğu için veo yok, 4 yeni resim, reuse sahneleri close_* hareketli ve hep önceki sahneyi gösteriyor, başlık 15 karakter, rakamlar yazıyla.",
+   "Doğrulanan bilgiler: 29 Ağustos 1526 Mohaç; Macar ağır süvarisi önce Rumeli birliklerini geri itti, sonra merkezdeki toplara ve yeniçerilere çarptı. Osmanlı kaynaklarında birbirine zincirle bağlı toplar geçiyor. Anadolu birlikleri ve akıncılar yanlardan kuşattı. Savaş iki saatten kısa sürdü. II. Lajos kaçarken yağmurla taşmış Csele deresinde boğuldu."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/mohac-meydan-muharebesi",
+   "https://islamansiklopedisi.org.tr/suleyman-i",
+   "https://www.britannica.com/event/Battle-of-Mohacs-1526"
+  ]
+ },
+ "_plan_key": "kanuni-mohac-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
