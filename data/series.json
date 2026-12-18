@@ -490,5 +490,22 @@
   "parts": 1,
   "done": 0,
   "summaries": {}
+ },
+ "gazi-osman-plevne": {
+  "id": "gazi-osman-plevne",
+  "title": "Gazi Osman Paşa ve Plevne",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? 1877'de Osman Paşa, yolların kesiştiği Plevne'ye yetişiyor ve kısa sürede tabyalar kazdırıyor. Temmuz saldırılarını ve Ruslarla Romenlerin Eylül'deki en büyük saldırısını durduruyor. Bu zaferden sonra padişahtan \"Gazi\" unvanını alıyor (TDV: III. Plevne zaferinden, 11 Eylül 1877'den sonra). Ruslar kasabayı kuşatıyor, kışın erzak ve cephane tükeniyor. Paşa aç kalıp teslim olmak yerine çemberi yarmayı seçiyor, 10 Aralık'ta bacağından yaralanıyor ve ordu teslim oluyor. Kaynaklara göre Grandük Nikolay direnişini övüp kılıcını geri veriyor. Plevne düşüyor ama paşanın onuru düşmüyor."
+  }
+ },
+ "keykubad-alanya": {
+  "id": "keykubad-alanya",
+  "title": "Alaeddin Keykubad ve Alanya",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
  }
 }
