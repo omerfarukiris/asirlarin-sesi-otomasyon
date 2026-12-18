@@ -5009,7 +5009,12 @@
   "publish_tries": 0,
   "media_id": "17960124183313755",
   "permalink": "https://www.instagram.com/reel/DhGInPTolt7/",
-  "published_at": "2026-12-18T19:04:23.610227+03:00"
+  "published_at": "2026-12-18T19:04:23.610227+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-18T20:16:15.585355+03:00"
+  }
  },
  {
   "id": "2026-12-19-1",
