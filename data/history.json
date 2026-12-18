@@ -553,5 +553,21 @@
   "music_id": "718752731950127",
   "music_start": 79.1,
   "media_id": "18353633617283835"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "1",
+  "series_id": "yildirim-ankara",
+  "part": 1,
+  "title": "SAFLAR DÖNÜNCE",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "huzun",
+  "music_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
+  "music_start": 0.0,
+  "media_id": "17960124183313755"
  }
 ]
