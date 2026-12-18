@@ -380,7 +380,7 @@
   "done": 0,
   "summaries": {},
   "drafts": {
-   "1": "Ana soru: İstanbul önündeki Bayezid, Niğbolu'ya neden ve nasıl bu kadar hızlı yetişti? 1396 yazında Bayezid İstanbul'u kuşatırken Sigismund'un çağırdığı, Fransız şövalyeleriyle dolu Haçlı ordusu nehri geçiyor, yoldaki kaleleri alıp Niğbolu'yu kuşatıyor. Kale komutanı Doğan Bey teslim olmuyor. Bayezid, Niğbolu düşerse Tuna boyundaki kalelerin tehlikeye gireceği için İstanbul kuşatmasını kaldırıyor ve hızla kuzeye yürüyor; yolda Sırp birlikleri de ona katılıyor. Bu kadar çabuk bir karşılık beklemeyen Haçlıların karşısında, kale hâlâ direnirken Osmanlı sancakları tepelerde beliriyor. Bölüm, şövalyelerin nasıl saldıracağı sorusuyla bitiyor. Ordu sayıları tartışmalı olduğu için verilmedi; 'gök düşse mızraklarımızla tutarız' sözü kullanılmadı.",
+   "1": "Ana soru: İstanbul önündeki Bayezid, kalabalık ve zırhlı Haçlı ordusunu Niğbolu'da nasıl bir günde dağıttı? Sigismund'un Haçlı ordusu Tuna'yı geçer, yoldaki kaleleri alır ve Niğbolu'yu kuşatır. Doğan Bey teslim olmaz. Bayezid İstanbul kuşatmasını bırakıp hızla yetişir ve sancakları tepelerde belirir. Sigismund'u dinlemeyen Fransız şövalyeleri hafif birlikleri dağıtır, kazıklara takılınca attan inip yokuşu yaya tırmanır. Yorgun vardıkları tepede dinç Osmanlı süvarileri onları yener. Sırp süvarileri Macar ordusunu yandan vurur, ordu çözülür. Sigismund gemiyle kaçar, Niğbolu ayakta kalır. Kesin olmayan ordu, kayıp ve esir sayıları verilmedi; 'gök düşse' sözü kullanılmadı.",
    "2": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396 eylülünde Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıya. Sigismund önce hafif piyadeyi göndermek istiyor. Şeref peşindeki Fransız şövalyeleri ise onu dinlemeden hücum ediyor. Öndeki hafif Osmanlı birliklerini dağıtıyorlar, kazıklara takılınca attan inip ağır zırhla yokuşu tırmanıyorlar ve tepeye yorgun varıyorlar. Orada Bayezid'in dinç süvarileri onları yeniyor. Arkadan gelen Macar ordusunu da Sırp süvarileri yandan vuruyor. Haçlı ordusu dağılıyor, Sigismund Tuna'dan gemiyle kaçıyor. Kapanış: sabırsızlık kaybettirdi, Bayezid'in düzeni bozulmadı. Asker sayıları kaynaklara göre verildi. Kayıp ve esir sayıları ile kazıkların kesin yeri tartışmalı olduğu için verilmedi."
   }
  },
@@ -389,7 +389,10 @@
   "title": "Halid bin Velid ve Yermük",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Sayıca az olan Müslüman ordusu, Yermük'te Bizans'ın büyük ordusunu nasıl yendi? Suriye şehirlerinden çekilip Yermük'te birleşen, sayıca çok daha az olan Müslümanlar günlerce süren Bizans saldırılarına dayanıyor; geri çekilen birlikler toparlanıp saflara dönüyor. Halid bin Velid'in tek birlik olarak geride tuttuğu süvari son gün Bizans atlılarını piyadeden ayırıp meydandan sürüyor; atlısız kalan piyade vadinin dik kenarına sıkışıp dağılıyor ve Suriye'nin kaderi belirleniyor. Cevap: sayı değil, doğru anda vuran süvari. Tartışmalı ordu sayıları, günlerin sırası ve Jerge rivayeti bilerek verilmedi."
+  }
  },
  "kanuni-mohac": {
   "id": "kanuni-mohac",
@@ -464,6 +467,26 @@
  "yavuz-caldiran": {
   "id": "yavuz-caldiran",
   "title": "Yavuz ve Çaldıran Ovası",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Ordusu 'dönelim' derken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail'in gücü artıyor, Anadolu karışıyor; Yavuz doğuya yürüyor. Şah savaşa girmeden geri çekiliyor, arkasında yanmış otlaklar kalıyor, erzak bitiyor ve yeniçeriler 'geri dönelim' diye söyleniyor. Yavuz ordunun önüne çıkıyor; rivayete göre dönmek isteyenin dönebileceğini, kendisinin devam edeceğini söylüyor (dolaylı anlatım). Dönerse doğudaki tehlike olduğu gibi kalacak, ordu da peşinden gidiyor. 23 Ağustos 1514'te Çaldıran'da Safevi süvarisi kanatlara hücum ediyor, sol kanat zorlanıyor; zincirli arabaların arkasındaki top ve tüfek ateşi hücumu kırıyor. Yaralanan Şah İsmail çekiliyor, meydan Yavuz'da kalıyor; Yavuz birkaç hafta sonra Tebriz'e giriyor. Asker ve kayıp sayıları verilmedi; çadıra ok atılması gibi rivayetler eklenmedi."
+  }
+ },
+ "gazi-osman-plevne": {
+  "id": "gazi-osman-plevne",
+  "title": "Gazi Osman Paşa ve Plevne",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? 1877'de Osman Paşa, yolların kesiştiği Plevne'ye yetişiyor ve kısa sürede tabyalar kazdırıyor. Temmuz saldırılarını ve Ruslarla Romenlerin Eylül'deki en büyük saldırısını durduruyor. Bu zaferden sonra padişahtan \"Gazi\" unvanını alıyor (TDV: III. Plevne zaferinden, 11 Eylül 1877'den sonra). Ruslar kasabayı kuşatıyor, kışın erzak ve cephane tükeniyor. Paşa aç kalıp teslim olmak yerine çemberi yarmayı seçiyor, 10 Aralık'ta bacağından yaralanıyor ve ordu teslim oluyor. Kaynaklara göre Grandük Nikolay direnişini övüp kılıcını geri veriyor. Plevne düşüyor ama paşanın onuru düşmüyor."
+  }
+ },
+ "keykubad-alanya": {
+  "id": "keykubad-alanya",
+  "title": "Alaeddin Keykubad ve Alanya",
   "parts": 1,
   "done": 0,
   "summaries": {}

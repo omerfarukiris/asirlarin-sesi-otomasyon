@@ -1,0 +1,226 @@
+{
+ "title": "SABIRSIZ ŞÖVALYELER",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Tuna kıyısında bir kale, dev bir orduya direniyor. Yıl bin üç yüz doksan altı. Niğbolu surlarının önü Haçlı çadırlarıyla dolu.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, late summer 1396: a medieval stone fortress on a high rocky cliff above the wide Danube river, thick walls and square towers, a small plain red Ottoman banner with no text on the tallest tower; below the cliff a vast crusader siege camp of colorful striped tents, knights' pennants without any letters or symbols, armored horses tied in rows, siege ladders lying on the grass, cooking smoke rising; crimson and burnt orange evening sky, deep red and dark bronze palette (kizil_savas), wide high-angle establishing shot, tiny distant figures seen from behind, faces not visible, no text",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the cliff fortress above the river; camp smoke drifting in the wind, tent pennants fluttering softly, river water flowing and glinting in red evening light; no new people, no faces turning, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Orduyu Macar kralı Sigismund topladı. Tuna'yı geçip yoldaki kaleleri aldılar. En önde şeref peşindeki Fransız şövalyeleri var.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.75
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kale komutanı Doğan Bey teslim olmuyor. Kale düşerse Tuna boyu açık kalacak. Oysa sultan çok uzakta.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.45,
+    0.2
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yıldırım Bayezid o günlerde İstanbul'u kuşatıyor. Haber gelince kuşatmayı bırakıyor. Ordusuyla hızla kuzeye yürüyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration: a long Ottoman army column marching fast over rolling autumn hills at dawn, sipahi cavalry with lances and round shields, plain red banners without any text or symbols, janissaries in white felt caps on foot; in the foreground a sultan on a dark horse in a crimson kaftan and large white turban, seen from behind, face not visible, pointing north; on the hilltop ridge ahead a line of horsemen and banners against a blazing red-orange sky; deep red, ochre and bronze palette (kizil_savas), wide low-angle shot, dust clouds rising from hooves, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlılar bu kadar çabuk bir karşılık beklemiyor. Derken tepelerde Osmanlı sancakları beliriyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.7,
+    0.25
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sigismund temkinli davranmak istiyor. Önce hafif piyadeyi göndermeyi öneriyor. Fransız şövalyeleri dinlemiyor. Hücuma kendileri kalkıyorlar.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.8
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Öndeki hafif birlikleri dağıtıyorlar. Sonra yokuşta sivri kazıklara takılıyorlar. Attan inip ağır zırhlarla yaya tırmanıyorlar.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, battle of 1396: a steep grassy slope planted with rows of sharpened wooden stakes pointing downhill; heavily armored European knights in full plate armor, dismounted, climbing the slope on foot with swords and long shields, seen from behind, visors closed, faces not visible; riderless warhorses with colorful caparisons left at the foot of the hill, broken lances on the ground; at the top of the hill a dark line of waiting cavalry silhouettes against a fiery red sky; on the far left side Hungarian troops advancing in the distance; deep crimson, rust and iron grey palette (kizil_savas), dramatic low angle, dust and haze, no text",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tepeye nefes nefese varıyorlar. Kollar yorgun, zırhlar ağır. Orada onları Bayezid'in dinç süvarileri bekliyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Süvariler tepeden iniyor. Yorgun şövalyeler karşı koyamıyor. Haçlıların en önü orada dağılıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.3
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Arkadan Macar ordusu yetişiyor. Sırp süvarileri Osmanlı yanında savaşıyor. Macarları yandan vuruyorlar, ordu çözülüyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.15,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sigismund Tuna'ya kaçıyor, bir gemiye binip kurtuluyor. Niğbolu ise ayakta kalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dusk after the battle: a single wooden river galley rowing away fast on the wide dark Danube, a small cloaked royal figure standing at the stern seen from behind, face not visible; on the riverbank abandoned crusader tents, scattered shields and drifting smoke; high on the cliff the stone fortress still standing intact with a plain red banner without text on its tower, glowing in the last red light; deep crimson sky fading to dark bronze, palette kizil_savas, wide shot from the riverbank, reflections on the water, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kalabalık ordu tek bir günde dağıldı. Onları sabırsızlıkları yendi. Bayezid'in düzeni ise hiç bozulmadı. Sen Sigismund olsaydın şövalyeleri durdurabilir miydin? Yorumlara yaz.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.7,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Zırhlı ve kalabalık bir Haçlı ordusu tek bir günde nasıl dağıldı?\n\n1396'da Macar kralı Sigismund'un topladığı Haçlı ordusu Tuna'yı geçti ve Niğbolu Kalesi'ni kuşattı. Kale komutanı Doğan Bey teslim olmadı. Yıldırım Bayezid İstanbul önündeki kuşatmayı bırakıp Tuna'ya yetişti. 25 Eylül 1396'da Fransız şövalyeleri emri dinlemeden hücuma kalktı, kazıklı yokuşta yoruldu ve Osmanlı süvarileri karşısında dağıldı. Sırp süvarileri Macar ordusunu yandan vurdu, Sigismund gemiyle kaçtı.\n\n💬 Sen Sigismund olsaydın şövalyeleri durdurabilir miydin? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #Osmanlı #Tarih #İslamTarihi #Haçlılar",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\" ve \"Bayezid I\" maddeleri",
+  "Encyclopaedia Britannica, \"Battle of Nicopolis\"",
+  "Aziz S. Atiya, The Crusade of Nicopolis (1934)",
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600)"
+ ],
+ "summary": "Ana soru: İstanbul önündeki Bayezid, kalabalık ve zırhlı Haçlı ordusunu Niğbolu'da nasıl bir günde dağıttı? Sigismund'un Haçlı ordusu Tuna'yı geçer, yoldaki kaleleri alır ve Niğbolu'yu kuşatır. Doğan Bey teslim olmaz. Bayezid İstanbul kuşatmasını bırakıp hızla yetişir ve sancakları tepelerde belirir. Sigismund'u dinlemeyen Fransız şövalyeleri hafif birlikleri dağıtır, kazıklara takılınca attan inip yokuşu yaya tırmanır. Yorgun vardıkları tepede dinç Osmanlı süvarileri onları yener. Sırp süvarileri Macar ordusunu yandan vurur, ordu çözülür. Sigismund gemiyle kaçar, Niğbolu ayakta kalır. Kesin olmayan ordu, kayıp ve esir sayıları verilmedi; 'gök düşse' sözü kullanılmadı.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi. Kaynaklarda doğrulananlar: tarih 25 Eylül 1396; orduyu Sigismund topladı; Bayezid o sırada 1394'ten beri İstanbul'u abluka altında tutuyordu; Niğbolu'yu Doğan Bey savundu; Fransız şövalyeleri Sigismund'u dinlemedi, kazıklara takılıp attan indi; Sırp süvarileri (Stefan Lazareviç) Haçlıları yandan vurdu; Sigismund Tuna'da gemiyle kaçtı.",
+   "Teknik kontrol geçti: yaklaşık 188 kelime ve 12 sahne (tek bölüm sınırı 220 kelime, 12 sahne); 3 isimli kişi; ilk cümle 8 kelime; başlık 20 karakter; 4 yeni resim (1, 4, 7, 11); veo yalnızca 1. sahnede; reuse sahneleri hep daha önceki bir sahneye bağlı ve close_* hareketli; yıl anlatımda yazıyla; tırnak içinde söz yok, kutsal kişi yok."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
+   "https://www.historyofwar.org/articles/battles_nicopolis.html",
+   "https://worldhistory.org/Battle_of_Nicopolis",
+   "https://warfarehistorynetwork.com/article/battle-of-nicopolis/"
+  ]
+ },
+ "_plan_key": "yildirim-nigbolu-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

@@ -1,0 +1,195 @@
+{
+ "title": "YERMÜK'TE SON GÜN",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Bir ordu, aldığı şehirleri kendi eliyle bırakıyor. Altı yüz otuz altı yazı. Yermük Nehri'nin kıyısında güneş yakıyor.",
+   "image_prompt": "Wide high-angle view of a sun-scorched plateau in Syria at harsh noon, summer 636. A deep river gorge with steep rocky cliffs cuts across the right side of the frame, a thin green river far below. On the near side, a modest camp of plain desert tents and tethered horses; across the plain, on the far horizon, an immense line of armored Byzantine soldiers with tall spears and dust clouds. Palette of bleached ochre, pale sand, white-hot sky, faint blue haze. Warm hand-painted 2D storybook style. All figures small and distant, seen from behind, faces not visible. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Müslümanlar Suriye şehirlerinden çekilip burada birleşiyor. Çünkü Bizans imparatoru dev bir ordu toplamış. Karşıdaki saflar ufka kadar uzanıyor. Müslümanlar sayıca çok daha az.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.22
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Süvarinin başında Halid bin Velid var. Ona “Allah'ın Kılıcı” diyorlar. Peki bu kalabalığa karşı nasıl duracaklar?",
+   "image_prompt": "A dignified Arab commander on a dark horse, seen from behind, face not visible, simple turban and long cloak flowing in hot wind, a sword at his side. Behind and around him a tight mass of mounted horsemen with lances, all seen from behind, faces not visible, waiting at the rear of the lines on a rise. Beyond them, the dusty battlefield and the far Byzantine ranks. Bleached ochre and sand tones, white-hot noon sky. Warm hand-painted 2D storybook style. No text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halid atlıları cepheye dağıtmıyor. Hepsini tek bir birlik olarak geride tutuyor. Hat nerede çökerse, oraya koşacaklar.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.62,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çarpışmalar günlerce sürüyor. Bizans saldırıları dalga dalga geliyor. Hatlar zorlanıyor, bazı birlikler geri çekiliyor.",
+   "image_prompt": "Ground-level view of a fierce clash on a dusty plain: a wall of Byzantine shields and spears pressing forward, a thinner line of desert warriors bending back under the push, raised dust and flying sand everywhere. All figures seen from behind or from a distance, faces not visible. Harsh noon light, ochre, sand and pale sky colors with red-brown dust. Warm hand-painted 2D storybook style. No text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama geri çekilenler kaçmıyor. Toparlanıp yeniden saflara dönüyorlar. Hat eğiliyor, fakat kopmuyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Son gün geliyor. Halid'in beklediği an bu. Süvari Bizans atlılarına yükleniyor. Onları piyadeden ayırıyor. Sonra meydandan sürüp atıyor.",
+   "image_prompt": "Dramatic wide shot of a massive cavalry charge sweeping across a dusty plain at noon, horsemen with lances seen from behind, faces not visible, driving a body of armored Byzantine riders away to the left, while the Byzantine foot soldiers are left alone and exposed on the right. Huge dust clouds lit by white-hot sunlight, ochre and sand palette. Warm hand-painted 2D storybook style. No text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera drift to the left following the charge; dust clouds rolling and drifting, cloaks and horse manes moving in the hot wind, heat shimmer over the plain. No faces turning to camera, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Bizans piyadesi şimdi atlısız kalıyor. Yanını koruyan kimse yok. Geriye çekilmek zorunda.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.75,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Ama arkalarında vadinin dik kenarı var. Yamaçtan aşağısı uçurum. Askerler oraya doğru sıkışıyor. Kaçış yolu kapanıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.8,
+    0.6
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Büyük ordu dağılıyor. Suriye'nin kaderi bu vadide belirleniyor. Kazandıran sayı değildi. Doğru anda vuran süvariydi. [calm] Sen Halid'in yerinde olsan süvariyi nerede tutardın? Yorumlara yaz.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Sayıca az olan bir ordu, hatlarını zor tutarken savaşı tek bir hamleyle nasıl çevirdi?\n\nYermük Savaşı 636 yazında Suriye'de, Yermük Nehri kıyısında oldu. Halid bin Velid süvariyi tek bir hareketli birlik olarak geride tuttu; son gün Bizans atlılarını piyadeden ayırıp meydandan sürdü. Atlısız kalan Bizans ordusu vadinin dik kenarına sıkışıp dağıldı ve Suriye'nin kaderi belirlendi.\n\n💬 Sen Halid'in yerinde olsan süvariyi nerede tutardın? Yorumlara yaz.\n\nSeri: Halid bin Velid ve Yermük — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#Yermük #HalidbinVelid #İslamTarihi #Sahabe #HulefaiRaşidin #Tarih #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Yermük Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Hâlid b. Velîd\" maddesi",
+  "Belâzürî, Fütûhu'l-büldân (Suriye fethi bölümü)",
+  "Encyclopaedia Britannica, \"Battle of the Yarmūk\"",
+  "Buhârî, Sahîh, Megâzî (\"Seyfullah\" / Allah'ın Kılıcı unvanı)"
+ ],
+ "summary": "Ana soru: Sayıca az olan Müslüman ordusu, Yermük'te Bizans'ın büyük ordusunu nasıl yendi? Suriye şehirlerinden çekilip Yermük'te birleşen, sayıca çok daha az olan Müslümanlar günlerce süren Bizans saldırılarına dayanıyor; geri çekilen birlikler toparlanıp saflara dönüyor. Halid bin Velid'in tek birlik olarak geride tuttuğu süvari son gün Bizans atlılarını piyadeden ayırıp meydandan sürüyor; atlısız kalan piyade vadinin dik kenarına sıkışıp dağılıyor ve Suriye'nin kaderi belirleniyor. Cevap: sayı değil, doğru anda vuran süvari. Tartışmalı ordu sayıları, günlerin sırası ve Jerge rivayeti bilerek verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "Değişiklik gerekmedi: tarih (636 yazı; Süryanice kaynağa göre 20 Ağustos 636), Müslümanların Suriye şehirlerinden çekilip Yermük'te birleşmesi, Herakleios'un büyük ordu toplaması, Halid'in süvariyi tek hareketli birlik olarak geride tutması, son gün Bizans süvarisinin piyadeden koparılması ve piyadenin Vâdirrukkâd'ın dik kenarına sıkışması kaynaklarla uyumlu.",
+   "Kontrol: tek bölümlük olay (BÖLÜM 1/1), yaklaşık 180 kelime (sınır 220), 10 sahne, tek isimli kişi (Halid); 4 yeni resim (1, 3, 5, 7); veo yalnızca yeni resimli 7. sahnede; reuse hep önceki sahneye bağlı ve close_* hareketli; başlık 17 karakter; rakamlar yazıyla; kutsal kişi kuralına aykırı tarif yok (yüzler görünmüyor).",
+   "“Allah'ın Kılıcı” (Seyfullah) unvanı hadis kaynaklarında geçiyor (Buhârî, Megâzî); kaynak listesine eklendi.",
+   "Halid'in genel başkumandan olmadığı (başkumandan Ebû Ubeyde) bilgisi metinle çelişmiyor: metin yalnızca 'süvarinin başında Halid' diyor; bu yüzden dokunulmadı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/yermuk-savasi",
+   "https://www.worldhistory.org/article/1563/battle-of-yarmouk/",
+   "https://www.ebsco.com/research-starters/military-history-and-science/battle-yarmuk",
+   "https://en.wikipedia.org/wiki/Ruqqad",
+   "https://dergipark.org.tr/tr/download/article-file/3113317"
+  ]
+ },
+ "_plan_key": "halid-yermuk-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

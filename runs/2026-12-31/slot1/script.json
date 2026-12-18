@@ -1,0 +1,241 @@
+{
+ "title": "KILICI GERİ VERİLDİ",
+ "badge": "",
+ "hook_type": "duygusal_an",
+ "structure": "kronolojik",
+ "palette": "karli_mavi",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Küçük bir kasaba, koca bir orduyu durduruyor. Bin sekiz yüz yetmiş yedi yazı. Rus ordusu Tuna'yı geçmiş, Balkanlara iniyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide aerial view of a small 19th-century Bulgarian town with red-tiled roofs and a thin minaret among low rolling hills, summer dawn with cool blue mist and pale gold light. On the surrounding hills Ottoman soldiers in dark blue uniforms and red fezzes, small and seen from behind, dig long earthen trenches and redoubts with shovels; wooden carts loaded with earth and planks, a few cannons being dragged uphill by oxen, roads converging into the town from several directions. Muted icy-blue and steel-grey palette with soft gold highlights, gentle haze, no text, no letters, no writing on flags.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in over the hills, morning mist drifting across the valley, dust rising softly from the trenches, distant figures move slightly while digging, no faces turning toward camera, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Yolun üstünde Plevne adında küçük bir kasaba var. Bütün yollar buradan geçiyor. Osmanlı komutanı Osman Paşa, askerleriyle buraya yetişiyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Vakit kaybetmiyor. Askerler gece gündüz toprak kazıyor. Kısa sürede tepeler tabyalarla doluyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.25,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Temmuzda Ruslar saldırıya geçiyor. Tabyaların önünde duruyorlar. Yeniden geliyorlar, yine geri çekiliyorlar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, view from inside an Ottoman earthen redoubt on a hill: Ottoman soldiers in dark blue uniforms and red fezzes seen from behind, kneeling along the parapet with rifles, a cannon smoking on the right, sandbags and wooden stakes in the foreground. Below on the open slope distant lines of attacking infantry are halted in grey gunpowder smoke, tiny and indistinct. Late afternoon, cool steel-blue and slate palette with orange muzzle flashes, drifting smoke, faces not visible, no text, no letters, no writing on flags.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Eylülde Ruslar, Romenlerle birlikte en büyük saldırıyı başlatıyor. Toplar günlerce susmuyor. Plevne yine düşmüyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.75,
+    0.45
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu direnişin haberi başkente ulaşıyor. Padişah, Osman Paşa'ya Gazi unvanını veriyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ruslar artık saldırmıyor. Kasabayı dört yandan sarıyorlar. Kış geliyor. Ekmek azalıyor, cephane tükeniyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, the same small town and hills now deep in winter snow, early December dusk. Ottoman soldiers in worn dark blue coats and red fezzes, seen from behind, huddle around a small campfire inside a snow-covered earthen redoubt; empty ammunition crates, a nearly empty bread sack, a lone cannon covered with frost. On the distant horizon a ring of enemy campfires encircles the whole valley. Icy blue, white and grey palette with small warm orange firelight, falling snow, faces not visible, no text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "snow",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.68
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Paşanın önünde iki yol var. Ya aç kalıp teslim olacak, ya çemberi yarmayı deneyecek. Yarmayı seçiyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.42,
+    0.65
+   ],
+   "fx": [
+    "snow",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.68
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Aralıkta bir sabah ordu sisin içinde yola çıkıyor. Askerler düşman hattına atılıyor. Paşa da en önde.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.8,
+    0.35
+   ],
+   "fx": [
+    "snow",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir kurşun bacağına isabet ediyor. Paşa yaralanıyor. Ordu çemberi kıramıyor ve teslim olmak zorunda kalıyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yaralı paşayı Rus başkomutanı Grandük Nikolay karşılıyor. Kaynaklara göre direnişini övüyor. [pause] Ve kılıcını ona geri veriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a snowy winter scene outside a small stone house by a frozen river: an Ottoman pasha in a dark military greatcoat and red fez, seen from behind, sits wounded in a simple horse-drawn carriage with a bandaged leg. A tall Russian general in a grey greatcoat, standing in profile at a distance with his face in shadow, holds out a curved sword in its scabbard toward the pasha with both hands, a respectful gesture. Officers stand quietly in the background, small and indistinct. Cold blue and white palette with soft pale gold winter light, gentle snowfall, no text, no letters, no writing on flags.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çünkü karşısındaki, aylarca yenilmeyen bir komutan. Plevne düşüyor ama onu savunan paşanın onuru düşmüyor. [calm] Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.52,
+    0.48
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Esir düşen bir paşaya düşmanı neden kılıcını geri verdi?\n\n1877 Osmanlı-Rus Savaşı'nda Osman Paşa, küçük Plevne kasabasını kısa sürede kazdırdığı tabyalarla aylarca savundu. Büyük saldırıları durdurdu, padişahtan \"Gazi\" unvanını aldı. Kuşatmanın sonunda çemberi yarmaya çalışırken yaralandı ve teslim olmak zorunda kaldı. Kaynaklara göre Rus başkomutanı, direnişine saygı göstererek kılıcını ona geri verdi.\n\n💬 Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.\n\nYapay zekâ ile görselleştirilmiştir.\n\n#GaziOsmanPaşa #Plevne #OsmanlıTarihi #93Harbi #Osmanlı #TürkTarihi #Tarih #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Gazi Osman Paşa\" maddesi (https://islamansiklopedisi.org.tr/gazi-osman-pasa)",
+  "TDV İslâm Ansiklopedisi, \"Plevne Muharebeleri\" maddesi (https://islamansiklopedisi.org.tr/plevne-muharebeleri)",
+  "Encyclopaedia Britannica, \"Siege of Pleven (1877)\"",
+  "F. V. Greene, The Russian Army and Its Campaigns in Turkey in 1877–1878 (1879)"
+ ],
+ "summary": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? 1877'de Osman Paşa, yolların kesiştiği Plevne'ye yetişiyor ve kısa sürede tabyalar kazdırıyor. Temmuz saldırılarını ve Ruslarla Romenlerin Eylül'deki en büyük saldırısını durduruyor. Bu zaferden sonra padişahtan \"Gazi\" unvanını alıyor (TDV: III. Plevne zaferinden, 11 Eylül 1877'den sonra). Ruslar kasabayı kuşatıyor, kışın erzak ve cephane tükeniyor. Paşa aç kalıp teslim olmak yerine çemberi yarmayı seçiyor, 10 Aralık'ta bacağından yaralanıyor ve ordu teslim oluyor. Kaynaklara göre Grandük Nikolay direnişini övüp kılıcını geri veriyor. Plevne düşüyor ama paşanın onuru düşmüyor.",
+ "_factcheck": {
+  "changes": [
+   "3. sahne: 'Birkaç günde tepeler tabyalarla doluyor' → 'Kısa sürede tepeler tabyalarla doluyor'. Osman Paşa 19 Temmuz'da Plevne'ye girdi, ilk Rus saldırısı ertesi gün geldi. Tabyalar haftalar içinde genişledi.",
+   "Açıklama (caption): 'birkaç günde kazdırdığı' → 'kısa sürede kazdırdığı' (aynı sebep).",
+   "Özet: 'Gazi' unvanıyla ilgili not güncellendi. TDV'ye göre II. Abdülhamid gazilik unvanını 11 Eylül 1877'deki III. Plevne zaferinden sonra verdi. Senaryodaki sıra (Eylül saldırısından sonra) doğru, değiştirilmedi.",
+   "Kontrol edildi, değişiklik gerekmedi: Rusların Tuna'yı geçmesi (Haziran 1877), Temmuz'daki iki saldırının geri püskürtülmesi, Eylül'de Romenlerle birlikte yapılan en büyük saldırı ve öncesindeki günlerce süren top atışı, saldırıdan kuşatmaya geçiş (Todleben), kışın erzak ve cephanenin tükenmesi, 10 Aralık 1877 sabahı çemberi yarma denemesi, bacaktan yaralanma ve teslim. Grandük Nikolay'ın direnişi övüp kılıcı geri vermesi kaynaklarda farklı anlatıldığı için 'Kaynaklara göre' ifadesi korundu.",
+   "Teknik kontrol uygun: tek bölüm, yaklaşık 185 kelime (sınır 220), 12 sahne, 2 isimli kişi, 4 yeni resim, yalnız 1. sahnede veo, reuse sahneleri önceki sahnelere bağlı ve close_* hareketli, rakamlar yazıyla, başlık 19 karakter."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/gazi-osman-pasa",
+   "https://islamansiklopedisi.org.tr/plevne-muharebeleri",
+   "https://en.wikipedia.org/wiki/Siege_of_Plevna",
+   "https://en.wikipedia.org/wiki/Osman_Nuri_Pasha",
+   "https://warfarehistorynetwork.com/article/plevna-under-seige/"
+  ]
+ },
+ "_plan_key": "gazi-osman-plevne-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

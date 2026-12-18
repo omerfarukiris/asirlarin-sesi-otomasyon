@@ -1202,3 +1202,13 @@ RuntimeError: senarist failed:
 2026-12-18 08:12:53 ig: upload complete, Instagram is processing
 2026-12-18 08:12:53 ig prova: 2026-12-20-1 (101 sn) tek parça olmuyor; iki bölüm kabul edildi
 2026-12-18 08:13:33 ig: story 18090666752557701: uploading 6 MB (tier 0)
+2026-12-18 08:14:27 hikaye 2026-12-12-1 -> 18113464037184087
+2026-12-18 08:16:33 flow edit: Ana soru 'neden' diye soruyor ama metin Yavuz'un neden devam ettiğini söylemiyordu. Plandaki bağlamdan (Şah İsmail'in artan gücü, Anadolu'daki karışıklık) 2. sahneye sebep eklendi, 6. sahne 'dönerse tehlike olduğu gibi kalacak' cümlesiyle bağlandı.; 5. sahnede 'şöyle diyor:' ifadesi rivayeti kelimes
+2026-12-18 08:18:00 bank: voiced 2026-12-28 slot1 (Yavuz ve Çaldıran Ovası 1/1)
+2026-12-18 08:19:16 planned 50 slots from 2026-12-29
+2026-12-18 08:21:19 flow edit: 1. halkanın bir kısmı eksikti: Haçlıların Tuna'yı geçip yoldaki kaleleri alması anlatılmamıştı. 2. sahneye eklendi.; Metinde 5 ses etiketi vardı, sınır 4. Son sahnedeki [calm] çıkarıldı. Bu, aynı zamanda yorum sorusunu sade tutuyor.; Toplam kelime ~197'ydi, üst sınır 190. Tekrar eden ifadeler kısalt
+2026-12-18 08:22:54 bank: voiced 2026-12-29 slot1 (Yıldırım Bayezid ve Niğbolu 1/1)
+2026-12-18 08:24:25 flow edit: İlk cümle 7 kelime ve çarpıcı (şehirleri bırakan ordu). Korundu.; Sayı farkı açıkça söylenmemişti. Ana soru ve kapanıştaki 'Kazandıran sayı değildi' cümlesi buna dayanıyor. 2. sahneye 'Müslümanlar sayıca çok daha az.' eklendi.; 3. sahnedeki 'Allah'ın Kılıcı diye anılan komutan.' yarım bir cümleydi. 
+2026-12-18 08:25:44 bank: voiced 2026-12-30 slot1 (Halid bin Velid ve Yermük 1/1)
+2026-12-18 08:28:00 flow edit: Toplam yaklaşık 202 kelimeydi; parts: 1 için üst sınır 190. Halka atılmadan cümleler sıkılaştırıldı, şimdi yaklaşık 184 kelime.; 5 ses etiketi vardı (calm, tense, pause, pause, calm); sınır 4. 8. sahnedeki [pause] çıkarıldı, doruk sahnesindeki (kılıcın geri verilmesi) bırakıldı.; 2. sahnedeki 'Bir O
+2026-12-18 08:29:35 bank: voiced 2026-12-31 slot1 (Gazi Osman Paşa ve Plevne 1/1)
