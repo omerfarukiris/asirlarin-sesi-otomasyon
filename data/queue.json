@@ -5195,6 +5195,13 @@
   "video_asset": "2026-12-20-1.mp4",
   "images_asset": "2026-12-20-1_gorseller.tar",
   "tg_message_id": 284,
-  "oto_onay": "2026-12-18T01:28:36.026266+03:00"
+  "oto_onay": "2026-12-18T01:28:36.026266+03:00",
+  "ig_kesim": 51.08,
+  "ig_bol": true,
+  "ig_prova": {
+   "at": "2026-12-18T08:07:22.659844+03:00",
+   "sure": 100.5,
+   "sonuc": "ok"
+  }
  }
 ]
