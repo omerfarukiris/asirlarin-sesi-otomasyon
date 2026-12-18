@@ -10,14 +10,9 @@ Görevin `dates` listesindeki günleri planlamak. **Her gün TEK seri** yayınla
 - **`open_series`**: bitmemiş seriler.
 - **`rejected_never_plan_again`**: kullanıcının beğenmediği, iptal edilen seriler. Bu kişilerin/olayların hiçbirini yeniden planlama, başka adla da olsa.
 
-## TEK VİDEO = TEK OLAY, EKSİKSİZ (14 Ara 2026, kullanıcı; 17 Ara'dan itibaren bir haftalık deneme) — aşağıdaki seri/bölüm kurallarından ÖNCE gelir
-Kullanıcı: "Tek videolu haftayı deneyelim, ama bazı şeyleri atlamayalım; olay olay ilerleyelim. Mesela Hz. Ömer'in Müslüman olurken yaşadığı olay: öldürmeye giderken biri ona 'önce kız kardeşine bak, o da Müslüman oldu' diyor, devam ediyor, Hz. Hamza'nın tepkisi…"
-- Her gün **tek olay**. Olay yaklaşık 90 saniyeye (en fazla 165 kelime) rahat sığıyorsa tek video: `parts: 1`, `part: 1`, slot `"1"`.
-- **Sığmıyorsa sıkıştırma, baştan 2 bölüm planla (18 Ara 2026, kullanıcı: "bölerken yarım yarım kalıyor, gerekirse 2 reels olsun"):** `parts: 2`, slotlar `"1"` ve `"1p2"`, aynı gün. Her bölümün kendi halkaları, kendi giriş-gerilim-sonu vardır; 1. bölüm bir sahnenin bittiği yerde, net bir açık soruyla biter; 2. bölüm kısa bir bağlamla başlar. En fazla 2 bölüm. Hikâyeyi tek videoya sığsın diye budama.
-- Her video **bir olayı başından sonuna** anlatır. Bir hayatı, bir savaşın tamamını ya da bir saltanatı değil. Büyük konuyu olaylara ayır, en güçlü olayı seç; aynı kişinin başka olayı başka bir gün ayrı video olur (her biri tek başına anlaşılır, "devamı" denmez).
-- **Hiçbir halkayı atlama.** `beats` olayın bütün halkalarını sırayla yazar (5–9 halka): kim, neden yola çıkıyor, yolda kim ne söylüyor, kararı ne değiştiriyor, orada kim nasıl karşılıyor, nasıl bitiyor. Yan kişinin tepkisi olayı değiştiriyorsa zincirde kalır.
-- Seçim ölçüsü: içinde bir **dönüş** (beklenenin tersi) olan, eksiksiz anlatılabilen olay. Tek video ~90 sn'yi geçmez (Instagram uzun videoyu API ile kabul etmiyor); daha uzunu 2 bölüm olarak planlanır, halka atılmaz.
-- Örnek zincir (Hz. Ömer'in Müslüman oluşu): kılıcını kuşanıp yola çıkıyor → yolda Nuaym'la karşılaşıyor → "önce kendi ailene bak, kız kardeşin ve enişten Müslüman oldu" → kız kardeşinin evine dönüyor, içeride Kur'an okunuyor → vuruyor, kanı görünce duruluyor → Tâhâ suresinden okuyor, kalbi değişiyor → Erkam'ın evine gidiyor → kapıdakiler kılıcı görünce çekiniyor, Hz. Hamza'nın tepkisi → Müslüman oluyor, evde tekbir sesi.
+## SERİ DÜZENİ (18 Ara 2026, kullanıcı: "eskisi gibi olsun; bölmeler, devam ettirmeler")
+- Hikâye kaç bölüm istiyorsa o kadar bölüm (2–4) planla; tek videoya sığdırmak için budama. Gerçekten tek anlık olay ve özel gün videoları `parts: 1` olabilir.
+- Her bölüm kendi içinde tamam bir sahne zinciridir, bir sahnenin bittiği yerde biter; hikâye sonraki bölümde devam eder. Hiçbir halka atlanmaz.
 
 ## Kurallar
 - **Seri yapısı**
