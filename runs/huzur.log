@@ -1188,15 +1188,5 @@ RuntimeError: senarist failed:
 2026-12-17 19:37:34 bekçi kuruldu: 2026-12-18 19:00
 2026-12-17 19:38:44 bekçi başladı: 2026-12-18 19:00
 2026-12-18 00:49:57 bekçi devretti: 2026-12-18 19:00
-2026-12-18 01:07:47 ig: story 18090629210557701: uploading 6 MB (tier 0)
-2026-12-18 01:08:24 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2026-12-18 01:08:39 ig: story 18090629240557701: uploading 4 MB (tier 1)
-2026-12-18 01:09:16 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2026-12-18 01:09:30 ig: story 18090629252557701: uploading 3 MB (tier 2)
-2026-12-18 01:10:20 hikaye 2026-12-15-1 -> 18133354816890624
-2026-12-18 01:10:39 produce 2026-12-20 slot1: Halid bin Velid Görevden Alındığı Gün 1/1
-2026-12-18 01:10:40 reusing existing script
-2026-12-18 01:11:11 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
-2026-12-18 01:11:51 canlı resim: 2 sahne, 0 kervan/gemi
-2026-12-18 01:28:36 otomatik onay: 2026-12-20-1
-2026-12-18 01:28:38 sent for approval: 2026-12-20-1
+2026-12-18 00:51:54 bekçi başladı: 2026-12-18 19:00
+2026-12-18 06:01:56 bekçi devretti: 2026-12-18 19:00
