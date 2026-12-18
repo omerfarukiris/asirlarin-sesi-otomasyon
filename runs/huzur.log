@@ -1212,3 +1212,4 @@ RuntimeError: senarist failed:
 2026-12-18 08:25:44 bank: voiced 2026-12-30 slot1 (Halid bin Velid ve Yermük 1/1)
 2026-12-18 08:28:00 flow edit: Toplam yaklaşık 202 kelimeydi; parts: 1 için üst sınır 190. Halka atılmadan cümleler sıkılaştırıldı, şimdi yaklaşık 184 kelime.; 5 ses etiketi vardı (calm, tense, pause, pause, calm); sınır 4. 8. sahnedeki [pause] çıkarıldı, doruk sahnesindeki (kılıcın geri verilmesi) bırakıldı.; 2. sahnedeki 'Bir O
 2026-12-18 08:29:35 bank: voiced 2026-12-31 slot1 (Gazi Osman Paşa ve Plevne 1/1)
+2026-12-18 09:23:55 ig: story 18090672875557701: uploading 6 MB (tier 0)
