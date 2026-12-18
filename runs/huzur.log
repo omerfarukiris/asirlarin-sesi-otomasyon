@@ -1212,3 +1212,9 @@ RuntimeError: senarist failed:
 2026-12-18 20:18:31 youtube 2026-12-09-2 -> https://youtube.com/shorts/k0gZZbFIYYE
 2026-12-18 20:18:40 youtube 2026-12-09-2p2 -> https://youtube.com/shorts/G8E82mdGnt4
 2026-12-18 22:01:36 analytics: 34 videos
+2026-12-19 00:59:42 produce 2026-12-21 slot1: Mohaç'ta İki Saat 1/2
+2026-12-19 00:59:42 reusing existing script
+2026-12-19 01:00:26 canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)
+2026-12-19 01:01:08 canlı resim: 12 sahne, 0 kervan/gemi
+2026-12-19 01:28:52 otomatik onay: 2026-12-21-1
+2026-12-19 01:28:54 sent for approval: 2026-12-21-1

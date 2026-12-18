@@ -5222,5 +5222,146 @@
    "sure": 100.5,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-21-1",
+  "date": "2026-12-21",
+  "slot": "1",
+  "publish_at": "2026-12-21 19:00",
+  "slot_label": "21.12 19:00",
+  "title": "Mohaç'ta İki Saat 1/2",
+  "series_id": "kanuni-mohac",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-21/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nAvrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardı, ama savaş birkaç saat içinde bitti.\n\n29 Ağustos 1526'da Mohaç Ovası'nda Kanuni Sultan Süleyman'ın ordusu Macar ağır süvarisiyle karşılaştı. Safları yaran şövalyeler yeniçerilerin ve zincirle bağlı topların önüne geldi; yanlardan kuşatılınca ordu dağıldı. Kral II. Lajos kaçarken taşkın Csele deresinde boğuldu.\n\n💬 Sen Macar komutan olsan hücum emrini verir miydin? Yorumlara yaz.\n\nMohaç'ta İki Saat (tek bölüm)\nYapay zekâ ile görselleştirilmiştir.\n\n#Mohaç #KanuniSultanSüleyman #Osmanlı #OsmanlıTarihi #Yeniçeri #Tarih #İslamTarihi",
+  "music": {
+   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+   "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+   "mood": "destan",
+   "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+   "starts": [
+    6,
+    39,
+    56
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 6,
+     "tur": "giriş",
+     "not": "Derin vokal mırıltı/drone girişi"
+    },
+    {
+     "bas": 6,
+     "bit": 39,
+     "tur": "enstrümantal",
+     "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+    },
+    {
+     "bas": 39,
+     "bit": 56,
+     "tur": "enstrümantal",
+     "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+    },
+    {
+     "bas": 56,
+     "bit": 110,
+     "tur": "enstrümantal",
+     "not": "Keman ve udun coşkulu ve tempolu uyumu"
+    },
+    {
+     "bas": 110,
+     "bit": 128,
+     "tur": "enstrümantal",
+     "not": "Ana temanın güçlendirilmiş tekrarı"
+    },
+    {
+     "bas": 128,
+     "bit": 154,
+     "tur": "çıkış",
+     "not": "Yükselen tempo ile görkemli kapanış"
+    }
+   ],
+   "length": 115,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "bağlama",
+     "ud",
+     "keman",
+     "darbuka",
+     "bendir"
+    ],
+    "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 56.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 100.25
+    }
+   ],
+   "amb": "ates.mp3"
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 117.2,
+   "lufs": -14.1,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-21",
+   "slot": "1",
+   "series_id": "kanuni-mohac",
+   "series_title": "Mohaç'ta İki Saat",
+   "part": 1,
+   "parts": 2,
+   "topic": "Mohaç ovası, 29 Ağustos 1526: Macar ordusu yorgun Osmanlı ordusuna hücum etmeye karar veriyor, zırhlı şövalyeler Rumeli birliklerini yarıyor",
+   "ana_soru": "Macarlar neden beklemek yerine hemen saldırmayı seçti ve ilk hücum neden zafer gibi göründü?",
+   "beats": "1) Kanuni'nin ordusu aylar süren yürüyüşten sonra öğleden sonra Mohaç ovasına iniyor; ordu henüz düzenini tam kuramamış. 2) Macar karargâhında karar: Osmanlılar yorgunken ve yerleşmemişken saldırmak (neden → karar). 3) Zırhlı Macar süvarisi hücum ediyor; Rumeli birlikleri yarılıp geri çekiliyor (karşılık). 4) Şövalyeler zaferi yakaladıklarını sanıp ilerlemeyi sürdürüyor; önlerinde Kanuni'nin merkezi ve topların dizildiği hat var (sonuç, açık soru).",
+   "baglam": "1526 yazı. Kanuni Sultan Süleyman ordusuyla Macar Krallığı'na doğru yürüyor. Genç Kral II. Lajos'un ordusu, Avrupa'nın en korkulan zırhlı süvarisine güveniyor ve Tuna kıyısındaki Mohaç ovasında bekliyor.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: savaş 29 Ağustos 1526'da Mohaç ovasında oldu; Macar hücumu Rumeli birliklerini geriletti. Tartışmalı: Rumeli birliklerinin geri çekilişinin önceden planlanmış bir tuzak olduğu ('bazı tarihçilere göre' denir). Asker ve kayıp sayıları tartışmalı, verilmez.",
+   "question": "Saflarını yaran şövalyeleri Kanuni nasıl durduracaktı?",
+   "baslangic_ani": "Osmanlı ordusunun öğleden sonra Mohaç ovasına inişi",
+   "bitis_ani": "Şövalyeler Rumeli saflarını geçip merkeze doğru ilerliyor; önlerinde zincirli toplar. Açık soru: bu hücum zafer mi, tuzak mı?",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "tarih_yer",
+   "structure": "karar_ani",
+   "palette": "col_oglesi",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "İKİ SAATTE BİTEN SAVAŞ",
+   "summary": "Ana soru: Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardıktan sonra savaş neden birkaç saatte bitti? Macar komutanlar, Osmanlılar yorgun ve henüz yerleşmemişken saldırmak istedi ve hücum emri verildi. Şövalyeler Rumeli birliklerini yarıp ilerleyince yeniçerilerin ve zincirle bağlı topların ateşine yakalandı. Anadolu birlikleri ile akıncılar yanlardan kuşatınca ordu yaklaşık iki saatte dağıldı. Kral Lajos kaçarken taşkın Csele deresinde boğuldu. Kapanış: zafer gibi görünen hücum, şövalyeleri topların önüne götürdü. Geri çekilişin önceden kurulmuş bir tuzak olduğu 'bazı tarihçilere göre' diye verildi. Asker ve kayıp sayıları tartışmalı olduğu için verilmedi."
+  },
+  "video_asset": "2026-12-21-1.mp4",
+  "images_asset": "2026-12-21-1_gorseller.tar",
+  "tg_message_id": 289,
+  "oto_onay": "2026-12-19T01:28:52.196263+03:00"
  }
 ]

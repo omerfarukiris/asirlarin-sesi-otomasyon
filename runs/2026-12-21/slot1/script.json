@@ -1,6 +1,6 @@
 {
  "title": "İKİ SAATTE BİTEN SAVAŞ",
- "badge": "",
+ "badge": "BÖLÜM 1/2",
  "hook_type": "celiski",
  "structure": "karar_ani",
  "palette": "kizil_savas",
@@ -20,7 +20,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Mohaç"
+   ],
+   "headline": "1526 | MOHAÇ OVASI",
+   "accent": "gold"
   },
   {
    "narration": "Kanuni Sultan Süleyman aylardır yürüyor. Ordusu Macar topraklarının içlerine gelmiş. Karşısında genç Kral Lajos ve ağır zırhlı şövalyeleri var. Avrupa bu süvariden korkuyor. Bu güç nasıl olup da bir öğleden sonra eriyecek?",
@@ -36,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "şövalyeleri"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Öğleden sonra Osmanlı ordusu ovaya iniyor. Önde Rumeli birlikleri yürüyor. Arkada Sultan ve yeniçeriler duruyor. Onların önünde sıra sıra toplar.",
@@ -51,7 +63,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "toplar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Macar komutanlar fırsatı görüyor. Osmanlılar yorgun ve henüz yerleşmemiş. Şimdi vurmak istiyorlar. Hücum emri veriliyor.",
@@ -67,7 +85,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Hücum"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Zırhlı şövalyeler mızraklarını indiriyor. Toprak nal sesleriyle titriyor. Rumeli birliklerine çarpıyorlar. Saflar yarılıyor.",
@@ -83,7 +107,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "yarılıyor"
+   ],
+   "headline": "",
+   "accent": "red"
   },
   {
    "narration": "Rumeli birlikleri geri çekiliyor. Şövalyeler zaferi kazandıklarını sanıyor ve durmadan ileri atılıyor. Bazı tarihçilere göre bu çekiliş önceden kurulmuş bir tuzaktı.",
@@ -99,7 +129,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "tuzaktı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Şimdi önlerinde yeniçeriler duruyor. Onların önünde de zincirle birbirine bağlanmış toplar.",
@@ -113,7 +149,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "zincirle"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Toplar aynı anda ateş açıyor. Duman ovayı kaplıyor. Şövalyelerin hücumu olduğu yerde duruyor.",
@@ -129,7 +171,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the cannon line; thick smoke billowing and drifting to the right, embers floating in the air, flashes fading, distant horses barely moving in the haze. No faces turning, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in toward the cannon line; thick smoke billowing and drifting to the right, embers floating in the air, flashes fading, distant horses barely moving in the haze. No faces turning, no new people, no text, no dialogue, no music.",
+   "image": "s8.png",
+   "vurgu": [
+    "ateş"
+   ],
+   "headline": "TOPLAR | ATEŞ AÇIYOR",
+   "accent": "red"
   },
   {
    "narration": "Bu sırada Anadolu birlikleri ve akıncılar yanlardan dolanıyor. Macarlar kuşatılıyor. Saflar çözülmeye başlıyor.",
@@ -145,7 +193,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "kuşatılıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Akşam karanlığı çökmeden savaş bitiyor. Macar ordusu dağılıyor. Her şey yaklaşık iki saat sürüyor.",
@@ -162,7 +216,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "iki saat"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[sad] Kral Lajos atıyla kaçıyor. Önünde yağmurla taşmış Csele deresi var. Atıyla birlikte suya düşüyor. Genç kral orada boğuluyor.",
@@ -179,7 +239,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "boğuluyor"
+   ],
+   "headline": "GENÇ KRAL | BOĞULUYOR",
+   "accent": "red"
   },
   {
    "narration": "Safları yarmak zafer gibi görünüyordu. Oysa o hücum, şövalyeleri doğruca topların önüne götürdü. Yanlardan da kuşatılınca kaçacak yer kalmadı. [calm] Sen Macar komutan olsan hücum emrini verir miydin? Yorumlara yaz.",
@@ -195,7 +261,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardı, ama savaş birkaç saat içinde bitti.\n\n29 Ağustos 1526'da Mohaç Ovası'nda Kanuni Sultan Süleyman'ın ordusu Macar ağır süvarisiyle karşılaştı. Safları yaran şövalyeler yeniçerilerin ve zincirle bağlı topların önüne geldi; yanlardan kuşatılınca ordu dağıldı. Kral II. Lajos kaçarken taşkın Csele deresinde boğuldu.\n\n💬 Sen Macar komutan olsan hücum emrini verir miydin? Yorumlara yaz.\n\nMohaç'ta İki Saat (tek bölüm)\nYapay zekâ ile görselleştirilmiştir.\n\n#Mohaç #KanuniSultanSüleyman #Osmanlı #OsmanlıTarihi #Yeniçeri #Tarih #İslamTarihi",
