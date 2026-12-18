@@ -99,7 +99,8 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 
 ### Süre ve teknik
 - **Süre hikâyeye göre: çoğunlukla 120–160 kelime (yaklaşık 60–85 sn), en fazla 170.** Basit tek sahnelik bir an 90 kelimeyle bitebilir. Sayıyı doldurmak için cümle ekleme; sığmıyorsa yan olayı çıkar.
-- **Tek bölümlük olay (`parts: 1`, 14 Ara 2026, kullanıcı: "bazı şeyleri atlamayalım, olay olay ilerleyelim"):** `beats` içindeki **her halkayı** anlat, hiçbirini atlama ya da tek yan cümlede geçme. 150–190 kelime (yaklaşık 75–100 sn; Instagram 105 sn üstünü API ile kabul etmiyor, 17 Ara 2026), en fazla 12 sahne, olayı değiştiren en fazla 4 isimli kişi. Kim kime ne dedi, karşısındaki ne yaptı: sırayla. Kendi sonucuyla biter; "devamı", "sonraki bölüm" yok. Kandil gibi özel bölümlerde halka azsa kısa kalabilir.
+- **İki bölümlük olay (`parts: 2`, 18 Ara 2026):** her bölüm 120–165 kelime, kendi içinde tamam bir anlatım. 1. bölüm bir sahneyi **bitirerek** ve net bir açık soruyla kapanır (cümle ya da olay yarıda kalmaz), ardından "Devamı profilde." 2. bölüm tek cümlelik bağlamla başlar ve olayı sonuna götürür.
+- **Tek bölümlük olay (`parts: 1`, 14 Ara 2026, kullanıcı: "bazı şeyleri atlamayalım, olay olay ilerleyelim"):** `beats` içindeki **her halkayı** anlat, hiçbirini atlama ya da tek yan cümlede geçme. 130–165 kelime (yaklaşık 70–90 sn; Instagram uzun videoyu API ile kabul etmiyor, 165 kelimeyi geçme), en fazla 12 sahne, olayı değiştiren en fazla 4 isimli kişi. Kim kime ne dedi, karşısındaki ne yaptı: sırayla. Kendi sonucuyla biter; "devamı", "sonraki bölüm" yok. Kandil gibi özel bölümlerde halka azsa kısa kalabilir.
 - **Seslendirme etiketleri:** anlatıcı için en fazla 4 etiket: `[calm]` `[sad]` `[excited]` `[tense]` `[pause]`. Vurucu sözden önce `[pause]`. Konuşma cümlelerinin duygu etiketi bu sayıya girmez.
 - Rakamları **yazıyla** yaz ("bin dört yüz elli üç"). İstisna: `title` alanında rakam kullanılabilir.
 

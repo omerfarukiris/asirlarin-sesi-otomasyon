@@ -105,6 +105,19 @@ HOLD, FADE = 0.35, 0.4     # the cover opens the video, then dissolves into the 
 COVER_MS = 150             # thumb_offset: Instagram takes this frame as the cover
 
 
+def devam_karti(out: Path) -> Path:
+    """Transparent "continued in part 2" band for the last seconds of part 1."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    metin, f = _tr_ust("Devamı 2. bölümde"), _font(64)
+    tw = d.textlength(metin, font=f)
+    x, y = (W - tw) / 2, SAFE_TOP + 60
+    d.rounded_rectangle((x - 36, y - 22, x + tw + 36, y + 100), 28, fill=(0, 0, 0, 180))
+    d.text((x, y), metin, font=f, fill=(255, 214, 110, 255))
+    im.save(out)
+    return out
+
+
 def make_for(video: Path, series_title: str, part, parts, subtitle="") -> Path:
     part = part if parts and parts > 1 else None
     return make_cover(video, video.with_name("kapak.jpg"), series_title, part, parts, subtitle)

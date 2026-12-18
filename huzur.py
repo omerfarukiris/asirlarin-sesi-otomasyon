@@ -1319,13 +1319,24 @@ IG_BOL_SN = 95
 
 
 def _kesim_noktasi(item, sure):
+    """Cut where a SCENE ends on a full sentence, nearest the middle (18 Dec 2026, owner: parts felt half-told)."""
     run = RUNS / item["date"] / f"slot{item['slot']}"
     w = (load_json(run / "voice.json", {}) or {}).get("words") or []
-    adaylar = [((a["e"] + b["s"]) / 2, abs((a["e"] + b["s"]) / 2 - sure / 2))
-               for a, b in zip(w, w[1:]) if a["w"].rstrip()[-1:] in '.!?"”…' and 25 < a["e"] < sure - 25]
-    if adaylar:
-        return min(adaylar, key=lambda x: x[1])[0]
-    return sure / 2
+    sahne = [len(re.sub(r"\[[^\]]*\]", " ", sc.get("narration", "")).split())
+             for sc in (load_json(run / "script.json", {}) or {}).get("scenes") or []]
+    cumle = {i: (a["e"] + b["s"]) / 2 for i, (a, b) in enumerate(zip(w, w[1:]))
+             if a["w"].rstrip()[-1:] in '.!?"”…' and 25 < a["e"] < sure - 25}
+    if not cumle:
+        return sure / 2
+    sonlar, toplam = [], 0
+    for n in sahne[:-1]:
+        toplam += n
+        i = round(toplam * len(w) / sum(sahne)) - 1   # last spoken word of this scene
+        yakin = min(cumle, key=lambda j: abs(j - i))
+        if abs(yakin - i) <= 3:
+            sonlar.append(cumle[yakin])
+    orta = [t for t in sonlar if 0.38 * sure <= t <= 0.62 * sure]
+    return min(orta or cumle.values(), key=lambda t: abs(t - sure / 2))
 
 
 def _parcalar(item, src):
@@ -1345,7 +1356,13 @@ def _parcalar(item, src):
         if not f.exists() or f.stat().st_size < 100_000:
             zaman = ["-t", f"{kes}"] if no == 1 else ["-ss", f"{kes}"]
             ses = "afade=t=out:st=%.2f:d=0.6" % (kes - 0.6) if no == 1 else "afade=t=in:st=0:d=0.3"
-            subprocess.run(["ffmpeg", "-y", "-v", "error", *(zaman if no == 2 else []), "-i", str(src),
+            gorsel = ["-i", str(src)]
+            if no == 1:   # last 2.5 s say there is a part 2, so the ending does not read as cut off
+                kart = cover.devam_karti(klasor / "devam.png")
+                gorsel = ["-i", str(src), "-i", str(kart), "-filter_complex",
+                          f"[0:v][1:v]overlay=0:0:enable='gte(t,{max(kes - 2.5, 0):.2f})'[v]",
+                          "-map", "[v]", "-map", "0:a"]
+            subprocess.run(["ffmpeg", "-y", "-v", "error", *(zaman if no == 2 else []), *gorsel,
                             *(zaman if no == 1 else []), "-af", ses, "-c:v", "libx264", "-crf", "20", "-preset",
                             "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
                             str(f)], check=True)
