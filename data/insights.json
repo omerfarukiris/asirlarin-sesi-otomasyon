@@ -1625,6 +1625,17 @@
     "total_interactions": 41,
     "ig_reels_avg_watch_time": 34238,
     "ig_reels_video_view_total_time": 46016698
+   },
+   "72": {
+    "views": 1690,
+    "reach": 1349,
+    "likes": 33,
+    "comments": 2,
+    "shares": 3,
+    "saved": 5,
+    "total_interactions": 46,
+    "ig_reels_avg_watch_time": 33841,
+    "ig_reels_video_view_total_time": 47140558
    }
   },
   "18085753823358076": {
@@ -1670,6 +1681,17 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 18857,
     "ig_reels_video_view_total_time": 3224652
+   },
+   "72": {
+    "views": 236,
+    "reach": 179,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 19280,
+    "ig_reels_video_view_total_time": 3663371
    }
   },
   "17919237120595542": {
@@ -1792,19 +1814,53 @@
     "mood": "umut",
     "title": "KILIÇLA GİTTİ",
     "summary": "Ana soru: Kılıcını kuşanıp öldürmeye çıkan Ömer, aynı gün nasıl Müslüman oldu? Yolda Müslümanlığını saklayan bir akrabası (Nuaym), kız kardeşi Fâtıma ile eniştesinin Müslüman olduğunu söyleyip Ömer'i onların evine yönlendirir. Orada Ömer, Habbab'ın onlara Tâhâ suresini öğrettiğini duyar ve kardeşine vurur. Fâtıma'nın kanı ve kararlılığı karşısında durulur, Tâhâ'nın ilk ayetlerini okuyup yumuşar. Sonra Erkam'ın evine gider, Hz. Hamza'nın izniyle içeri girer ve şehadet getirir. Anlatımda 4 isimli kişi var (Ömer, Hamza, Fâtıma, Habbab). Yaklaşık 205 kelime, 12 sahne, 5 yeni resim."
+   },
+   "24": {
+    "views": 3031,
+    "reach": 2155,
+    "likes": 81,
+    "comments": 0,
+    "shares": 3,
+    "saved": 2,
+    "total_interactions": 86,
+    "ig_reels_avg_watch_time": 24043,
+    "ig_reels_video_view_total_time": 51885640
+   }
+  },
+  "17960124183313755": {
+   "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1",
+   "plan": {
+    "date": "2026-12-18",
+    "slot": "1",
+    "series_id": "yildirim-ankara",
+    "series_title": "Yıldırım Bayezid: Ankara'da Dönen Saflar",
+    "part": 1,
+    "parts": 1,
+    "topic": "Çubuk Ovası, Ankara, 28 Temmuz 1402. Yıldırım Bayezid ile Timur karşı karşıya gelir; savaşın ortasında Bayezid'in saflarındaki birlikler Timur'un tarafına geçer.",
+    "ana_soru": "Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü?",
+    "baglam": "Yıl 1402. Yıldırım Bayezid, Niğbolu'da Haçlı ordusunu dağıtmış, İstanbul'u kuşatan sultandır. Doğudan gelen Timur, Sivas'ı almış ve Osmanlı'ya meydan okuyan mektuplar yollamaktadır. Bayezid kuşatmayı bırakıp Anadolu'ya döner.",
+    "beats": "1) Bayezid, İstanbul kuşatmasını bırakıp ordusunu Timur'u karşılamak için doğuya, Sivas yönüne sürer. 2) Timur onunla karşılaşmaz, güneyden dolaşıp Osmanlı'nın arkasına, Ankara önlerine geçer. Bayezid yorgun ordusuyla sıcakta geri dönmek zorunda kalır. 3) Ordular Çubuk Ovası'nda karşılaşır. Kaynakların çoğuna göre Timur su kaynaklarını tutmuştur; Osmanlı askeri susuzdur. 4) Savaş başlar; Sırp kralı Stefan Lazareviç'in zırhlı süvarileri Bayezid'in yanında büyük bir yiğitlikle çarpışır. 5) Dönüş: Osmanlı saflarındaki Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler, karşı safta eski beylerini görünce Timur'un tarafına geçer. Ordunun kanatları çöker. 6) Şehzadeler savaş alanından çekilir. Bayezid ise bir tepede yeniçerilerle akşama kadar direnir. 7) Karanlıkta çekilmeye çalışırken atı düşer ve Timur'a esir olur; birkaç ay sonra, 1403'te Akşehir'de esir olarak vefat eder.",
+    "quote": "",
+    "kesin_rivayet": "Kesin olanlar: tarih (28 Temmuz 1402) ve yer (Çubuk Ovası); Bayezid'in İstanbul kuşatmasını bırakması; Kara Tatarların ve beylik askerlerinin taraf değiştirmesi; Stefan Lazareviç'in Bayezid saflarında savaşması; Bayezid'in esir düşmesi ve Mart 1403'te Akşehir'de vefatı. Rivayet olanlar: Timur'un suyu kesmesi ya da çayın yönünü değiştirmesi (bazı kaynaklar), ordu sayıları (çok değişken, rakam verme), 'demir kafes' hikâyesi (tartışmalı, KULLANMA), Bayezid'in ölüm sebebi (zehir ya da intihar rivayetleri, KULLANMA). Timur ve Tatarlar aşağılanmaz; olay saf değiştirme olarak, nefret dili olmadan anlatılır.",
+    "question": "Kendi ordusu savaşın ortasında yön değiştirirse bir sultan ne yapar?",
+    "category": "padisah",
+    "era": "Osmanlı",
+    "hook_type": "tarih_yer",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "huzun"
+   },
+   "meta": {
+    "hook_type": "tarih_yer",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "huzun",
+    "title": "SAFLAR DÖNÜNCE",
+    "summary": "Ana soru: Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü? Bayezid İstanbul'u kuşatırken Timur'un meydan okuyan mektupları gelir. Sultan kuşatmayı bırakıp doğuya yürür. Timur karşısına çıkmaz, güneyden dolaşıp Ankara önlerine geçer. Yorgun ordu sıcakta geri döner ve ovada susuz kalır. Sırp hükümdarı Stefan Lazareviç'in süvarileri yiğitçe çarpışır, ama Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safta eski beylerini görünce Timur'un tarafına geçer; kanatlar çöker. Şehzadeler çekilir, Bayezid bir tepede yeniçerilerle akşama kadar direnir, karanlıkta atı düşünce esir olur ve birkaç ay sonra esir olarak vefat eder. Demir kafes ve ölüm sebebi rivayetleri bilerek kullanılmadı; ordu sayısı verilmedi."
    }
   }
  },
  "summary": [
-  {
-   "title": "Hz. Ömer Kudüs'te 1/2",
-   "category": "sahabe",
-   "hook": "duygusal_an",
-   "views": 1749,
-   "avg_watch_s": 16.8,
-   "shares_per_reach": 0.0007,
-   "saves_per_reach": 0.0028
-  },
   {
    "title": "Hz. Ömer Kudüs'te 2/2",
    "category": "sahabe",
@@ -2034,19 +2090,19 @@
    "title": "Kosova: Zaferin Bedeli 1/2",
    "category": "fetih",
    "hook": "celiski",
-   "views": 1629,
-   "avg_watch_s": 34.2,
-   "shares_per_reach": 0.0023,
-   "saves_per_reach": 0.0039
+   "views": 1690,
+   "avg_watch_s": 33.8,
+   "shares_per_reach": 0.0022,
+   "saves_per_reach": 0.0037
   },
   {
    "title": "Kosova: Zaferin Bedeli 2/2",
    "category": "fetih",
    "hook": "soru",
-   "views": 212,
-   "avg_watch_s": 18.9,
+   "views": 236,
+   "avg_watch_s": 19.3,
    "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0061
+   "saves_per_reach": 0.0056
   },
   {
    "title": "Hz. Osman ve Rume Kuyusu 1/2",
@@ -2065,6 +2121,15 @@
    "avg_watch_s": 26.4,
    "shares_per_reach": 0.0019,
    "saves_per_reach": 0.0071
+  },
+  {
+   "title": "Hz. Ömer'in Müslüman Oluşu 1/1",
+   "category": "sahabe",
+   "hook": "celiski",
+   "views": 3031,
+   "avg_watch_s": 24.0,
+   "shares_per_reach": 0.0014,
+   "saves_per_reach": 0.0009
   }
  ]
 }
