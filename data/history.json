@@ -569,5 +569,21 @@
   "music_id": "u-ney-dinletisi-yunus-emre-dizi-muzigi-din",
   "music_start": 0.0,
   "media_id": "17960124183313755"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "1",
+  "series_id": "tugrul-dandanakan",
+  "part": 1,
+  "title": "SUSUZ KALAN ORDU",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "sasirtici_rakam",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "music_id": "2536578916631704",
+  "music_start": 0.0,
+  "media_id": "18104660087666919"
  }
 ]
