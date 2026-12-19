@@ -1223,3 +1223,10 @@ RuntimeError: senarist failed:
 2026-12-19 18:57:24 hikaye 2026-12-12-2 -> 17959858476272748
 2026-12-19 18:57:41 youtube 2026-12-10-2 -> https://youtube.com/shorts/jJZ7Z3MfW6c
 2026-12-19 18:57:51 youtube 2026-12-10-2p2 -> https://youtube.com/shorts/5Gu2aBQ97F8
+2026-12-19 19:01:50 ig: container 18090923954557701: uploading 5 MB (720p tier 0)
+2026-12-19 19:02:28 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 19:02:52 ig: container 18090924032557701: uploading 4 MB (720p tier 1)
+2026-12-19 19:03:29 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 19:03:50 ig: container 18090924179557701: uploading 3 MB (720p tier 2)
+2026-12-19 19:04:28 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 19:04:28 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
