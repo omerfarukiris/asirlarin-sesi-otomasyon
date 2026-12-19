@@ -1254,3 +1254,18 @@ RuntimeError: senarist failed:
 2026-12-20 02:03:39 canlı resim: 7 sahne, 0 kervan/gemi
 2026-12-20 02:23:03 otomatik onay: 2026-12-22-1
 2026-12-20 02:23:04 sent for approval: 2026-12-22-1
+2026-12-20 02:23:07 produce 2026-12-22 slot1p2: II. Kılıçarslan ve Miryokefalon 2/2
+2026-12-20 02:23:07 reusing existing script
+2026-12-20 02:23:07 image 1 error: Gemini ön ödemeli bakiye bitti (402). AI Studio > Billing'den kredi yüklenmeli.
+2026-12-20 02:23:08 image 1 error: Gemini ön ödemeli bakiye bitti (402). AI Studio > Billing'den kredi yüklenmeli.
+2026-12-20 02:23:08 produce slot1p2 FAILED: image 1 failed
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 857, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 623, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 352, in make_images
+    raise RuntimeError(f"image {i + 1} failed")
+RuntimeError: image 1 failed
+
