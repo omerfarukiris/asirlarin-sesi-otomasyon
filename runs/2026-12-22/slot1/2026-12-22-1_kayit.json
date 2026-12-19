@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-22-1",
+ "date": "2026-12-22",
+ "slot": "1",
+ "publish_at": "2026-12-22 19:00",
+ "slot_label": "22.12 19:00",
+ "title": "II. Kılıçarslan ve Miryokefalon 1/2",
+ "series_id": "kilicarslan-miryokefalon",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-22/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nBarışı küçümseyen bir imparator, birkaç gün sonra neden barışa razı oldu?\n1176'da Bizans İmparatoru Manuel Komnenos büyük bir orduyla Konya'ya yürürken II. Kılıçarslan'ın barış teklifini reddetti. Selçuklu ordusu 17 Eylül 1176'da Miryokefalon yakınındaki dar geçitte pusu kurdu; Bizans'ın ağırlıkları ve kuşatma makineleri yolda kaldı. Ertesi gün Kılıçarslan barış önerdi. Şartı Dorylaion ve Sublaion kalelerinin yıkılmasıydı; Manuel kabul edip geri döndü. Bizanslı tarihçi Niketas Khoniates'e göre Manuel bu yenilgiyi Malazgirt'e benzetti.\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #Selçuklu #TürkTarihi #İslamTarihi #Anadolu",
+ "music": {
+  "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+  "starts": [
+   6,
+   39,
+   56
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 6,
+    "tur": "giriş",
+    "not": "Derin vokal mırıltı/drone girişi"
+   },
+   {
+    "bas": 6,
+    "bit": 39,
+    "tur": "enstrümantal",
+    "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+   },
+   {
+    "bas": 39,
+    "bit": 56,
+    "tur": "enstrümantal",
+    "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+   },
+   {
+    "bas": 56,
+    "bit": 110,
+    "tur": "enstrümantal",
+    "not": "Keman ve udun coşkulu ve tempolu uyumu"
+   },
+   {
+    "bas": 110,
+    "bit": 128,
+    "tur": "enstrümantal",
+    "not": "Ana temanın güçlendirilmiş tekrarı"
+   },
+   {
+    "bas": 128,
+    "bit": 154,
+    "tur": "çıkış",
+    "not": "Yükselen tempo ile görkemli kapanış"
+   }
+  ],
+  "length": 115,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "bağlama",
+    "ud",
+    "keman",
+    "darbuka",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 56.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 111.89
+   }
+  ],
+  "amb": "ates.mp3"
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 119.2,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-22",
+  "slot": "1",
+  "series_id": "kilicarslan-miryokefalon",
+  "series_title": "II. Kılıçarslan ve Miryokefalon",
+  "part": 1,
+  "parts": 2,
+  "topic": "1176: Bizans İmparatoru Manuel Komnenos, II. Kılıçarslan'ın barış teklifini küçümseyip Konya'ya yürüyor; Kılıçarslan ovada savaşmayıp ordusunu dağlara çekiyor",
+  "ana_soru": "Kılıçarslan, kendisinden çok daha büyük bir orduyla açık savaşa girmek yerine ne yaptı?",
+  "beats": "1) Manuel, Anadolu'dan Türkleri atmak için büyük bir ordu ve kuşatma makineleriyle yola çıkıyor. 2) Kılıçarslan elçi gönderip barış teklif ediyor; Manuel reddediyor (neden → karar). 3) Kılıçarslan ovada savaşmıyor; ordusunu dağlara çekiyor, yolları ve otlakları kullanılmaz hâle getiriyor (karşılık). 4) Uzun Bizans kolu, Konya yolunda Miryokefalon yakınındaki dar geçide giriyor (sonuç, açık soru).",
+  "baglam": "Malazgirt'ten yüz yıl sonra Anadolu'da Türkiye Selçuklu Devleti güçleniyor. Konya'daki Sultan II. Kılıçarslan'ın karşısında, Bizans'ı yeniden büyütmek isteyen İmparator Manuel Komnenos var.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: savaş 1176 sonbaharında (17 Eylül) Miryokefalon geçidinde oldu; Manuel barış teklifini reddetti. Kaynaklara göre: Selçukluların yolları ve otlakları tahrip etmesi. Ordu sayıları tartışmalı, verilmez.",
+  "question": "Dar geçide giren Bizans ordusunu orada ne bekliyordu?",
+  "baslangic_ani": "Manuel'in büyük orduyla Konya'ya yola çıkışı",
+  "bitis_ani": "Bizans kolu dar geçide giriyor, iki yandaki tepeler sessiz. Açık soru: Kılıçarslan nerede?",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "karli_mavi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "alinti",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "destan",
+  "title": "GEÇİTTEKİ BARIŞ",
+  "summary": "Ana soru: Barış teklifini küçümseyen imparator, birkaç gün sonra neden barış isteyen taraf oldu? Manuel Komnenos, Kılıçarslan'ın barış teklifini reddedip Konya'ya yürüyor. Kılıçarslan ovada savaşmıyor; ordusunu dağlara çekiyor, yolları ve otlakları kullanılmaz hâle getiriyor. Bizans ordusu Miryokefalon yakınındaki dar geçitte iki yandan pusuya düşüyor; uzun kolu bölünüyor, arabaları ve kuşatma makineleri sıkışıyor. Gece Manuel geri çekilmeyi düşünüyor ve yenilgiyi Malazgirt'e benzetiyor. Ertesi gün Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor."
+ },
+ "video_asset": "2026-12-22-1.mp4",
+ "images_asset": "2026-12-22-1_gorseller.tar",
+ "tg_message_id": 296,
+ "oto_onay": "2026-12-20T02:23:02.921828+03:00"
+}

@@ -1,6 +1,6 @@
 {
  "title": "GEÇİTTEKİ BARIŞ",
- "badge": "BÖLÜM 1/1",
+ "badge": "BÖLÜM 1/2",
  "hook_type": "alinti",
  "structure": "kronolojik",
  "palette": "altin_safak",
@@ -19,7 +19,14 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push forward over the marching army, dust drifting in the warm dawn wind, banners softly fluttering, wagons slowly rolling, no faces turning to camera, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle camera push forward over the marching army, dust drifting in the warm dawn wind, banners softly fluttering, wagons slowly rolling, no faces turning to camera, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "veo_file": "s1_veo.mp4",
+   "vurgu": [
+    "Konya'ya"
+   ],
+   "headline": "1176 | HEDEF KONYA",
+   "accent": "red"
   },
   {
    "narration": "Ordunun başında Bizans İmparatoru Manuel var. Amacı Türkleri Anadolu'dan atmak.",
@@ -35,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Manuel"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Konya'da Selçuklu Sultanı İkinci Kılıçarslan bekliyor. Onun ordusu daha küçük. İmparatora bir elçi gönderiyor. Barış istiyor.",
@@ -55,7 +68,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Barış"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Manuel teklifi geri çeviriyor. Ordu yürümeye devam ediyor. Küçük bir ordu bu kalabalığı nasıl durduracak?",
@@ -74,7 +93,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "geri çeviriyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kılıçarslan açık ovada savaşmıyor. Çünkü ovada kalabalık ordu kazanır. Askerlerini dağlara çekiyor. Yolları ve otlakları kullanılmaz hâle getiriyor.",
@@ -90,7 +115,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "dağlara"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bizans atları ot bulamıyor. Ordu yorgun ilerliyor. Önünde, Miryokefalon yakınında dar bir geçit var.",
@@ -106,7 +137,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "Miryokefalon"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Geçidin iki yanı sarp tepeler. Bizans ordusu içeri giriyor. Arkasında ağır arabalar ve kuşatma makineleri uzanıyor.",
@@ -122,7 +159,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Tepelerde Türk birlikleri saklanıyor. Kol geçidin ortasına geliyor. Saldırı iki yandan birden başlıyor.",
@@ -138,7 +179,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "iki yandan"
+   ],
+   "headline": "MİRYOKEFALON | PUSU",
+   "accent": "red"
   },
   {
    "narration": "Uzun kol ortadan bölünüyor. Arabalar dar yolda sıkışıyor. Kuşatma makineleri ne ileri gidebiliyor ne geri. Konya için getirilen makineler geçitte kalıyor.",
@@ -155,7 +202,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "geçitte"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Gece çöküyor. İmparatorun ordugâhı sıkışmış durumda. Kaynaklara göre Manuel geri çekilmeyi düşünüyor. Bizanslı tarihçi Khoniates'e göre bu yenilgiyi, yüz yıl önceki Malazgirt bozgununa benzetiyor.",
@@ -180,7 +233,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "Malazgirt"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Ertesi gün Kılıçarslan'ın elçisi geliyor. Bu kez barışı o öneriyor. Şartı, iki sınır kalesinin yıkılması. Manuel kabul ediyor ve ordusunu geri çeviriyor.",
@@ -201,7 +260,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "barışı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Barışı küçümseyen imparator, geçitte her şeyini kaybetmemek için barışa razı oluyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor. Anadolu artık Türk yurdu. [calm] Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.",
@@ -217,7 +282,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "Türk yurdu"
+   ],
+   "headline": "ANADOLU | TÜRK YURDU",
+   "accent": "gold"
   }
  ],
  "caption": "Barışı küçümseyen bir imparator, birkaç gün sonra neden barışa razı oldu?\n1176'da Bizans İmparatoru Manuel Komnenos büyük bir orduyla Konya'ya yürürken II. Kılıçarslan'ın barış teklifini reddetti. Selçuklu ordusu 17 Eylül 1176'da Miryokefalon yakınındaki dar geçitte pusu kurdu; Bizans'ın ağırlıkları ve kuşatma makineleri yolda kaldı. Ertesi gün Kılıçarslan barış önerdi. Şartı Dorylaion ve Sublaion kalelerinin yıkılmasıydı; Manuel kabul edip geri döndü. Bizanslı tarihçi Niketas Khoniates'e göre Manuel bu yenilgiyi Malazgirt'e benzetti.\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #Selçuklu #TürkTarihi #İslamTarihi #Anadolu",
