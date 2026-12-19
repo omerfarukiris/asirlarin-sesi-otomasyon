@@ -1737,6 +1737,17 @@
     "total_interactions": 36,
     "ig_reels_avg_watch_time": 25559,
     "ig_reels_video_view_total_time": 28421903
+   },
+   "72": {
+    "views": 1392,
+    "reach": 1117,
+    "likes": 34,
+    "comments": 0,
+    "shares": 0,
+    "saved": 3,
+    "total_interactions": 38,
+    "ig_reels_avg_watch_time": 25648,
+    "ig_reels_video_view_total_time": 29162469
    }
   },
   "18353633617283835": {
@@ -1782,6 +1793,17 @@
     "total_interactions": 87,
     "ig_reels_avg_watch_time": 26402,
     "ig_reels_video_view_total_time": 41134505
+   },
+   "72": {
+    "views": 2165,
+    "reach": 1705,
+    "likes": 76,
+    "comments": 2,
+    "shares": 3,
+    "saved": 12,
+    "total_interactions": 98,
+    "ig_reels_avg_watch_time": 26589,
+    "ig_reels_video_view_total_time": 45548534
    }
   },
   "18142626049742107": {
@@ -1857,19 +1879,53 @@
     "mood": "huzun",
     "title": "SAFLAR DÖNÜNCE",
     "summary": "Ana soru: Hiç yenilmemiş Yıldırım Bayezid, Ankara'da tek günde nasıl esir düştü? Bayezid İstanbul'u kuşatırken Timur'un meydan okuyan mektupları gelir. Sultan kuşatmayı bırakıp doğuya yürür. Timur karşısına çıkmaz, güneyden dolaşıp Ankara önlerine geçer. Yorgun ordu sıcakta geri döner ve ovada susuz kalır. Sırp hükümdarı Stefan Lazareviç'in süvarileri yiğitçe çarpışır, ama Kara Tatar birlikleri ve Anadolu beyliklerinden gelen askerler karşı safta eski beylerini görünce Timur'un tarafına geçer; kanatlar çöker. Şehzadeler çekilir, Bayezid bir tepede yeniçerilerle akşama kadar direnir, karanlıkta atı düşünce esir olur ve birkaç ay sonra esir olarak vefat eder. Demir kafes ve ölüm sebebi rivayetleri bilerek kullanılmadı; ordu sayısı verilmedi."
+   },
+   "24": {
+    "views": 204,
+    "reach": 147,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 18883,
+    "ig_reels_video_view_total_time": 2889173
+   }
+  },
+  "18104660087666919": {
+   "title": "Tuğrul Bey: Dandanakan'da Susuz Ordu 1/1",
+   "plan": {
+    "date": "2026-12-19",
+    "slot": "1",
+    "series_id": "tugrul-dandanakan",
+    "series_title": "Tuğrul Bey: Dandanakan'da Susuz Ordu",
+    "part": 1,
+    "parts": 1,
+    "topic": "Dandanakan Kalesi, Merv yakınları, 23 Mayıs 1040. Tuğrul ve Çağrı Beylerin Selçukluları, Gazneli Sultan Mesud'un büyük ordusunu susuz bırakarak yener; Selçuklu Devleti savaş meydanında kurulur.",
+    "ana_soru": "Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanı nasıl yendi?",
+    "baglam": "1040 baharında Horasan'dayız. Gazneli Sultan Mesud, filleri ve büyük ordusuyla sınırına yerleşen Selçuklu Türkmenlerini bölgeden atmak için yola çıkmıştır. Karşısında iki kardeş var: Tuğrul ve Çağrı Bey. Atlıları az ama hızlıdırlar.",
+    "beats": "1) Mesud'un kalabalık ordusu Selçukluları ezmek için Merv'e doğru çöle girer. 2) Tuğrul ve Çağrı açık savaşa girmez; önce davranıp yol üstündeki kuyuları kullanılmaz hâle getirirler ve gece gündüz akınlarla ordunun peşini bırakmazlar. 3) Gazneli ordusu günlerce susuz yürür, atlar ve askerler yorgun düşer. Mesud, Dandanakan Kalesi'nin önüne gelir ve oradaki suyu da bulamaz. 4) Kuşluk vakti Selçuklu atlıları her yandan saldırır; susuz ordu dağılmaya başlar, bir kısım birlikler savaştan çekilir. 5) Mesud bir süre direnir, sonra canını kurtarmak için kaçar; ordugâh Selçukluların eline geçer. 6) Dönüş: savaşın bittiği yerde bir taht kurulur, beyler toplanır ve Tuğrul Bey sultan ilan edilir. Selçuklu Devleti o gün resmen doğar.",
+    "quote": "",
+    "kesin_rivayet": "Kesin olanlar: tarih (23 Mayıs 1040), yer (Merv yakınındaki Dandanakan), komutanlar (Tuğrul, Çağrı ve Gazneli Mesud), suyun ve yorgunluğun sonucu belirlemesi, Gaznelilerin yenilip Selçukluların Horasan'a hâkim olması (Beyhakî ve İbnü'l-Esîr). Rivayet olanlar: ordu sayıları (Gazneli ordusu 50 bin, Selçuklu 16 bin gibi rakamlar kaynağa göre değişir, kesin rakam verme), savaş alanında kurultay ve taht sahnesinin ayrıntıları (Tuğrul'un ilan edilmesi kesin, sahnenin ayrıntısı rivayet). İsimli kişiler yalnız Tuğrul, Çağrı ve Mesud; Gazneliler küçümsenmez.",
+    "question": "Bir ordu tek kılıç çekmeden yenilebilir mi?",
+    "category": "fetih",
+    "era": "Selçuklu",
+    "hook_type": "sasirtici_rakam",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "sasirtici_rakam",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "destan",
+    "title": "SUSUZ KALAN ORDU",
+    "summary": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı."
    }
   }
  },
  "summary": [
-  {
-   "title": "Hz. Ömer Kudüs'te 2/2",
-   "category": "sahabe",
-   "hook": "soru",
-   "views": 162,
-   "avg_watch_s": 25.6,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "Tarık bin Ziyad: Endülüs'ün Kapısı 1/2",
    "category": "fetih",
@@ -2108,7 +2164,7 @@
    "title": "Hz. Osman ve Rume Kuyusu 1/2",
    "category": "sahabe",
    "hook": "soru",
-   "views": 1359,
+   "views": 1392,
    "avg_watch_s": 25.6,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0027
@@ -2117,10 +2173,10 @@
    "title": "Hz. Osman ve Rume Kuyusu 2/2",
    "category": "sahabe",
    "hook": "celiski",
-   "views": 1972,
-   "avg_watch_s": 26.4,
-   "shares_per_reach": 0.0019,
-   "saves_per_reach": 0.0071
+   "views": 2165,
+   "avg_watch_s": 26.6,
+   "shares_per_reach": 0.0018,
+   "saves_per_reach": 0.007
   },
   {
    "title": "Hz. Ömer'in Müslüman Oluşu 1/1",
@@ -2130,6 +2186,15 @@
    "avg_watch_s": 24.0,
    "shares_per_reach": 0.0014,
    "saves_per_reach": 0.0009
+  },
+  {
+   "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1",
+   "category": "padisah",
+   "hook": "tarih_yer",
+   "views": 204,
+   "avg_watch_s": 18.9,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
   }
  ]
 }
