@@ -1214,3 +1214,19 @@ RuntimeError: senarist failed:
 2026-12-18 22:01:36 analytics: 34 videos
 2026-12-19 00:22:06 bekçi başladı: 2026-12-19 19:00
 2026-12-19 05:32:08 bekçi devretti: 2026-12-19 19:00
+2026-12-19 08:08:10 ig: container 18090829622557701: uploading 6 MB (720p tier 0)
+2026-12-19 08:08:38 ig: upload complete, Instagram is processing
+2026-12-19 08:09:05 ig: container 18090829775557701: uploading 6 MB (720p tier 0)
+2026-12-19 08:09:43 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 08:10:08 ig: container 18090829829557701: uploading 4 MB (720p tier 1)
+2026-12-19 08:10:46 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 08:11:08 ig: container 18090829961557701: uploading 3 MB (720p tier 2)
+2026-12-19 08:11:34 ig: upload complete, Instagram is processing
+2026-12-19 08:11:34 ig prova: 2026-12-21-1 (117 sn) tek parça olmuyor; iki bölüm kabul edildi
+2026-12-19 08:11:36 ig: container 18090829982557701: uploading 6 MB (720p tier 0)
+2026-12-19 08:12:13 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 08:12:45 ig: container 18090830207557701: uploading 4 MB (720p tier 1)
+2026-12-19 08:13:22 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-19 08:13:52 ig: container 18090830414557701: uploading 3 MB (720p tier 2)
+2026-12-19 08:14:19 ig: upload complete, Instagram is processing
+2026-12-19 08:14:19 ig prova: 2026-12-21-1p2 (88 sn) Instagram kabul etti
