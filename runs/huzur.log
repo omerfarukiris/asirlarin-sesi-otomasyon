@@ -1230,3 +1230,12 @@ RuntimeError: senarist failed:
 2026-12-19 08:13:52 ig: container 18090830414557701: uploading 3 MB (720p tier 2)
 2026-12-19 08:14:19 ig: upload complete, Instagram is processing
 2026-12-19 08:14:19 ig prova: 2026-12-21-1p2 (88 sn) Instagram kabul etti
+2026-12-19 08:14:34 facebook 2026-12-15-1 -> 1988290672142625
+2026-12-19 08:16:10 flow edit: Sahne 3: 'Ama' ile yapay bir kırılma kurulmuş; bağlantı anlamla yeniden kuruldu.; Sahne 7: 'benzetiyor' iki cümlede üst üste geçiyor; Romen Diyojen'in kim olduğu tek cümlede verildi.; Neden eksikti: Manuel'in barışı neden kabul ettiği söylenmiyordu. Plandaki bilgiyle (kol bölünmüş, makineler sıkışmı
+2026-12-19 08:17:21 bank: voiced 2026-12-22 slot1p2 (II. Kılıçarslan ve Miryokefalon 2/2)
+2026-12-19 08:19:25 flow edit: Toplam yaklaşık 189 kelimeydi; sınır 120–165. Tekrarlar ve uzun cümleler kısaltıldı, şimdi yaklaşık 158 kelime. Hiçbir halka atılmadı.; Metinde 7 ses etiketi vardı, sınır 4. [pause] ile 5. ve 9. sahnedeki [calm] çıkarıldı.; 'Peki' iki kez geçiyordu (3. ve 9. sahne). 3. sahnedekiler çıkarıldı, merak 
+2026-12-19 08:20:31 bank: voiced 2026-12-23 slot1p2 (Hz. Bilal Kâbe'nin Üstünde 2/3)
+2026-12-19 08:22:13 flow edit: İlk cümle 'Bir köle' diyor; Bilal artık özgür. 'Eski bir köle' yaptım, çarpıcılığı kalsın diye cümle yine 6 kelime.; Girişte zaman bilgisi eksikti ('Yıllar sonra'). Plandaki 'Hicretin sekizinci yılı'nı görüntülü zaman-yer cümlesi olarak ekledim.; Sebep-sonuç sırası ters: şehrin kansız alınması affın
+2026-12-19 08:23:47 bank: voiced 2026-12-23 slot1p3 (Hz. Bilal Kâbe'nin Üstünde 3/3)
+2026-12-19 08:25:23 flow edit: 2. sahne zamanda geri gidiyor: 1. sahnede Sadrazam gediğe koşarken 2. sahnede hücum emri yeni veriliyor. Gediklerin açılması ve hücum emri 'açmış / vermiş' diye arka plan bilgisine çevrildi, sıra düzeldi.; 6. sahnenin son cümlesi ('Ordu yeni sadrazamıyla bir gün bile beklemiyor') belirsiz ve 7. sahn
+2026-12-19 08:26:38 bank: voiced 2026-12-24 slot1p2 (IV. Murad ve Bağdat 2/2)

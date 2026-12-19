@@ -1,0 +1,214 @@
+{
+ "title": "İLK EZANIN SESİ",
+ "badge": "BÖLÜM 2/3",
+ "hook_type": "soru",
+ "structure": "soru_kancasi",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Mescit hazır, ama çağrı yok. Medine'de, hurma ağaçlarının arasında yeni bir hayat başlıyor. Müslümanlar buraya Mekke'den hicret etmiş.",
+   "image_prompt": "Early 7th-century Medina at dusk, a humble open-air mosque with low mud-brick walls and a roof of palm trunks and palm fronds, a few oil lamps flickering, several men in simple robes arriving from different directions at scattered moments, all seen from behind and far away, faces not visible, no central figure, palm groves around, deep teal evening sky with warm amber lamplight, warm hand-painted 2D storybook illustration, wide establishing shot, no text, no letters",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.58
+    ],
+    [
+     0.6,
+     0.57
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Namaz vakti gelince herkes tahminle toplanıyor. Kimi erken geliyor, kimi geç kalıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Aralarında Bilal de var. Bir zamanlar Mekke'de köleydi, şimdi özgür. İnsanları namaza ne toplayacak?",
+   "image_prompt": "Night courtyard of a humble early mosque with palm-trunk pillars and a palm-frond roof, a circle of men in simple robes and turbans seated on mats and talking, all seen from behind, faces not visible, in the foreground a tall dark-skinned man in a plain white robe and white turban seen from behind, face not visible, a single oil lamp in the middle of the circle, a clay water jug and a rolled mat nearby, deep teal shadows with warm golden lamplight, warm hand-painted 2D storybook illustration, medium wide shot, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.55,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sahabe toplanıp konuşuyor. “Çan çalalım” diyen var. “Boru öttürelim” diyen var. Yüksekte ateş yakmayı önerenler de var. Karar çıkmıyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.55,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O gece Abdullah bin Zeyd rüyasında elinde çan tutan bir adam görüyor. Çanı satın almak istiyor. Adam soruyor: [softly] “Sana bundan daha hayırlısını göstereyim mi?” Ve ezanın sözlerini okuyor.",
+   "image_prompt": "A modest mud-brick room in early Medina at night, a man in simple robes asleep on a woven mat, seen from behind, face not visible, pale moonlight streaming through a small window, a small brass hand bell resting on the floor near the mat, a soft dreamlike teal glow filling the room, a clay oil lamp gone dim, warm hand-painted 2D storybook illustration, quiet intimate composition, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sabah Abdullah, Peygamber Efendimiz'e (s.a.v.) koşup rüyasını anlatıyor. Cevap net: [firm] “Bu, inşallah hak bir rüyadır.”",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.62,
+    0.72
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Görevi kimin alacağı da belli oluyor. [firm] “Kalk, Bilal'e öğret. Onun sesi seninkinden daha gür.”",
+   "image_prompt": "Pre-dawn over early Medina, a tall dark-skinned man in a plain white robe and white turban standing on a high flat mud-brick rooftop, seen from behind, face not visible, hands raised near his ears, below him rows of low mud-brick houses, palm trees and the palm-roofed mosque, a faint pale line of dawn on the horizon, last stars fading in a deep teal sky, a few lamps glowing in windows, warm hand-painted 2D storybook illustration, wide shot from behind and slightly below, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.75
+    ],
+    [
+     0.7,
+     0.78
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bilal en yüksek damlardan birine çıkıyor. O gür ses Medine'nin üstüne yayılıyor.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kızgın kumlarda inleyen köle, artık İslam'ın ilk müezzini. Peki bu ses Mekke'de de yükselecek mi? Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz. Devamı profilde.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "candle"
+   ],
+   "lights": [
+    [
+     0.6,
+     0.57
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Medine'de mescit hazırdı, ama insanları namaza neyle çağıracaklarını bilmiyorlardı.\nSahabe çan, boru ve ateş yakmayı konuştu; bir karar çıkmadı. Abdullah bin Zeyd (r.a.) rüyasında ezanın sözlerini duydu. Peygamber Efendimiz (s.a.v.) \"Bu, inşallah hak bir rüyadır\" buyurdu ve sesi daha gür olduğu için görevi Hz. Bilal'e (r.a.) verdi. Böylece Bilal İslam'ın ilk müezzini oldu.\n💬 Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #Ezan #İlkMüezzin #Medine #AsrıSaadet #Sahabe #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "Ebu Davud, Salat 28 (no. 499): Abdullah bin Zeyd'in rüyası, çanı satın almak istemesi, 'Sana bundan daha hayırlısını göstereyim mi?', 'Bu hak bir rüyadır inşallah… Kalk, Bilal'e öğret; çünkü onun sesi senden daha gürdür.'",
+  "Ebu Davud, Salat 30 (no. 519): Bilal'in mescit yakınındaki en yüksek damdan ezan okuması",
+  "Tirmizi, Salat 25 (no. 189); İbn Mace, Ezan 1 (no. 706): ezanın rüyayla belirlenmesi",
+  "Buhari, Ezan 1 (no. 603): ateş ve çan önerisi; Buhari, Ezan 1 (no. 604); Müslim, Salat 1 (no. 377): Medine'de namaz vaktinde toplanma sorunu; çan ve boru önerileri",
+  "TDV İslâm Ansiklopedisi, 'Ezan' ve 'Bilâl-i Habeşî' maddeleri"
+ ],
+ "summary": "Ana soru: Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu? Medine'de mescit hazırdır ama namaza çağıran bir işaret yoktur; herkes tahminle toplanır. Bilal de artık özgür olarak oradadır. Sahabe çan, boru ve ateş önerilerini konuşur, karar çıkmaz. Abdullah bin Zeyd rüyasında çan tutan bir adamdan ezanın sözlerini duyar. Peygamber Efendimiz (s.a.v.) 'Bu, inşallah hak bir rüyadır' der ve sesi daha gür olduğu için Bilal'e öğretilmesini ister. Bilal en yüksek damlardan birinde ilk ezanı okur ve İslam'ın ilk müezzini olur. Açık soru: bu ses Mekke'de de yükselecek mi? Hz. Ömer'in de aynı rüyayı görmesi tek iplik kuralı yüzünden anlatılmadı.",
+ "_factcheck": {
+  "changes": [
+   "6. sahne: Hz. Peygamber'in sözü kaynaktaki gibi düzeltildi: “Bu, hak bir rüyadır.” → “Bu, inşallah hak bir rüyadır.” (Ebu Davud 499, İbn Mace 706). Caption'daki söz de aynı şekilde düzeltildi.",
+   "8. sahne: “Şafak yeni ağarıyor.” cümlesi çıkarıldı. Rüyayı anlatan rivayetler ilk ezanın hangi vakitte okunduğunu söylemiyor. Bilal'in Neccâroğulları'ndan bir kadının damında okuduğu sabah ezanı ayrı bir rivayette geçiyor (Ebu Davud 519). Kaynak İbn Mace 706'da Abdullah sabah gelip anlatıyor; demek ki ilk ezanın sabah ezanı olduğu kesin değil.",
+   "sources: Ateş önerisi için kaynak İbn Sa'd yerine Buhari 603 (Enes: “ateşi ve çanı andılar”) olarak yazıldı. Boru önerisi Buhari 604'te, Bilal'in yüksek damda ezan okuması Ebu Davud 519'da geçiyor; bunlar da eklendi."
+  ],
+  "sources": [
+   "https://sunnah.com/abudawud:499",
+   "https://sunnah.com/abudawud:519",
+   "https://sunnah.com/ibnmajah:706",
+   "https://sunnah.com/bukhari:603",
+   "https://sunnah.com/bukhari:604",
+   "https://islamansiklopedisi.org.tr/ezan",
+   "https://islamansiklopedisi.org.tr/bilal-i-habesi",
+   "https://islamansiklopedisi.org.tr/abdullah-b-zeyd-b-abdirabbih"
+  ]
+ },
+ "_plan_key": "bilal-kabe-ezan-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

@@ -1,0 +1,172 @@
+{
+ "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
+ "badge": "BÖLÜM 3/3",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Hicretin sekizinci yılı, bir Ramazan günü, Mekke'nin tepeleri. Eski bir köle, işkence gördüğü şehre dönüyor. On bin kişilik bir ordu burada bekliyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. A vast army of thousands of riders and camels standing on rocky desert hills, seen from behind, faces not visible, looking down at the ancient city of Mecca in a valley below. Simple flat-roofed mud-brick houses, the Kaaba as a small dark cube draped in dark cloth at the center, plain open courtyard, no minarets, no domes, no arcades. Plain cloth banners without any writing. Long golden shadows, soft dust in the air, palette of amber, ochre, soft rose and pale gold. Wide high-angle shot. No text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu şehir bir zamanlar onları kovmuştu. Ordunun içinde siyah tenli bir adam var: Bilal. Yıllar önce bu kumlarda göğsüne taş konan köle.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.32,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Mekke'de kapılar kapalı. Yıllarca işkence edenler şimdi yenilmiş. Herkes intikam bekliyor. Ama atlılar şehre kılıçları kınında giriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late morning golden light. A narrow street of ancient Mecca with mud-brick houses and closed wooden doors, a few townspeople in robes peeking from half-open doorways seen from behind or in deep shadow, faces not visible, women fully covered. At the end of the street riders on horses and camels enter calmly in a long line, seen from behind, faces not visible, swords sheathed. Dust floating in sunbeams, palette of amber, ochre and pale gold. Eye-level street shot. No minarets, no text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şehir neredeyse kan dökülmeden alınıyor. Rivayete göre Peygamber Efendimiz Mekkelilere şöyle diyor. [softly] “Gidiniz, hepiniz serbestsiniz.”",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.3,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sıra Kâbe'ye geliyor. Etrafında üç yüz altmış put var. Putlar tek tek yere iniyor. Avluda bir ayet yankılanıyor: “Hak geldi, batıl yok oldu.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, bright midday golden light. The courtyard around the Kaaba, a simple ancient dark cube draped in dark cloth, plain sandy open courtyard without arcades or minarets. Many crude stone and wooden idols toppled and broken on the ground around it, clouds of dust rising. A crowd of men in robes stands at a distance, seen from behind, faces not visible. Palette of warm gold, ochre and soft white. Wide low-angle shot. No text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kâbe yeniden yalnızca Allah'a ibadetin yeri oluyor. Şimdi sıra fetih ezanına geliyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.62,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz, Bilal'den Kâbe'nin damına çıkmasını istiyor. Bilal yukarı tırmanıyor. Bütün Mekke başını kaldırıp ona bakıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon light. A tall dignified dark-skinned man in a simple white robe and turban stands on the flat roof of the Kaaba, a simple ancient dark cube draped in dark cloth, seen from behind, face not visible, his silhouette against a glowing golden sky. Below, a large crowd fills the plain sandy courtyard, all seen from behind, faces not visible, looking up at him. Distant mud-brick houses and rocky hills around. No minarets, no arcades. Palette of amber, honey gold and soft rose. Low-angle wide shot. No text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Bir zamanlar bu şehirde “Ehad, Ehad” diye inliyordu. Şimdi aynı ses en yüksekten yükseliyor: “Allahu ekber.”",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kumlarda ezilen köle, şimdi Mekke'nin en yüksek yerinde. Allah'ın birliği bütün şehre duyuluyor. Sen o gün orada olsan ne hissederdin? Yorumlara yaz.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "İşkence gördüğü şehre döndüğünde Bilal ne yaptı?\nHicretin sekizinci yılında Müslümanlar Mekke'ye neredeyse kan dökülmeden girdi ve genel af ilan edildi. Kâbe'deki putlar temizlendi. Peygamber Efendimiz'in (s.a.v.) isteğiyle Hz. Bilal (r.a.) Kâbe'nin damına çıktı ve fetih ezanını okudu.\n💬 Sen o gün orada olsan ne hissederdin? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Kabe #Ezan #Sahabe #İslamTarihi #AsrıSaadet",
+ "sources": [
+  "İbn Hişâm, es-Sîretü'n-Nebeviyye, Mekke'nin fethi: genel af ('Gidiniz, hepiniz serbestsiniz') ve Bilal'in Kâbe'nin üstünde ezan okuması",
+  "Buhârî, Meğâzî, Fethu Mekke: Kâbe'nin etrafındaki 360 put ve 'Hak geldi, batıl yok oldu' ayeti",
+  "Kur'an, İsrâ 17/81",
+  "TDV İslâm Ansiklopedisi, Bilâl-i Habeşî: Resûlullah'ın emriyle Kâbe'nin damına çıkıp fetih ezanını okudu"
+ ],
+ "summary": "Ana soru: Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı? Hicretin sekizinci yılında, bir Ramazan günü, on bin kişilik ordu Mekke'ye kılıçları kınında giriyor. Şehir neredeyse kan dökülmeden alınıyor ve rivayete göre 'Gidiniz, hepiniz serbestsiniz' denerek genel af ilan ediliyor. Kâbe'deki 360 put yıkılıyor. Peygamber Efendimiz'in isteğiyle Bilal Kâbe'nin damına çıkıp fetih ezanını okuyor. Seri, bir zamanlar 'Ehad' diye inlediği yerde Allah'ın birliğini ilan etmesiyle bitiyor. Bu bölüme sığmayanlar tek iplik kuralı yüzünden anlatılmadı: affın dışında tutulan birkaç kişi ve ezan sırasında Kureyşlilerin söyledikleri.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: Kurala göre ilk cümle zamanı ve yeri bir görüntüyle vermeli. Cümleler yer değiştirdi: 'Hicretin sekizinci yılı, bir Ramazan günü, Mekke'nin tepeleri.' öne alındı, kahraman cümlesi ikinci sıraya geçti, ordu cümlesindeki tekrar eden yer adı 'burada' yapıldı.",
+   "6. sahne: 'Ama bu şehirde daha önce hiç ezan okunmamış.' kesin değil, çünkü bazı rivayetlere göre Umretü'l-kaza sırasında da Kâbe'de ezan okunmuştu. Cümle 'Şimdi sıra fetih ezanına geliyor.' yapıldı. TDV Bilâl-i Habeşî maddesi bu ezanı 'fetih ezanı' diye anıyor.",
+   "Caption ve summary: 'şehirde ilk kez ezan okundu' ifadesi 'fetih ezanını okudu' olarak düzeltildi.",
+   "Kontrol edildi, doğru: 8. yıl Ramazan (20 Ramazan 8 / Ocak 630), 10.000 kişilik ordu, 360 put ve İsrâ 17/81 ayeti (Buhârî), genel af sözü (İbn Hişâm; zaten 'rivayete göre' ile verilmiş), Bilal'in Peygamber Efendimiz'in emriyle Kâbe'nin damında ezan okuması (TDV).",
+   "Kurallar kontrol edildi: Hz. Muhammed (s.a.v.) hiçbir görselde yok. Bilal ve kalabalık arkadan çizilmiş, yüzleri görünmüyor. 3. bölüm olduğu için veo yok. Yeni resim 4 tane. Başlık 22 karakter. Anlatım yaklaşık 163 kelime."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/bilal-i-habesi",
+   "https://islamansiklopedisi.org.tr/mekke",
+   "https://islamansiklopedisi.org.tr/ezan",
+   "https://www.islamveihsan.com/mekkenin-fethi.html"
+  ]
+ },
+ "_plan_key": "bilal-kabe-ezan-3",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

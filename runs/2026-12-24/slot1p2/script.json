@@ -1,0 +1,212 @@
+{
+ "title": "MÜHÜR YERE DÜŞMEDİ",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "duygusal_an",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Bin altı yüz otuz sekiz, Aralık sonu. Bağdat surları haftalardır topların altında.",
+   "image_prompt": "Wide cinematic view at dawn of the massive mud-brick and stone walls of 17th century Baghdad, several wide breaches blasted open by cannon fire, rubble slopes leading up into the gaps, thick smoke and dust drifting, Ottoman janissaries in tall white börk caps and red-blue kaftans climbing the rubble seen from behind, faces not visible, crimson banners without any writing, cannons on the foreground earthworks, burning orange sky, crimson red and dark umber palette, warm hand-painted 2D storybook illustration, low angle from the siege trenches",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Toplar duvarlarda geniş gedikler açmış. Sultan IV. Murad genel hücum emrini vermiş. Yeniçeriler yıkık taşlara tırmanıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "En önde Sadrazam Tayyar Mehmed Paşa var. Ordunun başkomutanı o. Askerlerine yol açmak için kılıcıyla ileri atılıyor.",
+   "image_prompt": "An Ottoman grand vizier in a rich crimson kaftan and large white turban, seen from behind, face not visible, raising a curved sword as he leads soldiers up a rubble-filled breach in a great city wall, arrows and musket smoke in the air, janissaries behind him seen from behind, defenders as distant dark shapes on top of the wall, dramatic fiery backlight, crimson red, smoky grey and gold palette, warm hand-painted 2D storybook illustration, dynamic low angle",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Surlardan atılan bir kurşun onu buluyor. Sadrazam o gediğin önünde şehit düşüyor. Haber saflarda hızla yayılıyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordu sarsılıyor. Başkomutanı düşen bir ordu ne yapar? Geri çekilmek en kolay yol.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama sultan geri çekilmiyor. Sadrazamlık mührünü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor. Ordunun artık yeni bir başı var.",
+   "image_prompt": "Inside a large Ottoman imperial campaign tent at dusk, close view of two hands: a sultan's hand in a gold-embroidered sleeve passing a heavy golden seal on a silk cord to a kneeling commander's open hands, the commander wearing a dark red kaftan with a bow and quiver on his back, faces not shown, oil lamps and brass candle holders glowing, carpets, a map and a curved sword on a low table, through the tent opening distant smoke over city walls, crimson, deep red and warm gold palette, warm hand-painted 2D storybook illustration",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.8,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Emir açık: hücum sürecek. Çünkü durmak, açılan gedikleri düşmana geri vermek demek.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ],
+    [
+     0.8,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Askerler gediklerden içeri ilerliyor. Surların ardındaki savunma her saat biraz daha geriliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ertesi gün şehrin Safevi komutanı direnemeyeceğini anlıyor. Bağdat teslim oluyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.6,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Sadrazamını kaybettiği gün geri dönmeyen sultan, Bağdat'ı ertesi gün alıyor. Zaferin hatırası için Topkapı'da Bağdat Köşkü yapılıyor. O köşk bugün hâlâ ayakta. Sen o gün sultanın yerinde olsan geri çekilir miydin? Yorumlara yaz.",
+   "image_prompt": "The Baghdad Kiosk in Topkapı Palace gardens at sunset, a small domed marble pavilion with wide overhanging eaves, slender columns and walls covered in blue and white Iznik tiles, overlooking the sea and distant hills, cypress trees and a marble terrace with a pool, soft golden-red evening light, no people, crimson sunset fading into warm gold palette, warm hand-painted 2D storybook illustration, wide calm composition",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Sadrazamını surların dibinde kaybeden bir sultan ne yapar?\n\n1638 Aralığında Bağdat önündeki genel hücumda Sadrazam Tayyar Mehmed Paşa en önde savaşırken şehit düştü. IV. Murad geri çekilmedi; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya verdi ve hücum sürdü. Şehir ertesi gün teslim oldu; zaferin hatırası olarak Topkapı Sarayı'nda Bağdat Köşkü yapıldı.\n\n💬 Sen o gün sultanın yerinde olsan geri çekilir miydin? Yorumlara yaz.\n\nSeri: IV. Murad ve Bağdat — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Osmanlı #IVMurad #Bağdat #BağdatKöşkü #OsmanlıTarihi #Padişah #İslamTarihi #AsırlarınSesi",
+ "sources": [
+  "Naîmâ Mustafa Efendi, Târih-i Naîmâ (Bağdat Seferi, 1638)",
+  "TDV İslâm Ansiklopedisi, \"Murad IV\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Tayyar Mehmed Paşa\" maddesi (şehâdeti 24 Aralık 1638)",
+  "TDV İslâm Ansiklopedisi, \"Kemankeş Mustafa Paşa\" maddesi (17 Şâban 1048 / 24 Aralık 1638'de vezîriâzam; ertesi gün Bağdat alındı)",
+  "TDV İslâm Ansiklopedisi, \"Bağdat Köşkü\" maddesi"
+ ],
+ "summary": "Ana soru: Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı? Aralık 1638'de, toplar Bağdat surlarında gedikler açtıktan sonra genel hücum başlıyor. En önde savaşan Sadrazam Tayyar Mehmed Paşa gedikte bir kurşunla şehit düşüyor ve ordu sarsılıyor. IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor ve hücum sürüyor. Ertesi gün şehrin Safevi komutanı teslim oluyor. Seri, zaferin hatırası olarak Topkapı'da yapılan ve bugün hâlâ ayakta olan Bağdat Köşkü ile bitiyor.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: Bölüm olayın ortasından açılıyordu. 'Sadrazam, askerlerinin önünde gediğe koşuyor.' cümlesi çıkarıldı. Bölüm artık zaman-yer cümlesiyle başlıyor. Sadrazamın hücumu zaten 3. sahnede anlatılıyor. Kelime sayısı da 170 sınırının altına indi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kemankes-mustafa-pasa",
+   "https://islamansiklopedisi.org.tr/tayyar-mehmed-pasa",
+   "https://en.wikipedia.org/wiki/Tayyar_Mehmed_Pasha",
+   "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1638)",
+   "https://en.wikipedia.org/wiki/Kemanke%C5%9F_Kara_Mustafa_Pasha"
+  ]
+ },
+ "_plan_key": "dorduncu-murad-bagdat-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
