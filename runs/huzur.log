@@ -1300,3 +1300,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:55:23 hikaye 2026-12-20-1 -> 18143558932632600
 2026-12-20 19:55:42 facebook 2026-12-20-1 -> 1508518154539111
 2026-12-20 19:59:38 🧪 Blender bulutta olmadı: [Errno 13] Permission denied: '/mnt/blender'
+2026-12-20 21:23:29 publish slot2: nothing approved
