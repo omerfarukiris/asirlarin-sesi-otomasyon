@@ -41,6 +41,8 @@ def kur():
     """Linux runner: the official Blender build (free, GPL) and a software OpenGL for EEVEE (no GPU there)."""
     if yol() or platform.system() != "Linux":
         return yol()
+    if not os.access(BULUT_KLASOR.parent, os.W_OK):   # /mnt on the runner belongs to root
+        subprocess.run(f'sudo mkdir -p "{BULUT_KLASOR}" && sudo chown "$USER" "{BULUT_KLASOR}"', shell=True, timeout=60)
     BULUT_KLASOR.mkdir(parents=True, exist_ok=True)
     tar = BULUT_KLASOR / f"blender-{SURUM}-linux-x64.tar.xz"
     url = f"https://download.blender.org/release/Blender{SURUM.rsplit('.', 1)[0]}/blender-{SURUM}-linux-x64.tar.xz"
