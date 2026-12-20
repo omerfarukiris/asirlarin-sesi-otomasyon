@@ -1,49 +1,78 @@
-# Devir notu — yeni sohbet için (21 Aralık 2026 gecesi)
+# Devir notu — yeni sohbet için (7 Aralık 2026 akşamı)
 
-Kalıcı kurallar `CLAUDE.md` dosyasında; bu dosya güncel durum ve açık işler. Kullanıcıyla **her zaman Türkçe** konuş.
-Kanal: @asirlarin.sesi (Instagram) + YouTube Shorts + Facebook. Sistem GitHub Actions'ta otomatik çalışır.
-Otomatik onay 15 Ocak 2027'ye kadar Claude'da (`oto_onay`). 15 Ocak 20:30'da aylık rapor Telegram'a gider.
+Bu dosya, uzayan önceki sohbetin özetidir. Kalıcı kurallar `CLAUDE.md` dosyasında. Burada güncel durum, bugün öğrenilenler ve açık işler var. Kullanıcıyla **her zaman Türkçe** konuş.
 
-## 20 Aralık'ta değişenler (hepsi depoda, buluta gitti)
-- **Gemini tamamen bırakıldı**, bakiye yüklenmeyecek.
-  - Resimler ücretsiz: `media/serbest_resim.py`. Sıra: Cloudflare FLUX.1 schnell (kullanıcının seçimi), Cloudflare FLUX.2 klein 4B, HF Space, yerel stable-diffusion.cpp (Mac'te 2,5 dk/resim; bulutta 49 dk, son çare).
-  - Cloudflare hesabı kullanıcının. Anahtar Secrets'ta ve `~/.config/huzur-notlar/cloudflare.env` dosyasında. Kota günde 10.000 nöron, 03:00 TR'de sıfırlanır.
-  - Pahalı Leonardo ve FLUX.2 dev modellerini kullanma.
-- **Her sahne kendi resmini alır** (`SERBEST_RESIM_HAKKI = 12`). Eski `reuse` sahnelerine `tekrarlari_ac()` Claude ile tarif yazar; aynı adım sancakları da düzeltir (`prompts/resim_tarifci.md`).
-- **FLUX'a kural metni verilmez:** ters anlıyor. Yalnız olumlu tarif gider (`FLUX_EDEP`): herkes kendi halkının ve döneminin kıyafetiyle.
-  - Claude QA (`gorsel_kontrol`) kutsal kişi kurallarını ve sancakları denetler.
-  - 3 kez reddedilen resim kullanılmaz; o sahne yakın çekim olur.
-- **Sancaklar:** savaşan iki tarafın o dönemdeki sancağı olmalı. Rastgele ya da modern bayrak (ay-yıldızlı Türkiye bayrağı gibi) asla çizilmez (`senarist.md`, `gorsel_kontrol.md`).
-- **Hareket:**
-  - Daha güçlü 3B kamera ve kayan gökyüzü (`canli.parallax`).
-  - Anlatımdaki kelimeye göre efekt (`huzur.FX_KELIME` / `fx_ekle`): ok, ateş, toz, yağmur, kar.
-  - Ok yağmuru 2D'de `render.Arrows` ile çizilir.
-- **Blender ok çekimi:** `make_blender_clips` → `media/blender_sahne.py` + `media/blender/ok_yagmuru_v3.py`. Kullanıcı "beğendim, bağla" dedi.
-  - Yalnız Mac'te ya da ekran kartlı makinede çalışır (8 sn çekim Mac'te ~14 dk). Bulutta `state.blender_bulut` yok, o yüzden bulut 2D oklarla devam eder.
-  - Sancak varsayılan olarak kapalı.
-- **İnce sesler** (`sfx.sahne_sesleri`, earshot ile üretildi): sancak, hafif rüzgâr (yalnız geçit/dağ/fırtına sahnesinde), ordu toynağı, ateş, ok yağmuru sesleri, kılıç, gök gürültüsü.
-- Kullanıcı yeni görünümü onayladı ("beğendim"); `state.ucretsiz_resim_onayi = true`. Yeni videolar yine otomatik onaylanır.
-- Yorum cevapları artık `claude -p` ile yazılıyor.
-- Instagram'da ~105 sn sınırı var: uzun video kendiliğinden iki bölüme ayrılır. 3 gün önceden prova yapılır (`ig_prova`), gecikmede alarm verilir.
-- Mac'e Blender 5.3.1, MCP for Blender (yalnız Claude Code'a kayıtlı) ve `.claude/skills/` altına arjun988/blender-skills (96 rehber) kuruldu. MCP yeni sohbette etkin olur; Blender'da eklenti açıkken bağlanır.
+## Kullanıcının kesin istekleri (bugün söylendi)
+- **Mevcut/yayınlanmış videolara dokunma.** Değişiklikler sadece bundan sonraki videolar için. İstisna: kullanıcı açıkça isterse (bugün Tarık 1/2'yi yeniden yazdırdı, Alparslan'ı yeniden kurdurdu).
+- Onaylanan videolar **kendi saatinde** yayınlanır (12:00 / 20:00). Kullanıcı "şimdi yayınla" derse hemen.
+- Günde **2 seri**: 12:00'de bir seri, 20:00'de bir seri; serinin bütün bölümleri birlikte, **1. bölümden başlayarak**.
+- **Bütçe:** Gemini bakiyesi **31 Aralık'a kadar** yetmeli. 2K model pahalı bulundu, ucuz modele dönüldü. Yeni ücretli servis önerme.
+- **Anlatım:** Ana soru, somut açılış, 2–3 cümle bağlam, neden→karar→karşılık→sonuç zinciri. "Geçen bölümde" yok, zorunlu nasihat yok, sonraki bölüm duyurulmaz. Araştırma: `data/arastirma_2026-12.md`.
+- **Vurgu** (referans: @manayi_harfi Said Nursi Reels'i):
+  - Ölçülü olmalı; "gereksiz vurgudan uzak dur".
+  - Sahne başına 0–2 altın kelime, büyük manşet en fazla 3 sahnede (`prompts/manset.md`).
+  - **Seste vurgu:** altın kelimeler BÜYÜK harfle seslendirilir, dönüm noktasında "..." durağı, ElevenLabs stability 0.0 (kullanıcının seçimi: "vurgulu + canlı").
+- **Müzik:**
+  - Kullanıcının kendi şarkıları; İngilizce sözlü ya da yabancı katalog müziği yok. Gülpembe kütüphaneden çıkarıldı.
+  - Seride duyguya göre yükselen müzik istendi. Örnek Alparslan: 1. bölüm hüzünlü (Ercan Irmak – Demedim Mi), 2. gerilimli (Zahid Bizi Ta'n Eyleme, 63. sn), 3. zafer (Diriliş Ertuğrul Jenerik, 39. sn).
+  - Bu "yükselen müzik" kuralı henüz otomatik değil; elle yapıldı → **yapılacak işler** listesinde.
+- (r.a.) seste okunmaz; "Hz." → "Hazreti".
 
-## AÇIK İŞLER (öncelik sırası)
-1. **22 Aralık 2. bölümü (II. Kılıçarslan ve Miryokefalon 2/2) ÜRETİLMEDİ.**
-   - 1. bölüm hazır ve onaylı. Seri bölümleri birlikte çıktığı için 2. bölüm yoksa 22 Aralık yayını çıkmaz.
-   - `data/uretim.json` → `2026-12-22-1p2` deneme sınırı doldu ve eski bir kilit var.
-   - Mac'te elle üret: sohbetteki yöntem, `uretim_baslat`'ı `elle=True` ile sarıp `produce(date(2026,12,22), ("1p2",))` çağırmak. Önce `uretiliyor_at` kilidini kaldır.
-   - Senaryoda 10 sahnenin hepsinin tarifi var. Yeni bayrak kuralı bu bölümde ilk kez uygulanacak.
-2. **Laptop (MSI Katana 15, RTX 4070 8 GB, 16 GB RAM, Windows 11)**, kullanıcı sürekli açık tutacak.
-   - Uzaktan Kontrol iki oturumu birbirine bağlamadı. Kurulum metni laptoptaki Claude'a yapıştırılacak: sürücü, Python, ffmpeg, Blender, ComfyUI, FLUX.1-schnell, LTX-Video, güç ayarları, deneme resmi ve klip.
-   - Kullanıcı özeti getirince: laptoptaki bir "işçi" programı depodan işleri çekip sonucu geri yükleyecek.
-   - Laptopun işleri: resim, resimden video (LTX-Video, karakter hareketi), Blender çekimleri.
-3. **24 Aralık:** izlenme karşılaştırması. Seri düzenine 18 Aralık'ta dönüldü; ölçümü kullanıcıya rapor et.
-4. **19 Aralık'tan beri bekleyen:** Instagram görünen adı "Asırların Sesi" yapılmalı (Accounts Center > Profiller > Ad). Bunu kullanıcı ya da Chrome ile Claude yapar.
-5. Rafa kaldırılan fikir: TikTok canlı yayında hediyeye özel civciv animasyonu. İsmail Kartal'ın adı, sesi ve görüntüsü kullanılmaz; özgün maskot olacak. Kullanıcı "sonra konuşuruz" dedi.
+## Bugün yaşanan sorunlar ve dersler (tekrarlama!)
+1. **Yanlış video yayınlandı:** Alparslan 1/3, Hz. Ömer'in eski dosyasıyla çıktı. Sebep: iki seri aynı `runs/<tarih>/slot2` klasörünü paylaştı.
+   - Düzeltme: `local_video()` artık SADECE öğenin kendi asset'ini (`{id}__yayin.mp4`) kullanır.
+2. **Yarım video yayınlandı** (69 sn ve 14 sn). Sebep: yükleme kopyası hazırlanırken işlem durduruldu ve yarım dosya yeniden kullanıldı.
+   - Düzeltme: `_ig_copy` geçici dosyaya yazıp süreyi doğruluyor.
+   - `_publish_item` yüklemeden önce süreyi `checks.duration` ile karşılaştırıyor.
+   - **Yayın yapan bir işlemi yarıda öldürme.**
+3. **Instagram yükleme sunucusu** (rupload) bu akşam çok dengesizdi. Sadece ~30 sn'den kısa süren yüklemeler geçti.
+   - Kopyalar küçültüldü: hedef 6 / 4,5 / 3,5 MB, 3 kademe.
+   - Gün içinde normale dönerse `publish/instagram.py` → `target_mb` tekrar büyütülebilir (kalite için).
+4. **Eski kodlu bulut işi yeni kodu geri aldı** (iki kez).
+   - Düzeltme: `tools/veri_esitle.py` artık `reset --soft` yapmıyor (`--autostash` rebase).
+   - İş akışının kayıt adımı en güncel eşitleme aracını çekiyor.
+   - Kod değiştirdikten sonra `git show origin/main:<dosya>` ile doğrula.
+5. **Veri birleştirme "yayınlandı"yı her zaman üstün tutuyordu.** Silinen gönderiyi yeniden kuyruğa almak için öğeye `reset_at` yaz; bu artık birleştirmeyi geçiyor.
+6. **Telegram botu** Mac uykusundan sonra takılıyordu.
+   - Zaman aşımı 70 sn yapıldı.
+   - Bekçi eklendi: 3 dk ulaşamazsa çıkar, launchd yeniden başlatır.
+7. **GitHub zamanlayıcısı güvenilmez.** Yayın saatlerinde Mac'teki yedek tetikleyiciye (`com.huzurnotlar.bulutyedek`, saatte bir) güveniliyor. Kritik yayınlarda saatinde elle tetiklemek gerekebilir.
+9. **Aynı video tekrar tekrar üretildi (8 Ara gece, Yavuz 3 kez, kullanıcı: "bir daha kesinlikle istemiyorum"):**
+   - Sebep: bulut işi kayıt adımında "Committer identity unknown" hatasıyla kuyruğu kaydedemedi. Ayrıca kuyrukta bekleyen iş, tetiklendiği andaki eski kopyayı kullandı. Her saatlik çalışma videoyu "yok" sanıp yeniden üretti ve yeni önizleme gönderdi. Kullanıcının 23:52'deki onayı "bulunamadı" sayıldı.
+   - Kalıcı koruma (`huzur.py` → `uretim_*`, `data/uretim.json`):
+     - Her video kendiliğinden en fazla **2 kez** denenir. Sonra Telegram'a bir kez "elle bakılmalı" uyarısı gider ve durur.
+     - `uretiliyor_at` kilidi (3 saat) bulut ve Mac'in aynı anda üretmesini engeller. Kilit hemen depoya gönderilir.
+     - Video asset'i varsa yeniden üretilmez. Kayıt `{id}_kayit.json` asset'inden onarılır; onaylı/yayınlı kayıt "held" olarak geri gelir.
+     - Bir öğeye ikinci önizleme sadece kullanıcı "yeniden yap" ya da "müziği değiştir" derse gider.
+     - İş akışı `ref: main` ile en güncel kopyayı çeker. `veri_esitle` her git çağrısında kimlik verir.
+   - Elle yeniden üretim (`redo`) sayaca takılmaz ama kilide uyar.
+8. **Paralel yayın riski:** Bulut ve Mac aynı anda yayınlarsa çift gönderi olur. Mac'ten yayınlarken buluttaki işi o seri için bekletmek gerekir: `retry_after`.
 
-## Dersler
-- zsh'te eşleşmeyen glob (`rm runs/x/*.png`) bütün `&&` zincirini durdurur: `;` kullan ya da önce kontrol et.
-- Bulutta pahalı ya da uzun testler (Blender gibi) `concurrency: huzur` sırasını kilitler; kısa tut.
-- `git pull --rebase --autostash` sırasında `runs/huzur.log` çakışırsa `git checkout HEAD -- runs/huzur.log`.
-- Claude'un 5 saatlik kullanım sınırı dolarsa resim QA'sı çalışmaz ve üretim durur. Bu bilinçli bir tasarım: QA'sız resim kullanılmaz.
-- Örnek videolar `runs/ornek/` klasöründe; betik `scratchpad/ornek.py` geçici.
+## Şu anki durum (7 Ara ~20:00)
+- **Alparslan ve Malazgirt:** üçü de yayında (7 Ara 19:55–20:1x): 1/3 https://www.instagram.com/reel/Dgp5285PNS8/ · 2/3 https://www.instagram.com/reel/Dgp8pbUBMKP/ · 3/3 https://www.instagram.com/reel/Dgp8y6rB66l/ (yükselen müzik: hüzün → gerilim → zafer).
+- **8 Aralık:**
+  - 12:00 Mus'ab bin Umeyr 1/2–2/2: onaylı (müzik: 1. bölüm الناس للناس, 2. bölüm Onbeşliler).
+  - 20:00 Selahaddin 1/3–3/3: onaylı. Kullanıcı Selahaddin'i "pek sevmedi" ama yarın yayınlanmasını istedi.
+- **9 Aralık:** Yavuz (2 bölüm, 12:00) ve Abdullah bin Huzâfe (2 bölüm, 20:00) bulutta üretiliyordu. Yeni vurgu/ses ayarlarıyla ilk videolar. Telegram onayı bekleniyor.
+- **Bütçe:** Gemini ~17 $ kaldı (7 Ara akşamı). `budget.max_new_images()` video başı ~3 yeni resim veriyor.
+- **ElevenLabs:** Creator, ~130 bin kredi/ay, yenilenme 5 Ocak.
+
+## Açık işler
+- [ ] Seride **duyguya göre yükselen müzik** otomatik olsun: 1. bölüm hüzün → son bölüm zafer. `media/mix.py` + `series_music`.
+- [x] **Kodla çizilen sahneler** (7 Ara gece, kullanıcı onayladı): harita + sayı kartı akışa bağlandı (hyperframes). Ayrıntı `CLAUDE.md`. İlk bulut üretiminde Telegram önizlemesine ve loga bak ("kod sahnesi"): Node paketleri ve Chrome bulutta ilk kez kurulacak.
+- [ ] Ölçülü **ses efektleri** (Openverse CC0: deniz, rüzgâr, vuş). Lisans kontrolü: sadece CC0 / CC BY.
+- [ ] **YouTube Shorts:**
+  - Kanal açık: @asirlarinsesitr.
+  - Google Cloud 2 adımlı doğrulama istiyor; kullanıcı "şimdilik bekle" dedi.
+  - Denetimsiz API ile yüklenen video kalıcı gizli kalır.
+  - Ayrıntı `CLAUDE.md`'de.
+- [ ] Instagram görünen adı **~19 Aralık'ta** "Asırların Sesi" yapılacak (kullanıcı yapar).
+- [ ] **Ocak:** Gemini bakiyesi ve ElevenLabs yenilenmesi; kullanıcıya yükleme sorulacak.
+- [ ] Kullanıcı sohbete yapıştırdığı Claude anahtarını iptal etmeli (claude.ai/settings/claude-code).
+
+## Güvenlik ve sınırlar
+- Anahtarları asla yazdırma: `~/.config/huzur-notlar/*.env` ve GitHub Secrets.
+- Şifre, kod, ödeme ve token girişi kullanıcıya aittir.
+- Videoları kullanıcı adına onaylama; onay Telegram'dan ya da sohbetten gelir.
+- Telifli müziği YouTube'dan indirme: bağlantıları `~/Codex/mp3download/baglantilar.txt` dosyasına yaz, indirmeyi kullanıcı yapar.
+- Gönderi silmeyi kullanıcı yapar.
