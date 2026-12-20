@@ -236,3 +236,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - `render.Arrows`: ok yağmuru, yukarıdan eğik iki dalga, 28–40 ok.
   - `huzur.FX_KELIME` / `fx_ekle`: anlatımdaki kelimeye göre efekt kendiliğinden açılır: ok → arrows, ateş/yangın → embers, hücum/atlı → dust, yağmur, kar.
 - Yeni resimli videolar, kullanıcı görünümü onaylayana kadar otomatik onaylanmaz (`oto_onay` → `state.ucretsiz_resim_onayi` true olunca açılır).
+- **İnce ses ayrıntıları (20 Ara 2026 akşam, kullanıcı: "bayrak sesi, rüzgâr sesi gibi ince ayrıntılar eklensin"):** `sfx.sahne_sesleri`. Her ses o sahnenin anlatımına, resim tarifine ya da efektine bağlı; sahneyle başlayıp biter, yumuşak girer çıkar.
+  - Sahne boyu yataklar: ordu toynağı (atlı/hücum), sancak hışırtısı (banner), çok hafif rüzgâr (geçit/dağ/fırtına), ateş.
+  - Tek sesler: kılıç çekme, gök gürültüsü, kanat, at kişnemesi.
+  - `arrows` efektli sahnede ok yağmuru sesi: yay → vızıltı → saplanma.
+  - Sesler earshot ile üretildi (MIT, `assets/sfx/`). Eski "rastgele rüzgâr yok" kuralı korunur: rüzgâr yalnız görünen/anlatılan yerde.
+- **Laptop (MSI Katana 15, RTX 4070 8 GB, 16 GB RAM, Win 11):** kullanıcı sürekli açık tutacak. Plan: ComfyUI + FLUX.1-schnell + LTX-Video (resimden video), sonra bulutun işlerini çeken bir işçi. Kurulumu laptoptaki Claude Code oturumu yapar.
