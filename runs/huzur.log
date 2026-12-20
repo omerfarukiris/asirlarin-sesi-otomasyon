@@ -1299,3 +1299,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:54:28 ig: story 18091167404557701: uploading 6 MB (tier 0)
 2026-12-20 19:55:23 hikaye 2026-12-20-1 -> 18143558932632600
 2026-12-20 19:55:42 facebook 2026-12-20-1 -> 1508518154539111
+2026-12-20 19:59:38 🧪 Blender bulutta olmadı: [Errno 13] Permission denied: '/mnt/blender'
