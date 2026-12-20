@@ -23,9 +23,8 @@
   },
   {
    "narration": "Kolun ucu görünmüyor. Ağır arabalar, kuşatma makineleri yolu dolduruyor. İmparator Manuel, Konya'yı almaya gidiyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close ground-level view along a dusty mountain road, heavy wooden ox carts and a tall wooden siege engine with ropes and wheels rolling forward, Byzantine soldiers in mail and round shields walking beside them seen from behind, a purple imperial banner far ahead in the column, rocky ridges rising on both sides, burnt orange late afternoon light, red-ochre palette, drifting dust, clean painted surfaces",
+   "motion": "drift",
    "focus": [
     0.35,
     0.65
@@ -39,9 +38,8 @@
   },
   {
    "narration": "Tepelerde ise biri onu bekliyor. Selçuklu sultanı Kılıçarslan. Ovada savaşmayı reddeden, ordusunu dağlara çeken adam.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a Seljuk sultan in a fur-trimmed kaftan and turban on a dark horse standing on a high rocky ridge, seen from behind, his horse archers waiting in a line along the crest, looking down at a long army column threading the narrow valley far below, crimson evening sky, wind lifting a plain red banner, red-ochre and dark brown palette, wide silhouette composition, calm and watchful mood",
+   "motion": "pan_left",
    "focus": [
     0.75,
     0.25
@@ -71,9 +69,8 @@
   },
   {
    "narration": "Arabalar dar yolda sıkışıyor. Makineler ne ileri gidebiliyor ne geri. Geçit, dönmeye izin vermeyecek kadar dar.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, high bird's-eye view of a narrow rocky gorge jammed with tangled ox carts, a tilted wooden siege tower wedged between boulders, broken wheels and scattered shields on the road, tiny Byzantine soldiers pushing carts from behind, arrows stuck in the wood, thick dust rising, steep cliffs closing in on both sides, crimson and burnt orange light, red-ochre palette, tense crowded composition",
+   "motion": "push_in",
    "focus": [
     0.55,
     0.7
@@ -108,9 +105,8 @@
   },
   {
    "narration": "[pause] Kaynaklara göre bu yenilgiyi Malazgirt'e benzetiyor. Orada esir düşen imparator Romen Diyojen'i hatırlıyor.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close-up inside a dim imperial tent at night, a man's ringed hand resting on an old parchment map beside a flickering oil lamp, lamp smoke rising and softly forming a faint dreamlike vision of a distant open plain battlefield with a fallen Byzantine standard, deep red embers and shadowy blue tones, red-ochre palette, melancholic thoughtful mood, intimate composition",
+   "motion": "pan_left",
    "focus": [
     0.52,
     0.58
@@ -144,9 +140,8 @@
   },
   {
    "narration": "Birkaç gün önce bu barışı küçümseyen imparator, şimdi onu kabul ediyor. Çünkü ordusunu kurtarmanın başka yolu kalmamış. Manuel geri dönüyor.",
-   "reuse": 8,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, morning in a mountain valley, the long Byzantine column turning back and marching away along the dusty road, carts and soldiers seen from behind heading toward a distant low pass, a lone emperor on a white horse in a dark cloak at the rear, seen from behind, head lowered, pale crimson sunrise and lingering mist, red-ochre palette, quiet defeated mood, wide composition",
+   "motion": "push_in",
    "focus": [
     0.65,
     0.45
@@ -160,9 +155,8 @@
   },
   {
    "narration": "[calm] Bizans bir daha Anadolu'nun içlerine böyle bir sefer yapamıyor. Anadolu, Türk yurdu olarak kalıyor. Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.",
-   "reuse": 8,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vast golden Anatolian highland at sunset seen from a hilltop, rolling hills and a distant walled city of Konya with domes and minarets of the Seljuk era, a Seljuk horseman in a turban and kaftan seen from behind gazing over the land, a plain red banner moving in the wind, warm crimson and amber sky, red-ochre palette, peaceful triumphant mood, wide epic composition",
+   "motion": "drift",
    "focus": [
     0.3,
     0.6
