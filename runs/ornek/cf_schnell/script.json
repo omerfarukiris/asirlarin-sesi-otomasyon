@@ -20,12 +20,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
    "vurgu": [
     "Miryokefalon"
    ],
    "headline": "1176 | DAR GEÇİT",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s1.png"
   },
   {
    "narration": "Kolun ucu görünmüyor. Ağır arabalar, kuşatma makineleri yolu dolduruyor. İmparator Manuel, Konya'yı almaya gidiyor.",
@@ -42,12 +42,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
    "vurgu": [
     "Konya'yı"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s1.png"
   },
   {
    "narration": "Tepelerde ise biri onu bekliyor. Selçuklu sultanı Kılıçarslan. Ovada savaşmayı reddeden, ordusunu dağlara çeken adam.",
@@ -64,12 +64,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s1.png",
    "vurgu": [
     "Kılıçarslan"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s1.png"
   },
   {
    "narration": "[excited] Birden iki yamaçtan oklar yağıyor. Selçuklu atlıları vadiye iniyor. Uzun kol ortadan bölünüyor.",
@@ -86,12 +86,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s4.png",
    "vurgu": [
     "oklar"
    ],
    "headline": "YAMAÇLARDAN | OKLAR",
-   "accent": "red"
+   "accent": "red",
+   "image": "s4.png"
   },
   {
    "narration": "Arabalar dar yolda sıkışıyor. Makineler ne ileri gidebiliyor ne geri. Geçit, dönmeye izin vermeyecek kadar dar.",
@@ -108,12 +108,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s4.png",
    "vurgu": [
     "sıkışıyor"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s4.png"
   },
   {
    "narration": "[calm] Gece çöküyor. Bizans ordugâhında çadırlar sessiz. Ordusu bölünmüş Manuel, geri çekilmeyi düşünüyor.",
@@ -135,10 +135,10 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png",
    "vurgu": [],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s6.png"
   },
   {
    "narration": "[pause] Kaynaklara göre bu yenilgiyi Malazgirt'e benzetiyor. Orada esir düşen imparator Romen Diyojen'i hatırlıyor.",
@@ -160,12 +160,12 @@
    ],
    "veo": false,
    "veo_prompt": "",
-   "image": "s6.png",
    "vurgu": [
     "Malazgirt'e"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s6.png"
   },
   {
    "narration": "Sabah Kılıçarslan'dan bir elçi geliyor. Sultan yine barış öneriyor. Tek şartı var: iki sınır kalesi yıkılacak.",
@@ -181,12 +181,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png",
    "vurgu": [
     "barış"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s8.png"
   },
   {
    "narration": "Birkaç gün önce bu barışı küçümseyen imparator, şimdi onu kabul ediyor. Çünkü ordusunu kurtarmanın başka yolu kalmamış. Manuel geri dönüyor.",
@@ -203,12 +203,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png",
    "vurgu": [
     "kabul"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s8.png"
   },
   {
    "narration": "[calm] Bizans bir daha Anadolu'nun içlerine böyle bir sefer yapamıyor. Anadolu, Türk yurdu olarak kalıyor. Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.",
@@ -225,12 +225,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "image": "s8.png",
    "vurgu": [
     "Türk yurdu"
    ],
    "headline": "ANADOLU | TÜRK YURDU",
-   "accent": "gold"
+   "accent": "gold",
+   "image": "s8.png"
   }
  ],
  "caption": "Barışı küçümseyen imparator, birkaç gün sonra neden barışa razı oldu? Eylül 1176'da II. Kılıçarslan, Bizans ordusunu Miryokefalon geçidinde iki yandan kuşattı. Niketas Honiates'e göre İmparator Manuel Komnenos bu yenilgiyi Malazgirt'e benzetti. Sınır kalelerinin yıkılması şartıyla yapılan barıştan sonra Bizans bir daha Anadolu'nun içlerine büyük bir sefer düzenleyemedi.\n\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\n\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #TürkTarihi #Bizans #İslamTarihi #Selçuklu",
