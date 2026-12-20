@@ -1295,4 +1295,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:05:31 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-20 19:05:31 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
 2026-12-20 19:10:10 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
-2026-12-20 19:10:25 bekçi kuruldu: 2026-12-21 19:00
+2026-12-20 19:10:26 bekçi bitti: 2026-12-20 19:00 (yayınlandı)
