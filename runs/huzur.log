@@ -1296,3 +1296,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:05:31 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
 2026-12-20 19:10:10 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
 2026-12-20 19:10:26 bekçi bitti: 2026-12-20 19:00 (yayınlandı)
+2026-12-20 19:54:28 ig: story 18091167404557701: uploading 6 MB (tier 0)
