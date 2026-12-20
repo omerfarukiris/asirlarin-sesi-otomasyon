@@ -334,8 +334,9 @@ def resim_dene(yol="sdcpp"):
         log(f"resim-dene telegram: {e}")
 
 
-FLUX_EDEP = ("Everyone shown is a man in long, loose, fully covering period clothing with a turban, helmet or headwear of his own people, "
-             "seen from behind or far away, faces turned away or hidden in shadow. Modest, dignified, historical.")
+FLUX_EDEP = ("Everyone shown wears long, loose, fully covering clothing true to his own people and era "
+             "(Byzantines in Byzantine armour and helmets, Turks and Arabs in their own dress), seen from behind or far "
+             "away, faces turned away or hidden in shadow. Modest, dignified, historically accurate.")
 SERBEST_RESIM_HAKKI = 12  # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
 
 
