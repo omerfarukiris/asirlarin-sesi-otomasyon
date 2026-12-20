@@ -320,9 +320,9 @@ def resim_dene(yol="sdcpp"):
     from media import serbest_resim
     from publish import telegram
     out = RUNS / "resim_dene.png"
-    p = (f"{STYLE_PREFIX}Palette: altin_safak. {SACRED_RULES}\nScene: Inside a large Seljuk sultan's tent near "
+    p = (f"{STYLE_PREFIX}Palette: altin_safak. Scene: Inside a large Seljuk sultan's tent near "
          "medieval Konya at golden afternoon, the sultan in a turban seated on cushions seen from behind, an envoy "
-         "kneeling with a sealed scroll, faces not visible, a curved sword and a brass lamp.")
+         f"kneeling with a sealed scroll, faces not visible, a curved sword and a brass lamp. {FLUX_EDEP}")
     t = time.time()
     getattr(serbest_resim, yol or "sdcpp")(p, out, 123) if (yol or "sdcpp") != "image" else serbest_resim.image(p, out, 123)
     msg = f"🧪 Ücretsiz resim denemesi ({yol}): {time.time() - t:.0f} sn"
@@ -334,6 +334,8 @@ def resim_dene(yol="sdcpp"):
         log(f"resim-dene telegram: {e}")
 
 
+FLUX_EDEP = ("Everyone shown is a man in long, loose, fully covering period clothing with a turban, helmet or headwear of his own people, "
+             "seen from behind or far away, faces turned away or hidden in shadow. Modest, dignified, historical.")
 SERBEST_RESIM_HAKKI = 6   # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
 
 
@@ -355,7 +357,9 @@ def make_images(script, run: Path):
             continue
         if not sc.get("image_prompt"):
             raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
-        prompt = f"{STYLE_PREFIX}Palette: {palette}. {SACRED_RULES}\nScene: {sc['image_prompt']}"
+        # 20 Dec 2026: FLUX reads rule text literally (a "column of light" and a bare-shouldered woman appeared
+        # from SACRED_RULES), so it gets only positive wording; the Claude QA still checks SACRED_RULES
+        prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {FLUX_EDEP}"
         for attempt in range(3):  # free now: up to two redraws after the QA check
             try:
                 serbest_resim.image(prompt, out, seed=tohum + i * 101 + attempt * 7)
@@ -368,12 +372,18 @@ def make_images(script, run: Path):
             if qa.get("ok"):
                 break
             log(f"image {i + 1} QA fail: {qa.get('problems')}")
-            prompt += "\n" + qa.get("fix_hint", "")
+            # FLUX takes "no X" as "X": only a fresh seed, no negative fix hints (20 Dec 2026)
         else:
-            if not out.exists():
-                raise RuntimeError(f"image {i + 1} failed")
-            # a picture refused three times stays as it was (the free model cannot repaint spots; 20 Dec 2026)
-            log(f"image {i + 1}: QA üç kez itiraz etti, son hâli kullanıldı: {qa.get('problems')}")
+            # a refused picture is NEVER used (sacred-figure rules): the scene becomes a close-up of an earlier
+            # approved painting; with none before it the video cannot be made
+            out.unlink(missing_ok=True)
+            onceki = [k for k in range(i) if scenes[k].get("image") and (run / scenes[k]["image"]).exists()]
+            if not onceki:
+                raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
+            sc.update(reuse=onceki[-1] + 1, image_prompt="", motion="close_in")
+            sc["image"] = scenes[onceki[-1]]["image"]
+            log(f"image {i + 1}: QA üç kez reddetti, sahne {onceki[-1] + 1}. resmin yakın çekimi oldu")
+            continue
         sc["image"] = out.name
 
 
