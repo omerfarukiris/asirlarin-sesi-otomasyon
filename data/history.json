@@ -585,5 +585,21 @@
   "music_id": "2536578916631704",
   "music_start": 0.0,
   "media_id": "18104660087666919"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "1",
+  "series_id": "halid-gorevden-alinma",
+  "part": 1,
+  "title": "YENİLMEYEN KOMUTAN",
+  "category": "sahabe",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "duygusal_an",
+  "structure": "karar_ani",
+  "palette": "teal_gece",
+  "mood": "huzur",
+  "music_id": "2173805929555185",
+  "music_start": null,
+  "media_id": "18082596317761968"
  }
 ]

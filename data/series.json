@@ -371,8 +371,10 @@
   "id": "halid-gorevden-alinma",
   "title": "Halid bin Velid Görevden Alındığı Gün",
   "parts": 1,
-  "done": 0,
-  "summaries": {},
+  "done": 1,
+  "summaries": {
+   "1": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı."
+  },
   "drafts": {
    "1": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı."
   }

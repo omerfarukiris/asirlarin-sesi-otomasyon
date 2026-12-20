@@ -5197,7 +5197,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 100.5,
@@ -5249,11 +5249,18 @@
     "media_id": "18082596317761968",
     "permalink": "https://www.instagram.com/reel/DhLSMJehXva/",
     "timestamp": "2026-12-20T16:02:16+0000"
+   },
+   {
+    "media_id": "18207984079335936",
+    "permalink": "https://www.instagram.com/reel/DhLTGdJRUqj/",
+    "timestamp": "2026-12-20T16:10:14+0000"
    }
   ],
   "ig_kesim": 46.84,
-  "publish_tries": 1,
-  "retry_after": "2026-12-20T19:10:31.219064+03:00"
+  "publish_tries": 0,
+  "media_id": "18082596317761968",
+  "permalink": "https://www.instagram.com/reel/DhLSMJehXva/",
+  "published_at": "2026-12-20T19:10:20.800729+03:00"
  },
  {
   "id": "2026-12-21-1",
