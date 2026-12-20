@@ -1282,3 +1282,4 @@ Traceback (most recent call last):
     raise RuntimeError(f"{role} failed: {r.stderr[-400:]}")
 RuntimeError: gorsel_kontrol failed: 
 
+2026-12-20 18:38:30 youtube 2026-12-12-2 -> https://youtube.com/shorts/1EUQJ-_cOe4
