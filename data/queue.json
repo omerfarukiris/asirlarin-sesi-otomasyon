@@ -5678,6 +5678,13 @@
   "video_asset": "2026-12-22-1.mp4",
   "images_asset": "2026-12-22-1_gorseller.tar",
   "tg_message_id": 296,
-  "oto_onay": "2026-12-20T02:23:02.921828+03:00"
+  "oto_onay": "2026-12-20T02:23:02.921828+03:00",
+  "ig_kesim": 56.44,
+  "ig_bol": true,
+  "ig_prova": {
+   "at": "2026-12-20T12:47:58.864991+03:00",
+   "sure": 119.2,
+   "sonuc": "ok"
+  }
  }
 ]
