@@ -1294,9 +1294,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:04:53 ig: container 18091160438557701: uploading 3 MB (720p tier 2)
 2026-12-20 19:05:31 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-20 19:05:31 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
-2026-12-20 19:08:36 ig: container 18091160810557701: uploading 6 MB (720p tier 0)
-2026-12-20 19:09:13 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-20 19:09:14 ig: container 18091160816557701: uploading 4 MB (720p tier 1)
-2026-12-20 19:09:41 ig: upload complete, Instagram is processing
-2026-12-20 19:10:20 published 2026-12-20-1 part 2/2 -> https://www.instagram.com/reel/DhLTGdJRUqj/
-2026-12-20 19:10:21 published 2026-12-20-1 -> https://www.instagram.com/reel/DhLSMJehXva/
+2026-12-20 19:10:10 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
