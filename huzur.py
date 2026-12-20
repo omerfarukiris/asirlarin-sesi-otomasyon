@@ -863,6 +863,13 @@ def oto_onay(item):
         if sorun:
             telegram._update_caption(item, "⚠️ Otomatik onaylanmadı: " + "; ".join(sorun)[:200])
             return item
+        if load_json(STATE, {}).get("ucretsiz_resim_onayi") is not True:
+            # 20 Dec 2026, owner: "örnek videoyu göreyim": new free (FLUX) pictures wait for the owner's own
+            # approval until they say the look is fine (then state.ucretsiz_resim_onayi = true)
+            telegram._update_caption(item, "🆕 Yeni ücretsiz resimlerle yapıldı. Beğenirsen ✅ Onayla'ya bas; "
+                                           "onaylamazsan yayınlanmaz.")
+            log(f"otomatik onay bekletildi (yeni resim düzeni, kullanıcı görecek): {item['id']}")
+            return item
         item["state"], item["oto_onay"] = "approved", now().isoformat()
         telegram._update_caption(item, f"🤖 Otomatik onaylandı — {item['publish_at']} yayında. İstemezsen ❌ İptal'e bas.")
         log(f"otomatik onay: {item['id']}")
