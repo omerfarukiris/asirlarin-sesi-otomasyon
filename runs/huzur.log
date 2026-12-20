@@ -1254,30 +1254,5 @@ RuntimeError: senarist failed:
 2026-12-20 05:39:19 bekçi başladı: 2026-12-20 19:00
 2026-12-20 10:49:21 bekçi devretti: 2026-12-20 19:00
 2026-12-20 10:50:47 bekçi başladı: 2026-12-20 19:00
-2026-12-20 15:48:01 planned 53 slots from 2026-12-25
-2026-12-20 15:49:31 flow edit: Bu bölümde 'daha kalabalık' bilgisi hiç kurulmuyor, kapanıştaki cevap havada kalıyordu. Açılışta Haçlı ordusunun kalabalık olduğu söylendi.; Tarih yoktu. Plandaki tek yıl (1396) açılış sahnesine eklendi.; Yıldırım Bayezid kim olduğu söylenmeden giriyordu. 'Osmanlı Sultanı' diye tanıtıldı.; Sırp süva
-2026-12-20 15:51:02 bank: voiced 2026-12-26 slot1p2 (Yıldırım Bayezid ve Niğbolu 2/2)
-2026-12-20 15:52:39 flow edit: İlk cümle 7 kelime ve somut; bölümün asıl hamlesini (geride bekleyen atlılar) söylüyor, kaldı.; Halid bin Velid'in rolü söylenmeden adı geçiyordu; 'Müslümanların komutanı' diye tanıtıldı.; Sahne 4'te emrin verildiği an belirsizdi; sahne 3'teki 'tek bir emir' merakı 'Emir geliyor' ile bağlandı.; Sahn
-2026-12-20 15:53:50 bank: voiced 2026-12-27 slot1p2 (Halid bin Velid ve Yermük 2/2)
-2026-12-20 15:54:39 planned 57 slots from 2026-12-29
-2026-12-20 15:56:46 flow edit: Ses etiketi sayısı 9'du (sınır 4): [tense] açılış, [sad] kuşatma, [tense] yarma ve [calm] kapanış kaldı; [pause] dahil diğerleri çıkarıldı.; Toplam yaklaşık 200 kelimeydi (parts: 1 için 130–165). Plana gerekmeyen 'Plevne'nin adı bütün dünyada duyuluyor' ve 'Bir tabya düşüyor' ayrıntıları çıkarıldı, 
-2026-12-20 15:58:10 bank: voiced 2027-01-01 slot1 (Gazi Osman Paşa ve Plevne 1/1)
-2026-12-20 15:59:44 planned 63 slots from 2027-01-02
-2026-12-20 16:01:23 flow edit: İlk cümle 4 kelime ve görüntülü; açılışın gücü korundu.; Giriş sırası doğru (görüntü → zaman-yer → kale beyi → sultanın derdi → merak sorusu); yalnızca 3. sahnedeki uzun cümle iki kısa cümleye bölündü.; 6. sahnede anlatım ile görüntü uyuşmuyordu: Kir Vart surlardan bakıyor deniyordu ama resimde kapı
-2026-12-20 16:01:38 job bank FAILED: dogrulayici failed: 
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 2266, in run_jobs
-    voice_bank(CLOUD_BANK_PER_DAY if CLOUD else BANK_PER_DAY)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 2465, in voice_bank
-    script = get_script(sp, run)
-             ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 634, in get_script
-    script = write_script(sp, prev)
-             ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 220, in write_script
-    chk = run_role("dogrulayici", json.dumps(script, ensure_ascii=False),
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/agents/llm.py", line 20, in run_role
-    raise RuntimeError(f"{role} failed: {r.stderr[-400:]}")
-RuntimeError: dogrulayici failed: 
-
+2026-12-20 16:01:01 bekle devretti (2026-12-20-1)
+2026-12-20 16:02:44 bekçi başladı: 2026-12-20 19:00
