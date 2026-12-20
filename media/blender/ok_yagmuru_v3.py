@@ -23,7 +23,7 @@ a = sys.argv[sys.argv.index("--") + 1:]
 IMG, DEP, OUT = a[0], a[1], a[2].rstrip("/")
 FRAMES = int(a[3]) if len(a) > 3 else 96
 ONIZLEME = int(a[4]) if len(a) > 4 else 0
-FPS = 24
+FPS = int(os.environ.get("OK_FPS", "24"))   # 30 inside the Reel pipeline
 R = random.Random(1176)
 W, H = 9.0, 16.0
 DERIN = 5.0
@@ -164,7 +164,8 @@ ruzgar.field.strength = 900
 ruzgar.field.noise = 4.0
 ruzgar.field.flow = 0.6
 
-for u, v, boy in ((0.43, 0.33, 2.6), (0.60, 0.27, 2.9)):
+SANCAKLAR = ((0.43, 0.33, 2.6), (0.60, 0.27, 2.9)) if os.environ.get("OK_SANCAK") == "bizans" else ()
+for u, v, boy in SANCAKLAR:
     taban = nokta(u, v, one=0.5)
     bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=0.035, depth=boy, location=taban + Vector((0, 0, boy / 2)))
     direk = bpy.context.active_object
@@ -350,7 +351,8 @@ def ucur(ob, bas, hedef, T, gecik, gg, batis=True):
 
 sablon = ok_sablon()
 gg = 9.81 * 1.2
-for dalga, f0 in enumerate((int(FPS * 0.1), int(FPS * 1.7))):
+DALGALAR = [int(FPS * (0.1 + 1.6 * k)) for k in range(3) if 0.1 + 1.6 * k < FRAMES / FPS - 1.2] or [int(FPS * 0.1)]
+for dalga, f0 in enumerate(DALGALAR):   # a volley every 1.6 s, as long as the scene lasts (at most 3)
     for k in range(170):
         sol = k % 2 == 0
         # launched from behind the ridges (off the top corners), arcing high over the bright sky

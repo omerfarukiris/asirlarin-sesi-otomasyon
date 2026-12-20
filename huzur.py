@@ -289,6 +289,40 @@ def make_kod_clips(script, sb, run: Path):
         save_json(run / "storyboard.json", sb)
 
 
+BLENDER_EN_FAZLA = 2   # Blender shots per episode (render time)
+
+
+def make_blender_clips(script, run: Path):
+    """Owner, 20 Dec 2026 ("beğendim, bağla"): a scene whose effects include an arrow volley becomes a real 3D
+    shot made in Blender from its own painting and depth map. Any failure keeps the 2D arrows; never stops."""
+    from media import blender_sahne
+    from media.render import XF
+    if CLOUD and not load_json(STATE, {}).get("blender_bulut"):   # only after `blender-dene` proved it works there
+        return
+    sbp = run / "storyboard.json"
+    sb = load_json(sbp, {})
+    yapilan = 0
+    for i, s in enumerate(sb.get("scenes", [])):
+        if yapilan >= BLENDER_EN_FAZLA or "arrows" not in (s.get("fx") or []) or s.get("clip") or s.get("veo"):
+            continue
+        img = run / s["image"]
+        dep = run / (s["image"].rsplit(".", 1)[0] + "_depth.png")
+        if not (img.exists() and dep.exists()):
+            continue
+        secs = round(s["end"] - s["start"] + 2 * XF + 0.2, 2)
+        out = run / f"s{i + 1}_blender.mp4"
+        try:
+            if not out.exists():
+                blender_sahne.ok_klibi(img, dep, out, secs)
+            s["clip"] = out.name          # played as is: the 2D arrows of this scene are not drawn on top
+            yapilan += 1
+        except Exception as e:  # noqa: BLE001
+            log(f"blender çekimi {i + 1} yapılamadı, 2D oklarla devam: {redact(str(e))[:200]}")
+    if yapilan:
+        save_json(sbp, sb)
+        log(f"blender: {yapilan} aksiyon çekimi videoya kondu")
+
+
 def cap_new_images(script, limit):
     """Keep at most `limit` new paintings (scene 1 and any live scene always stay); the other scenes become
     close-ups (`reuse`) of the nearest earlier painting, so the budget lasts to the end of the month."""
@@ -337,6 +371,30 @@ def resim_dene(yol="sdcpp"):
 FLUX_EDEP = ("Everyone shown wears long, loose, fully covering clothing true to his own people and era "
              "(Byzantines in Byzantine armour and helmets, Turks and Arabs in their own dress), seen from behind or far "
              "away, faces turned away or hidden in shadow. Modest, dignified, historically accurate.")
+def blender_dene(sn="2"):
+    """Cloud check (20 Dec 2026): can this machine make a Blender arrow shot, and how long does it take?"""
+    import numpy as np
+    from PIL import Image
+    from media import blender_sahne
+    d = RUNS / "blender_dene"
+    d.mkdir(parents=True, exist_ok=True)
+    y = np.linspace(0, 1, 1344)[:, None] * np.ones((1, 768))
+    Image.fromarray((np.dstack([200 + 40 * y, 120 + 60 * y, 70 + 40 * y])).astype(np.uint8)).save(d / "r.png")
+    Image.fromarray((y * 255).astype(np.uint8)).save(d / "r_depth.png")
+    t = time.time()
+    try:
+        blender_sahne.ok_klibi(d / "r.png", d / "r_depth.png", d / "ok.mp4", float(sn or 2))
+        sure = time.time() - t
+        st = load_json(STATE, {})
+        st["blender_bulut"] = sure < 900 * float(sn or 2) / 2   # usable if a 2 s shot takes under 15 min
+        st["blender_bulut_sure"] = round(sure)
+        save_json(STATE, st)
+        msg = f"🧪 Blender bulutta çalıştı: {float(sn or 2):.0f} sn çekim {sure:.0f} sn sürdü"
+    except Exception as e:  # noqa: BLE001
+        msg = f"🧪 Blender bulutta olmadı: {redact(str(e))[:300]}"
+    log(msg)
+
+
 SERBEST_RESIM_HAKKI = 12  # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
 
 
@@ -724,6 +782,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
             f"{sum(1 for v in sbj['canli'].values() if 'kervan' in v or 'gemi' in v)} kervan/gemi")
     except Exception as e:  # noqa: BLE001  a video must never stop for this
         log(f"canlı resim atlandı: {e}")
+    make_blender_clips(script, run)   # 20 Dec 2026: arrow volleys as real Blender shots (fallback: 2D arrows)
     video = run / "reel.mp4"
     voice_only = run / "reel_voice.mp4"
     render(run / "storyboard.json", voice_only)
@@ -2849,6 +2908,7 @@ def main():
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
         "resim-dene": lambda: resim_dene(a.arg),
+        "blender-dene": lambda: blender_dene(a.arg),
         "kodtest": kod_test,
         "youtube": lambda: youtube_sync(),
     }

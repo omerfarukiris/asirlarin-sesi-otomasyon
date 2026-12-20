@@ -2,6 +2,7 @@
 a_####.png = her şey (resim + 3B öğeler), b_####.png = yalnız 3B öğeler, saydam arka planlı.
 Öğeler OpenCV'nin kenar koruyan stilize filtresiyle fırça dokusu alır, kenarları biraz yumuşar ve resmin
 üstüne konur; resmin kendisine dokunulmaz (zaten boyalı). Kullanım: python boya.py <klasör> <çıktı.mp4> [ses]"""
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -12,7 +13,7 @@ import numpy as np
 kl, out = Path(sys.argv[1]), sys.argv[2]
 ses = sys.argv[3] if len(sys.argv) > 3 else None
 kareler = sorted(kl.glob("a_*.png"))
-ff = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", "24", "-i", "-"]
+ff = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", os.environ.get("BOYA_FPS", "24"), "-i", "-"]
 if ses:
     ff += ["-ss", "0", "-i", ses, "-map", "0:v", "-map", "1:a", "-shortest", "-c:a", "aac", "-b:a", "160k"]
 ff += ["-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
