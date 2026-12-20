@@ -1274,3 +1274,5 @@ Traceback (most recent call last):
     raise RuntimeError(f"image {i + 1} failed")
 RuntimeError: image 1 failed
 
+2026-12-20 14:21:58 resim (yerel FLUX) 2939 sn
+2026-12-20 14:22:00 🧪 Ücretsiz resim denemesi (sdcpp): 2987 sn
