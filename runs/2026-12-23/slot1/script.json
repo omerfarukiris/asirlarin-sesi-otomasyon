@@ -1,6 +1,6 @@
 {
  "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
- "badge": "BÖLÜM 1/1",
+ "badge": "BÖLÜM 1/3",
  "hook_type": "duygusal_an",
  "structure": "az_bilinen_detay",
  "palette": "col_oglesi",
@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[calm] Göğsünde bir kaya, altında kızgın kum. Mekke, öğle güneşinin altında yanıyor. Kumların üstünde Habeşli bir köle yatıyor. Adı Bilal.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca at blazing noon in the early 7th century, a vast stretch of glowing orange sand outside low mud-brick houses and rocky brown hills. A dark-skinned man in a torn simple tunic lies on his back on the scorching sand, seen from his feet at a low angle, his head turned away from the viewer so the face is not visible, a large heavy rough boulder pressing on his chest, one hand clenched into the hot sand. A tall stern man in rich robes and a headscarf stands beside him, seen from behind, casting a long hard shadow. Heat haze shimmering, dust in the air, bleached white sky, palette of burning ochre, sand gold and pale blue. No text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca at blazing noon, early 7th century, glowing orange sand beside low mud-brick houses and rocky brown hills. A dark-skinned man in a torn plain tunic lies on the scorching sand, seen from his feet at a low angle, head turned away into shadow, a heavy rough boulder on his chest, one hand clenched in the sand. A tall man in rich robes stands beside him, seen from behind. Shimmering heat haze, bleached white sky, burning ochre and sand gold palette, clean painted surfaces.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -23,9 +23,8 @@
   },
   {
    "narration": "Başında efendisi Ümeyye bin Halef bekliyor. Bilal Müslüman olmuş. Ümeyye onu dininden döndürmek istiyor. Bu yüzden onu öğle sıcağında kumlara yatırmış.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca at harsh noon, early 7th century. Low angle from the hot sand: a tall stern man in rich embroidered robes and a dark headcloth stands with arms crossed, seen from behind, his long hard shadow falling over a man lying under a boulder in the background, small and far. Mud-brick walls, rocky hills, shimmering heat haze, bleached sky, burning ochre and sand gold palette.",
+   "motion": "drift",
    "focus": [
     0.72,
     0.4
@@ -39,9 +38,8 @@
   },
   {
    "narration": "Ümeyye dönmesini istiyor. Bilal'in dudaklarından tek kelime çıkıyor. [firm] “Ehad. Ehad.” Yani Allah birdir. Dönmesi istendikçe aynı sözü tekrarlıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, extreme close-up of a dark-skinned man's hand pressed flat on scorching orange sand, a single index finger raised firmly toward the sky, the edge of a rough heavy boulder and a torn plain tunic sleeve beside it. Heat haze shimmering above the sand, harsh noon light, deep shadows, burning ochre, sand gold and pale blue palette.",
+   "motion": "pan_left",
    "focus": [
     0.42,
     0.68
@@ -55,9 +53,8 @@
   },
   {
    "narration": "Sonunda Hz. Ebubekir geliyor. Bilal'i Ümeyye'den satın alıyor. Ve hemen azat ediyor. Habeşli köle artık özgür.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a narrow sunlit lane of mud-brick houses in early 7th century Mecca. Two men in simple robes and turbans walk away side by side toward the bright open end of the lane, seen from behind: an older slender man in a white robe and a tall dark-skinned man in a plain tunic, a broken rope lying on the ground behind them. Soft golden afternoon light, long gentle shadows, sand gold and warm amber palette.",
+   "motion": "pan_right",
    "focus": [
     0.35,
     0.55
@@ -69,7 +66,7 @@
   },
   {
    "narration": "Müslümanlar Mekke'den Medine'ye hicret ediyor. Orada bir mescit kuruluyor. Namaza çağırmak için bir ses gerekiyor. Ezan böyle başlıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, early 7th century Medina at soft dawn, a humble mosque with mud-brick walls, rough palm-trunk pillars and a flat roof of palm fronds, date palm groves and simple flat-roofed houses around it. On a nearby rooftop a lone man in a white robe and turban stands upright with hands raised beside his ears, seen from behind, small distant silhouette against the pale sky, face not visible. Below, a few people walking toward the mosque, seen from behind. Light morning mist, warm gold sunrise on the horizon, palette of soft sand, pale gold and dusty blue. No minarets, no domes, no text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, early 7th century Medina at soft dawn, a humble mosque with mud-brick walls, rough palm-trunk pillars and a flat roof of palm fronds, surrounded by date palm groves and simple flat-roofed houses. On a nearby flat rooftop a lone man in a white robe and turban stands with hands raised beside his ears, a small distant silhouette seen from behind. A few men in robes walk toward the mosque, seen from behind. Light mist, pale gold sunrise, sand and dusty blue palette.",
    "motion": "rise",
    "focus": [
     0.62,
@@ -84,9 +81,8 @@
   },
   {
    "narration": "Peygamber Efendimiz (s.a.v.) bu görevi Bilal'e veriyor. Çünkü sesi gür. Kumlarda “Ehad” diyen ses, artık her gün ezan okuyor. Bilal İslam'ın ilk müezzini oluyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, the simple courtyard of the early Medina mosque, mud-brick walls, palm-trunk pillars, a shaded roof of palm fronds. A tall dark-skinned man in a white robe and turban climbs a rough wooden ladder toward a flat rooftop, seen from behind, face hidden. Date palms against a clear morning sky, warm sunlight falling through the palm-frond roof in soft stripes, sand gold, pale green and dusty blue palette.",
+   "motion": "drift",
    "focus": [
     0.62,
     0.28
@@ -100,7 +96,7 @@
   },
   {
    "narration": "[excited] Hicretin sekizinci yılı, Ramazan ayı. Müslümanların ordusu Mekke'ye yaklaşıyor. Şehre neredeyse hiç kan dökülmeden giriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a long column of thousands of riders on horses and camels descending from rocky brown hills toward the valley of Mecca in the late afternoon, seen from behind and far away, no faces visible, plain cloth banners without any writing. In the distance below, the small town of low mud-brick houses with a simple cube-shaped Kaaba at its center. Golden dust rising from the hooves, long shadows, palette of warm ochre, amber and pale sky blue. No minarets, no mosques, no text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a long column of thousands of riders on horses and camels descending rocky brown hills toward the valley of Mecca in late afternoon, seen from behind and far away, men in robes and turbans. Plain solid black banners and plain solid white banners flutter above the column. Far below, a small town of low mud-brick houses with a simple dark cube-shaped Kaaba at its center. Golden dust from the hooves, long shadows, warm ochre, amber and pale blue palette.",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -115,9 +111,8 @@
   },
   {
    "narration": "Mekkeliler korku içinde bekliyor. Yıllarca Müslümanlara eziyet ettiler. Ama genel af ilan ediliyor. Birkaç kişi dışında herkes affediliyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca in the year 630, high view over narrow lanes of low mud-brick houses with closed wooden doors. A few men in robes and headcloths stand in shadowed doorways and on flat rooftops, seen from behind, all looking toward distant dust rising over the hills where a great army approaches. Tense dusky light, long shadows, sand gold and deep amber palette.",
+   "motion": "pan_right",
    "focus": [
     0.7,
     0.72
@@ -131,7 +126,7 @@
   },
   {
    "narration": "Kâbe putlardan temizleniyor. Sonra Peygamber Efendimiz (s.a.v.) Bilal'i çağırıyor. Ondan Kâbe'nin damına çıkıp ezan okumasını istiyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca in the year 630, an open sandy courtyard around a simple ancient cube-shaped Kaaba draped in plain dark cloth, no arcades, no minarets, no mosque buildings, low mud-brick houses and rocky hills around. Broken stone idols lie toppled and shattered on the ground near the base. On the flat roof of the Kaaba a lone man in a white robe and turban stands with hands raised beside his ears, seen from behind, small silhouette against a wide golden sky, face not visible. Below, a crowd of men in robes stands watching, all seen from behind, no faces visible. Warm late light, palette of sand gold, amber and soft blue. No prophet figure, no text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca in 630, a wide open sandy courtyard around a simple ancient cube-shaped Kaaba draped in plain dark cloth, low mud-brick houses and rocky hills beyond. Broken stone idols lie toppled and shattered on the sand at its base, dust still settling. A crowd of men in robes stands at the edges of the courtyard, seen from behind. Warm late golden light, sand gold, amber and soft blue palette.",
    "motion": "drift",
    "focus": [
     0.5,
@@ -146,9 +141,8 @@
   },
   {
    "narration": "Bilal yukarı çıkıyor. Burası, bir zamanlar kumlarda işkence gördüğü şehir. Mekke'nin ileri gelenleri aşağıdan izliyor. Rivayete göre aralarında söyleniyorlar.",
-   "reuse": 9,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, Mecca in 630, view from the ground looking up at the simple dark cloth-draped Kaaba, a tall dark-skinned man in a white robe and turban climbing onto its flat roof, seen from behind, face hidden. In the foreground, a group of Quraysh nobles in rich embroidered robes and headcloths stand close together whispering, seen from behind. Warm late afternoon light, long shadows, sand gold and amber palette.",
+   "motion": "drift",
    "focus": [
     0.5,
     0.78
@@ -162,9 +156,8 @@
   },
   {
    "narration": "[calm] Ve ezan bütün şehre yayılıyor. Allahu ekber. Taşın altında “Ehad” diye inleyen köle şimdi orada. Aynı şehirde, Allah'ın birliğini en yüksek yerden ilan ediyor. Sence Bilal o an ne hissetti? Yorumlara yaz.",
-   "reuse": 9,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide view of Mecca in 630 at golden sunset, the simple cube-shaped Kaaba draped in plain dark cloth at the center of the valley. On its flat roof a lone man in a white robe and turban stands with hands raised beside his ears, a small silhouette seen from behind against a vast glowing sky. Below, the open courtyard and the low mud-brick houses spread out, rocky hills catching the last light, soft rays across the sky, sand gold, amber and rose palette.",
+   "motion": "pan_left",
    "focus": [
     0.5,
     0.22

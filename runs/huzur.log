@@ -1299,3 +1299,20 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:12:08 bekçi başladı: 2026-12-21 19:00
 2026-12-21 00:22:10 bekçi devretti: 2026-12-21 19:00
 2026-12-21 02:35:02 saat analizi: en yoğun 19:00, saat 19:00 kaldı
+2026-12-21 02:35:21 produce 2026-12-23 slot1: Hz. Bilal Kâbe'nin Üstünde 1/3
+2026-12-21 02:35:21 reusing existing script
+2026-12-21 02:35:46 yakın çekim 7 sahneden 7 tanesi kendi resmini aldı
+2026-12-21 02:36:02 image 1 QA fail: ["Erkek sahabe Hz. Bilal'in yüzü açıkça görünüyor (profilden, yüz hatları seçiliyor); kutsal kişi kuralına aykırı.", 'Arka plandaki ayakta duran figürün yüzü de seçiliyor.', 'Kaya göğsünde değil, başının yanında duruyor; tarifteki ana öğe (göğüste kaya) yok.', 'Sağ alt köşede imza/logo benzeri bir işaret var (filigran).', 'Mekke kerpiç evleri yerine mazgallı kale surları ve kule çizilmiş; tarihsel olarak uyumsuz, kale üstünde de rastgele bir bayrak var.']
+2026-12-21 02:36:20 image 1 QA fail: ['Hz. Bilal erkek sahabe; yüzü yandan seçiliyor (sakal, burun, yanak profili açıkça görünüyor). Kural gereği yüz asla görünmemeli.', 'Kaya göğsünün üstünde değil, başının altında yastık gibi duruyor; sahnedeki ana öğe (göğüste kaya işkencesi) gösterilmiyor.', 'Sol alt köşede okunur imza/filigran yazısı var.']
+2026-12-21 02:36:36 image 1 QA fail: ['Hz. Bilal erkek sahabe; yüzü profilden açıkça görünüyor (burun, kulak, sakal seçiliyor). Kural yüzün asla görünmemesini istiyor.', 'Kaya göğsünün üstünde değil, yanında duruyor; tarifteki ana öğe (göğüste kaya) yok.', 'Yatan figürün vücudu bozuk: bacak ve ayak gövdeye tuhaf bağlanıyor, ayak gövdenin ortasından çıkıyor gibi.', 'Sahne öğle güneşini istiyor ama arka plandaki figürlerin yüzü yarı seçiliyor (gözlük ve sakal görünüyor); gözlük dönem dışı bir ayrıntı.']
+2026-12-21 02:36:36 produce slot1 FAILED: image 1: QA üç kez reddetti
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1008, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 766, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 477, in make_images
+    raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
+RuntimeError: image 1: QA üç kez reddetti
+
