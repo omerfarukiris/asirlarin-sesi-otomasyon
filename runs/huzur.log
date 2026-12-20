@@ -1253,28 +1253,4 @@ RuntimeError: senarist failed:
 2026-12-20 05:37:22 bekçi devretti: 2026-12-20 19:00
 2026-12-20 05:39:19 bekçi başladı: 2026-12-20 19:00
 2026-12-20 10:49:21 bekçi devretti: 2026-12-20 19:00
-2026-12-20 12:49:57 ig: container 18091104941557701: uploading 6 MB (720p tier 0)
-2026-12-20 12:50:24 ig: upload complete, Instagram is processing
-2026-12-20 12:50:56 ig: container 18091105013557701: uploading 6 MB (720p tier 0)
-2026-12-20 12:51:22 ig: upload complete, Instagram is processing
-2026-12-20 12:51:22 ig prova: 2026-12-22-1 (119 sn) tek parça olmuyor; iki bölüm kabul edildi
-2026-12-20 12:51:40 facebook 2026-12-15-1p2 -> 1927096145310189
-2026-12-20 12:51:52 produce 2026-12-22 slot1p2: II. Kılıçarslan ve Miryokefalon 2/2
-2026-12-20 12:51:53 reusing existing script
-2026-12-20 12:51:53 image 1 error: Gemini ön ödemeli bakiye bitti (402). AI Studio > Billing'den kredi yüklenmeli.
-2026-12-20 12:51:53 image 1 error: Gemini ön ödemeli bakiye bitti (402). AI Studio > Billing'den kredi yüklenmeli.
-2026-12-20 12:51:53 produce slot1p2 FAILED: image 1 failed
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 857, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 623, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 352, in make_images
-    raise RuntimeError(f"image {i + 1} failed")
-RuntimeError: image 1 failed
-
-2026-12-20 14:21:58 resim (yerel FLUX) 2939 sn
-2026-12-20 14:22:00 🧪 Ücretsiz resim denemesi (sdcpp): 2987 sn
-2026-12-20 14:23:33 produce 2026-12-22: 2026-12-22-1p2 atlandı: deneme sınırı doldu (2/2)
-2026-12-20 14:32:17 🧪 Ücretsiz resim denemesi (image): 4 sn
+2026-12-20 10:50:47 bekçi başladı: 2026-12-20 19:00
