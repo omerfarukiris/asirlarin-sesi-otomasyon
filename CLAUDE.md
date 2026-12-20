@@ -216,3 +216,13 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - Senaryolar artık 150–190 kelime, ~75–100 sn. Kapakta Türkçe büyük harf düzeltildi (`cover._tr_ust`: ÖMER'İN).
 - **18 Ara 2026 (kullanıcı: "bölünce yarım kalıyor"):** sığmayan hikâye baştan 2 bölüm yazılır (`parts: 2`); tek video ≤165 kelime (~90 sn). Zorunlu bölmede kesim sahne + cümle sonundan yapılır (`_kesim_noktasi`).
 - **18 Ara 2026 (kullanıcı: "eskisi gibi olsun"):** 2–4 bölümlük seri düzeni geri geldi, tek video denemesi bitti. Her bölüm 120–165 kelime; bölümler 19:00'da birlikte çıkar.
+
+## Ücretsiz resim (20 Ara 2026, kullanıcı: "tamamen ücretsiz olsun")
+- Gemini ön ödemeli bakiye 20 Ara'da bitti (iç hesap yalnız resimleri sayıyordu; gerçek harcama ~6 katıydı). Gemini resim API'sinin ücretsiz katmanı yok. **Gemini artık hiçbir işte kullanılmıyor**, bakiye yüklenmeyecek.
+- `media/serbest_resim.py` → `image()` sırayla dener:
+  1. **Cloudflare Workers AI**, FLUX.2 [klein] 4B (Apache-2.0): 768x1344 doğrudan, 2–3 sn, ~103 nöron/resim → ücretsiz planda günde ~95 resim (00:00 UTC sıfırlanır). Yedeği aynı yerde FLUX.1 schnell (kare, kırpılır). Hesap kullanıcının e-postasıyla açıldı; anahtar yalnız Workers AI yetkili. Secrets: `CF_ACCOUNT_ID`, `CF_API_TOKEN`; Mac'te `~/.config/huzur-notlar/cloudflare.env`.
+  2. Hugging Face FLUX.1-schnell Space (gradio_client): hesapsız günde ~3 çalıştırma; `HF_TOKEN` yok.
+  3. stable-diffusion.cpp + FLUX.1-schnell Q4 GGUF (~10 GB, bulutta `/mnt/sdcpp`): hesapsız ama bulut işlemcisinde resim başına ~49 dk (Mac'te 2,5 dk). Son çare.
+- FLUX kural metnini ters anlıyor (SACRED_RULES verilince ışık sütunu ve açık giyimli kadın çizdi). FLUX'a yalnız olumlu tarif gider (`huzur.FLUX_EDEP`); Claude'un `gorsel_kontrol` QA'sı kuralları denetler. 3 kez reddedilen resim **asla kullanılmaz**: sahne önceki onaylı resmin yakın çekimi olur. Düzeltme ipuçları (fix_hint) FLUX'a eklenmez, yalnız tohum değişir.
+- Video başı yeni resim `SERBEST_RESIM_HAKKI = 6`. Canlı (Omni/Veo) sahne kapalı. Yorum cevapları `claude -p` ile. `canli_yer` (yelkenli yeri) ve `mix.soz_var` Gemini olmadan sessizce atlanır.
+- Deneme: `gh workflow run otomasyon.yml -f komut=resim-dene -f arg=image|cloudflare|hf|sdcpp` (resim şifreli asset `resim_dene_*.png`).
