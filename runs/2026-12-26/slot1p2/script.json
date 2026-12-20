@@ -1,0 +1,186 @@
+{
+ "title": "ZIRHIN AĞIRLIĞI",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Zırhlı şövalyeler, ordunun başındaki kralı dinlemiyor. Yıl bin üç yüz doksan altı, Niğbolu önünde, Tuna kıyısında bir eylül sabahı. Kalabalık Haçlı ordusu savaş düzenine giriyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, dawn over a wide river valley beside the Danube in September 1396, a medieval fortress on a cliff in the distance, rows of heavily armored European knights on horseback seen from behind in the foreground, lances raised, red and crimson banners without any text or symbols, smoke and dust in the air, deep crimson, burnt orange and dark steel palette, low wide angle, dramatic warm light",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordunun başında Macar Kralı Sigismund var. Önce hafif piyadeyi göndermek istiyor. Ağır zırhlı şövalyeler sonra, dinç hâlde girsin istiyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a medieval Hungarian king in plate armor and a crimson cloak standing in a war tent opening, seen from behind and side, face in shadow, pointing toward a hill, commanders around him seen from behind, a map table with wooden markers, crimson and steel palette, morning light through the tent, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Fransız şövalyeleri ise şeref peşinde. İlk hücumu başkasına bırakmak istemiyorlar. Atlarını mahmuzlayıp ileri atılıyorlar.",
+   "image_prompt": "Hand-painted 2D storybook illustration, French knights in shining plate armor charging forward on galloping warhorses, seen from behind and side, faces hidden by closed helmets, plain colored pennants without text, dust clouds rising, crimson and gold sky, dynamic low angle, sense of reckless speed",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Önlerindeki hafif Osmanlı birlikleri dağılıyor. Şövalyeler zaferi kazandıklarını sanıyor. Ama yokuşta sivri kazıklar bekliyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a long grassy slope rising toward a hilltop, rows of sharpened wooden stakes planted diagonally in the ground halfway up the slope, distant light Ottoman horsemen riding away uphill seen from behind, armored knights approaching at the bottom, crimson evening-like light, dust haze, wide shot, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Atlar kazıklara takılıyor. Şövalyeler attan iniyor. Ağır zırhlarıyla yokuşu yaya tırmanmaya başlıyorlar.",
+   "image_prompt": "Hand-painted 2D storybook illustration, close view of armored knights dismounting among sharpened wooden stakes on a steep slope, riderless warhorses rearing, knights in heavy plate armor beginning to climb on foot, faces hidden by helmets, seen from behind, crimson and steel palette, dust in the air",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Zırhlar ağırlaşıyor, nefesler daralıyor. Her adım bir öncekinden zor. Tepeye vardıklarında güçleri tükenmiş.",
+   "image_prompt": "Hand-painted 2D storybook illustration, exhausted knights in heavy plate armor struggling up a steep grassy slope on foot, leaning on swords, seen from behind, helmets lowered, long shadows, hot hazy air, crimson and burnt orange palette, low angle looking up the hill",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Tepede onları Osmanlı Sultanı Yıldırım Bayezid bekliyor. Yanındaki süvariler hiç yorulmamış. Sultanın işaretiyle hücuma geçiyorlar.",
+   "image_prompt": "Hand-painted 2D storybook illustration, an Ottoman sultan in a white turban and crimson kaftan on a dark horse on a hilltop, seen from behind, face not visible, rows of fresh Ottoman cavalry with plain red banners without text behind the crest, looking down at the slope, dramatic crimson sky, heroic wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Yorgun şövalyeler karşı koyamıyor. Haçlı ordusunun en güçlü kolu tepede kırılıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, Ottoman cavalry charging down a hilltop into tired armored knights, dust and motion, swords and lances, figures seen from distance and behind, faces not visible, no gore, crimson and gold palette, dynamic diagonal composition",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Arkadan Macar ordusu yetişiyor. Bu kez Osmanlı saflarındaki Sırp süvarileri yandan vuruyor. Ordu çözülüyor, askerler Tuna'ya doğru kaçıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a wide battlefield seen from a high angle, a cavalry force striking an army from the side, the army breaking and soldiers fleeing toward a wide river in the distance, dust clouds, plain banners without text, crimson and steel palette, epic wide shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sigismund bir gemiye atlıyor. Gemi Tuna'da uzaklaşırken Niğbolu'nun kapısı açılıyor. Kalabalık ordu, yorgun şövalyeleri dinç süvarilere yollayan sabırsızlık yüzünden bir günde dağılmış. [calm] Sen şövalyelerin yerinde olsan bekler miydin? Yorumlara yaz.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a small medieval ship sailing away on the wide Danube river at sunset, a cloaked figure seen from behind on its deck, on the far bank a fortress on a cliff with its great wooden gate opening, warm crimson and golden light on the water, calm wide shot, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Daha kalabalık ve zırhlı bir ordu, bir günde nasıl dağıldı?\nYıldırım Bayezid, 25 Eylül 1396'da Niğbolu önünde Haçlı ordusuyla karşılaştı. Fransız şövalyeleri Kral Sigismund'u dinlemeden hücum etti; kazıklara takılınca yokuşu yaya tırmandılar ve tepede dinç Osmanlı süvarisine yenildiler. Osmanlı saflarındaki Sırp süvarilerinin yandan saldırısıyla ordu çözüldü, Sigismund Tuna'dan gemiyle kaçtı.\n💬 Sen şövalyelerin yerinde olsan bekler miydin? Yorumlara yaz.\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #İslamTarihi #Osmanlı #Tarih #Haçlılar",
+ "sources": [
+  "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600)",
+  "TDV İslâm Ansiklopedisi, 'Niğbolu Savaşı' maddesi (https://islamansiklopedisi.org.tr/nigbolu-savasi)",
+  "Aziz S. Atiya, The Crusade of Nicopolis (1934)"
+ ],
+ "summary": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396'da Niğbolu önünde Fransız şövalyeleri Sigismund'un planını dinlemeden hücum eder. Hafif Osmanlı birliklerini dağıtırlar, kazıklarda attan inip yokuşu ağır zırhla yaya tırmanırlar. Yorgun vardıkları tepede Osmanlı Sultanı Yıldırım Bayezid'in dinç süvarilerine yenilirler. Osmanlı saflarındaki Sırp süvarileri arkadan gelen Macar ordusunu yandan vurur ve ordu çözülür. Sigismund Tuna'dan gemiyle kaçar, Niğbolu'nun kapısı açılır. Cevap: sabırsızlık, yorgun şövalyeleri dinç süvarilerin önüne attı. Tartışmalı kayıp ve esir sayıları verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: 'kendi krallarını' düzeltildi. Sigismund Fransız şövalyelerinin kralı değil, Macar kralı ve ordunun başkomutanı. Cümle 'ordunun başındaki kralı dinlemiyor' oldu.",
+   "1. sahne: '1396' anlatımda yazıyla yazıldı: 'bin üç yüz doksan altı'.",
+   "Diğer bilgiler kaynaklarla uyumlu: 25 Eylül 1396, Sigismund'un önce hafif birlikleri gönderme planı, Fransız şövalyelerinin bu plana uymayıp hücum etmesi, sivri kazıklar ve yokuşu yaya tırmanma, tepede dinç sipahiler, Stefan Lazareviç komutasındaki Sırp süvarilerinin yandan saldırısı, Sigismund'un Tuna'dan gemiyle kaçışı. Anlatım yaklaşık 170 kelime, yani sınırda. Kutsal kişi kuralına aykırı bir şey yok. 2/2 bölüm olduğu için veo yok."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+   "https://www.worldhistory.org/trans/tr/1-17534/nigbolu-muharebesi",
+   "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+   "https://warfarehistorynetwork.com/article/battle-of-nicopolis/"
+  ]
+ },
+ "_plan_key": "yildirim-nigbolu-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

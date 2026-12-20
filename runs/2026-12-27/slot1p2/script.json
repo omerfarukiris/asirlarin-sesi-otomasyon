@@ -1,0 +1,169 @@
+{
+ "title": "TOZ YATIŞINCA",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Altı yüz otuz altı yılı, ağustos. Yermük vadisi. Günlerdir süren savaşın son sabahı. Vadinin bir yanında atlılar sessizce bekliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Dawn over the Yarmouk valley in August, a deep rocky gorge on one side, a vast dusty plain. In the foreground a line of Arab light cavalry waits in reserve on horseback, all seen from behind, faces not visible, spears upright, cloaks moving in the wind. Far away across the plain, a huge Byzantine army in long ranks with tiny shields glinting. Palette of deep crimson, burnt orange and dark umber, low red sun, dust haze in the air. No text, no letters, no writing on banners.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İki ordu da yorgun. Bizans'ın piyadesi önde, atlıları hemen yanında. Atlılar piyadeyi koruyor, piyade de atlılara dayanıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Wide high-angle view of a 7th century Byzantine army on a dusty plain: dense blocks of infantry with round shields and spears in the center, armored cavalry squadrons placed right beside them on the flank. Soldiers are small and distant, faces not visible. Tired, battered banners without any writing. Crimson and dark brown palette, morning haze, scattered broken spears on the ground. No text.",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karşıda, Müslümanların komutanı Halid bin Velid var. Süvarisini günlerdir ordunun gerisinde, yedekte tutuyor. Bu sabah o birliğe tek bir emir verecek.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A dignified Muslim commander on a dark horse on a small rise, seen from behind, face not visible, turban and cloak, a sheathed sword at his side, looking out over the battlefield. Behind and below him rows of mounted cavalry wait silently, all seen from behind, faces not visible. Red dawn sky, long shadows, crimson and ochre palette, dust floating. Respectful, calm, powerful composition. No text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Emir geliyor: süvari ileri atılıyor. Ama Bizans saflarının üstüne değil. Bizans atlılarıyla piyadesinin arasına dalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Arab cavalry charging at full gallop through a narrow gap between Byzantine infantry blocks and Byzantine armored horsemen, seen from behind and from a high angle, faces not visible. Spears lowered, horses stretched mid-stride, a thick trail of dust rising. Crimson sky, orange light, dramatic diagonal composition. No gore, no text.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hedef belli: atlıları piyadeden koparmak. O zaman ikisi de yalnız kalır. Bizans atlıları geri itiliyor. Toz bulutu içinde meydandan çıkıyorlar.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Byzantine armored horsemen retreating in disorder across the plain into a huge cloud of golden dust, pursued from a distance by Arab riders, all figures small and distant, faces not visible. The field opens wide between them and the far infantry. Burnt orange and crimson palette, sun behind the dust. No text.",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şimdi piyade tek başına. Yanını koruyacak tek atlı kalmadı. Müslüman saflar önden yükleniyor. Süvari de geri dönüp yandan vuruyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Aerial view of a Byzantine infantry block standing alone on the plain, its flank empty and exposed. Muslim foot soldiers advance from the front in tight lines while a curved wave of cavalry wheels around from the side, all figures small, faces not visible. Dust swirling, crimson and dark umber tones, dramatic late morning light. No text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bizans piyadesi geriliyor. Arkalarında vadinin dik kenarı var. Geri çekilecek yer kalmıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. The edge of the steep Yarmouk gorge: sheer rocky cliffs dropping into a deep ravine with a thin river far below. Byzantine soldiers seen from behind, faces not visible, stepping backwards toward the cliff edge with shields raised, dust and broken spears around them. Deep red and shadowy brown palette, harsh side light. No gore, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Saflar bozuluyor. Bizans ordusu dağılıyor. Sonunda toz yatışıyor. Meydan Müslümanlarda kalıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. Evening over the quiet Yarmouk battlefield, dust settling slowly in golden red light. Abandoned shields, a fallen banner without any writing and scattered spears on the ground. In the distance small groups of Muslim horsemen standing still, seen from behind, faces not visible. Calm, solemn mood, crimson sunset and deep shadows. No gore, no text.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sayıca az olan ordu, kalabalığı doğru anda vurarak yendi. Suriye'nin kaderi bu vadide belirlendi. [calm] Sence savaşı sayı mı kazanır, zamanlama mı? Yorumlara yaz.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical 9:16. A lone Muslim commander on horseback at the rim of the Yarmouk valley at sunset, seen from behind, face not visible, looking over the vast land of Syria stretching to the horizon, hills and distant towns glowing. His cavalry rests quietly behind him. Crimson and gold sky, peaceful dignified closing image. No text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Kalabalık bir ordu, kendi atlılarını kaybedince ne yapar?\nYermük'ün son gününde Halid bin Velid, günlerdir yedekte tuttuğu süvariyi Bizans atlılarıyla piyadesinin arasına sürdü. Atlısız kalan piyade vadinin dik kenarına sıkıştı ve dağıldı. Suriye'nin kaderi bu vadide belirlendi.\n💬 Sence savaşı sayı mı kazanır, zamanlama mı? Yorumlara yaz.\nSeri: Halid bin Velid ve Yermük — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#HalidbinVelid #Yermük #İslamTarihi #Sahabe #Fetih #Tarih #AsırlarınSesi",
+ "sources": [
+  "Taberî, Târîhu'r-rusül ve'l-mülûk (Yermük Savaşı)",
+  "Belâzürî, Fütûhu'l-büldân",
+  "TDV İslâm Ansiklopedisi, \"Yermük Savaşı\" ve \"Hâlid b. Velîd\" maddeleri",
+  "A. I. Akram, The Sword of Allah: Khalid bin al-Waleed"
+ ],
+ "summary": "Ana soru: Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı? 636 ağustosunda, savaşın son sabahı Müslümanların komutanı Halid bin Velid günlerdir yedekte tuttuğu süvariye emir veriyor. Süvari Bizans atlılarıyla piyadesinin arasına dalıyor ve atlıları piyadeden koparıp meydandan çıkarıyor. Yalnız kalan piyade önden ve yandan sıkıştırılıyor, vadinin dik kenarına geriliyor ve dağılıyor. Toz yatışınca meydan Müslümanlarda kalıyor. Cevap: sayı değil, doğru anda vuran süvari. Seri burada bitiyor. Tartışmalı sayılar, kayıplar ve Herakleios'un vedası bilerek verilmedi.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: ilk cümle sonucu baştan veriyordu (\"koca bir orduyu bölecek\") ve zamanı/yeri vermiyordu; giriş zaman-yer ile başlayacak şekilde yeniden sıralandı, yıl eklendi (636, yazıyla), sonucu önceden söyleyen kısım çıkarıldı.",
+   "3. sahne: \"bir birliği hep geride tutuyor\" ifadesi, süvarinin önceki günlerde hiç kullanılmadığı izlenimini veriyordu. Oysa Halid'in atlı yedeği önceki günlerin karşı saldırılarında da kullanıldı. Bu yüzden ifade \"yedekte tutuyor\" olarak düzeltildi.",
+   "Açıklama (caption): aynı sebeple \"günlerdir geride tuttuğu süvariyi\" ifadesi \"günlerdir yedekte tuttuğu süvariyi\" oldu."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/yermuk-savasi",
+   "https://islamansiklopedisi.org.tr/halid-b-velid",
+   "https://www.britannica.com/event/Battle-of-Yarmuk"
+  ]
+ },
+ "_plan_key": "halid-yermuk-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

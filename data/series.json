@@ -385,7 +385,7 @@
   "summaries": {},
   "drafts": {
    "1": "Ana soru: İstanbul önündeki Bayezid, kalabalık ve zırhlı Haçlı ordusunu Niğbolu'da nasıl bir günde dağıttı? Sigismund'un Haçlı ordusu Tuna'yı geçer, yoldaki kaleleri alır ve Niğbolu'yu kuşatır. Doğan Bey teslim olmaz. Bayezid İstanbul kuşatmasını bırakıp hızla yetişir ve sancakları tepelerde belirir. Sigismund'u dinlemeyen Fransız şövalyeleri hafif birlikleri dağıtır, kazıklara takılınca attan inip yokuşu yaya tırmanır. Yorgun vardıkları tepede dinç Osmanlı süvarileri onları yener. Sırp süvarileri Macar ordusunu yandan vurur, ordu çözülür. Sigismund gemiyle kaçar, Niğbolu ayakta kalır. Kesin olmayan ordu, kayıp ve esir sayıları verilmedi; 'gök düşse' sözü kullanılmadı.",
-   "2": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396 eylülünde Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıya. Sigismund önce hafif piyadeyi göndermek istiyor. Şeref peşindeki Fransız şövalyeleri ise onu dinlemeden hücum ediyor. Öndeki hafif Osmanlı birliklerini dağıtıyorlar, kazıklara takılınca attan inip ağır zırhla yokuşu tırmanıyorlar ve tepeye yorgun varıyorlar. Orada Bayezid'in dinç süvarileri onları yeniyor. Arkadan gelen Macar ordusunu da Sırp süvarileri yandan vuruyor. Haçlı ordusu dağılıyor, Sigismund Tuna'dan gemiyle kaçıyor. Kapanış: sabırsızlık kaybettirdi, Bayezid'in düzeni bozulmadı. Asker sayıları kaynaklara göre verildi. Kayıp ve esir sayıları ile kazıkların kesin yeri tartışmalı olduğu için verilmedi."
+   "2": "Ana soru: Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı? 1396'da Niğbolu önünde Fransız şövalyeleri Sigismund'un planını dinlemeden hücum eder. Hafif Osmanlı birliklerini dağıtırlar, kazıklarda attan inip yokuşu ağır zırhla yaya tırmanırlar. Yorgun vardıkları tepede Osmanlı Sultanı Yıldırım Bayezid'in dinç süvarilerine yenilirler. Osmanlı saflarındaki Sırp süvarileri arkadan gelen Macar ordusunu yandan vurur ve ordu çözülür. Sigismund Tuna'dan gemiyle kaçar, Niğbolu'nun kapısı açılır. Cevap: sabırsızlık, yorgun şövalyeleri dinç süvarilerin önüne attı. Tartışmalı kayıp ve esir sayıları verilmedi."
   }
  },
  "halid-yermuk": {
@@ -395,7 +395,8 @@
   "done": 0,
   "summaries": {},
   "drafts": {
-   "1": "Ana soru: Sayıca az olan Müslüman ordusu, Yermük'te Bizans'ın büyük ordusunu nasıl yendi? Suriye şehirlerinden çekilip Yermük'te birleşen, sayıca çok daha az olan Müslümanlar günlerce süren Bizans saldırılarına dayanıyor; geri çekilen birlikler toparlanıp saflara dönüyor. Halid bin Velid'in tek birlik olarak geride tuttuğu süvari son gün Bizans atlılarını piyadeden ayırıp meydandan sürüyor; atlısız kalan piyade vadinin dik kenarına sıkışıp dağılıyor ve Suriye'nin kaderi belirleniyor. Cevap: sayı değil, doğru anda vuran süvari. Tartışmalı ordu sayıları, günlerin sırası ve Jerge rivayeti bilerek verilmedi."
+   "1": "Ana soru: Sayıca az olan Müslüman ordusu, Yermük'te Bizans'ın büyük ordusunu nasıl yendi? Suriye şehirlerinden çekilip Yermük'te birleşen, sayıca çok daha az olan Müslümanlar günlerce süren Bizans saldırılarına dayanıyor; geri çekilen birlikler toparlanıp saflara dönüyor. Halid bin Velid'in tek birlik olarak geride tuttuğu süvari son gün Bizans atlılarını piyadeden ayırıp meydandan sürüyor; atlısız kalan piyade vadinin dik kenarına sıkışıp dağılıyor ve Suriye'nin kaderi belirleniyor. Cevap: sayı değil, doğru anda vuran süvari. Tartışmalı ordu sayıları, günlerin sırası ve Jerge rivayeti bilerek verilmedi.",
+   "2": "Ana soru: Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı? 636 ağustosunda, savaşın son sabahı Müslümanların komutanı Halid bin Velid günlerdir yedekte tuttuğu süvariye emir veriyor. Süvari Bizans atlılarıyla piyadesinin arasına dalıyor ve atlıları piyadeden koparıp meydandan çıkarıyor. Yalnız kalan piyade önden ve yandan sıkıştırılıyor, vadinin dik kenarına geriliyor ve dağılıyor. Toz yatışınca meydan Müslümanlarda kalıyor. Cevap: sayı değil, doğru anda vuran süvari. Seri burada bitiyor. Tartışmalı sayılar, kayıplar ve Herakleios'un vedası bilerek verilmedi."
   }
  },
  "kanuni-mohac": {
@@ -490,13 +491,34 @@
   "done": 0,
   "summaries": {},
   "drafts": {
-   "1": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? 1877'de Osman Paşa, yolların kesiştiği Plevne'ye yetişiyor ve kısa sürede tabyalar kazdırıyor. Temmuz saldırılarını ve Ruslarla Romenlerin Eylül'deki en büyük saldırısını durduruyor. Bu zaferden sonra padişahtan \"Gazi\" unvanını alıyor (TDV: III. Plevne zaferinden, 11 Eylül 1877'den sonra). Ruslar kasabayı kuşatıyor, kışın erzak ve cephane tükeniyor. Paşa aç kalıp teslim olmak yerine çemberi yarmayı seçiyor, 10 Aralık'ta bacağından yaralanıyor ve ordu teslim oluyor. Kaynaklara göre Grandük Nikolay direnişini övüp kılıcını geri veriyor. Plevne düşüyor ama paşanın onuru düşmüyor."
+   "1": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? Osman Paşa, suru olmayan Plevne'yi toprak tabyalarla savunuyor. Temmuz ve Eylül saldırılarını durdurup Gazi unvanını alıyor. Kuşatmada kış bastırıp erzak bitince aç kalıp teslim olmak yerine çemberi yarmayı seçiyor. Yarmada yaralanıyor, ordu teslim oluyor. Grandük Nikolay direnişini övüyor. Kaynaklara göre Çar II. Aleksandr saygısından kılıcını ona geri veriyor: şehir düşüyor, onuru ayakta kalıyor."
   }
  },
  "keykubad-alanya": {
   "id": "keykubad-alanya",
   "title": "Alaeddin Keykubad ve Alanya",
   "parts": 1,
+  "done": 0,
+  "summaries": {}
+ },
+ "turgut-cerbe-kacis": {
+  "id": "turgut-cerbe-kacis",
+  "title": "Turgut Reis ve Cerbe Tuzağı",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "mirac-kandili-2027": {
+  "id": "mirac-kandili-2027",
+  "title": "Miraç Kandili",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
+ },
+ "ali-hayber": {
+  "id": "ali-hayber",
+  "title": "Hz. Ali ve Hayber",
+  "parts": 2,
   "done": 0,
   "summaries": {}
  }
