@@ -130,9 +130,10 @@ def sdcpp(prompt: str, out: Path, seed: int) -> Path:
 
 
 def cloudflare(prompt: str, out: Path, seed: int) -> Path:
-    """Cloudflare Workers AI (free plan: 10,000 neurons a day, ~170 FLUX pictures). Needs CF_ACCOUNT_ID and
-    CF_API_TOKEN (a token limited to Workers AI). Asks for 9:16; if the model ignores the size, the square
-    picture is cropped to 9:16."""
+    """Cloudflare Workers AI, FLUX.2 [klein] 4B (Apache-2.0). Free plan: 10,000 neurons a day; a 768x1344
+    picture is ~103 neurons, so ~95 pictures a day. Draws 9:16 directly in 2-3 s (20 Dec 2026). Needs
+    CF_ACCOUNT_ID and CF_API_TOKEN (a token limited to Workers AI). FLUX.1 schnell (square, cropped) is the
+    fallback model there."""
     import base64
     import requests
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
@@ -144,14 +145,18 @@ def cloudflare(prompt: str, out: Path, seed: int) -> Path:
             pass
     if not (acc and tok):
         raise RuntimeError("Cloudflare anahtarı yok")
-    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    kok = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/"
     h = {"Authorization": f"Bearer {tok}"}
-    body = {"prompt": prompt[:2000], "steps": 8, "seed": seed, "width": W, "height": H}
-    r = requests.post(url, headers=h, json=body, timeout=180)
-    if r.status_code >= 500:   # size not accepted: square, cropped below
-        body.pop("width"); body.pop("height")
-        r = requests.post(url, headers=h, json=body, timeout=180)
-    j = r.json()
+    r = requests.post(kok + "flux-2-klein-4b", headers=h, timeout=180, files={
+        "prompt": (None, prompt[:2000]), "width": (None, str(W)), "height": (None, str(H)),
+        "steps": (None, "4"), "seed": (None, str(seed))})
+    try:
+        j = r.json()
+    except ValueError:
+        j = {}
+    if not j.get("success"):   # klein busy or gone: FLUX.1 schnell (square only, cropped below)
+        r = requests.post(kok + "flux-1-schnell", headers=h, json={"prompt": prompt[:2000], "steps": 8}, timeout=180)
+        j = r.json()
     if not j.get("success"):
         raise RuntimeError(f"cloudflare {r.status_code}: {str(j.get('errors'))[:200]}")
     tmp = out.with_name(out.stem + "_cf.jpg")
