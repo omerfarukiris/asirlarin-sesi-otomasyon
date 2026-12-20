@@ -1254,5 +1254,31 @@ RuntimeError: senarist failed:
 2026-12-20 05:39:19 bekçi başladı: 2026-12-20 19:00
 2026-12-20 10:49:21 bekçi devretti: 2026-12-20 19:00
 2026-12-20 10:50:47 bekçi başladı: 2026-12-20 19:00
-2026-12-20 16:01:01 bekle devretti (2026-12-20-1)
-2026-12-20 16:02:44 bekçi başladı: 2026-12-20 19:00
+2026-12-20 15:33:37 produce 2026-12-22 slot1p2: II. Kılıçarslan ve Miryokefalon 2/2
+2026-12-20 15:33:38 reusing existing script
+2026-12-20 15:37:11 resim (yerel FLUX) 187 sn
+2026-12-20 15:40:55 resim (yerel FLUX) 190 sn
+2026-12-20 15:44:49 resim (yerel FLUX) 202 sn
+2026-12-20 15:45:31 yedek tetikleme (son çalıştırma 4458s önce)
+2026-12-20 15:49:00 resim (yerel FLUX) 217 sn
+2026-12-20 15:49:14 image 4 QA fail: ['Tarifteki ana öğe yok: atlılar yamaçlardan aşağı hücum etmiyor, vadi tabanında sakin bir kol hâlinde ilerliyor; sahne pusu yerine yürüyüş gibi okunuyor', 'Gökyüzünde ya da yamaçlarda ok yok', 'Ortadan ikiye bölünmüş Bizans kolu, devrilmiş arabalar ve sıkışmış kuşatma kulesi görünmüyor; yolda tek bir araba var', 'Önde kameraya doğru gelen atlının yüzü gölgede ve seçilmiyor, kural ihlali yok; yazı yok, bozukluk yok']
+2026-12-20 15:54:13 resim (yerel FLUX) 274 sn
+2026-12-20 15:54:25 image 4 QA fail: ['Bayrakta modern Türkiye bayrağı (kırmızı zemin üzerinde ay-yıldız) var. 1176 Selçuklu sahnesi için zamana aykırı, tarihî açıdan yanlış.', 'Tarifteki ana olay görünmüyor. Yamaçlardan inen bir hücum, yağan oklar ve ikiye bölünmüş Bizans kolu yok. Atlılar arabaların yanında sakin sakin yürüyor, sahne baskın değil de barışçıl bir yürüyüş gibi duruyor.', 'Atlılarla arabalar aynı kolun parçası gibi görünüyor. Saldıran ile saldırılan ayırt edilmiyor.']
+2026-12-20 15:58:29 resim (yerel FLUX) 220 sn
+2026-12-20 15:58:45 image 4 QA fail: ['Görsel tarifin ana olayını göstermiyor: Selçuklu atlıları iki yamaçtan vadiye inmiyor, yalnız sol kayalıkta tek bir okçu var; vadideki kol ortadan bölünmüş değil, düzenli bir şekilde ilerliyor.', 'Vadideki Bizans askerleri beyaz başörtüsü ve sarık benzeri Arap kıyafetiyle çizilmiş; Bizans ordusunun kendi döneminin kıyafeti (miğfer, zırh, pelerin) olmalı.', 'Devrilmiş arabalar yok; uzaktaki kuşatma kulesi gemi gibi görünüyor ve tarifle uyuşmuyor.', 'Gökte ok yağmuru yok, yalnız tek bir ok var.']
+2026-12-20 15:58:45 image 4: QA üç kez reddetti, sahne 3. resmin yakın çekimi oldu
+2026-12-20 16:02:45 resim (yerel FLUX) 214 sn
+2026-12-20 16:02:47 produce slot1p2 FAILED: gorsel_kontrol failed: 
+Traceback (most recent call last):
+  File "/Users/omerfarukiris/Claude/shorts/huzur/huzur.py", line 943, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/omerfarukiris/Claude/shorts/huzur/huzur.py", line 702, in produce_one
+    make_images(script, run)
+  File "/Users/omerfarukiris/Claude/shorts/huzur/huzur.py", line 401, in make_images
+    qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/omerfarukiris/Claude/shorts/huzur/agents/llm.py", line 20, in run_role
+    raise RuntimeError(f"{role} failed: {r.stderr[-400:]}")
+RuntimeError: gorsel_kontrol failed: 
+
