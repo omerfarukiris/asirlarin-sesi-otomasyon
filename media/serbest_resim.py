@@ -46,19 +46,35 @@ def _png(src: Path, out: Path):
 def hf(prompt: str, out: Path, seed: int) -> Path:
     from gradio_client import Client
     tok = os.environ.get("HF_TOKEN") or None
-    c = Client("black-forest-labs/FLUX.1-schnell", hf_token=tok, verbose=False)
+    c = Client("black-forest-labs/FLUX.1-schnell", token=tok, verbose=False)
     r = c.predict(prompt=prompt[:1800], seed=seed, randomize_seed=False, width=W, height=H,
                   num_inference_steps=4, api_name="/infer")
     return _png(Path(r[0] if isinstance(r, (list, tuple)) else r), out)
 
 
-def _indir(url: str, dst: Path):
-    if dst.exists() and dst.stat().st_size > 1_000_000:
+def _boyut(url: str) -> int:
+    """The real size of a download (follows redirects); 0 when the server does not say."""
+    r = subprocess.run(["curl", "-sIL", "--retry", "3", url], capture_output=True, text=True, timeout=120)
+    n = [int(x.split(":", 1)[1]) for x in r.stdout.lower().splitlines() if x.startswith("content-length:")]
+    return n[-1] if n else 0
+
+
+def _indir(url: str, dst: Path, boyut: int = 0):
+    """Download with resume; the file counts only once it has its full size (20 Dec 2026: a zip came in cut short)."""
+    boyut = boyut or _boyut(url)
+    if dst.exists() and (dst.stat().st_size == boyut if boyut else dst.stat().st_size > 1_000_000):
         return
     dst.parent.mkdir(parents=True, exist_ok=True)
-    tmp = dst.with_suffix(".part")
-    subprocess.run(["curl", "-sSL", "--fail", "--retry", "3", "-o", str(tmp), url], check=True, timeout=3600)
-    tmp.replace(dst)
+    tmp = dst.with_suffix(dst.suffix + ".part")
+    for _ in range(6):
+        subprocess.run(["curl", "-sSL", "--retry", "3", "-C", "-", "-o", str(tmp), url], timeout=3600)
+        if tmp.exists() and (not boyut or tmp.stat().st_size == boyut):
+            tmp.replace(dst)
+            return
+        if tmp.exists() and boyut and tmp.stat().st_size > boyut:
+            tmp.unlink()
+        time.sleep(10)
+    raise RuntimeError(f"indirilemedi: {dst.name}")
 
 
 def _sd_bin() -> Path:
@@ -82,7 +98,7 @@ def _sd_bin() -> Path:
     if not want:
         raise RuntimeError("stable-diffusion.cpp: uygun derleme yok")
     z = CACHE / "bin" / want[0]["name"]
-    _indir(want[0]["browser_download_url"], z)
+    _indir(want[0]["browser_download_url"], z, int(want[0].get("size") or 0))
     subprocess.run(["unzip", "-o", "-q", str(z), "-d", str(z.parent)], check=True)
     for cand in z.parent.rglob("*"):
         if cand.is_file() and cand.name in ("sd", "sd-cli"):
