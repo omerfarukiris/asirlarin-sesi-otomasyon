@@ -147,16 +147,22 @@ def cloudflare(prompt: str, out: Path, seed: int) -> Path:
         raise RuntimeError("Cloudflare anahtarı yok")
     kok = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/"
     h = {"Authorization": f"Bearer {tok}"}
-    r = requests.post(kok + "flux-2-klein-4b", headers=h, timeout=180, files={
-        "prompt": (None, prompt[:2000]), "width": (None, str(W)), "height": (None, str(H)),
-        "steps": (None, "4"), "seed": (None, str(seed))})
-    try:
-        j = r.json()
-    except ValueError:
-        j = {}
-    if not j.get("success"):   # klein busy or gone: FLUX.1 schnell (square only, cropped below)
-        r = requests.post(kok + "flux-1-schnell", headers=h, json={"prompt": prompt[:2000], "steps": 8}, timeout=180)
-        j = r.json()
+    # 20 Dec 2026, owner picked FLUX.1 schnell (samples 2 and 3): schnell first (square, cropped to 9:16 below),
+    # FLUX.2 klein 4B only if schnell fails
+    j = {}
+    for model in (["flux-1-schnell", "flux-2-klein-4b"] if not os.environ.get("CF_KLEIN_ONCE") else ["flux-2-klein-4b"]):
+        if model == "flux-1-schnell":
+            r = requests.post(kok + model, headers=h, json={"prompt": prompt[:2000], "steps": 4}, timeout=180)
+        else:
+            r = requests.post(kok + model, headers=h, timeout=180, files={
+                "prompt": (None, prompt[:2000]), "width": (None, str(W)), "height": (None, str(H)),
+                "steps": (None, "4"), "seed": (None, str(seed))})
+        try:
+            j = r.json()
+        except ValueError:
+            j = {}
+        if j.get("success"):
+            break
     if not j.get("success"):
         raise RuntimeError(f"cloudflare {r.status_code}: {str(j.get('errors'))[:200]}")
     tmp = out.with_name(out.stem + "_cf.jpg")
@@ -175,7 +181,7 @@ def cloudflare(prompt: str, out: Path, seed: int) -> Path:
 def image(prompt: str, out: Path, seed: int = 7) -> Path:
     """Draw one picture for free: the Space first (seconds), the local model if the Space is busy or out of quota."""
     hatalar = []
-    for ad, f in (("cloudflare", cloudflare), ("hf", hf), ("sdcpp", sdcpp)):
+    for ad, f in (("cloudflare", cloudflare), ("hf", hf), ("sdcpp", sdcpp)):   # owner's pick: schnell everywhere
         for deneme in range(2 if ad == "hf" else 1):
             try:
                 return f(prompt, out, seed)

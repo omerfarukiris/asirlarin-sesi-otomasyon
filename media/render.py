@@ -108,6 +108,56 @@ class Particles:
         return np.asarray(im, dtype=np.float32)
 
 
+class Arrows:
+    """A volley of arrows (20 Dec 2026, owner: "ok yağıyor dediğinde yukarıdan ok gelsin; fena değil ama daha
+    çok"). Two overlapping waves of 28-40 arrows come in from above the frame on a steep diagonal, each with its
+    own seeded delay, lane, speed (±20 %) and size (nearer ones bigger), fall all the way into the scene and
+    fade where they land. rossark-motion-skill: one clock, no per-frame randomness, linear fall, a short streak."""
+
+    def __init__(self, seed=3, every=2.2):
+        r = np.random.default_rng(seed)
+        self.n = int(r.integers(28, 41))
+        self.x0 = r.uniform(-0.05, 1.35, self.n) * W
+        self.delay = r.uniform(0, every, self.n)
+        self.speed = r.uniform(0.8, 1.2, self.n) * H * 1.15          # px per second
+        self.size = r.uniform(0.7, 1.5, self.n)                      # nearer arrows are bigger
+        self.land = r.uniform(0.55, 0.95, self.n) * H               # where each one comes down
+        self.every = every
+        a = math.radians(r.uniform(58, 66))
+        self.dx, self.dy = -math.cos(a), math.sin(a)
+
+    def layer(self, t):
+        q = 2
+        im = Image.new("RGBA", (W // q, H // q), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        dx, dy = self.dx, self.dy
+        for x0, de, sp, sz, land in zip(self.x0, self.delay, self.speed, self.size, self.land):
+            if t < de:
+                continue
+            age = (t - de) % self.every
+            dist = age * sp
+            hx, hy = (x0 + dx * dist) / q, (-120 + dy * dist) / q
+            if hy * q > land + 40:
+                continue
+            a = min(1.0, age / 0.12) * min(1.0, max(0.0, (land + 40 - hy * q) / 120))
+            ln = 70 * sz / q
+            tx, ty = hx - dx * ln, hy - dy * ln
+            wdt = max(2, int(round(2.6 * sz)))
+            ink = (30, 22, 16, int(240 * a))
+            d.line([(tx - dx * ln * 0.9, ty - dy * ln * 0.9), (hx, hy)], fill=(45, 35, 28, int(55 * a)), width=wdt + 2)
+            d.line([(tx, ty), (hx, hy)], fill=ink, width=wdt)
+            hs = 9 * sz
+            d.polygon([(hx + dx * hs, hy + dy * hs), (hx - dy * hs * 0.45, hy + dx * hs * 0.45),
+                       (hx + dy * hs * 0.45, hy - dx * hs * 0.45)], fill=ink)
+            for k in (0.0, 0.12):
+                fx, fy = tx + dx * ln * k, ty + dy * ln * k
+                f = 10 * sz
+                d.line([(fx, fy), (fx - dx * f - dy * f * 0.7, fy - dy * f + dx * f * 0.7)], fill=ink, width=wdt)
+                d.line([(fx, fy), (fx - dx * f + dy * f * 0.7, fy - dy * f - dx * f * 0.7)], fill=ink, width=wdt)
+        im = im.filter(ImageFilter.GaussianBlur(0.6)).resize((W, H), Image.BILINEAR)
+        return np.asarray(im, dtype=np.float32)
+
+
 def _mist_texture():
     n = rng.random((60, 70)).astype(np.float32)
     im = Image.fromarray((n * 255).astype(np.uint8)).resize((W * 2, H), Image.BICUBIC)
@@ -141,6 +191,7 @@ class SceneFX:
             self.parts.append((Particles(120, (235, 240, 255), (-1.2, -0.5), (1.0, 2.6), 0.3), 0.8))
         if "rain" in self.fx:
             self.parts.append((Particles(160, (180, 190, 210), (-4.0, -3.0), (0.6, 1.2), 0.6), 0.5))
+        self.arrows = Arrows(seed=len(self.fx) * 7 + 3) if "arrows" in self.fx else None
         self.candles = [glow(x * W, y * H, 140, 140, (255, 150, 50)) for x, y in (lights or [])] if "candle" in self.fx else []
         self.columns = [glow(x * W, y * H, 90, 520, (255, 236, 190)) for x, y in (lights or [])] if "light_column" in self.fx else []
         self.amber = [glow(x * W, y * H, 70, 200, (255, 190, 110)) for x, y in (lights or [])] if "amber_light" in self.fx else []
@@ -164,6 +215,10 @@ class SceneFX:
             f = f * (1 - MIST[:, off:off + W] * 0.5) + MIST[:, off:off + W] * 0.5 * 225
         for p, k in self.parts:
             f = screen(f, p.layer(t), k)
+        if self.arrows is not None:
+            a = self.arrows.layer(t)
+            al = a[..., 3:4] / 255
+            f = f * (1 - al) + a[..., :3] * al
         return f
 
 

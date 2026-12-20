@@ -30,19 +30,25 @@ def _grid(h, w):
 
 
 # ---------------------------------------------------------------- 2. parallax
-def parallax(frame, depth, t, seed=0, amp=22.0):
-    """Shift each pixel by its nearness: near parts sway more than the far background."""
+def parallax(frame, depth, t, seed=0, amp=36.0, dt=None):
+    """A slow 3D camera on a still painting (20 Dec 2026, owner: "sabit resimlerle ilerlemeyelim"):
+    near parts sway more than the far ones, the camera dollies in over the shot (near grows faster than
+    far), and the far sky drifts sideways like moving clouds. One clock, eased waves, nothing snaps."""
     h, w = depth.shape
     yy, xx = _grid(h, w)
     ph = seed * 1.7
+    dt = t if dt is None else dt
     px = amp * math.sin(2 * math.pi * 0.07 * t + ph)
     py = amp * 0.35 * math.cos(2 * math.pi * 0.05 * t + ph)
     k = depth - 0.35                                   # far stays, near moves
-    zoom = 1 + 0.018 * k * (0.5 + 0.5 * math.sin(2 * math.pi * 0.04 * t + ph))
-    mx = (xx - w / 2) / zoom + w / 2 - px * k
+    dolly = 0.045 * (1 - math.exp(-dt / 6.0))          # eases in over the first seconds of the shot
+    zoom = 1 + (0.018 * (0.5 + 0.5 * math.sin(2 * math.pi * 0.04 * t + ph)) + dolly) * np.clip(k + 0.35, 0, 1.2)
+    far = np.clip((0.22 - depth) / 0.22, 0, 1)         # sky and the far horizon
+    drift = 70 * math.sin(2 * math.pi * dt / 48.0 + ph)   # clouds slide slowly within a shot
+    mx = (xx - w / 2) / zoom + w / 2 - px * k - drift * far
     my = (yy - h / 2) / zoom + h / 2 - py * k
     return cv2.remap(frame, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR,
-                     borderMode=cv2.BORDER_REPLICATE)
+                     borderMode=cv2.BORDER_REFLECT)
 
 
 # ---------------------------------------------------------------- 3. small moving things
@@ -326,7 +332,7 @@ def install(render, opts):
         dep = None
         if self.depth_img is not None and cams:
             dep = (real_camera(self.depth_img, *cams[0])[..., 0] / 255.0).astype(np.float32)
-            fr = parallax(np.ascontiguousarray(fr, np.float32), dep, t, seed=self.idx)
+            fr = parallax(np.ascontiguousarray(fr, np.float32), dep, t, seed=self.idx, dt=dt)
         if self.conf.get("su"):
             fr = water_sparkle(fr, t, dep)
         if self.conf.get("isik"):

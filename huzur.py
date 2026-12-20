@@ -336,7 +336,37 @@ def resim_dene(yol="sdcpp"):
 
 FLUX_EDEP = ("Everyone shown is a man in long, loose, fully covering period clothing with a turban, helmet or headwear of his own people, "
              "seen from behind or far away, faces turned away or hidden in shadow. Modest, dignified, historical.")
-SERBEST_RESIM_HAKKI = 6   # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
+SERBEST_RESIM_HAKKI = 12  # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
+
+
+def tekrarlari_ac(script):
+    """Scripts written in the budget days show many scenes as close-ups of an earlier picture (`reuse`).
+    Pictures are free now: Claude writes a picture of their own for those scenes (never for code-drawn
+    map/number scenes, which keep their reuse as the fallback). A failure leaves the close-ups as they were."""
+    from agents.llm import run_role
+    eksik = [i for i, sc in enumerate(script["scenes"]) if sc.get("reuse") and not sc.get("image_prompt") and not sc.get("kod")]
+    if not eksik:
+        return
+    gorev = {"palette": script.get("palette", ""), "sahneler": [
+        {"no": i + 1, "narration": sc.get("narration", ""), "image_prompt": sc.get("image_prompt", "")}
+        for i, sc in enumerate(script["scenes"])]}
+    try:
+        t = (run_role("resim_tarifci", json.dumps(gorev, ensure_ascii=False), timeout=600) or {}).get("tarifler") or {}
+    except Exception as e:  # noqa: BLE001
+        log(f"yakın çekimler yeni resme çevrilemedi: {e}")
+        return
+    n = 0
+    for i in eksik:
+        tarif = (t.get(str(i + 1)) or "").strip()
+        if len(tarif) > 40:
+            sc = script["scenes"][i]
+            sc.pop("reuse", None)
+            sc.pop("image", None)
+            sc["image_prompt"] = tarif
+            if str(sc.get("motion", "")).startswith("close"):
+                sc["motion"] = ("push_in", "drift", "pan_left", "pan_right")[i % 4]
+            n += 1
+    log(f"yakın çekim {len(eksik)} sahneden {n} tanesi kendi resmini aldı")
 
 
 def make_images(script, run: Path):
@@ -514,6 +544,29 @@ def add_headlines(script, run: Path):
         log(f"vurgu editörü başarısız: {e}")
 
 
+# 20 Dec 2026 (owner: "ok yağıyor dediğinde yukarıdan ok gelse, biraz daha animasyon"): the narration
+# switches on the matching moving effect by itself, on top of what the scriptwriter chose
+FX_KELIME = (
+    ("arrows", r"\bok(lar|ları|larla|ların|çu|çular|çuları|çulara|\s+yağmuru)\b|\bok\s+at|\barrows?\b|\barchers?\b"),
+    ("embers", r"\b(ateş|yangın|alev|yak(ıl|tı|ıyor|ar)|yan(ıyor|dı|gın)|meşale|kıvılcım|fire|flames?|burning|torch)"),
+    ("dust", r"\b(hücum|atlı|süvari|toz|dörtnala|akın|charge|cavalry|galloping|dust)"),
+    ("rain", r"\b(yağmur|sağanak|rain|storm)"),
+    ("snow", r"\b(kar\s+yağ|karlı|tipi|snow|blizzard)"),
+)
+
+
+def fx_ekle(sc):
+    """The scene's effects plus the ones its own words call for (at most 3 in all)."""
+    metin = (sc.get("narration", "") + " " + sc.get("image_prompt", "")).lower()
+    fx = list(sc.get("fx") or [])
+    for ad, desen in FX_KELIME:
+        if ad not in fx and re.search(desen, metin):
+            fx.append(ad)
+    if "arrows" in fx:   # the arrows are the point of such a scene: never cut them off
+        fx = ["arrows"] + [f for f in fx if f != "arrows"]
+    return fx[:3]
+
+
 def build_storyboard(script, run: Path):
     from media import voice
     add_headlines(script, run)
@@ -526,7 +579,7 @@ def build_storyboard(script, run: Path):
         idx += n
         scenes.append({"image": sc["image"], "veo": sc.get("veo_file"), "start": round(start, 2),
                        "motion": sc.get("motion", "drift"), "focus": sc.get("focus", [0.5, 0.5]),
-                       "fx": sc.get("fx", []), "lights": sc.get("lights", []),
+                       "fx": fx_ekle(sc), "lights": sc.get("lights", []),
                        "headline": sc.get("headline", ""), "accent": sc.get("accent", "gold"), "vurgu": sc.get("vurgu", []),
                        "trans": sc.get("trans")})
     for a, b in zip(scenes, scenes[1:]):
@@ -642,6 +695,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
         limit = SERBEST_RESIM_HAKKI
         if script.get("_kod_butce"):  # new scripts: a map / number card takes one painting's place (7 Dec 2026)
             limit = max(2, limit - sum(1 for sc in script["scenes"] if sc.get("kod")))
+        tekrarlari_ac(script)   # free pictures: every scene gets its own (20 Dec 2026)
         cap_new_images(script, limit)
         save_json(run / "script.json", script)
         make_images(script, run)
