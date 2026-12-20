@@ -242,3 +242,9 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - `arrows` efektli sahnede ok yağmuru sesi: yay → vızıltı → saplanma.
   - Sesler earshot ile üretildi (MIT, `assets/sfx/`). Eski "rastgele rüzgâr yok" kuralı korunur: rüzgâr yalnız görünen/anlatılan yerde.
 - **Laptop (MSI Katana 15, RTX 4070 8 GB, 16 GB RAM, Win 11):** kullanıcı sürekli açık tutacak. Plan: ComfyUI + FLUX.1-schnell + LTX-Video (resimden video), sonra bulutun işlerini çeken bir işçi. Kurulumu laptoptaki Claude Code oturumu yapar.
+- **Blender ok çekimleri (20 Ara 2026, kullanıcı: "beğendim, bağla"):** `make_blender_clips` (produce_one, render'dan önce): `arrows` efektli sahne kendi resmi + derinlik haritasıyla Blender'da 3B çekim olur ve klip olarak oynar (`media/blender_sahne.py`, `media/blender/ok_yagmuru_v3.py`, `boya.py`).
+  - Film düzeninde gerçek oranlı oklar: Poly Haven CC0 ahşap, iki-üç dalga, kameraya yakın geçen oklar. Bölüm başına en çok 2 çekim.
+  - Sancak varsayılan olarak kapalı (`OK_SANCAK=bizans` yalnız Bizans hikâyesinde).
+  - Çekim olmazsa sahne 2D oklarla devam eder.
+  - Mac'te 8 sn çekim ~14 dk sürer. Bulutta ekran kartı yok: `blender-dene` 30+ dk sürdü ve iptal edildi. `state.blender_bulut` yok, yani bulutta Blender atlanır, 2D oklar kullanılır. Laptop (RTX 4070) bağlanınca çekimler orada yapılacak.
+  - MCP for Blender (ahujasid, GPL) ve arjun988/blender-skills (MIT, `.claude/skills/`) Mac'e kuruldu; MCP yeni sohbette etkin olur.
