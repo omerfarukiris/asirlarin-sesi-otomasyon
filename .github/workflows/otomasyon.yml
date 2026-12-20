@@ -46,6 +46,8 @@ jobs:
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       MEDYA_KEY: ${{ secrets.MEDYA_KEY }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       SDCPP_CACHE: /mnt/sdcpp
     steps:
       - uses: actions/checkout@v4

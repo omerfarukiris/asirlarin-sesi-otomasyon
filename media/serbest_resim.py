@@ -129,10 +129,48 @@ def sdcpp(prompt: str, out: Path, seed: int) -> Path:
     return out
 
 
+def cloudflare(prompt: str, out: Path, seed: int) -> Path:
+    """Cloudflare Workers AI (free plan: 10,000 neurons a day, ~170 FLUX pictures). Needs CF_ACCOUNT_ID and
+    CF_API_TOKEN (a token limited to Workers AI). Asks for 9:16; if the model ignores the size, the square
+    picture is cropped to 9:16."""
+    import base64
+    import requests
+    acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
+    if not (acc and tok):
+        try:
+            from config import secrets
+            acc, tok = acc or secrets().get("CF_ACCOUNT_ID"), tok or secrets().get("CF_API_TOKEN")
+        except Exception:  # noqa: BLE001
+            pass
+    if not (acc and tok):
+        raise RuntimeError("Cloudflare anahtarı yok")
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    h = {"Authorization": f"Bearer {tok}"}
+    body = {"prompt": prompt[:2000], "steps": 8, "seed": seed, "width": W, "height": H}
+    r = requests.post(url, headers=h, json=body, timeout=180)
+    if r.status_code >= 500:   # size not accepted: square, cropped below
+        body.pop("width"); body.pop("height")
+        r = requests.post(url, headers=h, json=body, timeout=180)
+    j = r.json()
+    if not j.get("success"):
+        raise RuntimeError(f"cloudflare {r.status_code}: {str(j.get('errors'))[:200]}")
+    tmp = out.with_name(out.stem + "_cf.jpg")
+    tmp.write_bytes(base64.b64decode(j["result"]["image"]))
+    from PIL import Image
+    im = Image.open(tmp).convert("RGB")
+    w, h2 = im.size
+    if abs(w / h2 - W / H) > 0.05:   # centre crop to 9:16
+        nw = int(h2 * W / H)
+        im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h2))
+    im.resize((W, H), Image.LANCZOS).save(out, "PNG")
+    tmp.unlink(missing_ok=True)
+    return out
+
+
 def image(prompt: str, out: Path, seed: int = 7) -> Path:
     """Draw one picture for free: the Space first (seconds), the local model if the Space is busy or out of quota."""
     hatalar = []
-    for ad, f in (("hf", hf), ("sdcpp", sdcpp)):
+    for ad, f in (("cloudflare", cloudflare), ("hf", hf), ("sdcpp", sdcpp)):
         for deneme in range(2 if ad == "hf" else 1):
             try:
                 return f(prompt, out, seed)
@@ -140,4 +178,6 @@ def image(prompt: str, out: Path, seed: int = 7) -> Path:
                 hatalar.append(f"{ad}: {str(e)[:160]}")
                 if ad == "hf":
                     time.sleep(20)
+                if "anahtarı yok" in str(e) or "ZeroGPU" in str(e):
+                    break
     raise RuntimeError("ücretsiz resim çizilemedi: " + " | ".join(hatalar))
