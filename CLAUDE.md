@@ -224,5 +224,15 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   2. Hugging Face FLUX.1-schnell Space (gradio_client): hesapsız günde ~3 çalıştırma; `HF_TOKEN` yok.
   3. stable-diffusion.cpp + FLUX.1-schnell Q4 GGUF (~10 GB, bulutta `/mnt/sdcpp`): hesapsız ama bulut işlemcisinde resim başına ~49 dk (Mac'te 2,5 dk). Son çare.
 - FLUX kural metnini ters anlıyor (SACRED_RULES verilince ışık sütunu ve açık giyimli kadın çizdi). FLUX'a yalnız olumlu tarif gider (`huzur.FLUX_EDEP`); Claude'un `gorsel_kontrol` QA'sı kuralları denetler. 3 kez reddedilen resim **asla kullanılmaz**: sahne önceki onaylı resmin yakın çekimi olur. Düzeltme ipuçları (fix_hint) FLUX'a eklenmez, yalnız tohum değişir.
-- Video başı yeni resim `SERBEST_RESIM_HAKKI = 6`. Canlı (Omni/Veo) sahne kapalı. Yorum cevapları `claude -p` ile. `canli_yer` (yelkenli yeri) ve `mix.soz_var` Gemini olmadan sessizce atlanır.
+- Video başı yeni resim `SERBEST_RESIM_HAKKI = 12`. Canlı (Omni/Veo) sahne kapalı. Yorum cevapları `claude -p` ile. `canli_yer` (yelkenli yeri) ve `mix.soz_var` Gemini olmadan sessizce atlanır.
 - Deneme: `gh workflow run otomasyon.yml -f komut=resim-dene -f arg=image|cloudflare|hf|sdcpp` (resim şifreli asset `resim_dene_*.png`).
+
+## Kaynak seçimi ve hareket (20 Ara 2026 öğleden sonra, kullanıcı)
+- Aynı bölümden (22 Ara Kılıçarslan 2/2) her kaynakla örnek video yapıldı (`runs/ornek/`). Kullanıcı **2 (Cloudflare FLUX.1 schnell) ve 3'ü (Mac'te yerel FLUX.1 schnell)** beğendi: "iki kaynakta kullanabiliriz". `serbest_resim.cloudflare` önce schnell'i (kare, 9:16 kırpılır), olmazsa klein 4B'yi dener; sonra HF, sonra yerel sd.cpp. Hepsi aynı model ailesi, görünüm tutarlı.
+- Cloudflare kotası günde 10.000 nöron (03:00 TR sıfırlanır). Leonardo Lucid Origin (~2.750/resim), Phoenix (~2.300), FLUX.2 dev (~3.000+) günlük kullanıma yetmez; denemede 20 Ara kotasını bitirdiler. Bunları kullanma.
+- **"Sabit resimlerle ilerlemeyelim, profesyonel görünsün":**
+  - Her sahne kendi resmini alır. Senarist kuralı değişti; eski senaryolardaki `reuse` sahnelerine `tekrarlari_ac()` Claude ile (`prompts/resim_tarifci.md`) tarif yazar.
+  - `canli.parallax`: daha güçlü 3B kamera (amp 36), çekim boyunca yavaş dolly, uzak gökyüzü yatay kayar.
+  - `render.Arrows`: ok yağmuru, yukarıdan eğik iki dalga, 28–40 ok.
+  - `huzur.FX_KELIME` / `fx_ekle`: anlatımdaki kelimeye göre efekt kendiliğinden açılır: ok → arrows, ateş/yangın → embers, hücum/atlı → dust, yağmur, kar.
+- Yeni resimli videolar, kullanıcı görünümü onaylayana kadar otomatik onaylanmaz (`oto_onay` → `state.ucretsiz_resim_onayi` true olunca açılır).
