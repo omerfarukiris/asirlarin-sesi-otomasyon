@@ -1296,10 +1296,5 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:05:31 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
 2026-12-20 19:10:10 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
 2026-12-20 19:10:26 bekçi bitti: 2026-12-20 19:00 (yayınlandı)
-2026-12-20 19:54:28 ig: story 18091167404557701: uploading 6 MB (tier 0)
-2026-12-20 19:55:23 hikaye 2026-12-20-1 -> 18143558932632600
-2026-12-20 19:55:42 facebook 2026-12-20-1 -> 1508518154539111
-2026-12-20 19:59:38 🧪 Blender bulutta olmadı: [Errno 13] Permission denied: '/mnt/blender'
-2026-12-20 21:23:29 publish slot2: nothing approved
-2026-12-20 22:34:50 analytics: 36 videos
-2026-12-21 00:14:20 üretim atlandı 2026-12-22-1p2: deneme sınırı doldu (6/2)
+2026-12-20 19:12:08 bekçi başladı: 2026-12-21 19:00
+2026-12-21 00:22:10 bekçi devretti: 2026-12-21 19:00
