@@ -346,7 +346,9 @@ def tekrarlari_ac(script):
     map/number scenes, which keep their reuse as the fallback). A failure leaves the close-ups as they were."""
     from agents.llm import run_role
     eksik = [i for i, sc in enumerate(script["scenes"]) if sc.get("reuse") and not sc.get("image_prompt") and not sc.get("kod")]
-    if not eksik:
+    bayrakli = [i for i, sc in enumerate(script["scenes"]) if re.search(r"banner|flag|standard|pennant|sancak|bayrak",
+                                                                       sc.get("image_prompt", ""), re.I)]
+    if not eksik and not bayrakli:   # 20 Dec 2026: banners must be the two warring sides' own, of that era
         return
     gorev = {"palette": script.get("palette", ""), "sahneler": [
         {"no": i + 1, "narration": sc.get("narration", ""), "image_prompt": sc.get("image_prompt", "")}
@@ -357,9 +359,13 @@ def tekrarlari_ac(script):
         log(f"yakın çekimler yeni resme çevrilemedi: {e}")
         return
     n = 0
-    for i in eksik:
+    for i in range(len(script["scenes"])):
         tarif = (t.get(str(i + 1)) or "").strip()
-        if len(tarif) > 40:
+        if i not in eksik and len(tarif) > 40 and not script["scenes"][i].get("kod"):
+            script["scenes"][i]["image_prompt"] = tarif   # detail fix (banners, armour) of an existing picture
+            script["scenes"][i].pop("image", None)
+            continue
+        if i in eksik and len(tarif) > 40:
             sc = script["scenes"][i]
             sc.pop("reuse", None)
             sc.pop("image", None)

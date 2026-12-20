@@ -121,6 +121,7 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 **`image_prompt`** (İngilizce, tek kare):
 - Somut olsun: mekân, zaman, ışık, palet renkleri, kamera açısı.
 - Yazı, harf, bayrak üzerinde yazı olmaz.
+- **Sancaklar (20 Ara 2026, kullanıcı):** sancak/bayrak geçen tarifte hangi tarafın olduğunu ve o tarafın o dönemdeki sancağını (renk + kaynaklarda geçen simge; emin değilsen düz renk) yaz. Rastgele ya da modern bayrak (ay-yıldızlı Türkiye bayrağı vb.) yok.
 - Işık kuralına tam uy.
 - Yüzü görünmemesi gereken kişiler (erkek sahabe, isimsiz kalabalık) için şunu ekle: "seen from behind, face not visible".
 

@@ -23,3 +23,7 @@ Sana bir sahnenin görsel dosyası (Read ile aç) ve o sahnenin tarifi verilir. 
 ```json
 {"ok": true, "problems": [], "fix_hint": "Sorun varsa prompta eklenecek İngilizce düzeltme"}
 ```
+
+## Sancak ve bayrak (20 Ara 2026, kullanıcı)
+- Resimdeki her sancak/bayrak, hikâyedeki taraflardan birinin o dönemdeki sancağına uymalı (renk, simge). Rastgele ya da uydurma desenli bayrak, modern bayrak (özellikle kırmızı zemin üzerinde ay-yıldız), dönemi olmayan hilal-yıldız, sancakta yazı → `ok: false`.
+- Bir tarafın askerinin elinde öbür tarafın sancağı ya da kıyafeti varsa → `ok: false`.
