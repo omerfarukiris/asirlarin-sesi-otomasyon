@@ -211,7 +211,7 @@ def write_script(sp, prev_summary):
     when = "hemen şimdi, profilde (serinin bütün bölümleri aynı anda yayınlanıyor)"
     from media import budget
     task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
-                       "yeni_resim_hakki": budget.max_new_images(),
+                       "yeni_resim_hakki": SERBEST_RESIM_HAKKI,
                        "onceki_bolum_son_cumleler": prev_part_tail(sp), "sonraki_bolum_zamani": when,
                        "history": [{k: h.get(k) for k in ("hook_type", "structure", "palette", "title")} for h in hist]},
                       ensure_ascii=False)
@@ -315,9 +315,33 @@ def sc_veo(sc):
     return bool(sc.get("veo"))
 
 
+def resim_dene(yol="sdcpp"):
+    """Draw one test picture by the free route `yol` (hf|sdcpp|image) and post it to Telegram (20 Dec 2026)."""
+    from media import serbest_resim
+    from publish import telegram
+    out = RUNS / "resim_dene.png"
+    p = (f"{STYLE_PREFIX}Palette: altin_safak. {SACRED_RULES}\nScene: Inside a large Seljuk sultan's tent near "
+         "medieval Konya at golden afternoon, the sultan in a turban seated on cushions seen from behind, an envoy "
+         "kneeling with a sealed scroll, faces not visible, a curved sword and a brass lamp.")
+    t = time.time()
+    getattr(serbest_resim, yol or "sdcpp")(p, out, 123) if (yol or "sdcpp") != "image" else serbest_resim.image(p, out, 123)
+    msg = f"🧪 Ücretsiz resim denemesi ({yol}): {time.time() - t:.0f} sn"
+    asset_put(out, f"resim_dene_{yol}.png")   # encrypted, for a look from the Mac
+    log(msg)
+    try:
+        telegram.send_photo(out, msg) if hasattr(telegram, "send_photo") else telegram.send_text(msg)
+    except Exception as e:  # noqa: BLE001
+        log(f"resim-dene telegram: {e}")
+
+
+SERBEST_RESIM_HAKKI = 6   # 20 Dec 2026: pictures are free now (FLUX.1-schnell, media/serbest_resim.py)
+
+
 def make_images(script, run: Path):
+    import zlib
     from agents.llm import run_role
-    from media import gemini
+    from media import serbest_resim
+    tohum = zlib.crc32(str(run).encode()) % 100000   # one seed per video: its pictures share a look
     palette = script.get("palette", "")
     scenes = script["scenes"]
     for i, sc in enumerate(scenes):
@@ -332,11 +356,9 @@ def make_images(script, run: Path):
         if not sc.get("image_prompt"):
             raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
         prompt = f"{STYLE_PREFIX}Palette: {palette}. {SACRED_RULES}\nScene: {sc['image_prompt']}"
-        refs = [run / "s1.png"] if i > 0 and (run / "s1.png").exists() else []
-        for attempt in range(2):  # one redraw at most (budget, 7 Dec 2026)
+        for attempt in range(3):  # free now: up to two redraws after the QA check
             try:
-                gemini.image(prompt + ("\nKeep the same painting style as the reference image." if refs else ""),
-                             out, refs=refs)
+                serbest_resim.image(prompt, out, seed=tohum + i * 101 + attempt * 7)
             except RuntimeError as e:
                 log(f"image {i + 1} error: {e}")
                 prompt += "\nSafe, respectful, no people's faces."
@@ -350,21 +372,14 @@ def make_images(script, run: Path):
         else:
             if not out.exists():
                 raise RuntimeError(f"image {i + 1} failed")
-            # 14 Dec 2026: a picture refused twice (flags like the modern US/Turkish ones in 1444) was used as it
-            # was. Now only the faulty spots are repainted on that same picture.
-            try:
-                fixed = out.with_name("_duzeltme.png")
-                gemini.image("Fix ONLY these problems in this picture: " + "; ".join(map(str, qa.get("problems") or []))
-                             + f"\n{qa.get('fix_hint', '')}\n{SACRED_RULES}\nEverything else stays pixel-identical: same "
-                             "composition, people, colors, style and framing. No text.", fixed, refs=[out])
-                fixed.replace(out)
-                log(f"image {i + 1}: hatalı yerler aynı resim üstünde düzeltildi")
-            except Exception as e:  # noqa: BLE001
-                log(f"image {i + 1} düzeltilemedi, önceki hâli kaldı: {e}")
+            # a picture refused three times stays as it was (the free model cannot repaint spots; 20 Dec 2026)
+            log(f"image {i + 1}: QA üç kez itiraz etti, son hâli kullanıldı: {qa.get('problems')}")
         sc["image"] = out.name
 
 
 def make_veo(script, run: Path, part=1, slot="2"):
+    if not os.environ.get("GEMINI_CANLI"):   # 20 Dec 2026: paid Gemini video is off (owner: everything free)
+        return
     from media import budget, gemini
     if not budget.omni_allowed(part, slot=slot):
         log("canlı sahne atlandı (günde 1: 20:00 serisinin 1. bölümü; bütçe önce resimlere)")
@@ -614,8 +629,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
     prepare_kod(script)
     save_json(run / "script.json", script)
     if not all((run / sc.get("image", "_")).exists() for sc in script["scenes"]):
-        from media import budget
-        limit = budget.max_new_images()
+        limit = SERBEST_RESIM_HAKKI
         if script.get("_kod_butce"):  # new scripts: a map / number card takes one painting's place (7 Dec 2026)
             limit = max(2, limit - sum(1 for sc in script["scenes"] if sc.get("kod")))
         cap_new_images(script, limit)
@@ -1910,14 +1924,16 @@ Sadece JSON: {{"atla": true|false, "cevap": "..."}}"""
 
 
 def _yorum_cevabi(baslik, yorum):
-    import requests
-    from config import secrets
-    body = {"contents": [{"parts": [{"text": YORUM_ISTEM.format(baslik=baslik, yorum=yorum[:500].replace('"', "'"))}]}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.6}}
-    r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
-                      params={"key": secrets()["GEMINI_API_KEY"]}, json=body, timeout=60).json()
-    j = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-    j = j[0] if isinstance(j, list) else j
+    """20 Dec 2026: Claude (the subscription) answers instead of the paid Gemini API."""
+    import re as _re
+    istem = YORUM_ISTEM.format(baslik=baslik, yorum=yorum[:500].replace('"', "'"))
+    r = subprocess.run(["claude", "-p", "--output-format", "json", "--allowedTools", ""], input=istem,
+                       capture_output=True, text=True, timeout=180, cwd=ROOT)
+    if r.returncode != 0:
+        raise RuntimeError("claude: " + r.stderr[-200:])
+    metin = json.loads(r.stdout).get("result", "")
+    m = _re.search(r"\{.*\}", metin, _re.S)
+    j = json.loads(m.group(0)) if m else {"atla": True}
     cevap = (j.get("cevap") or "").strip()
     if j.get("atla") or not cevap or len(cevap) > 220 or "http" in cevap:
         return None
@@ -2111,7 +2127,7 @@ def health_report(send=True):
         from media import budget
         info.append(f"Gemini bu ay: görsel ${spend.get('image', 0):.2f}, canlı sahne ${spend.get('video', 0):.2f}")
         info += budget.status_lines()
-        if budget.gemini_left() < 4:
+        if False and budget.gemini_left() < 4:   # 20 Dec 2026: pictures no longer use Gemini
             problems.append(f"Gemini bakiyesi azaldı (≈${budget.gemini_left():.2f}). Bitince görsel üretilemez.")
     except Exception as e:
         problems.append(f"Gemini: {redact(str(e))[:120]}")
@@ -2754,6 +2770,7 @@ def main():
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
+        "resim-dene": lambda: resim_dene(a.arg),
         "kodtest": kod_test,
         "youtube": lambda: youtube_sync(),
     }

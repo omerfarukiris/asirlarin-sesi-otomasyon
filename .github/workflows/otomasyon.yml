@@ -45,6 +45,8 @@ jobs:
       YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       MEDYA_KEY: ${{ secrets.MEDYA_KEY }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      SDCPP_CACHE: /mnt/sdcpp
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,6 +72,7 @@ jobs:
       - name: Araçlar
         run: |
           pip install -r requirements.txt
+          sudo mkdir -p /mnt/sdcpp && sudo chown "$USER" /mnt/sdcpp   # free FLUX fallback models (~10 GB) on the big disk
           # canlı resim (10 Ara 2026): OpenCV + derinlik modeli (sadece CPU torch, CUDA'sız küçük paket)
           pip install -q opencv-python-headless==5.1.0.95
           pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu

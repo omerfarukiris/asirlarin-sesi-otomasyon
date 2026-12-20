@@ -1,0 +1,127 @@
+"""Free pictures (20 Dec 2026, owner: "tamamen ücretsiz olsun"): the Gemini prepaid balance ran out and
+Gemini image models have no free API tier. FLUX.1 [schnell] (Black Forest Labs, Apache-2.0: free for
+commercial use) draws them instead, through two free routes, tried in order:
+
+1. hf    — the official FLUX.1-schnell Space on Hugging Face (ZeroGPU), via gradio_client. HF_TOKEN (a free
+           account's read token) raises the daily quota; without it the anonymous quota is used.
+2. sdcpp — the same model run on the machine's own CPU with stable-diffusion.cpp (MIT) and a 4-bit GGUF copy.
+           No account, no quota; slow (minutes per picture), so it is the fallback.
+
+Never prints secrets."""
+import os
+import shutil
+import subprocess
+import time
+from pathlib import Path
+
+W, H = 768, 1344          # 9:16, multiples of 64; media/render.py upscales and sharpens
+CACHE = Path(os.environ.get("SDCPP_CACHE", Path.home() / ".cache" / "sdcpp"))
+SDCPP_REL = "https://github.com/leejet/stable-diffusion.cpp/releases"
+MODELLER = {   # (file, url) — all Apache-2.0 / MIT weights mirrored on Hugging Face
+    "flux1-schnell-q4_0.gguf": "https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main/flux1-schnell-Q4_0.gguf",
+    "ae.safetensors": "https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main/ae.safetensors",
+    "clip_l.safetensors": "https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main/clip_l.safetensors",
+    "t5xxl-q4_0.gguf": "https://huggingface.co/second-state/FLUX.1-schnell-GGUF/resolve/main/t5xxl-Q4_0.gguf",
+}
+
+
+def _log(msg):
+    try:
+        from huzur import log
+        log(msg)
+    except Exception:  # noqa: BLE001
+        print(msg, flush=True)
+
+
+def _png(src: Path, out: Path):
+    from PIL import Image
+    im = Image.open(src).convert("RGB")
+    if im.size != (W, H):
+        im = im.resize((W, H), Image.LANCZOS)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out, "PNG")
+    return out
+
+
+def hf(prompt: str, out: Path, seed: int) -> Path:
+    from gradio_client import Client
+    tok = os.environ.get("HF_TOKEN") or None
+    c = Client("black-forest-labs/FLUX.1-schnell", hf_token=tok, verbose=False)
+    r = c.predict(prompt=prompt[:1800], seed=seed, randomize_seed=False, width=W, height=H,
+                  num_inference_steps=4, api_name="/infer")
+    return _png(Path(r[0] if isinstance(r, (list, tuple)) else r), out)
+
+
+def _indir(url: str, dst: Path):
+    if dst.exists() and dst.stat().st_size > 1_000_000:
+        return
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.with_suffix(".part")
+    subprocess.run(["curl", "-sSL", "--fail", "--retry", "3", "-o", str(tmp), url], check=True, timeout=3600)
+    tmp.replace(dst)
+
+
+def _sd_bin() -> Path:
+    """The stable-diffusion.cpp CLI: a release build for this OS (Linux in the cloud), else a local build."""
+    for name in ("sd", "sd-cli"):
+        p = shutil.which(name)
+        if p:
+            return Path(p)
+    b = CACHE / "bin" / "sd"
+    if b.exists():
+        return b
+    import json
+    import platform
+    import urllib.request
+    rel = json.load(urllib.request.urlopen("https://api.github.com/repos/leejet/stable-diffusion.cpp/releases/latest",
+                                           timeout=60))
+    sistem = {"Linux": "Linux", "Darwin": "Darwin"}[platform.system()]
+    want = [a for a in rel["assets"] if sistem in a["name"] and a["name"].endswith(".zip")
+            and ("x86_64" in a["name"] or sistem == "Darwin") and "cuda" not in a["name"].lower()
+            and "vulkan" not in a["name"].lower() and "rocm" not in a["name"].lower()]
+    if not want:
+        raise RuntimeError("stable-diffusion.cpp: uygun derleme yok")
+    z = CACHE / "bin" / want[0]["name"]
+    _indir(want[0]["browser_download_url"], z)
+    subprocess.run(["unzip", "-o", "-q", str(z), "-d", str(z.parent)], check=True)
+    for cand in z.parent.rglob("*"):
+        if cand.is_file() and cand.name in ("sd", "sd-cli"):
+            cand.chmod(0o755)
+            if cand != b:
+                shutil.copy2(cand, b)
+                b.chmod(0o755)
+            return b
+    raise RuntimeError("stable-diffusion.cpp: sd bulunamadı")
+
+
+def sdcpp(prompt: str, out: Path, seed: int) -> Path:
+    for f, u in MODELLER.items():
+        _indir(u, CACHE / f)
+    sd = _sd_bin()
+    tmp = out.with_name(out.stem + "_sd.png")
+    cmd = [str(sd), "--diffusion-model", str(CACHE / "flux1-schnell-q4_0.gguf"), "--vae", str(CACHE / "ae.safetensors"),
+           "--clip_l", str(CACHE / "clip_l.safetensors"), "--t5xxl", str(CACHE / "t5xxl-q4_0.gguf"),
+           "-p", prompt[:1800], "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", "4",
+           "-W", str(W), "-H", str(H), "-s", str(seed), "-o", str(tmp), "-t", str(os.cpu_count() or 4)]
+    t = time.time()
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600)
+    if r.returncode != 0 or not tmp.exists():
+        raise RuntimeError(f"sd.cpp: {r.stderr[-300:]}")
+    _log(f"resim (yerel FLUX) {time.time() - t:.0f} sn")
+    _png(tmp, out)
+    tmp.unlink(missing_ok=True)
+    return out
+
+
+def image(prompt: str, out: Path, seed: int = 7) -> Path:
+    """Draw one picture for free: the Space first (seconds), the local model if the Space is busy or out of quota."""
+    hatalar = []
+    for ad, f in (("hf", hf), ("sdcpp", sdcpp)):
+        for deneme in range(2 if ad == "hf" else 1):
+            try:
+                return f(prompt, out, seed)
+            except Exception as e:  # noqa: BLE001
+                hatalar.append(f"{ad}: {str(e)[:160]}")
+                if ad == "hf":
+                    time.sleep(20)
+    raise RuntimeError("ücretsiz resim çizilemedi: " + " | ".join(hatalar))
