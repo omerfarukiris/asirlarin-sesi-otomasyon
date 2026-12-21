@@ -1409,3 +1409,6 @@ Traceback (most recent call last):
     raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
 RuntimeError: image 1: QA üç kez reddetti
 
+2026-12-21 13:16:00 produce 2026-12-23: 2026-12-23-1 atlandı: deneme sınırı doldu (2/2)
+2026-12-21 13:16:00 produce 2026-12-23: 2026-12-23-1p2 atlandı: deneme sınırı doldu (2/2)
+2026-12-21 13:16:00 produce 2026-12-23: 2026-12-23-1p3 atlandı: deneme sınırı doldu (2/2)
