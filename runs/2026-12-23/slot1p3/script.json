@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[calm] Hicretin sekizinci yılı, bir Ramazan günü, Mekke'nin tepeleri. Eski bir köle, işkence gördüğü şehre dönüyor. On bin kişilik bir ordu burada bekliyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. A vast army of thousands of riders and camels standing on rocky desert hills, seen from behind, faces not visible, looking down at the ancient city of Mecca in a valley below. Simple flat-roofed mud-brick houses, the Kaaba as a small dark cube draped in dark cloth at the center, plain open courtyard, no minarets, no domes, no arcades. Plain cloth banners without any writing. Long golden shadows, soft dust in the air, palette of amber, ochre, soft rose and pale gold. Wide high-angle shot. No text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. A vast army of riders and camels on rocky desert hills, seen from behind with faces turned away, looking down at the ancient valley city of Mecca: simple flat-roofed mud-brick houses and, at the center, the Kaaba as a small plain dark cube draped in dark cloth within an open sandy courtyard. Above the army rise plain solid black banners and plain solid white banners on tall wooden poles. Long golden shadows, soft dust, palette of amber, ochre, soft rose and pale gold. Wide high-angle shot.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -23,9 +23,8 @@
   },
   {
    "narration": "Bu şehir bir zamanlar onları kovmuştu. Ordunun içinde siyah tenli bir adam var: Bilal. Yıllar önce bu kumlarda göğsüne taş konan köle.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. Inside the resting army on the hills above Mecca, a tall dignified dark-skinned man in a simple white robe and white turban stands among camels and riders, seen from behind, his face turned toward the distant city, one hand resting on a camel's saddle. Beside him a plain solid white banner on a wooden pole. Soft sand and scattered stones at his feet, warm haze over the valley. Palette of amber, ochre and pale gold. Medium shot from behind over his shoulder.",
+   "motion": "drift",
    "focus": [
     0.32,
     0.55
@@ -39,7 +38,7 @@
   },
   {
    "narration": "[tense] Mekke'de kapılar kapalı. Yıllarca işkence edenler şimdi yenilmiş. Herkes intikam bekliyor. Ama atlılar şehre kılıçları kınında giriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late morning golden light. A narrow street of ancient Mecca with mud-brick houses and closed wooden doors, a few townspeople in robes peeking from half-open doorways seen from behind or in deep shadow, faces not visible, women fully covered. At the end of the street riders on horses and camels enter calmly in a long line, seen from behind, faces not visible, swords sheathed. Dust floating in sunbeams, palette of amber, ochre and pale gold. Eye-level street shot. No minarets, no text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late morning golden light. A narrow street of ancient Mecca lined with mud-brick houses and closed wooden doors, a few men in robes standing in deep doorway shadows. At the end of the street riders on horses and camels enter calmly in a long line, seen from behind with faces turned away, swords resting in leather scabbards at their belts, a plain solid black banner carried at the front. Dust floating in sunbeams, palette of amber, ochre and pale gold. Eye-level street shot.",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -54,9 +53,8 @@
   },
   {
    "narration": "Şehir neredeyse kan dökülmeden alınıyor. Rivayete göre Peygamber Efendimiz Mekkelilere şöyle diyor. [softly] “Gidiniz, hepiniz serbestsiniz.”",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, soft warm noon light. A crowd of Meccan men in robes gathered in a sandy square at the edge of the ancient city, seen from behind and from a distance with faces turned away, heads slightly lowered, waiting. Beyond them the small plain dark cube of the Kaaba glows softly in a golden haze, mud-brick houses and rocky hills around. A gentle beam of warm light falls over the crowd. Palette of honey gold, ochre and soft rose. Wide calm shot.",
+   "motion": "pan_right",
    "focus": [
     0.3,
     0.45
@@ -68,7 +66,7 @@
   },
   {
    "narration": "Sıra Kâbe'ye geliyor. Etrafında üç yüz altmış put var. Putlar tek tek yere iniyor. Avluda bir ayet yankılanıyor: “Hak geldi, batıl yok oldu.”",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, bright midday golden light. The courtyard around the Kaaba, a simple ancient dark cube draped in dark cloth, plain sandy open courtyard without arcades or minarets. Many crude stone and wooden idols toppled and broken on the ground around it, clouds of dust rising. A crowd of men in robes stands at a distance, seen from behind, faces not visible. Palette of warm gold, ochre and soft white. Wide low-angle shot. No text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, bright midday golden light. The open sandy courtyard around the Kaaba, a simple ancient dark cube draped in dark cloth. Many crude stone and wooden idols lie toppled and broken on the ground around it, clouds of dust rising and glowing in the sunlight. A crowd of men in plain robes stands at a distance, seen from behind with faces turned away. Palette of warm gold, ochre and soft white. Wide low-angle shot.",
    "motion": "rise",
    "focus": [
     0.5,
@@ -83,9 +81,8 @@
   },
   {
    "narration": "Kâbe yeniden yalnızca Allah'a ibadetin yeri oluyor. Şimdi sıra fetih ezanına geliyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, serene afternoon golden light. The Kaaba, a simple ancient dark cube draped in dark cloth, standing alone in a clean, swept sandy courtyard, the ground smooth and empty, soft settling dust glowing in the light. Low mud-brick houses and rocky hills in the background under a clear pale-gold sky. A peaceful, sacred stillness. Palette of honey gold, amber and soft cream. Wide symmetrical eye-level shot.",
+   "motion": "drift",
    "focus": [
     0.62,
     0.7
@@ -99,7 +96,7 @@
   },
   {
    "narration": "Peygamber Efendimiz, Bilal'den Kâbe'nin damına çıkmasını istiyor. Bilal yukarı tırmanıyor. Bütün Mekke başını kaldırıp ona bakıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon light. A tall dignified dark-skinned man in a simple white robe and turban stands on the flat roof of the Kaaba, a simple ancient dark cube draped in dark cloth, seen from behind, face not visible, his silhouette against a glowing golden sky. Below, a large crowd fills the plain sandy courtyard, all seen from behind, faces not visible, looking up at him. Distant mud-brick houses and rocky hills around. No minarets, no arcades. Palette of amber, honey gold and soft rose. Low-angle wide shot. No text, no letters.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon light. A tall dignified dark-skinned man in a simple white robe and white turban climbs onto the flat roof of the Kaaba, a simple ancient dark cube draped in dark cloth, seen from behind with his face turned away, his silhouette against a glowing golden sky. Below, a large crowd fills the open sandy courtyard, all seen from behind, heads raised toward him. Mud-brick houses and rocky hills around. Palette of amber, honey gold and soft rose. Low-angle wide shot.",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -114,9 +111,8 @@
   },
   {
    "narration": "[pause] Bir zamanlar bu şehirde “Ehad, Ehad” diye inliyordu. Şimdi aynı ses en yüksekten yükseliyor: “Allahu ekber.”",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, glowing late afternoon light. Close silhouette of a tall dark-skinned man in a white robe and turban standing on the flat roof of the Kaaba, seen from behind, hands cupped near his ears as he calls the adhan, his robe moving in a soft breeze. Beyond him the whole ancient city of Mecca and its rocky hills spread out under a vast sky of gold and rose, warm sun rays streaming across. Palette of amber, rose and pale gold. Low-angle shot from behind.",
+   "motion": "pan_right",
    "focus": [
     0.5,
     0.25
@@ -130,9 +126,8 @@
   },
   {
    "narration": "Kumlarda ezilen köle, şimdi Mekke'nin en yüksek yerinde. Allah'ın birliği bütün şehre duyuluyor. Sen o gün orada olsan ne hissederdin? Yorumlara yaz.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, sunset golden light. A sweeping bird's-eye view of the ancient valley city of Mecca, flat-roofed mud-brick houses glowing warm, the small dark cube of the Kaaba at the center with a tiny white-robed figure standing on its roof. Thin smoke from hearths and soft dust drift over the rooftops, the rocky hills edged in gold, the army's plain black and white banners small on the hills. Palette of amber, honey gold and soft rose. Wide aerial shot.",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.2
