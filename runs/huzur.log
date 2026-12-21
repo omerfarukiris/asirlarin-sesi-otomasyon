@@ -1298,61 +1298,7 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:10:26 bekçi bitti: 2026-12-20 19:00 (yayınlandı)
 2026-12-20 19:12:08 bekçi başladı: 2026-12-21 19:00
 2026-12-21 00:22:10 bekçi devretti: 2026-12-21 19:00
-2026-12-21 02:35:02 saat analizi: en yoğun 19:00, saat 19:00 kaldı
-2026-12-21 02:35:21 produce 2026-12-23 slot1: Hz. Bilal Kâbe'nin Üstünde 1/3
-2026-12-21 02:35:21 reusing existing script
-2026-12-21 02:35:46 yakın çekim 7 sahneden 7 tanesi kendi resmini aldı
-2026-12-21 02:36:02 image 1 QA fail: ["Erkek sahabe Hz. Bilal'in yüzü açıkça görünüyor (profilden, yüz hatları seçiliyor); kutsal kişi kuralına aykırı.", 'Arka plandaki ayakta duran figürün yüzü de seçiliyor.', 'Kaya göğsünde değil, başının yanında duruyor; tarifteki ana öğe (göğüste kaya) yok.', 'Sağ alt köşede imza/logo benzeri bir işaret var (filigran).', 'Mekke kerpiç evleri yerine mazgallı kale surları ve kule çizilmiş; tarihsel olarak uyumsuz, kale üstünde de rastgele bir bayrak var.']
-2026-12-21 02:36:20 image 1 QA fail: ['Hz. Bilal erkek sahabe; yüzü yandan seçiliyor (sakal, burun, yanak profili açıkça görünüyor). Kural gereği yüz asla görünmemeli.', 'Kaya göğsünün üstünde değil, başının altında yastık gibi duruyor; sahnedeki ana öğe (göğüste kaya işkencesi) gösterilmiyor.', 'Sol alt köşede okunur imza/filigran yazısı var.']
-2026-12-21 02:36:36 image 1 QA fail: ['Hz. Bilal erkek sahabe; yüzü profilden açıkça görünüyor (burun, kulak, sakal seçiliyor). Kural yüzün asla görünmemesini istiyor.', 'Kaya göğsünün üstünde değil, yanında duruyor; tarifteki ana öğe (göğüste kaya) yok.', 'Yatan figürün vücudu bozuk: bacak ve ayak gövdeye tuhaf bağlanıyor, ayak gövdenin ortasından çıkıyor gibi.', 'Sahne öğle güneşini istiyor ama arka plandaki figürlerin yüzü yarı seçiliyor (gözlük ve sakal görünüyor); gözlük dönem dışı bir ayrıntı.']
-2026-12-21 02:36:36 produce slot1 FAILED: image 1: QA üç kez reddetti
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1008, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 766, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 477, in make_images
-    raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
-RuntimeError: image 1: QA üç kez reddetti
-
-2026-12-21 02:36:39 produce 2026-12-23 slot1p2: Hz. Bilal Kâbe'nin Üstünde 2/3
-2026-12-21 02:36:39 reusing existing script
-2026-12-21 02:37:03 yakın çekim 5 sahneden 5 tanesi kendi resmini aldı
-2026-12-21 03:26:16 resim (yerel FLUX) 2866 sn
-2026-12-21 03:26:28 image 1 QA fail: ["Arka planda kubbeli bir yapı var. 7. yüzyılın başında Medine'deki ilk mescidin kubbesi yoktu; tarihe aykırı ve tarifteki 'alçak kerpiç duvarlı, hurma kütüklü sade mescit' ile çelişiyor.", 'Duvarlardaki süslü metal fenerler dönemine göre fazla gösterişli; tarifte birkaç basit kandil isteniyor.', 'Sol taraftaki küçük uzak figürlerden birkaçı kameraya dönük gibi duruyor; yüz ayrıntısı seçilmiyor ama sınırda.']
-2026-12-21 04:14:33 resim (yerel FLUX) 2864 sn
-2026-12-21 04:14:44 image 1 QA fail: ["Mescit tarife ve döneme uymuyor: alçak kerpiç duvarlı, hurma kütüğü ve yaprak çatılı sade açık mescit yerine kubbeli, taş yapı, kiremit saçaklı bir cami çizilmiş. 7. yüzyıl başı Medine'sinde (Mescid-i Nebevi'nin ilk hâli) kubbe yoktu.", 'Kubbenin tepesinde hilal alem var; bu dönemde hilal simgesi kullanılmıyordu.']
-2026-12-21 05:03:07 resim (yerel FLUX) 2880 sn
-2026-12-21 05:03:16 image 1 QA fail: ['Sağ alt köşede okunur yazı/filigran benzeri metin var ("©T7. 12 HideAt2or" gibi).', 'Tarifle ve tarihle uyumsuz: erken dönem Mescid-i Nebevi alçak kerpiç duvarlı, hurma kütüğü ve yaprak çatılı sade bir yapıydı; görselde altın kubbeli, süslü, kemerli anıtsal bir cami var (anakronizm).', 'Avlu kapalı taş duvarlı bir meydan gibi; tarifteki hurma bahçeleri arasındaki açık mescit hissi zayıf.']
-2026-12-21 05:03:16 produce slot1p2 FAILED: image 1: QA üç kez reddetti
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1008, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 766, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 477, in make_images
-    raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
-RuntimeError: image 1: QA üç kez reddetti
-
-2026-12-21 05:03:19 produce 2026-12-23 slot1p3: Hz. Bilal Kâbe'nin Üstünde 3/3
-2026-12-21 05:03:19 reusing existing script
-2026-12-21 05:03:45 yakın çekim 5 sahneden 5 tanesi kendi resmini aldı
-2026-12-21 05:55:34 resim (yerel FLUX) 3087 sn
-2026-12-21 05:55:44 image 1 QA fail: ["Kâbe'nin yanında minareler var; hicretin 8. yılında (630) Mekke'de minare yoktu, bu dönem hatası.", "Kâbe'nin örtüsünde altın işlemeli kuşak var; bu bugünkü kisveye benziyor, tarifte düz koyu örtü isteniyor.", 'Resim A stilinden (sıcak, elle boyanmış 2D masal resmi) çok yarı gerçekçi, sinematik bir görünümde.']
-2026-12-21 06:47:38 resim (yerel FLUX) 3092 sn
-2026-12-21 06:47:52 image 1 QA fail: ["Kâbe, stadyum gibi yuvarlak, duvarlı, büyük bir avlunun içinde ve avlu kalabalıkla dolu. Bu, Mekke'nin fethi döneminde (630) yoktu; tarife göre Kâbe açık, kumlu bir avluda tek başına durmalı.", 'Tarifteki düz damlı kerpiç evlerden oluşan Mekke şehri görünmüyor.', 'Askerler bir örnek haki/yeşil üniforma, göğüs kayışı ve parlak yuvarlak miğfer giymiş; modern ya da Roma askerine benziyorlar. 7. yüzyıl Arap süvarisinin kıyafetine (sarık, cübbe, peçe) uymuyor.', 'Sancakların hepsi beyaz; tarifteki düz siyah sancaklar yok.', 'Develer yok; sadece atlılar var.']
-2026-12-21 07:39:48 resim (yerel FLUX) 3094 sn
-2026-12-21 07:40:01 image 1 QA fail: ['Sağ alt köşede okunur gibi duran imza/filigran benzeri yazı var.', 'Mekke şehri tarifteki sade, düz damlı kerpiç evler yerine kuleli, minareye benzeyen kale yapıları olarak çizilmiş; hicretin 8. yılı (630) için dönem dışı (o tarihte minare yoktu).', 'Kâbe örtüsünde altın işlemeli kuşak var; tarif sade koyu örtü istiyor ve bu süsleme döneme uymuyor.', 'Sancaklar tarifteki düz siyah ve düz beyaz yerine yeşilimsi/koyu ve soluk krem renkte.']
-2026-12-21 07:40:01 produce slot1p3 FAILED: image 1: QA üç kez reddetti
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1008, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 766, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 477, in make_images
-    raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
-RuntimeError: image 1: QA üç kez reddetti
-
+2026-12-21 00:23:46 bekçi başladı: 2026-12-21 19:00
+2026-12-21 05:33:49 bekçi devretti: 2026-12-21 19:00
+2026-12-21 05:35:21 bekçi başladı: 2026-12-21 19:00
+2026-12-21 10:45:22 bekçi devretti: 2026-12-21 19:00
