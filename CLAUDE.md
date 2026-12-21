@@ -248,3 +248,6 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
   - Çekim olmazsa sahne 2D oklarla devam eder.
   - Mac'te 8 sn çekim ~14 dk sürer. Bulutta ekran kartı yok: `blender-dene` 30+ dk sürdü ve iptal edildi. `state.blender_bulut` yok, yani bulutta Blender atlanır, 2D oklar kullanılır. Laptop (RTX 4070) bağlanınca çekimler orada yapılacak.
   - MCP for Blender (ahujasid, GPL) ve arjun988/blender-skills (MIT, `.claude/skills/`) Mac'e kuruldu; MCP yeni sohbette etkin olur.
+- **Laptop işçisi (21 Ara 2026):** `media/laptop.py`. Laptopta `tools/laptop_kur.ps1` (programlar, FLUX) ve `tools/laptop_isci_kur.ps1` (işçi, Başlangıç klasöründen açılır) çalıştırılır. Çekim işleri `isler` release'inden gider gelir; laptopun kendi anahtar çiftiyle şifrelidir, `MEDYA_KEY` laptopa verilmez.
+  - `make_blender_clips` önce laptopu dener. Laptop 4 dk içinde işi almazsa Mac'te yerel Blender, bulutta 2D oklar kullanılır.
+  - Laptoptaki kod kendiliğinden güncellenmez; ikinci betik yeniden çalıştırılınca güncellenir.

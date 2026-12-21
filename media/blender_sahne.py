@@ -31,7 +31,9 @@ def _log(m):
 
 def yol():
     for p in (os.environ.get("BLENDER"), "/Applications/Blender.app/Contents/MacOS/Blender", shutil.which("blender"),
-              str(BULUT_KLASOR / f"blender-{SURUM}-linux-x64" / "blender")):
+              str(BULUT_KLASOR / f"blender-{SURUM}-linux-x64" / "blender"),
+              *sorted(map(str, Path(os.environ.get("ProgramFiles", "/yok")).glob("Blender Foundation/*/blender.exe")),
+                      reverse=True)):
         if p and Path(p).exists():
             return p
     return None
@@ -61,16 +63,17 @@ def ok_klibi(resim: Path, derinlik: Path, out: Path, sn: float, sancak=None, fps
         raise RuntimeError("Blender yok")
     kareler = max(24, int(round(sn * fps)))
     tmp = Path(tempfile.mkdtemp(prefix="okcek_"))
-    env = dict(os.environ, OK_FPS=str(fps), OK_SANCAK=sancak or "", BOYA_FPS=str(fps))
+    env = dict(os.environ, OK_FPS=str(fps), OK_SANCAK=sancak or "", BOYA_FPS=str(fps), PYTHONUTF8="1")
     if platform.system() == "Linux":
         env.setdefault("LIBGL_ALWAYS_SOFTWARE", "1")
     t = time.time()
     r = subprocess.run([bl, "-b", "--factory-startup", "-P", str(BETIK), "--", str(resim), str(derinlik), str(tmp),
-                        str(kareler)], capture_output=True, text=True, timeout=5400, env=env)
+                        str(kareler)], capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       timeout=5400, env=env)
     if "BLENDER BITTI" not in r.stdout or not list(tmp.glob("a_*.png")):
         raise RuntimeError("blender: " + (r.stderr or r.stdout)[-300:])
-    r2 = subprocess.run([sys.executable, str(BOYA), str(tmp), str(out)], capture_output=True, text=True, timeout=1800,
-                        env=env)
+    r2 = subprocess.run([sys.executable, str(BOYA), str(tmp), str(out)], capture_output=True, text=True, encoding="utf-8",
+                        errors="replace", timeout=1800, env=env)
     shutil.rmtree(tmp, ignore_errors=True)
     if not out.exists():
         raise RuntimeError("boya: " + r2.stderr[-300:])

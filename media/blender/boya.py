@@ -17,10 +17,19 @@ ff = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s"
 if ses:
     ff += ["-ss", "0", "-i", ses, "-map", "0:v", "-map", "1:a", "-shortest", "-c:a", "aac", "-b:a", "160k"]
 ff += ["-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out]
+
+
+def oku(yol, bayrak):   # cv2.imread Windows'ta "Ömer Faruk İriş" gibi yolları açamıyor
+    try:
+        return cv2.imdecode(np.fromfile(str(yol), np.uint8), bayrak)
+    except (OSError, cv2.error):
+        return None
+
+
 p = subprocess.Popen(ff, stdin=subprocess.PIPE)
 for a in kareler:
-    tam = cv2.imread(str(a), cv2.IMREAD_COLOR)
-    b = cv2.imread(str(kl / a.name.replace("a_", "b_")), cv2.IMREAD_UNCHANGED)
+    tam = oku(a, cv2.IMREAD_COLOR)
+    b = oku(kl / a.name.replace("a_", "b_"), cv2.IMREAD_UNCHANGED)
     if b is not None and b.shape[2] == 4:
         al = b[..., 3:4].astype(np.float32) / 255
         boyali = cv2.stylization(tam, sigma_s=12, sigma_r=0.25)      # brush texture for the elements only

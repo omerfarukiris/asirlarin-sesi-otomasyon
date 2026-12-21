@@ -295,10 +295,10 @@ BLENDER_EN_FAZLA = 2   # Blender shots per episode (render time)
 def make_blender_clips(script, run: Path):
     """Owner, 20 Dec 2026 ("beğendim, bağla"): a scene whose effects include an arrow volley becomes a real 3D
     shot made in Blender from its own painting and depth map. Any failure keeps the 2D arrows; never stops."""
-    from media import blender_sahne
+    from media import blender_sahne, laptop
     from media.render import XF
-    if CLOUD and not load_json(STATE, {}).get("blender_bulut"):   # only after `blender-dene` proved it works there
-        return
+    yerel = not CLOUD or bool(load_json(STATE, {}).get("blender_bulut"))   # cloud: only if `blender-dene` proved it
+    laptop_acik = True   # 21 Dec 2026: the owner's RTX 4070 laptop renders the shots; off → local, else 2D arrows
     sbp = run / "storyboard.json"
     sb = load_json(sbp, {})
     yapilan = 0
@@ -312,7 +312,16 @@ def make_blender_clips(script, run: Path):
         secs = round(s["end"] - s["start"] + 2 * XF + 0.2, 2)
         out = run / f"s{i + 1}_blender.mp4"
         try:
+            if not out.exists() and laptop_acik:
+                try:
+                    laptop.ok_klibi(img, dep, out, secs)
+                    log(f"blender çekimi {i + 1} laptopta yapıldı")
+                except Exception as e:  # noqa: BLE001
+                    laptop_acik = False
+                    log(f"laptop çekimi olmadı: {redact(str(e))[:200]}")
             if not out.exists():
+                if not yerel:
+                    break
                 blender_sahne.ok_klibi(img, dep, out, secs)
             s["clip"] = out.name          # played as is: the 2D arrows of this scene are not drawn on top
             yapilan += 1
