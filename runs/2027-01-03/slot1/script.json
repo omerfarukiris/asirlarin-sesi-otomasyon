@@ -1,0 +1,157 @@
+{
+ "title": "KAPANDAKİ REİS",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[tense] Akdeniz'in en korkulan reisi kapana kısılıyor. Bin beş yüz elli bir baharı. Cerbe adası, öğle güneşinin altında sessizce uyuyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, 16th century, spring noon. A low sandy Mediterranean island off the Tunisian coast seen from high above: palm groves, white flat-roofed houses, and behind the island a calm shallow turquoise lagoon where a cluster of Ottoman galleys with furled lateen sails rests in still water. Plain red Ottoman pennants without any symbols or text. Harsh bright desert sunlight, palette of bleached sand, ochre, turquoise and pale sky. Wide establishing shot, slight haze on the horizon, vertical 9:16 composition, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow aerial push-in over a sunlit sandy island and turquoise lagoon, gentle ripples on the shallow water, palm leaves swaying in a light breeze, faint heat haze on the horizon. No new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "O yıllarda Akdeniz ikiye bölünmüş. Bir yanda Osmanlı gemileri, öbür yanda İspanya ve Ceneviz donanmaları.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, 16th century Mediterranean Sea at midday. On the left, distant Ottoman galleys with plain red pennants; on the right, far away, large Spanish and Genoese galleys and carracks, Genoese ships with a red cross on white banners, Spanish ships with the red Burgundy saltire on white. Wide open sea between them, bright sun glare on the water, palette of ochre, sand, turquoise and pale blue. Wide panoramic shot, no people visible up close, vertical 9:16, no text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu suların en usta denizcisi Turgut Reis. Barbaros'un yanında yetişmiş bir kaptan. Avrupa kıyılarında adı korkuyla anılıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. A stern 16th century Ottoman sea captain with a white turban and dark kaftan stands at the bow of a galley, seen from behind, face not visible, one hand on the wooden railing, looking out over a bright sunlit sea toward a distant coastline. Wind lifts the edge of his sash. Palette of sand, ochre, turquoise and white sunlight. Medium shot from behind, vertical 9:16, no text, no letters.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gemileri yorgun. Gövdeler temizlenmeli, yelkenler onarılmalı. Turgut onları adanın arkasındaki sığ göle sokuyor. Burada denizden görünmüyorlar.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. Ottoman galleys pulled into very shallow turquoise lagoon water near a sandy shore, some tilted on their sides for hull cleaning, small sailors seen from behind and far away scraping hulls, patched sails spread drying on the sand, coils of rope and wooden barrels on the beach, palm trees behind. Bright noon sun, palette of sand, ochre and turquoise. Medium-wide shot, vertical 9:16, no faces visible, no text, no letters.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama bu saklanma uzun sürmüyor. Haber, Ceneviz amirali Andrea Doria'ya ulaşıyor. Doria büyük donanmasıyla yola çıkıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, 16th century. A large Genoese and Spanish war fleet sailing in formation across a bright sea, many galleys with oars out, tall sails, Genoese banners with a red cross on white. In the foreground the elderly Genoese admiral in a dark cloak and cap stands on a high stern deck, seen from behind, face not visible, pointing toward the horizon. Strong sunlight, sea spray, palette of ochre, turquoise and deep blue. Wide dramatic shot, vertical 9:16, no text, no letters.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gölün denize açılan tek bir ağzı var. Dar, sığ bir geçit. [pause] Doria gemilerini tam bu ağzın önüne diziyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. High aerial view of a narrow shallow channel, the only mouth connecting a turquoise lagoon to the open sea. Outside the mouth, a long line of large enemy galleys anchored side by side, completely blocking the passage, red cross on white Genoese banners. Inside the lagoon, the small Ottoman galleys look trapped. Sandbanks and bright sun, palette of sand, ochre, turquoise and deep sea blue. Vertical 9:16 map-like aerial composition, no text, no letters.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Toplar geçide çevriliyor. Doria saldırmıyor, çünkü acele etmesine gerek yok. Turgut ya çıkacak ya teslim olacak.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. Close view on the deck of a Genoese war galley: heavy bronze cannons on wooden carriages aimed toward a narrow sandy channel, gunners seen from behind with faces not visible, cannonballs stacked, smoking slow match. In the distance the lagoon mouth shimmering in the heat. Harsh noon light, long hard shadows, palette of bronze, ochre, sand and turquoise. Medium shot, vertical 9:16, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre Doria, Turgut'un kapana kısıldığını Avrupa'ya haber gönderiyor. Göldeki gemilerde ise derin bir sessizlik.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. Ottoman galleys sitting motionless in a still turquoise lagoon in the late afternoon, oars raised, sails furled, small sailors seen from behind gathered quietly on deck looking toward the blocked sea mouth. In the far distance on the horizon, a single fast ship with Genoese red cross banner sails away toward Europe. Golden low light, long shadows, palette of ochre, amber and turquoise. Wide calm melancholic shot, vertical 9:16, no faces visible, no text, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Turgut gözünü denizden çeviriyor. Adanın kumlu karasına uzun uzun bakıyor. [pause] Kapı kapalıyken bir donanma nereden çıkar? Sen olsan ne yapardın? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration. An Ottoman sea captain in a white turban and dark kaftan stands alone on a low sand dune at sunset, seen from behind, face not visible, his back turned to the sea and the blockading fleet, gazing inland across the flat sandy ground of the island toward the far shore. Wind ripples in the sand, a few palm trees, his trapped galleys small in the lagoon behind him. Warm golden-orange sunset light, palette of sand, ochre, amber and turquoise. Wide contemplative shot, vertical 9:16, no text, no letters.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Akdeniz'in en korkulan denizcisi, tek çıkışı kapanmış bir gölde mahsur kaldı.\n1551 baharında Turgut Reis, gemilerini onarmak için Cerbe adasının sığ iç gölüne çekti. Andrea Doria yerini öğrendi ve gölün tek dar ağzını donanmasıyla kapattı. Rivayete göre Doria, Turgut'un kapana kısıldığını Avrupa'ya haber gönderdi.\n💬 Sen Turgut Reis'in yerinde olsan ne yapardın? Yorumlara yaz.\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n#TurgutReis #Cerbe #OsmanlıDonanması #Akdeniz #AndreaDoria #OsmanlıTarihi #denizcilik #tarih",
+ "sources": [
+  "Kâtip Çelebi, Tuhfetü'l-Kibâr fî Esfâri'l-Bihâr (Turgut Reis'in Cerbe'den kurtuluşu)",
+  "TDV İslâm Ansiklopedisi, \"Turgut Reis\" maddesi",
+  "Encyclopaedia of Islam, \"Turghud ʿAlī Pasha\" maddesi",
+  "Britannica, \"Turgut Reis\" (1551 Cerbe kuşatması, Andrea Doria)"
+ ],
+ "summary": "Ana soru: Akdeniz'in en korkulan denizcisi nasıl oldu da tek çıkışı kapanmış bir gölde mahsur kaldı? 1551 baharında Turgut Reis, yorgun gemilerini onarmak için Cerbe adasının arkasındaki sığ göle sokar. Burada gemiler denizden görünmez. Haber Ceneviz amirali Andrea Doria'ya ulaşır. Doria gölün tek dar ağzını gemileriyle kapatır, topları geçide çevirir ve saldırmadan bekler: Turgut ya çıkacak ya teslim olacaktır. Rivayete göre Doria, Turgut'un kapana kısıldığını Avrupa'ya haber gönderir. Bölüm, Turgut'un gözünü denizden çevirip adanın kumlu karasına baktığı anda biter. Açık soru: Kapı kapalıyken bir donanma nereden çıkar?",
+ "_factcheck": {
+  "changes": [
+   "8. sahne: kaynakta birebir geçmeyen tırnaklı “Turgut yakalandı.” sözü kaldırıldı ve eyleme çevrildi: Doria'nın Turgut'un kapana kısıldığını haber göndermesi (rivayet işareti korundu, bölümde tek kez).",
+   "Açıklama (caption) metnindeki aynı alıntı da eyleme çevrildi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/turgut-reis",
+   "https://www.britannica.com/biography/Turgut-Reis",
+   "https://islamansiklopedisi.org.tr/cerbe"
+  ]
+ },
+ "_plan_key": "turgut-cerbe-kacis-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

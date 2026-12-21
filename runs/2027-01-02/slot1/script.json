@@ -1,0 +1,213 @@
+{
+ "title": "ALINMAZ KALE",
+ "badge": "",
+ "hook_type": "tarih_yer",
+ "structure": "karar_ani",
+ "palette": "altin_safak",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Denizden yükselen sarp bir kaya. Tepesinde alınmaz denen bir kale.",
+   "image_prompt": "A towering rocky peninsula rising straight out of a calm turquoise sea at dawn, a medieval stone fortress with crenellated walls crowning its steep cliffs, waves breaking white at the foot of the rock, warm golden sunrise light, soft peach and amber sky, hand-painted 2D storybook illustration, wide establishing shot from the sea, no text, no people",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the cliff fortress, waves softly rolling and foaming at the base of the rock, thin morning mist drifting across the water, warm sunrise light, no people, no text"
+  },
+  {
+   "narration": "Yıl bin iki yüz yirmi bir. Selçuklular güçlü. Antalya ellerinde ama doğudaki kıyı hâlâ başkalarının.",
+   "image_prompt": "Vast Anatolian highland at golden hour, a long Seljuk caravan of camels and horses winding along a dusty road toward distant blue mountains, a stone caravanserai on the horizon, travelers seen from behind, faces not visible, warm gold and ochre palette, hand-painted 2D storybook illustration, high wide angle",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yeni sultan Alaeddin Keykubad bunu değiştirmek istiyor. Hedefi, ticaret yollarını denize bağlamak.",
+   "image_prompt": "A Seljuk sultan in a rich deep-red kaftan and white turban standing on a hilltop, seen from behind, face not visible, looking down toward a distant sparkling sea beyond green coastal mountains, his hand resting on a sword hilt, golden morning light, hand-painted 2D storybook illustration, medium wide shot",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu kıyının en güçlü noktası Kalonoros kalesi. Başında Kir Vart adlı bir bey var. Bu kaya nasıl alınır?",
+   "image_prompt": "Inside the fortress walls on the rocky cliff, a medieval local lord in a dark cloak and simple crown-like cap standing on the battlements, seen from behind, face not visible, looking out over the sea far below, guards with spears in the distance, warm late-afternoon gold light, hand-painted 2D storybook illustration",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Keykubad kaleyi hem karadan hem denizden kuşatıyor. Askerler kıyıya, gemiler kayalığın önüne diziliyor.",
+   "image_prompt": "Seljuk army camp spread along the coastal plain below a cliff fortress, rows of tents with plain red banners without any symbols or text, wooden ships lined up on the sea in front of the rock, soldiers seen from behind in the distance, faces not visible, golden hour light, hand-painted 2D storybook illustration, high wide angle",
+   "motion": "pan_left",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Kayalık dimdik. Surlara tırmanacak yol neredeyse yok. Kuşatma uzuyor.",
+   "image_prompt": "Low angle view looking up a sheer jagged rock face toward high fortress walls, tiny soldiers at the bottom seen from behind, faces not visible, looking up helplessly, long shadows, dramatic warm sunset light with deep amber and brown tones, hand-painted 2D storybook illustration",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İçeride Kir Vart durumu tartıyor. Kara da deniz de kapalı. Direnmenin sonuç vermeyeceğini görüyor.",
+   "image_prompt": "Dim stone chamber inside the fortress at dusk, a medieval lord in a dark cloak seated at a wooden table, seen from behind, face not visible, gazing through a narrow arched window at ships blockading the sea, a single candle burning on the table, warm amber light, hand-painted 2D storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.42,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Sonunda kalenin kapısı açılıyor. Kir Vart kaleyi sultana teslim ediyor.",
+   "image_prompt": "A massive wooden fortress gate slowly opening, golden light spilling through, a lone lord in a dark cloak walking out on foot seen from behind, face not visible, Seljuk horsemen waiting outside with plain red banners without symbols, dust in the air, warm sunrise palette, hand-painted 2D storybook illustration, cinematic medium shot",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultan onu cezalandırmıyor. Ona Akşehir yöresinde toprak veriyor. Kaynaklara göre sultan, beyin kızıyla evleniyor.",
+   "image_prompt": "Close view inside a Seljuk royal tent, a sultan's hand with a ring handing a sealed rolled parchment to the open hands of a kneeling lord, both seen only as hands and sleeves, faces not visible, rich carpets and brass lamps, warm golden light, hand-painted 2D storybook illustration, close-up",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kale yeni bir ad alıyor: Alaiye. Bugün o şehrin adı Alanya. Sultan surları yeniden yaptırıyor.",
+   "image_prompt": "Stonemasons rebuilding and extending long fortress walls that snake down the rocky peninsula toward the sea, wooden scaffolds, blocks lifted by ropes, workers seen from behind, faces not visible, bright golden morning light, turquoise sea below, hand-painted 2D storybook illustration, wide shot",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Beş yıl sonra limanın başında Kızıl Kule yükseliyor. İki yıl sonra yanına bir tersane kuruluyor.",
+   "image_prompt": "A tall octagonal red-brick medieval tower standing at the edge of a harbor, beside it a shipyard of five large stone vaulted arches opening directly onto the sea, wooden ships being built inside, calm water reflecting warm sunset, hand-painted 2D storybook illustration, wide shot from the water",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Selçuklu'nun artık Akdeniz'de güçlü bir üssü var. Keykubad kaleyi kuşatmayla aldı, beyi ise bağışlayarak kazandı. Sen olsan beyi affeder miydin? Yorumlara yaz.",
+   "image_prompt": "Seljuk sailing ships with plain red sails leaving a harbor beneath a red-brick octagonal tower and a cliff-top fortress, open sea glowing gold at sunrise, seagulls in the sky, a sultan seen from behind on the harbor wall, face not visible, hand-painted 2D storybook illustration, epic wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Alınmaz denen deniz kalesi bir gün kapılarını açtı… ama hikâye orada bitmedi.\n1221 civarında Sultan I. Alaeddin Keykubad, Akdeniz kıyısındaki Kalonoros kalesini karadan ve denizden kuşattı. Teslim olan kale beyi Kir Vart cezalandırılmadı; Akşehir yöresinde toprak aldı, kaynaklara göre kızı sultanla evlendi. Kale Alaiye adını aldı; bugün Alanya olarak biliniyor. Kızıl Kule (1226) ve tersane (1228) ile Selçuklu, Akdeniz'de güçlü bir deniz üssü kazandı.\n💬 Sen olsan beyi affeder miydin? Yorumlara yaz.\nSeri: Alaeddin Keykubad ve Alanya — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#Selçuklu #AlaeddinKeykubad #Alanya #KızılKule #İslamTarihi #TürkTarihi #AsırlarınSesi",
+ "sources": [
+  "İbn Bîbî, el-Evâmirü'l-Alâiyye fi'l-Umûri'l-Alâiyye (Kalonoros kuşatması, Kir Fard/Kir Vart'ın teslimi, Akşehir dirliği ve evlilik)",
+  "TDV İslâm Ansiklopedisi, 'Alanya', 'Keykubad I' ve 'Antalya' maddeleri",
+  "Kızıl Kule kitabesi (1226) ve Alanya Tersanesi kitabesi (1228)"
+ ],
+ "summary": "Ana soru: Alınmaz denen deniz kalesini Keykubad nasıl aldı ve kalenin beyine ne yaptı? Antalya Selçuklu'nundu ama doğudaki kıyı başkalarının elindeydi. Keykubad Kalonoros'u karadan ve denizden kuşattı; sarp kayalık yüzünden kuşatma uzadı. Kir Vart direnmenin boşuna olduğunu görüp teslim oldu. Sultan onu cezalandırmadı, Akşehir yöresinde toprak verdi ve kaynaklara göre beyin kızıyla evlendi. Kale Alaiye (bugünkü Alanya) oldu; Kızıl Kule ve tersaneyle Selçuklu, Akdeniz'de güçlü bir üs kazandı.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 2: 'güney kıyısında sağlam limanları yok' yanlıştı; Antalya 1207'den beri Selçuklu limanıydı (1216'da geri alındı). Cümle 'Antalya ellerinde ama doğudaki kıyı hâlâ başkalarının' diye düzeltildi.",
+   "Sahne 3: 'Genç Sultan' çıkarıldı. Keykubad 1221'de otuz yaşlarındaydı ve 1220'de tahta geçmişti; 'Yeni sultan' olarak değiştirildi.",
+   "Sahne 4: 'Kıyıyı tutan tek güçlü nokta' abartılıydı, 'Bu kıyının en güçlü noktası' yapıldı.",
+   "Sahne 9: Evliliğin öznesi belirsizdi; 'Kaynaklara göre sultan, beyin kızıyla evleniyor.' diye netleştirildi.",
+   "Sahne 12: 'Selçuklu artık bir deniz devleti' abartılıydı, çünkü Antalya ve Sinop zaten Selçukluydu. 'Selçuklu'nun artık Akdeniz'de güçlü bir üssü var.' olarak yumuşatıldı. Caption'daki karşılık cümlesi de aynı şekilde düzeltildi.",
+   "Kızıl Kule (1226, kitabeli) ve tersane (1228, beş gözlü) tarihleri doğrulandı. Kir Fard/Kir Vart'ın teslim olduğu, Akşehir yöresinde dirlik aldığı ve kızının sultanla evlendiği İbn Bîbî'de geçiyor; evlilik 'kaynaklara göre' kaydıyla kaldı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/alanya",
+   "https://islamansiklopedisi.org.tr/keykubad-i",
+   "https://islamansiklopedisi.org.tr/antalya",
+   "https://www.britannica.com/place/Alanya"
+  ]
+ },
+ "_plan_key": "keykubad-alanya-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

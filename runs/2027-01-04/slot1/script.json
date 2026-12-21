@@ -1,0 +1,220 @@
+{
+ "title": "BİR GECELİK YOLCULUK",
+ "badge": "",
+ "hook_type": "soru",
+ "structure": "kronolojik",
+ "palette": "karli_mavi",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] Bir gecede Mekke'den Kudüs'e bir yolculuk. Hicretten önce, Mekke'de sessiz bir gece.",
+   "image_prompt": "Seventh-century Mecca at night seen from a distant rocky hill, the simple ancient Kaaba as a small dark cube in a modest open courtyard among low mud-brick houses, no minarets, no domes, no modern buildings, deep blue night sky full of bright stars, cold moonlight, palette of icy blues and soft silver with a faint warm glow from a few oil lamps, warm hand-painted 2D storybook illustration, wide establishing shot, no people, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow camera push toward the distant Kaaba at night, stars gently twinkling, thin mist drifting over the low rooftops, lamp flames flickering softly, no people, no text, no music"
+  },
+  {
+   "narration": "Peygamber Efendimiz, Hz. Hatice'yi kaybetmiş. Onu koruyan amcası Ebu Talib de vefat etmiş. Bu yıla hüzün yılı deniyor.",
+   "image_prompt": "A quiet empty courtyard of an old Meccan house at night, a small amber oil lamp burning alone on a stone ledge, a folded wool shawl and an old wooden chest beside it, long blue shadows, cold moonlight on mud-brick walls, palette of deep blues with one warm amber point, melancholic calm mood, warm hand-painted 2D storybook illustration, close medium shot, no people, no text",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.45,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Böyle hüzünlü bir dönemde bir gece geliyor. Bu gece neden hâlâ namazla anılıyor?",
+   "image_prompt": "Vast desert valley around ancient Mecca under an immense starry night sky, the Milky Way arching overhead, dark silhouetted mountains, a soft silver glow on the horizon, sense of stillness before something great, palette of icy blue, indigo and silver, warm hand-painted 2D storybook illustration, ultra wide shot from low angle, no people, no animals, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Kur'an anlatıyor: Allah, Peygamber Efendimiz'i bir gece Mescid-i Haram'dan Mescid-i Aksa'ya götürüyor. Bu yolculuğun adı İsra.",
+   "image_prompt": "Ancient Jerusalem in the seventh century seen from far away at night, stone city walls and the wide empty plateau of the holy mount, olive trees on the hills, no domes on the mount, no minarets, no mosques, soft silver moonlight over the quiet plateau, no glowing figure, no beam of light, palette of cool blues and pale gold, warm hand-painted 2D storybook illustration, wide shot from a distant hill, no people, no animals, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Oradan göklere yükseliş başlıyor. Buna Miraç deniyor. Sahih hadislere göre namaz bu gece farz kılınıyor.",
+   "image_prompt": "Abstract heavenly night sky, layers of luminous clouds rising one above another toward a soft dawn-like brightness of the open sky at the top, countless stars, gentle rays of light falling downward, no figures, no beings, no silhouettes, no animals, no light column, no glowing figure, purely sky and clouds, palette of deep blue fading to pale gold, warm hand-painted 2D storybook illustration, vertical composition looking upward, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Önce elli vakit emrediliyor. Peygamber Efendimiz hafifletilmesini istiyor. Sonunda beş vakte iniyor; sevabı ise elli vakit gibi.",
+   "image_prompt": "A simple woven prayer rug laid on clean sand at the edge of an ancient desert settlement at first light, five small oil lamps glowing in a gentle row beside it, a clear sky turning from deep blue to pale gold at dawn, peaceful and sacred mood, palette of soft blues and warm gold, warm hand-painted 2D storybook illustration, low close shot, no people, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.4,
+     0.6
+    ],
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.6,
+     0.6
+    ],
+    [
+     0.7,
+     0.6
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sabah inkârcılar duyunca alay ediyor. Bir gecede Kudüs'e gidip dönmek mi? Koşup Hz. Ebubekir'e soruyorlar.",
+   "image_prompt": "Morning in a narrow street of ancient Mecca, a small group of men in seventh-century Arab robes and head wraps seen from behind and far away, gesturing mockingly toward each other, faces not visible, mud-brick houses and cool morning shadows, palette of pale blue and sandy beige, warm hand-painted 2D storybook illustration, medium wide shot, seen from behind, face not visible, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rivayete göre Hz. Ebubekir hiç tereddüt etmiyor. [firm] “O söylediyse doğrudur.” O günden sonra ona Sıddık deniyor.",
+   "image_prompt": "A dignified stylized man in a simple white robe and turban standing calm and upright in a doorway of an ancient Meccan house, seen from behind, face not visible, morning light falling around him, a few men further down the street seen from far away, palette of soft blue and warm white, respectful noble atmosphere, warm hand-painted 2D storybook illustration, medium shot from behind, seen from behind, face not visible, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Müslümanlar bu geceyi geleneksel olarak Recep'in yirmi yedinci gecesi anıyor. Namaz kılıyor, dua ediyor, Kur'an okuyor.",
+   "image_prompt": "Interior of a quiet classical Ottoman mosque at night, an open Quran on a carved wooden stand beside a prayer rug, prayer beads resting next to it, many hanging oil lamps glowing in a large circle, blue Iznik tiles on the walls, distant worshippers seen from behind and far away, faces not visible, palette of deep blue tiles and warm gold lamplight, warm hand-painted 2D storybook illustration, close medium shot, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.2
+    ],
+    [
+     0.5,
+     0.18
+    ],
+    [
+     0.65,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Osmanlı'da camilerde kandiller yakılıyor, minareler arasına mahyalar asılıyor. O geceden ümmete kalan hediye, beş vakit namaz. [calm] Sen bu geceyi nasıl geçireceksin? Yorumlara yaz.",
+   "image_prompt": "A grand Ottoman mosque on a hill above the Bosphorus at night, slender minarets with glowing lamp galleries, a string of tiny lights stretched between two minarets forming a glowing pattern without any letters, snowy rooftops of old wooden houses below, calm sea reflecting the lights, starry winter sky, palette of icy blue and warm gold lights, warm hand-painted 2D storybook illustration, wide shot, no people, no readable text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir gecelik bir yolculuk, ümmete her gün beş kez yaşanan bir hediye bıraktı.\n\nİsra Suresi'nin ilk ayeti Peygamber Efendimiz'in (s.a.v.) Mescid-i Haram'dan Mescid-i Aksa'ya gece yolculuğunu anlatır. Sahih hadislere göre beş vakit namaz Miraç'ta farz kılındı; önce elli vakit emredildi, beşe indi ve sevabı elli vakit gibi kaldı. Rivayete göre Hz. Ebubekir (r.a.) \"O söylediyse doğrudur\" dedi ve Sıddık adını aldı.\n\n💬 Sen bu geceyi nasıl geçireceksin? Yorumlara yaz.\n\nSeri: Miraç Kandili — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#MiraçKandili #Miraç #İsraVeMiraç #Kandil #Namaz #İslamTarihi #HzEbubekir #AsırlarınSesi",
+ "sources": [
+  "Kur'an-ı Kerim, İsra Suresi 17:1",
+  "Buhari, Salat 1 / Müslim, İman 259 (namazın Miraç'ta farz kılınması, elliden beşe inmesi, 'beştir ve elli sevabındadır')",
+  "Hakim, el-Müstedrek 3/62-65 (Hz. Ebubekir'in 'O söylediyse doğrudur' sözü ve Sıddık lakabı; rivayet)",
+  "TDV İslam Ansiklopedisi, 'Mi'rac', 'Kandil', 'Mahya' maddeleri"
+ ],
+ "summary": "Ana soru: Miraç gecesinde ne oldu ve bu gece neden namazla birlikte anılır? Hüzün yılında Hz. Hatice ve Ebu Talib vefat eder. Bundan sonra Peygamber Efendimiz bir gece Mescid-i Haram'dan Mescid-i Aksa'ya götürülür (İsra), oradan göklere yükselir (Miraç). Namaz önce elli vakit emredilir, beşe iner ve sevabı elli vakit gibi kalır. Sabah inkârcılar alay eder; Hz. Ebubekir, rivayete göre 'O söylediyse doğrudur' der ve Sıddık diye anılır. Müslümanlar bu geceyi geleneksel olarak Recep'in yirmi yedinci gecesi namaz, dua ve Kur'an ile anar; Osmanlı'da kandiller yakılır, mahyalar asılır. Ümmete kalan hediye beş vakit namazdır. Peygamber Efendimiz, Burak ve melekler hiçbir sahnede çizilmedi; yalnız mekân, gökyüzü ve sembollerle anlatıldı.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 4 image_prompt: 'a gentle light glowing over the sacred plateau' çıkarıldı. Hz. Muhammed (s.a.v.) için ışık da konmaz; Mescid-i Aksa düzlüğündeki ışık onu temsil ediyor gibi okunabilirdi. Yerine yalnızca ay ışığı kondu ve 'no glowing figure, no beam of light' eklendi.",
+   "Sahne 5 image_prompt: tepedeki 'radiant soft white and gold glow' bir varlığı ya da nuru temsil etmesin diye 'soft dawn-like brightness of the open sky' yapıldı. 'no light column, no glowing figure' eklendi.",
+   "Bilgiler kontrol edildi, düzeltme gerekmedi. Kontrol edilenler: Hüzün yılı (Hz. Hatice ile Ebu Talib'in vefatı) ve İsra-Miraç'ın hicretten önce oluşu; İsra 17:1; Buhari ve Müslim'de namazın elliden beşe inmesi ve 'beştir, elli sevabındadır' sözü; Hz. Ebubekir'in tasdiki ve Sıddık lakabı ('rivayete göre' ile verilmiş, bölümde tek kez); Recep 27 için 'geleneksel olarak' ifadesi; Osmanlı'da kandil ve mahya geleneği.",
+   "Teknik kontrol tamam: 158 kelime (tek bölüm sınırı 165), 10 sahne, 4 isimli kişi, başlık 20 karakter, rakamlar yazıyla, (r.a.) anlatımda yok, sondaki 'Yorumlara yaz' nasihat sayılmadı. Peygamber Efendimiz, Burak ve melekler hiçbir sahnede çizilmiyor. Hz. Ebubekir ve inkârcılar arkadan, yüzleri görünmeden çiziliyor."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/mirac (403 verdi, açılamadı; bilgiler bilinen kaynak metinlerine göre kontrol edildi)",
+   "Kur'an-ı Kerim, İsra 17:1",
+   "Buhari, Salat 1; Müslim, İman 259",
+   "Hakim, el-Müstedrek 3/62-65; İbn Hişam, es-Sîre"
+  ]
+ },
+ "_plan_key": "mirac-kandili-2027-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

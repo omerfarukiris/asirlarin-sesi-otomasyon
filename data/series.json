@@ -501,21 +501,31 @@
   "title": "Alaeddin Keykubad ve Alanya",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Alınmaz denen deniz kalesini Keykubad nasıl aldı ve kalenin beyine ne yaptı? Antalya Selçuklu'nundu ama doğudaki kıyı başkalarının elindeydi. Keykubad Kalonoros'u karadan ve denizden kuşattı; sarp kayalık yüzünden kuşatma uzadı. Kir Vart direnmenin boşuna olduğunu görüp teslim oldu. Sultan onu cezalandırmadı, Akşehir yöresinde toprak verdi ve kaynaklara göre beyin kızıyla evlendi. Kale Alaiye (bugünkü Alanya) oldu; Kızıl Kule ve tersaneyle Selçuklu, Akdeniz'de güçlü bir üs kazandı."
+  }
  },
  "turgut-cerbe-kacis": {
   "id": "turgut-cerbe-kacis",
   "title": "Turgut Reis ve Cerbe Tuzağı",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Akdeniz'in en korkulan denizcisi nasıl oldu da tek çıkışı kapanmış bir gölde mahsur kaldı? 1551 baharında Turgut Reis, yorgun gemilerini onarmak için Cerbe adasının arkasındaki sığ göle sokar. Burada gemiler denizden görünmez. Haber Ceneviz amirali Andrea Doria'ya ulaşır. Doria gölün tek dar ağzını gemileriyle kapatır, topları geçide çevirir ve saldırmadan bekler: Turgut ya çıkacak ya teslim olacaktır. Rivayete göre Doria, Turgut'un kapana kısıldığını Avrupa'ya haber gönderir. Bölüm, Turgut'un gözünü denizden çevirip adanın kumlu karasına baktığı anda biter. Açık soru: Kapı kapalıyken bir donanma nereden çıkar?",
+   "2": "Ana soru: Turgut Reis, kapatılmış bir gölden gemilerini nasıl çıkardı? Cerbe, 1551, gece: Doria gölün tek ağzını tutup saldırı için sabahı bekliyor. Ağızdan çıkmak donanmayı topların önüne sürmek olacağı için Turgut Reis gözünü adanın öbür yakasındaki dar kum şeridine çeviriyor. Denizciler ve ada halkı kumda yol açıyor, yağlı kalaslar diziliyor; gemiler halatlarla karadan açık denize çekiliyor (tek gecede olması rivayet). Şafakta Doria'nın gemileri göle giriyor ve göl bomboş. Turgut'un yelkenleri ufukta; dönüşte bir düşman gemisini de ele geçiriyor. Kapanış: kapıyı kapatan Doria, yolu açan Turgut."
+  }
  },
  "mirac-kandili-2027": {
   "id": "mirac-kandili-2027",
   "title": "Miraç Kandili",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Miraç gecesinde ne oldu ve bu gece neden namazla birlikte anılır? Hüzün yılında Hz. Hatice ve Ebu Talib vefat eder. Bundan sonra Peygamber Efendimiz bir gece Mescid-i Haram'dan Mescid-i Aksa'ya götürülür (İsra), oradan göklere yükselir (Miraç). Namaz önce elli vakit emredilir, beşe iner ve sevabı elli vakit gibi kalır. Sabah inkârcılar alay eder; Hz. Ebubekir, rivayete göre 'O söylediyse doğrudur' der ve Sıddık diye anılır. Müslümanlar bu geceyi geleneksel olarak Recep'in yirmi yedinci gecesi namaz, dua ve Kur'an ile anar; Osmanlı'da kandiller yakılır, mahyalar asılır. Ümmete kalan hediye beş vakit namazdır. Peygamber Efendimiz, Burak ve melekler hiçbir sahnede çizilmedi; yalnız mekân, gökyüzü ve sembollerle anlatıldı."
+  }
  },
  "ali-hayber": {
   "id": "ali-hayber",
