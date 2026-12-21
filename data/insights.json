@@ -1901,6 +1901,17 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 18883,
     "ig_reels_video_view_total_time": 2889173
+   },
+   "72": {
+    "views": 221,
+    "reach": 157,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 18139,
+    "ig_reels_video_view_total_time": 3047372
    }
   },
   "18104660087666919": {
@@ -1976,19 +1987,89 @@
     "mood": "huzur",
     "title": "YENİLMEYEN KOMUTAN",
     "summary": "Ana soru: Yenilgi bilmeyen bir komutan neden görevden alındı ve bunu nasıl karşıladı? Hz. Ebubekir'in vefatından sonra Hz. Ömer başkomutanlığı Ebu Ubeyde'ye verir. Rivayete göre Ebu Ubeyde, savaş sürdüğü için haberi bir süre saklar. Halid itiraz etmeden komutayı devreder ve onun emrinde yine en önde savaşır. Birkaç yıl sonra valilikten de alınır, Medine'de hesap sorulur. Hz. Ömer'in gerekçesi öfke ya da hıyanet değildir: insanlar zaferi Halid'den bilmeye başlamıştır, işleri yapanın Allah olduğunu bilmeleri gerekir. Halid Hıms'ta vefat eder; geride yalnızca atı ve silahı kalır. Kınnesrin adı yer adı sınırı yüzünden 'valilik' diye geçti. İlk azlin tam zamanı tartışmalı olduğu için Yermük'e bağlanmadı. Halid'e atfedilen zayıf kaynaklı söz kullanılmadı."
+   },
+   "24": {
+    "views": 53,
+    "reach": 29,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 20023,
+    "ig_reels_video_view_total_time": 780907
+   }
+  },
+  "18514954219103415": {
+   "title": "Mohaç'ta İki Saat 1/2",
+   "plan": {
+    "date": "2026-12-21",
+    "slot": "1",
+    "series_id": "kanuni-mohac",
+    "series_title": "Mohaç'ta İki Saat",
+    "part": 1,
+    "parts": 2,
+    "topic": "Mohaç ovası, 29 Ağustos 1526: Macar ordusu yorgun Osmanlı ordusuna hücum etmeye karar veriyor, zırhlı şövalyeler Rumeli birliklerini yarıyor",
+    "ana_soru": "Macarlar neden beklemek yerine hemen saldırmayı seçti ve ilk hücum neden zafer gibi göründü?",
+    "beats": "1) Kanuni'nin ordusu aylar süren yürüyüşten sonra öğleden sonra Mohaç ovasına iniyor; ordu henüz düzenini tam kuramamış. 2) Macar karargâhında karar: Osmanlılar yorgunken ve yerleşmemişken saldırmak (neden → karar). 3) Zırhlı Macar süvarisi hücum ediyor; Rumeli birlikleri yarılıp geri çekiliyor (karşılık). 4) Şövalyeler zaferi yakaladıklarını sanıp ilerlemeyi sürdürüyor; önlerinde Kanuni'nin merkezi ve topların dizildiği hat var (sonuç, açık soru).",
+    "baglam": "1526 yazı. Kanuni Sultan Süleyman ordusuyla Macar Krallığı'na doğru yürüyor. Genç Kral II. Lajos'un ordusu, Avrupa'nın en korkulan zırhlı süvarisine güveniyor ve Tuna kıyısındaki Mohaç ovasında bekliyor.",
+    "quote": "",
+    "kesin_rivayet": "Kesin: savaş 29 Ağustos 1526'da Mohaç ovasında oldu; Macar hücumu Rumeli birliklerini geriletti. Tartışmalı: Rumeli birliklerinin geri çekilişinin önceden planlanmış bir tuzak olduğu ('bazı tarihçilere göre' denir). Asker ve kayıp sayıları tartışmalı, verilmez.",
+    "question": "Saflarını yaran şövalyeleri Kanuni nasıl durduracaktı?",
+    "baslangic_ani": "Osmanlı ordusunun öğleden sonra Mohaç ovasına inişi",
+    "bitis_ani": "Şövalyeler Rumeli saflarını geçip merkeze doğru ilerliyor; önlerinde zincirli toplar. Açık soru: bu hücum zafer mi, tuzak mı?",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "tarih_yer",
+    "structure": "karar_ani",
+    "palette": "col_oglesi",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "İKİ SAATTE BİTEN SAVAŞ",
+    "summary": "Ana soru: Avrupa'nın en korkulan zırhlı süvarisi Osmanlı saflarını yardıktan sonra savaş neden birkaç saatte bitti? Macar komutanlar, Osmanlılar yorgun ve henüz yerleşmemişken saldırmak istedi ve hücum emri verildi. Şövalyeler Rumeli birliklerini yarıp ilerleyince yeniçerilerin ve zincirle bağlı topların ateşine yakalandı. Anadolu birlikleri ile akıncılar yanlardan kuşatınca ordu yaklaşık iki saatte dağıldı. Kral Lajos kaçarken taşkın Csele deresinde boğuldu. Kapanış: zafer gibi görünen hücum, şövalyeleri topların önüne götürdü. Geri çekilişin önceden kurulmuş bir tuzak olduğu 'bazı tarihçilere göre' diye verildi. Asker ve kayıp sayıları tartışmalı olduğu için verilmedi."
+   }
+  },
+  "18218332678365942": {
+   "title": "Mohaç'ta İki Saat 2/2",
+   "plan": {
+    "date": "2026-12-21",
+    "slot": "1p2",
+    "series_id": "kanuni-mohac",
+    "series_title": "Mohaç'ta İki Saat",
+    "part": 2,
+    "parts": 2,
+    "topic": "Mohaç: ilerleyen şövalyeler yeniçeri ve top ateşine yakalanıyor, yanlardan kuşatılıyor; ordu yaklaşık iki saatte dağılıyor, Kral Lajos Csele deresinde boğuluyor",
+    "ana_soru": "Saflarını yaran ordu nasıl oldu da birkaç saat içinde dağıldı?",
+    "beats": "1) Şövalyeler merkeze yaklaşıyor; yeniçerilerin tüfekleri ve zincirle bağlı toplar ateş açıyor, hücum duruyor. 2) Anadolu birlikleri ve akıncılar yanlardan dolaşıp Macar ordusunu kuşatıyor (karar → karşılık). 3) Sıkışan ordu çözülüyor; savaş yaklaşık iki saatte bitiyor. 4) Kral Lajos kaçarken yağmurla taşmış Csele deresini geçmeye çalışıyor ve boğuluyor. Kapanış: zafer sandıkları hücum, şövalyeleri topların önüne götürdü.",
+    "baglam": "Aynı öğleden sonra, Mohaç ovası. Macar şövalyeleri Rumeli birliklerini geride bırakmış, Kanuni'nin merkezine doğru ilerliyor.",
+    "quote": "",
+    "kesin_rivayet": "Kesin: savaşın kısa sürmesi (kaynaklarda yaklaşık 1,5–2 saat), Osmanlı top ve tüfek ateşi, Lajos'un kaçarken Csele deresinde boğulması. Tartışmalı: tuzağın önceden planlanıp planlanmadığı, asker ve kayıp sayıları (verilmez).",
+    "question": "",
+    "baslangic_ani": "Şövalyelerin top hattına ulaştığı an",
+    "bitis_ani": "Kralın derede boğulması ve meydanın Osmanlı'ya kalması; seri biter.",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "ZİNCİRLİ TOPLAR",
+    "summary": "Ana soru: Saflarını yaran ordu nasıl oldu da birkaç saat içinde dağıldı? Aynı öğleden sonra Macar şövalyeleri Osmanlı merkezine dörtnala ilerledi; Kanuni yeniçerilerin gerisindeydi. Zincirli topların ve yeniçeri tüfeklerinin ateşinde hücum durdu. Ardından Anadolu birlikleri ve akıncılar yanlardan dolaşıp orduyu çembere aldı, savaş yaklaşık iki saatte bitti. Genç Macar kralı Lajos kaçarken taşkın Csele deresinde boğuldu ve meydan Osmanlı'ya kaldı. Kapanış: zafer sanılan hücum, şövalyeleri topların önüne götürdü. Yorum sorusu: Lajos'un yerinde olsan bu savaşa girer miydin? Tuzağın önceden planlanıp planlanmadığı tartışmalı olduğu için söylenmedi; asker ve kayıp sayıları da verilmedi."
    }
   }
  },
  "summary": [
-  {
-   "title": "Tarık bin Ziyad: Endülüs'ün Kapısı 2/2",
-   "category": "fetih",
-   "hook": "alinti",
-   "views": 1507,
-   "avg_watch_s": 28.9,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0008
-  },
   {
    "title": "Alparslan ve Malazgirt 1/3",
    "category": "fetih",
@@ -2236,8 +2317,8 @@
    "title": "Yıldırım Bayezid: Ankara'da Dönen Saflar 1/1",
    "category": "padisah",
    "hook": "tarih_yer",
-   "views": 204,
-   "avg_watch_s": 18.9,
+   "views": 221,
+   "avg_watch_s": 18.1,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2249,6 +2330,15 @@
    "avg_watch_s": 19.9,
    "shares_per_reach": 0.001,
    "saves_per_reach": 0.001
+  },
+  {
+   "title": "Halid bin Velid Görevden Alındığı Gün 1/1",
+   "category": "sahabe",
+   "hook": "duygusal_an",
+   "views": 53,
+   "avg_watch_s": 20.0,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
   }
  ]
 }
