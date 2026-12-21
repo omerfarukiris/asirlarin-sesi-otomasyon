@@ -5708,5 +5708,628 @@
    "sure": 119.2,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-22-1p2",
+  "date": "2026-12-22",
+  "slot": "1p2",
+  "publish_at": "2026-12-22 19:00",
+  "slot_label": "22.12 19:00",
+  "title": "II. Kılıçarslan ve Miryokefalon 2/2",
+  "series_id": "kilicarslan-miryokefalon",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-22/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nBarışı küçümseyen imparator, birkaç gün sonra neden barışa razı oldu? Eylül 1176'da II. Kılıçarslan, Bizans ordusunu Miryokefalon geçidinde iki yandan kuşattı. Niketas Honiates'e göre İmparator Manuel Komnenos bu yenilgiyi Malazgirt'e benzetti. Sınır kalelerinin yıkılması şartıyla yapılan barıştan sonra Bizans bir daha Anadolu'nun içlerine büyük bir sefer düzenleyemedi.\n\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\n\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #TürkTarihi #Bizans #İslamTarihi #Selçuklu",
+  "music": {
+   "audio_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+   "title": "Jenerik 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+   "mood": "destan",
+   "heard": "Ud, keman ve doğu ritim çalgıları içeren hareketli, epik ve tarihi atmosferli enstrümantal müzik.",
+   "starts": [
+    6,
+    39,
+    56
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 6,
+     "tur": "giriş",
+     "not": "Derin vokal mırıltı/drone girişi"
+    },
+    {
+     "bas": 6,
+     "bit": 39,
+     "tur": "enstrümantal",
+     "not": "Ud ve tempolu ritim çalgıları ile ana tema"
+    },
+    {
+     "bas": 39,
+     "bit": 56,
+     "tur": "enstrümantal",
+     "not": "Keman solosu önderliğinde duygusal ve anlatımsal bölüm"
+    },
+    {
+     "bas": 56,
+     "bit": 110,
+     "tur": "enstrümantal",
+     "not": "Keman ve udun coşkulu ve tempolu uyumu"
+    },
+    {
+     "bas": 110,
+     "bit": 128,
+     "tur": "enstrümantal",
+     "not": "Ana temanın güçlendirilmiş tekrarı"
+    },
+    {
+     "bas": 128,
+     "bit": 154,
+     "tur": "çıkış",
+     "not": "Yükselen tempo ile görkemli kapanış"
+    }
+   ],
+   "length": 115,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "bağlama",
+     "ud",
+     "keman",
+     "darbuka",
+     "bendir"
+    ],
+    "neden": "Geleneksel Türk makam müziği çalgıları ve ritimleriyle tamamen uyumludur."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 6.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 82.58
+    }
+   ],
+   "amb": "ates.mp3",
+   "sahne": [
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 0.0,
+     "d": 12.88,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 0.0,
+     "d": 12.88,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 12.88,
+     "d": 8.06,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 12.88,
+     "d": 8.06,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 20.94,
+     "d": 9.13,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 20.94,
+     "d": 9.13,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "yay.mp3",
+     "t": 21.19,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 21.28,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 21.4,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 21.52,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 21.74,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 21.89,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 22.05,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 22.21,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 22.54,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 22.67,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 22.85,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 23.09,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 23.24,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 23.39,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 23.48,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 23.6,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 23.72,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 23.94,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 24.09,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 24.25,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 24.41,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 24.74,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 24.87,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 25.05,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 25.29,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 25.44,
+     "v": 0.16
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 30.07,
+     "d": 7.42,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "yay.mp3",
+     "t": 30.32,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 30.41,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 30.53,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 30.65,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 30.87,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 31.02,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 31.18,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 31.34,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 31.67,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 31.8,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 31.98,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 32.22,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 32.37,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 32.52,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 32.61,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 32.73,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 32.85,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 33.07,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 33.22,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 33.38,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 33.54,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 33.87,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 34.0,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 34.18,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 34.42,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 34.57,
+     "v": 0.16
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 37.49,
+     "d": 8.59,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "yay.mp3",
+     "t": 37.74,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 37.83,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 37.95,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 38.07,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 38.29,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 38.44,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 38.6,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 38.76,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 39.09,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 39.22,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 39.4,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 39.64,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 39.79,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 39.94,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 40.03,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 40.15,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 40.27,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 40.49,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 40.64,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 40.8,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 40.96,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 41.29,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 41.42,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 41.6,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 41.84,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 41.99,
+     "v": 0.16
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 53.66,
+     "d": 6.6,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 60.26,
+     "d": 7.74,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 68.0,
+     "d": 9.84,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 77.84,
+     "d": 12.0,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 77.84,
+     "d": 12.0,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 90.2,
+   "lufs": -14.1,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-22",
+   "slot": "1p2",
+   "series_id": "kilicarslan-miryokefalon",
+   "series_title": "II. Kılıçarslan ve Miryokefalon",
+   "part": 2,
+   "parts": 2,
+   "topic": "Miryokefalon geçidinde pusu: Bizans kolu bölünüyor, gece Manuel yenilgiyi Malazgirt'e benzetiyor, ertesi gün Kılıçarslan'ın barışını kabul ediyor",
+   "ana_soru": "Barışı küçümseyen imparator birkaç gün sonra neden barış isteyen taraf oldu?",
+   "beats": "1) Selçuklu birlikleri geçidin iki yanından saldırıyor; uzun kol bölünüyor, arabalar ve kuşatma makineleri dar yolda sıkışıyor. 2) Gece Bizans ordugâhında Manuel geri çekilmeyi düşünüyor; kaynaklara göre yenilgiyi Malazgirt'e benzetiyor. 3) Kılıçarslan iki sınır kalesinin yıkılması şartıyla barış öneriyor; Manuel kabul edip geri dönüyor (karar → karşılık). 4) Sonuç: Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor.",
+   "baglam": "Eylül 1176, Miryokefalon geçidi. Bizans ordusunun uzun kolu dar vadide ilerliyor.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: pusu, kolun bölünmesi, iki sınır kalesinin (Dorylaion/Eskişehir ve Sublaion) yıkılması şartıyla barış. Kaynaklara göre (Niketas Honiates): Manuel'in kendini Romen Diyojen'e/Malazgirt'e benzetmesi. Kayıp sayıları verilmez.",
+   "question": "",
+   "baslangic_ani": "Pusunun başladığı an",
+   "bitis_ani": "Manuel'in geri dönüşü ve Anadolu'nun Türk yurdu olarak kalması; seri biter.",
+   "category": "fetih",
+   "era": "Selçuklu",
+   "hook_type": "alinti",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "alinti",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "GEÇİTTE KIRILAN KOL",
+   "summary": "Ana soru: Barışı küçümseyen imparator birkaç gün sonra neden barış isteyen taraf oldu? Miryokefalon geçidinde Selçuklu pususu Bizans'ın uzun kolunu bölüyor; arabalar ve makineler dar yolda sıkışıyor. Gece ordusu bölünmüş Manuel geri çekilmeyi düşünüyor ve kaynaklara göre yenilgiyi Malazgirt'e benzetiyor. Sabah, ordusunu kurtarmanın başka yolu kalmadığı için Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor."
+  },
+  "tg_message_id": 313,
+  "oto_onay": "2026-12-21T11:51:34.959796+03:00",
+  "video_asset": "2026-12-22-1p2.mp4"
  }
 ]

@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[tense] Bitmeyen bir ordu, dar bir geçide giriyor. İki yanında sessiz dağlar yükseliyor. Bin yüz yetmiş altı yılının Eylül'ü. Bizans ordusu Miryokefalon geçidinden ilerliyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a very long Byzantine army column winding through a narrow rocky mountain pass at late afternoon, heavy wooden ox carts and siege engines crowded on the dusty road, steep slopes on both sides with dark ridges, deep crimson and burnt orange sky, red-ochre palette, dust hanging in the air, high wide aerial angle, soldiers tiny and seen from behind, faces not visible, no text, no writing on banners",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a very long Byzantine army column winding through a narrow rocky mountain pass at late afternoon, soldiers in lamellar armor and conical iron helmets seen from behind as tiny distant figures, heavy wooden ox carts and siege engines crowded on the dusty road, a few plain purple banners of smooth cloth, steep dark ridges on both sides, deep crimson and burnt orange sky, red-ochre palette, hanging dust, high wide aerial angle",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -19,11 +19,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "dar bir geçide"
+   ],
+   "headline": "1176 | MİRYOKEFALON",
+   "accent": "gold"
   },
   {
    "narration": "Kolun ucu görünmüyor. Ağır arabalar, kuşatma makineleri yolu dolduruyor. İmparator Manuel, Konya'yı almaya gidiyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close ground-level view along a dusty mountain road, heavy wooden ox carts and a tall wooden siege engine with ropes and wheels rolling forward, Byzantine soldiers in mail and round shields walking beside them seen from behind, a purple imperial banner far ahead in the column, rocky ridges rising on both sides, burnt orange late afternoon light, red-ochre palette, drifting dust, clean painted surfaces",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close ground-level view along a dusty mountain road, heavy wooden ox carts and a tall wooden siege engine with ropes and wheels rolling forward, Byzantine soldiers in mail, lamellar armor, conical helmets and kite shields walking beside them seen from behind, a plain purple imperial Byzantine banner of smooth cloth far ahead in the column, rocky ridges on both sides, burnt orange late afternoon light, red-ochre palette, drifting dust",
    "motion": "drift",
    "focus": [
     0.35,
@@ -34,11 +40,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Konya'yı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Tepelerde ise biri onu bekliyor. Selçuklu sultanı Kılıçarslan. Ovada savaşmayı reddeden, ordusunu dağlara çeken adam.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a Seljuk sultan in a fur-trimmed kaftan and turban on a dark horse standing on a high rocky ridge, seen from behind, his horse archers waiting in a line along the crest, looking down at a long army column threading the narrow valley far below, crimson evening sky, wind lifting a plain red banner, red-ochre and dark brown palette, wide silhouette composition, calm and watchful mood",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a Seljuk sultan in a fur-trimmed kaftan and turban on a dark horse on a high rocky ridge, seen from behind, his horse archers in quilted kaftans and pointed fur caps with composite bows waiting in a line along the crest, looking down at a long army column threading the narrow valley far below, crimson evening sky, wind lifting a plain dark red Seljuk banner of smooth cloth, red-ochre and dark brown palette, wide silhouette composition, calm watchful mood",
    "motion": "pan_left",
    "focus": [
     0.75,
@@ -49,12 +61,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Kılıçarslan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[excited] Birden iki yamaçtan oklar yağıyor. Selçuklu atlıları vadiye iniyor. Uzun kol ortadan bölünüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, Seljuk Turkish horse archers charging down both steep slopes of a narrow mountain valley, arrows streaking across a crimson sky, the Byzantine column below broken into two parts, overturned carts and a stuck wooden siege tower on the narrow road, dust clouds and sparks, red-ochre and dark brown palette, dramatic low angle from the valley floor, all figures distant or seen from behind, faces not visible, no text, no writing on flags",
-   "motion": "handheld",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.45
@@ -65,7 +83,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 3,
+   "image": "s3.png",
+   "vurgu": [
+    "oklar",
+    "bölünüyor"
+   ],
+   "headline": "GEÇİT | KAPANDI",
+   "accent": "red"
   },
   {
    "narration": "Arabalar dar yolda sıkışıyor. Makineler ne ileri gidebiliyor ne geri. Geçit, dönmeye izin vermeyecek kadar dar.",
@@ -80,12 +106,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "sıkışıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Gece çöküyor. Bizans ordugâhında çadırlar sessiz. Ordusu bölünmüş Manuel, geri çekilmeyi düşünüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, a Byzantine military camp at night in a mountain valley, rows of tents lit by low campfires, inside the open entrance of a large imperial tent a lone emperor in a dark cloak sits seen from behind, face not visible, a single oil lamp on a wooden table with a crown and a folded map, deep red embers against blue-black mountains, red-ochre palette, quiet melancholic mood, medium wide angle, no text",
-   "motion": "drift",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.5
@@ -101,11 +133,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 5,
+   "image": "s5.png",
+   "vurgu": [
+    "geri çekilmeyi"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Kaynaklara göre bu yenilgiyi Malazgirt'e benzetiyor. Orada esir düşen imparator Romen Diyojen'i hatırlıyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close-up inside a dim imperial tent at night, a man's ringed hand resting on an old parchment map beside a flickering oil lamp, lamp smoke rising and softly forming a faint dreamlike vision of a distant open plain battlefield with a fallen Byzantine standard, deep red embers and shadowy blue tones, red-ochre palette, melancholic thoughtful mood, intimate composition",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, close-up inside a dim imperial tent at night, a man's ringed hand resting on an old blank parchment map beside a flickering oil lamp, lamp smoke rising and softly forming a faint dreamlike vision of a distant open plain battlefield with a fallen plain purple Byzantine banner, deep red embers and shadowy blue tones, red-ochre palette, melancholic thoughtful mood, intimate composition",
    "motion": "pan_left",
    "focus": [
     0.52,
@@ -121,11 +160,17 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "Malazgirt'e"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sabah Kılıçarslan'dan bir elçi geliyor. Sultan yine barış öneriyor. Tek şartı var: iki sınır kalesi yıkılacak.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, early dawn in a mountain valley, a Seljuk envoy on horseback in a turban and long kaftan approaching the large Byzantine imperial tent, seen from behind, face not visible, Byzantine guards standing at the entrance seen from a distance, morning mist over ruined carts in the valley, soft crimson and pale gold sunrise light, red-ochre palette, wide calm composition, no text",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, early dawn in a mountain valley, a Seljuk envoy on horseback in a turban and long kaftan approaching the large Byzantine imperial tent, seen from behind, Byzantine guards in lamellar armor and conical helmets standing at the entrance in the distance, a plain purple banner hanging still above the tent, morning mist over ruined carts, soft crimson and pale gold sunrise light, red-ochre palette, wide calm composition",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -136,11 +181,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "barış"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Birkaç gün önce bu barışı küçümseyen imparator, şimdi onu kabul ediyor. Çünkü ordusunu kurtarmanın başka yolu kalmamış. Manuel geri dönüyor.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, morning in a mountain valley, the long Byzantine column turning back and marching away along the dusty road, carts and soldiers seen from behind heading toward a distant low pass, a lone emperor on a white horse in a dark cloak at the rear, seen from behind, head lowered, pale crimson sunrise and lingering mist, red-ochre palette, quiet defeated mood, wide composition",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, morning in a mountain valley, the long Byzantine column in lamellar armor turning back and marching away along the dusty road, carts and soldiers seen from behind heading toward a distant low pass, a lowered plain purple banner, a lone emperor on a white horse in a dark cloak at the rear, seen from behind, head lowered, pale crimson sunrise and lingering mist, red-ochre palette, quiet defeated mood, wide composition",
    "motion": "push_in",
    "focus": [
     0.65,
@@ -151,11 +202,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "kabul ediyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Bizans bir daha Anadolu'nun içlerine böyle bir sefer yapamıyor. Anadolu, Türk yurdu olarak kalıyor. Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.",
-   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vast golden Anatolian highland at sunset seen from a hilltop, rolling hills and a distant walled city of Konya with domes and minarets of the Seljuk era, a Seljuk horseman in a turban and kaftan seen from behind gazing over the land, a plain red banner moving in the wind, warm crimson and amber sky, red-ochre palette, peaceful triumphant mood, wide epic composition",
+   "image_prompt": "Stylized warm hand-painted 2D storybook illustration, vast golden Anatolian highland at sunset seen from a hilltop, rolling hills and a distant walled city of Konya with Seljuk-era domes and brick minarets, a Seljuk horseman in a turban and kaftan seen from behind gazing over the land, a plain dark red Seljuk banner of smooth cloth moving in the wind, warm crimson and amber sky, red-ochre palette, peaceful triumphant mood, wide epic composition",
    "motion": "drift",
    "focus": [
     0.3,
@@ -166,7 +223,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "Türk yurdu"
+   ],
+   "headline": "ANADOLU | TÜRK YURDU",
+   "accent": "gold"
   }
  ],
  "caption": "Barışı küçümseyen imparator, birkaç gün sonra neden barışa razı oldu? Eylül 1176'da II. Kılıçarslan, Bizans ordusunu Miryokefalon geçidinde iki yandan kuşattı. Niketas Honiates'e göre İmparator Manuel Komnenos bu yenilgiyi Malazgirt'e benzetti. Sınır kalelerinin yıkılması şartıyla yapılan barıştan sonra Bizans bir daha Anadolu'nun içlerine büyük bir sefer düzenleyemedi.\n\n💬 Sen Kılıçarslan'ın yerinde olsan barışı önerir miydin? Yorumlara yaz.\n\nSeri: II. Kılıçarslan ve Miryokefalon — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Miryokefalon #Kılıçarslan #AnadoluSelçuklu #TürkTarihi #Bizans #İslamTarihi #Selçuklu",

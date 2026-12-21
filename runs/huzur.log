@@ -1296,9 +1296,61 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-20 19:05:31 publish failed (try 1): upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]
 2026-12-20 19:10:10 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
 2026-12-20 19:10:26 bekçi bitti: 2026-12-20 19:00 (yayınlandı)
-2026-12-20 19:12:08 bekçi başladı: 2026-12-21 19:00
-2026-12-21 00:22:10 bekçi devretti: 2026-12-21 19:00
-2026-12-21 00:23:46 bekçi başladı: 2026-12-21 19:00
-2026-12-21 05:33:49 bekçi devretti: 2026-12-21 19:00
-2026-12-21 05:35:21 bekçi başladı: 2026-12-21 19:00
-2026-12-21 10:45:22 bekçi devretti: 2026-12-21 19:00
+2026-12-20 19:54:28 ig: story 18091167404557701: uploading 6 MB (tier 0)
+2026-12-20 19:55:23 hikaye 2026-12-20-1 -> 18143558932632600
+2026-12-20 19:55:42 facebook 2026-12-20-1 -> 1508518154539111
+2026-12-20 19:59:38 🧪 Blender bulutta olmadı: [Errno 13] Permission denied: '/mnt/blender'
+2026-12-20 21:23:29 publish slot2: nothing approved
+2026-12-20 22:34:50 analytics: 36 videos
+2026-12-21 00:14:20 üretim atlandı 2026-12-22-1p2: deneme sınırı doldu (6/2)
+2026-12-21 00:15:28 produce 2026-12-22 slot1p2: II. Kılıçarslan ve Miryokefalon 2/2
+2026-12-21 00:15:29 reusing existing script
+2026-12-21 00:15:54 yakın çekim 0 sahneden 0 tanesi kendi resmini aldı
+2026-12-21 00:18:33 resim (yerel FLUX) 134 sn
+2026-12-21 00:21:33 resim (yerel FLUX) 148 sn
+2026-12-21 00:21:49 image 2 QA fail: ['Askerlerin başında geniş, Doğu Asya tarzı hasır şapkalar var; bunlar Bizans askerine ait değil, dönem ve kültür yanlış. Tarifte zincir zırh, konik miğfer ve uçurtma kalkan istenmişti; resimde zırh ve kalkan da yok.', "Tarifteki ana öğe olan kuşatma makinesi resimde yok; yalnızca üstü kapalı bir yük arabası görünüyor. Anlatımdaki 'kuşatma makineleri yolu dolduruyor' cümlesi karşılıksız kalıyor.", 'Ortadaki öküz kameraya, yani kolun gidişinin tersine bakıyor; araba ile askerlerin yönüyle çelişiyor.', "Kol seyrek görünüyor; 'ucu görünmeyen' kalabalık ve ağır bir kol hissi vermiyor."]
+2026-12-21 00:24:47 resim (yerel FLUX) 153 sn
+2026-12-21 00:28:18 resim (yerel FLUX) 175 sn
+2026-12-21 00:31:36 resim (yerel FLUX) 156 sn
+2026-12-21 00:31:50 image 4 QA fail: ['Tarifteki ana olay görselde yok: atlılar iki yamaçtan inmiyor, düz yolda arkadan görünen bir kol hâlinde ilerliyor. Pusu ve hücum anı anlaşılmıyor.', 'Gökte ok yağmuru yok.', 'Ortadan ikiye bölünmüş Bizans kolu ve eğilmiş mor Bizans sancağı yok. Hangi tarafın Selçuklu, hangisinin Bizans olduğu seçilemiyor.', 'Sol alt köşede imza ya da filigran gibi okunur küçük bir yazı var.', 'Atlıların başlığı sivri kürk börk değil, miğfer gibi duruyor.']
+2026-12-21 00:35:04 resim (yerel FLUX) 170 sn
+2026-12-21 00:35:21 image 4 QA fail: ['Tarif uyumu: sahnenin ana öğesi eksik. Yamaçlardan vadiye inen Selçuklu atlı okçuları yok. Ön planda tek bir atlı, atının yanında duruyor; ortada hücum yok.', "Gökte ya da vadide uçan ok yok. 'Oklar yağıyor' anı resimde görünmüyor.", 'Bizans kolunun ikiye bölündüğü belli değil. Yolda yalnız birkaç araba ve tek bir asker var; ordu kolu yok.', 'Arabaların arkasındaki yuvarlak, dişli nesne ne olduğu anlaşılmayan tuhaf bir şekil; kuşatma kulesine benzemiyor.']
+2026-12-21 00:38:28 resim (yerel FLUX) 162 sn
+2026-12-21 00:38:45 image 4 QA fail: ['Gökyüzünde direği olmayan, havada uçan büyük kırmızı bir sancak var. Fiziksel olarak saçma bir bozukluk.', 'Sağ öndeki atlının başında boynuzlu bir miğfer var. Bu Viking tarzı, Selçuklu askerine uymuyor; Selçuklular kürklü sivri külah ya da sivri miğfer taşır.', 'Bütün sancaklar aynı kırmızı. Tarifteki mor Bizans sancağı yok, bu yüzden aşağıdaki kolun hangi tarafa ait olduğu anlaşılmıyor; kolda da kırmızı sancaklar görünüyor.', 'Oklar yağmıyor. Havada yatay uçan birkaç uzun mızrak var, tarifteki iki yamaçtan ok yağmuru gösterilmemiş.', 'Atlılar yalnızca sol yamaçtan iniyor. Uzun kolun ortadan bölündüğü de açıkça okunmuyor.']
+2026-12-21 00:38:45 image 4: QA üç kez reddetti, sahne 3. resmin yakın çekimi oldu
+2026-12-21 00:41:48 resim (yerel FLUX) 159 sn
+2026-12-21 00:42:04 image 5 QA fail: ["Tarifteki ana öğe yok: geçidi tıkayan, birbirine sıkışmış öküz arabaları ve kuşatma makineleri görünmüyor. Yalnızca tek bir devrik ahşap nesne var, yolun geri kalanı boş ve askerler rahatça yürüyor. 'Ne ileri ne geri gidebiliyor' sıkışıklığı anlaşılmıyor.", 'Devrik nesne kuşatma kulesine benzemiyor; namlusu olan bir top ya da fıçıya benziyor. Bu, 1176 için dönem dışı bir izlenim veriyor (o yıllarda top yok).', 'Askerler arabaları itmiyor, yalnızca yürüyor.']
+2026-12-21 00:45:09 resim (yerel FLUX) 159 sn
+2026-12-21 00:48:26 resim (yerel FLUX) 157 sn
+2026-12-21 00:48:39 image 6 QA fail: ['İsimsiz askerlerin yüzleri seçiliyor: sağdaki ve soldaki orta plan askerlerin göz, burun, sakal ayrıntıları görünüyor (kalabalıkta yüz seçilmemeli kuralı).', 'Mekân biraz tutarsız: ateşler çadırın içindeymiş gibi kırmızı zeminde yanıyor, imparator masanın arkasında oturmuyor, ayakta duruyor. Bunlar küçük sorunlar; ana öğeler (arkadan imparator, kandil, taç, harita, gece ordugâhı, dağlar) tarife uyuyor.']
+2026-12-21 00:51:46 resim (yerel FLUX) 161 sn
+2026-12-21 00:52:03 image 6 QA fail: ['İsimsiz kalabalıkta yüzler seçiliyor: arkada kameraya dönük sıra sıra askerler var, soldaki muhafızın yüzü yandan açıkça görünüyor.', "Tarife uymuyor: imparatorun çadırın içinde tek başına oturması isteniyordu. Resimde ise açık havada, kalabalık bir ordunun önünde oturuyor; anlatımdaki 'çadırlar sessiz' havası da kayboluyor.", 'Masada taç yok; altın bir kâse var gibi görünüyor.']
+2026-12-21 00:55:08 resim (yerel FLUX) 158 sn
+2026-12-21 00:55:20 image 6 QA fail: ['Sol alt köşede okunur filigran/yazı var: "©kizilsavas" (yazı ve filigran yasak).', "İmparator çadırın içinde oturmuyor; ordugâhın ortasında, açık alanda ayakta duruyor. Masa da çadırın dışında. Tarifteki 'büyük imparatorluk çadırının girişinde oturan, arkadan görünen imparator' sahnesi tam karşılanmıyor.", 'Sağdaki figürün başında Arap tarzı kefiye/agal var; Bizans ordugâhındaki bir askere uymuyor, taraflar karışıyor.']
+2026-12-21 00:55:20 image 6: QA üç kez reddetti, sahne 5. resmin yakın çekimi oldu
+2026-12-21 00:58:50 resim (yerel FLUX) 185 sn
+2026-12-21 00:59:03 image 7 QA fail: ["Sağ alt köşede okunur imza/filigran benzeri yazı var ('Kiliroda' gibi).", "Haritanın üzerinde okunur harf ve yazı izlenimi veren el yazısı etiketler var (tarif 'blank parchment' istiyordu).", 'Malazgirt görüntüsü dumandan doğan rüya gibi bir sahne değil; çadır açıklığından görünen gerçek bir ordu sahnesi gibi duruyor. Bayrak da düşmüş değil, dik duruyor.']
+2026-12-21 01:02:36 resim (yerel FLUX) 188 sn
+2026-12-21 01:02:50 image 7 QA fail: ['Sağ alt köşede okunur bir imza/filigran var ("Kılıç S..." benzeri el yazısı).', 'Haritada küçük okunur yazılar ve etiketler var. Tarifte boş parşömen isteniyordu.', 'Soldaki figürün miğferinde yıldız simgesi var. Dönemle ve taraflarla uyumsuz, uydurma bir işaret.', 'Arka plandaki askerlerin ve sağdaki figürün yüz profilleri seçiliyor. İsimsiz kalabalıkta yüz görünmemeli.', 'Tarif çadırın içinde lamba ve harita üzerinde el yakın planı istiyordu. Resim ise kalabalık, geniş bir kamp sahnesi; dumanla oluşan rüya gibi görüntü de yok.']
+2026-12-21 01:06:34 resim (yerel FLUX) 199 sn
+2026-12-21 01:10:11 resim (yerel FLUX) 181 sn
+2026-12-21 01:13:18 resim (yerel FLUX) 152 sn
+2026-12-21 01:16:38 resim (yerel FLUX) 166 sn
+2026-12-21 01:17:34 canlı resim: 9 sahne, 0 kervan/gemi
+2026-12-21 02:41:02 bot started
+2026-12-21 03:18:55 bot started
+2026-12-21 03:50:54 bot started
+2026-12-21 05:28:40 bot started
+2026-12-21 06:15:38 bot started
+2026-12-21 06:47:23 bot started
+2026-12-21 07:32:04 bot started
+2026-12-21 08:36:45 bot started
+2026-12-21 08:52:56 bot started
+2026-12-21 09:34:06 bot started
+2026-12-21 10:35:05 bot started
+2026-12-21 11:26:42 bot started
+2026-12-21 11:30:26 blender ok çekimi 10.2 sn, 36771 sn sürdü
+2026-12-21 11:42:43 blender ok çekimi 8.5 sn, 737 sn sürdü
+2026-12-21 11:42:43 blender: 2 aksiyon çekimi videoya kondu
+2026-12-21 11:51:35 otomatik onay: 2026-12-22-1p2
+2026-12-21 11:51:35 sent for approval (elle): 2026-12-22-1p2
