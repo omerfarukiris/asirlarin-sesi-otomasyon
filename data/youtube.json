@@ -113,10 +113,15 @@
  },
  "m:18095700758235303": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-21T18:42:26.959748+03:00",
+  "yukleniyor_at": null,
   "seri": "kosova-1389",
   "kuyruk_id": "2026-12-15-1",
-  "guncel": "2026-12-21T18:42:26.959920+03:00"
+  "guncel": "2026-12-21T18:42:35.677664+03:00",
+  "video_id": "0bCg0VkuJYY",
+  "url": "https://youtube.com/shorts/0bCg0VkuJYY",
+  "hata": null,
+  "yuklendi_at": "2026-12-21T18:42:35.677506+03:00",
+  "muzik": "yt-pixabay-592449"
  },
  "2026-12-05-1": {
   "deneme": 1,
