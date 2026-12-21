@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[tense] Bin altı yüz otuz sekiz, Aralık sonu. Bağdat surları haftalardır topların altında.",
-   "image_prompt": "Wide cinematic view at dawn of the massive mud-brick and stone walls of 17th century Baghdad, several wide breaches blasted open by cannon fire, rubble slopes leading up into the gaps, thick smoke and dust drifting, Ottoman janissaries in tall white börk caps and red-blue kaftans climbing the rubble seen from behind, faces not visible, crimson banners without any writing, cannons on the foreground earthworks, burning orange sky, crimson red and dark umber palette, warm hand-painted 2D storybook illustration, low angle from the siege trenches",
+   "image_prompt": "Wide cinematic view at dawn of the massive baked-brick walls and round towers of 17th century Baghdad, wide breaches blasted open by cannon fire, rubble slopes leading into the gaps, thick smoke drifting. In the foreground earthworks, bronze Ottoman siege cannons and janissaries in tall white felt börk caps and long red and dark blue kaftans, all seen from behind, beside plain solid crimson silk banners on poles with brass finials. Burning orange winter sky, crimson and dark umber palette, warm hand-painted 2D storybook illustration, low angle from the siege trenches",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,13 +20,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "Bağdat"
+   ],
+   "headline": "1638 | BAĞDAT KUŞATMASI",
+   "accent": "gold"
   },
   {
    "narration": "Toplar duvarlarda geniş gedikler açmış. Sultan IV. Murad genel hücum emrini vermiş. Yeniçeriler yıkık taşlara tırmanıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Dramatic low close view of a steep slope of broken baked bricks inside a huge breach in the Baghdad city wall, 1638, Ottoman janissaries climbing upward seen from behind, tall white felt börk caps, long red and dark blue kaftans, leather boots gripping the rubble, matchlock muskets and curved swords in hand, one plain solid crimson silk banner rising among them, dust and orange cannon smoke pouring through the gap, crimson red and dark umber palette, warm hand-painted 2D storybook illustration",
+   "motion": "drift",
    "focus": [
     0.55,
     0.5
@@ -36,11 +41,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "hücum"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "En önde Sadrazam Tayyar Mehmed Paşa var. Ordunun başkomutanı o. Askerlerine yol açmak için kılıcıyla ileri atılıyor.",
-   "image_prompt": "An Ottoman grand vizier in a rich crimson kaftan and large white turban, seen from behind, face not visible, raising a curved sword as he leads soldiers up a rubble-filled breach in a great city wall, arrows and musket smoke in the air, janissaries behind him seen from behind, defenders as distant dark shapes on top of the wall, dramatic fiery backlight, crimson red, smoky grey and gold palette, warm hand-painted 2D storybook illustration, dynamic low angle",
+   "image_prompt": "An Ottoman grand vizier in a long rich crimson kaftan and large white turban, seen from behind, raising a curved Ottoman sword as he leads soldiers up a rubble-filled breach in the baked-brick wall of Baghdad, 1638. Janissaries in tall white felt börk caps and long red kaftans follow him, seen from behind, musket smoke in the air, Safavid defenders as distant dark silhouettes on top of the wall, dramatic fiery backlight, crimson red, smoky grey and gold palette, warm hand-painted 2D storybook illustration, dynamic low angle",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -52,13 +63,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Tayyar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Surlardan atılan bir kurşun onu buluyor. Sadrazam o gediğin önünde şehit düşüyor. Haber saflarda hızla yayılıyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Solemn close view of a curved Ottoman sword with a golden hilt resting on broken baked bricks before the breached wall of Baghdad, 1638, a large white turban and a fold of rich crimson kaftan cloth beside it, dust settling softly. In the hazy background a few janissaries in tall white felt börk caps and long red kaftans kneel with bowed heads, seen from behind, pale golden light breaking through grey smoke, crimson, ash grey and muted gold palette, warm hand-painted 2D storybook illustration, quiet respectful mood",
+   "motion": "pan_right",
    "focus": [
     0.45,
     0.35
@@ -68,13 +84,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "şehit"
+   ],
+   "headline": "SADRAZAM | ŞEHİT DÜŞÜYOR",
+   "accent": "red"
   },
   {
    "narration": "Ordu sarsılıyor. Başkomutanı düşen bir ordu ne yapar? Geri çekilmek en kolay yol.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "High bird's-eye view of the Ottoman siege army standing still in the muddy trenches before the smoking baked-brick walls of Baghdad, 1638, hundreds of tiny janissaries in white felt börk caps and long red kaftans gathered in hesitant groups, plain solid crimson banners hanging low in the still air, rows of round white campaign tents far behind them, long shadows, heavy smoke covering a dim red sun, crimson, umber and smoky grey palette, warm hand-painted 2D storybook illustration, tense silent mood",
+   "motion": "push_in",
    "focus": [
     0.3,
     0.6
@@ -85,12 +106,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ama sultan geri çekilmiyor. Sadrazamlık mührünü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor. Ordunun artık yeni bir başı var.",
-   "image_prompt": "Inside a large Ottoman imperial campaign tent at dusk, close view of two hands: a sultan's hand in a gold-embroidered sleeve passing a heavy golden seal on a silk cord to a kneeling commander's open hands, the commander wearing a dark red kaftan with a bow and quiver on his back, faces not shown, oil lamps and brass candle holders glowing, carpets, a map and a curved sword on a low table, through the tent opening distant smoke over city walls, crimson, deep red and warm gold palette, warm hand-painted 2D storybook illustration",
-   "motion": "pull_out",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.5
@@ -109,13 +134,19 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 5,
+   "image": "s5.png",
+   "vurgu": [
+    "mührünü"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Emir açık: hücum sürecek. Çünkü durmak, açılan gedikleri düşmana geri vermek demek.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Side view silhouette of an Ottoman commander on a dark horse atop a siege earthwork, long dark red kaftan and white turban, face turned away toward the city, his arm stretched forward pointing a curved sword at the smoking breach in the brick walls of Baghdad, 1638. Beside him a standard-bearer seen from behind lifts a plain solid crimson silk banner with a brass finial, bronze cannons firing below, glowing red and orange sky, crimson and gold palette, warm hand-painted 2D storybook illustration",
+   "motion": "pan_left",
    "focus": [
     0.55,
     0.55
@@ -134,11 +165,14 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[excited] Askerler gediklerden içeri ilerliyor. Surların ardındaki savunma her saat biraz daha geriliyor.",
-   "reuse": 1,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
@@ -151,13 +185,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 7,
+   "image": "s7.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ertesi gün şehrin Safevi komutanı direnemeyeceğini anlıyor. Bağdat teslim oluyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Calm morning view of a great arched brick gate of Baghdad standing open, 1638, a Safavid commander in a long dark green kaftan and a white turban wound around a tall red baton walking out slowly, seen from behind, holding a sheathed curved sword flat across both hands. Facing him in the distance, orderly rows of Ottoman soldiers in white felt börk caps and long red kaftans under plain solid crimson banners, thin smoke clearing, soft golden light, crimson and warm sand palette, warm hand-painted 2D storybook illustration",
+   "motion": "push_in",
    "focus": [
     0.6,
     0.25
@@ -167,11 +205,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "teslim"
+   ],
+   "headline": "BAĞDAT | TESLİM OLUYOR",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Sadrazamını kaybettiği gün geri dönmeyen sultan, Bağdat'ı ertesi gün alıyor. Zaferin hatırası için Topkapı'da Bağdat Köşkü yapılıyor. O köşk bugün hâlâ ayakta. Sen o gün sultanın yerinde olsan geri çekilir miydin? Yorumlara yaz.",
-   "image_prompt": "The Baghdad Kiosk in Topkapı Palace gardens at sunset, a small domed marble pavilion with wide overhanging eaves, slender columns and walls covered in blue and white Iznik tiles, overlooking the sea and distant hills, cypress trees and a marble terrace with a pool, soft golden-red evening light, no people, crimson sunset fading into warm gold palette, warm hand-painted 2D storybook illustration, wide calm composition",
+   "image_prompt": "The Baghdad Kiosk in the Topkapı Palace gardens at sunset, a small domed Ottoman pavilion with wide overhanging eaves, slender marble columns and arches, walls covered in blue and white Iznik tiles, standing on a quiet empty marble terrace with a still reflecting pool, overlooking the Golden Horn and the distant hills of Istanbul, tall cypress trees, soft golden-red evening light, crimson sunset fading into warm gold palette, warm hand-painted 2D storybook illustration, wide calm composition",
    "motion": "rise",
    "focus": [
     0.5,
@@ -182,7 +226,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "Bağdat",
+    "Köşkü"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Sadrazamını surların dibinde kaybeden bir sultan ne yapar?\n\n1638 Aralığında Bağdat önündeki genel hücumda Sadrazam Tayyar Mehmed Paşa en önde savaşırken şehit düştü. IV. Murad geri çekilmedi; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya verdi ve hücum sürdü. Şehir ertesi gün teslim oldu; zaferin hatırası olarak Topkapı Sarayı'nda Bağdat Köşkü yapıldı.\n\n💬 Sen o gün sultanın yerinde olsan geri çekilir miydin? Yorumlara yaz.\n\nSeri: IV. Murad ve Bağdat — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Osmanlı #IVMurad #Bağdat #BağdatKöşkü #OsmanlıTarihi #Padişah #İslamTarihi #AsırlarınSesi",

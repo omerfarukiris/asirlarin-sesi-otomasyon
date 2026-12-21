@@ -6619,5 +6619,213 @@
   "images_asset": "2026-12-24-1_gorseller.tar",
   "tg_message_id": 323,
   "oto_onay": "2026-12-22T01:18:28.280617+03:00"
+ },
+ {
+  "id": "2026-12-24-1p2",
+  "date": "2026-12-24",
+  "slot": "1p2",
+  "publish_at": "2026-12-24 19:00",
+  "slot_label": "24.12 19:00",
+  "title": "IV. Murad ve Bağdat 2/2",
+  "series_id": "dorduncu-murad-bagdat",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-24/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nSadrazamını surların dibinde kaybeden bir sultan ne yapar?\n\n1638 Aralığında Bağdat önündeki genel hücumda Sadrazam Tayyar Mehmed Paşa en önde savaşırken şehit düştü. IV. Murad geri çekilmedi; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya verdi ve hücum sürdü. Şehir ertesi gün teslim oldu; zaferin hatırası olarak Topkapı Sarayı'nda Bağdat Köşkü yapıldı.\n\n💬 Sen o gün sultanın yerinde olsan geri çekilir miydin? Yorumlara yaz.\n\nSeri: IV. Murad ve Bağdat — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#Osmanlı #IVMurad #Bağdat #BağdatKöşkü #OsmanlıTarihi #Padişah #İslamTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-feat-sufism-home",
+   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "mood": "destan",
+   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "starts": [
+    0,
+    79,
+    150,
+    293
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 15,
+     "tur": "giriş",
+     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+    },
+    {
+     "bas": 15,
+     "bit": 79,
+     "tur": "sözlü kıta",
+     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
+    },
+    {
+     "bas": 79,
+     "bit": 150,
+     "tur": "nakarat",
+     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+    },
+    {
+     "bas": 150,
+     "bit": 232,
+     "tur": "sözlü kıta",
+     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+    },
+    {
+     "bas": 232,
+     "bit": 293,
+     "tur": "nakarat",
+     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+    },
+    {
+     "bas": 293,
+     "bit": 345,
+     "tur": "mırıltı/koro",
+     "not": "Yoğun ritim ve koro zikir nakaratı"
+    },
+    {
+     "bas": 345,
+     "bit": 367,
+     "tur": "çıkış",
+     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+    }
+   ],
+   "length": 368,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": true,
+    "diller": [
+     "Arapça"
+    ],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": "Sayyid Ahmad Rifa'i, Allah Allah"
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "vokal",
+     "koro",
+     "bendir",
+     "kudüm"
+    ],
+    "neden": "Geleneksel tasavvuf/zikir ritimleri ve vokal kaside/ilahi icrası içeren, İslami içeriklere uygun geleneksel bir parçadır."
+   },
+   "onay_at": "2026-12-10T13:52:32.900917+03:00",
+   "soz_izin": true,
+   "start": 0.0,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 64.09
+    }
+   ],
+   "amb": null,
+   "sahne": [
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 0.0,
+     "d": 6.32,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 0.0,
+     "d": 6.32,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 6.32,
+     "d": 8.69,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 6.32,
+     "d": 8.69,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 31.72,
+     "d": 5.63,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 46.54,
+     "d": 6.84,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 46.54,
+     "d": 6.84,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 59.38,
+     "d": 5.9,
+     "v": 0.09,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 82.7,
+   "lufs": -14.3,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-24",
+   "slot": "1p2",
+   "series_id": "dorduncu-murad-bagdat",
+   "series_title": "IV. Murad ve Bağdat",
+   "part": 2,
+   "parts": 2,
+   "topic": "24–25 Aralık 1638: genel hücumda Sadrazam Tayyar Mehmed Paşa şehit düşüyor; sultan mührü hemen Kemankeş Kara Mustafa Paşa'ya veriyor, saldırı sürüyor ve şehir ertesi gün teslim oluyor",
+   "ana_soru": "Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı?",
+   "beats": "1) Genel hücumda en önde savaşan Tayyar Mehmed Paşa şehit düşüyor; ordu sarsılıyor. 2) IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor (karar). 3) Saldırı sürüyor, gediklerden ilerleniyor; şehrin komutanı ertesi gün teslim oluyor (karşılık → sonuç). 4) Kapanış: zaferin hatırası olarak Topkapı'da yapılan Bağdat Köşkü bugün hâlâ ayakta.",
+   "baglam": "Aralık 1638, Bağdat surlarının önü. Haftalarca süren top atışı gedikler açmış, sultan genel hücum emrini vermiştir.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: Tayyar Mehmed Paşa'nın hücumda şehit olması (24 Aralık), mührün Kemankeş Kara Mustafa Paşa'ya verilmesi, şehrin 25 Aralık 1638'de teslim olması, Bağdat Köşkü'nün bu zafer için yapılması. Teslim sonrası olaylar ve kayıp sayıları anlatılmaz.",
+   "question": "",
+   "baslangic_ani": "Genel hücumun başladığı an",
+   "bitis_ani": "Bağdat'ın teslimi ve Bağdat Köşkü; seri biter.",
+   "category": "padisah",
+   "era": "Osmanlı",
+   "hook_type": "duygusal_an",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "duygusal_an",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "MÜHÜR YERE DÜŞMEDİ",
+   "summary": "Ana soru: Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı? Aralık 1638'de, toplar Bağdat surlarında gedikler açtıktan sonra genel hücum başlıyor. En önde savaşan Sadrazam Tayyar Mehmed Paşa gedikte bir kurşunla şehit düşüyor ve ordu sarsılıyor. IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor ve hücum sürüyor. Ertesi gün şehrin Safevi komutanı teslim oluyor. Seri, zaferin hatırası olarak Topkapı'da yapılan ve bugün hâlâ ayakta olan Bağdat Köşkü ile bitiyor."
+  },
+  "video_asset": "2026-12-24-1p2.mp4",
+  "images_asset": "2026-12-24-1p2_gorseller.tar",
+  "tg_message_id": 324,
+  "oto_onay": "2026-12-22T01:48:12.679232+03:00"
  }
 ]
