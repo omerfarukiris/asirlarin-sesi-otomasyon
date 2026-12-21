@@ -5364,7 +5364,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 117.2,
@@ -5413,7 +5413,23 @@
    "at": "2026-12-19T08:06:18.269159+03:00",
    "sure": 117.2,
    "sonuc": "ok"
-  }
+  },
+  "ig_parcalar": [
+   {
+    "media_id": "18514954219103415",
+    "permalink": "https://www.instagram.com/reel/DhN3NbXgObo/",
+    "timestamp": "2026-12-21T16:04:14+0000"
+   },
+   {
+    "media_id": "18117402355886168",
+    "permalink": "https://www.instagram.com/reel/DhN3aZ_A-AP/",
+    "timestamp": "2026-12-21T16:06:02+0000"
+   }
+  ],
+  "publish_tries": 0,
+  "media_id": "18514954219103415",
+  "permalink": "https://www.instagram.com/reel/DhN3NbXgObo/",
+  "published_at": "2026-12-21T19:06:07.921425+03:00"
  },
  {
   "id": "2026-12-21-1p2",
@@ -5512,7 +5528,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 88.0,
@@ -5563,7 +5579,10 @@
   "pending_container": {
    "id": "18091348757557701",
    "at": "2026-12-21T18:52:08.269164+03:00"
-  }
+  },
+  "media_id": "18218332678365942",
+  "permalink": "https://www.instagram.com/reel/DhN13vIgYMP/",
+  "published_at": "2026-12-21T19:06:37.177054+03:00"
  },
  {
   "id": "2026-12-22-1",

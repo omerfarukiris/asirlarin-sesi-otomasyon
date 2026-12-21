@@ -601,5 +601,37 @@
   "music_id": "2173805929555185",
   "music_start": null,
   "media_id": "18082596317761968"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "1",
+  "series_id": "kanuni-mohac",
+  "part": 1,
+  "title": "İKİ SAATTE BİTEN SAVAŞ",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 56.0,
+  "media_id": "18514954219103415"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "1p2",
+  "series_id": "kanuni-mohac",
+  "part": 2,
+  "title": "ZİNCİRLİ TOPLAR",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 6.0,
+  "media_id": "18218332678365942"
  }
 ]
