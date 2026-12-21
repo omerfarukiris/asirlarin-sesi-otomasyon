@@ -1413,3 +1413,28 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 01:22:42 canlı resim: 9 sahne, 0 kervan/gemi
 2026-12-22 01:48:13 otomatik onay: 2026-12-24-1p2
 2026-12-22 01:48:14 sent for approval: 2026-12-24-1p2
+2026-12-22 01:50:26 ig: container 18091412189557701: uploading 6 MB (720p tier 0)
+2026-12-22 01:51:04 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-22 01:51:26 ig: container 18091412207557701: uploading 5 MB (720p tier 1)
+2026-12-22 01:52:03 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-22 01:52:24 ig: container 18091412219557701: uploading 3 MB (720p tier 2)
+2026-12-22 01:53:02 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-22 01:54:02 ig: container 18091412333557701: uploading 5 MB (720p tier 0)
+2026-12-22 01:54:40 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-22 01:54:54 ig: container 18091412345557701: uploading 4 MB (720p tier 1)
+2026-12-22 01:55:25 ig: upload complete, Instagram is processing
+2026-12-22 01:55:41 ig: container 18091412366557701: uploading 6 MB (720p tier 0)
+2026-12-22 01:56:10 ig: upload complete, Instagram is processing
+2026-12-22 01:56:10 ig prova: 2026-12-24-1 (104 sn) tek parça olmuyor; iki bölüm kabul edildi
+2026-12-22 01:56:33 ig: container 18091412420557701: uploading 6 MB (720p tier 0)
+2026-12-22 01:57:02 ig: upload complete, Instagram is processing
+2026-12-22 01:57:02 ig prova: 2026-12-24-1p2 (83 sn) Instagram kabul etti
+2026-12-22 01:58:55 flow edit: Merak eksik: ilk üç sahne durumu kuruyordu ama ana soruya bağlanan bir merak cümlesi yoktu; 3. sahneye 'Bu kapıyı kim açacak?' eklendi.; Belirsiz cümle: 'Hz. Ömer, komutanlığı yalnız o gün istediğini anlatır' ne zaman ve kime söylendiği anlaşılmadan geçiyordu; kaynaklardaki sözü kısa bir alıntıya çe
+2026-12-22 02:00:47 bank: voiced 2027-01-05 slot1 (Hz. Ali ve Hayber 1/2)
+2026-12-22 02:02:23 flow edit: Giriş: Hz. Ali ancak 5. sahnede geçiyordu. Sancağın o sabah ona verildiği 2. sahneye eklendi, böylece kim, nerede ve ne söz konusu baştan belli oluyor.; Merak: Girişte ana soruya bağlanan somut bir merak cümlesi yoktu. 3. sahneye 'Onu kim durduracak?' eklendi.; Yazı dili: 'düello çağrısı', 'meydan o
+2026-12-22 02:04:07 bank: voiced 2027-01-05 slot1p2 (Hz. Ali ve Hayber 2/2)
+2026-12-22 02:05:30 planned 70 slots from 2027-01-06
+2026-12-22 02:07:20 flow edit: Açılış: ilk cümle kısaltıldı ve doğrudan tuzağı söylüyor. Ardından zaman ve yer, ilk resimdeki görüntüyle veriliyor (çadırlar aşağıda, kale uzakta).; Belirsiz kişi: 5. sahnedeki 'onun bu beyler arasında bir dostu' ifadesinde kimin kastedildiği karışıyordu. Köse Mihal artık doğrudan rolüyle tanıtılıy
+2026-12-22 02:08:52 bank: voiced 2027-01-06 slot1 (Osman Gazi ve Bilecik Düğünü 1/2)
+2026-12-22 02:10:39 flow edit: Osman Gazi'nin kim olduğu söylenmiyordu; 3. sahnede 'sınırdaki küçük bir beyliğin başında' diye tanıtıldı.; Tekfurun kim olduğu belirsizdi; 'Kalenin Bizanslı beyi, yani tekfur' yapıldı.; 'Geleneksel kabule göre' ve 'uç beyliği' yazı diliydi; 'diye bilinir' ve 'sınırdaki küçük beylik' yapıldı. Tarihi
+2026-12-22 02:12:52 bank: voiced 2027-01-06 slot1p2 (Osman Gazi ve Bilecik Düğünü 2/2)

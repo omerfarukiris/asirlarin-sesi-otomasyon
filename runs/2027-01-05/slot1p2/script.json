@@ -1,0 +1,191 @@
+{
+ "title": "HAYDAR'IN CEVABI",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Kamus Kalesi'nin kapısından tek bir savaşçı çıkıyor. Yıl altı yüz yirmi sekiz. İslam ordusu surların önünde bekliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. A massive 7th century Arabian stone fortress on a dark rocky hill, its heavy wooden gate half open, one lone armored warrior walking out as a small dark silhouette, long shadow on the dusty ground. Deep crimson and burnt orange dawn sky, golden rim light, low wide camera angle, strong single focal point at the gate.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Burası Hayber, zengin bir vaha. Kalelerinin bir kısmı alındı, en güçlüsü Kamus günlerdir direniyor. Bu sabah sancak Hz. Ali'ye verildi.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. High wide view of a 7th century Arabian oasis, dense green date palm groves in a valley between black volcanic rocks, several small mud-brick and stone forts on the hills, the largest stone fortress towering on the highest rock. Crimson and amber morning light, thin smoke on the horizon, distant tents of a camp at the edge of the palms.",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kapıdan çıkan, kalenin en ünlü savaşçısı Merhab. Başında miğferi, elinde kılıcı var. Onu kim durduracak?",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. A tall powerful 7th century Arabian warrior seen from behind, face not visible, wearing a rounded iron helmet with a mail neck guard and a long chain mail coat, holding a straight sword pointed down, standing on dusty ground before a stone fortress wall. Crimson sky, golden light glinting on the iron helmet, medium shot from a low angle.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O devirde yiğitler, savaştan önce teke tek dövüşür. Merhab şiirle rakip istiyor: [defiant] “Hayber bilir ki, ben Merhab'ım!”",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Close view of a mailed arm raising a straight 7th century Arabian sword high against a burning crimson sky, the edge of an iron helmet in shadow below, blurred stone battlements with tiny distant silhouettes of watching defenders in the background. Golden light running along the blade, dramatic upward camera angle.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ali, elinde sancakla kalenin karşısında. Önce kaledekileri İslam'a çağırmakla görevli. Kapıdan gelen cevap ise bir dövüş çağrısı.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. A dignified 7th century Arabian man seen from behind, face not visible, wearing a simple earth-toned robe and a white turban, standing upright and calm, holding a tall wooden pole with a plain solid white cloth banner. Far ahead the dark stone fortress and its open gate. Crimson and gold sky, soft light around the banner, medium wide shot.",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ali öne çıkıyor. O da şiirle karşılık veriyor: [firm] “Annemin Haydar adını verdiği benim!” Haydar, aslan demek.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Close-up of a strong hand in a simple earth-toned sleeve firmly gripping the hilt of a straight 7th century Arabian sword at the waist, a round leather shield on the other arm, only the torso and hands in frame, no face visible. Warm golden light on the hilt, deep crimson blurred background with floating dust, quiet and determined atmosphere.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İki savaşçı birbirine yürüyor. Kale de ordu da bu ana bakıyor. [pause] Rivayete göre Hz. Ali'nin tek darbesi, dövüşü bitiriyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Very wide shot of two small distant figures as pure black silhouettes facing each other with raised swords on an open dusty plain, faces not visible, a huge low red sun behind them, long shadows stretching toward the viewer. The stone fortress on one side, a distant line of an army seen from behind on the other. Crimson and gold palette, epic scale.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Merhab yenildi. Kaledekiler, en güvendikleri savaşçıyı kaybetti. Kamus'un savunması çözülüyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. An empty rounded iron helmet and a straight sword lying on clean dusty ground in the foreground, golden light on the metal. In the blurred background the tall stone fortress walls with tiny distant silhouettes of defenders leaving the battlements. Crimson evening haze, low ground-level camera angle, solemn mood.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kale o gün alınıyor. Burçlarda şimdi İslam sancağı dalgalanıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. A plain solid white cloth banner on a tall wooden pole waving on top of a 7th century Arabian stone fortress tower, glowing in golden sunlight against a crimson and amber sky with drifting clouds. Far below, the green palm oasis and tiny figures seen from behind walking toward the open gate. Upward heroic camera angle.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kalan kaleler de teslim oluyor, halkla anlaşma yapılıyor. Topraklarında kalıyorlar, ürünün yarısını veriyorlar. Alınamayan kale, sancağı taşıyan Haydar'ın eliyle fethedildi. Haydar'ın aslan demek olduğunu biliyor muydun? Yorumlara yaz.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Peaceful evening in a 7th century Arabian oasis, date palms heavy with ripe fruit, woven baskets full of dates in the foreground, two farmers in long robes seen from behind working among the trees, faces not visible. The stone fortress calm on its hill in the distance with a small plain white banner. Soft gold and rose light, wide shot.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Günlerdir alınamayan kale, sancağın verildiği gün nasıl düştü?\n\n628 yılında Hayber kuşatmasında Kamus Kalesi'nin ünlü savaşçısı Merhab, teke tek dövüşe çağırdı. Sahîh-i Müslim'deki rivayete göre Hz. Ali (r.a.) ona “Annemin Haydar adını verdiği benim” diyerek karşılık verdi ve fetih onun eliyle gerçekleşti. Ardından kalan kaleler de teslim oldu; Hayber halkıyla, ürünün yarısı karşılığında topraklarında kalmaları üzerine anlaşma yapıldı.\n\n💬 Haydar'ın aslan demek olduğunu biliyor muydun? Yorumlara yaz.\n\nSeri: Hz. Ali ve Hayber — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#hzali #hayber #haydar #islamtarihi #sahabe #asrısaadet #tarih",
+ "sources": [
+  "Sahîh-i Müslim, Cihâd, Seleme b. Ekva' rivayeti (no. 1807): Merhab'ın “Hayber bilir ki, ben Merhab'ım” ve Hz. Ali'nin “Annemin Haydar adını verdiği benim” sözleri, düello ve fethin Hz. Ali'nin eliyle olması",
+  "Sahîh-i Buhârî, Megâzî, Hayber Gazvesi: sancağın Hz. Ali'ye verilmesi, önce İslam'a davet emri, ürünün yarısı karşılığında yapılan anlaşma",
+  "TDV İslâm Ansiklopedisi, “Hayber” maddesi",
+  "Not: İbn İshak'ın rivayetinde Merhab'ı öldüren kişi Muhammed b. Mesleme'dir; bu yüzden anlatımda “rivayete göre” denildi"
+ ],
+ "summary": "Ana soru: Günlerdir alınamayan kale, sancağın verildiği gün nasıl düştü? Sancağın Hz. Ali'ye verildiği gün Kamus'un ünlü savaşçısı Merhab kapıdan çıkar ve şiirle rakip ister. Hz. Ali “Annemin Haydar adını verdiği benim” diyerek karşısına çıkar ve rivayete göre dövüşü tek darbeyle bitirir. Kalenin savunması çözülür, Kamus aynı gün fethedilir; ardından kalan kaleler de teslim olur ve Hayber halkıyla ürünün yarısı karşılığında anlaşma yapılır. (Kale kapısının sökülmesi rivayeti zayıf olduğu için kullanılmadı.)",
+ "_factcheck": {
+  "changes": [
+   "7. sahne: Merhab'ı kimin öldürdüğü kaynaklarda tartışmalı (Sahîh-i Müslim'de Hz. Ali, İbn İshak rivayetinde Muhammed b. Mesleme); cümleye bir kez 'Rivayete göre' eklendi.",
+   "10. sahne: Hayber'in direnişi Kamus düşer düşmez bitmedi, kalan kaleler (Vatîh, Sülâlim) sonra teslim oldu; 'Kalan kaleler de teslim oluyor, halkla anlaşma yapılıyor' diye düzeltildi.",
+   "9. sahne: 170 kelime sınırını aşmamak için 'Günlerdir direnen Kamus'un burçlarında' ifadesi 'Burçlarda' olarak kısaltıldı.",
+   "8. sahne: Kelime sınırı için 'artık' çıkarıldı.",
+   "6. sahne: Hz. Ali'nin yakın planına 'no face visible' eklendi.",
+   "7. sahne resim tarifi: Hz. Ali'nin yüzü görünmesin diye 'pure black silhouettes' vurgusu eklendi.",
+   "Açıklama: Kalan kalelerin teslim olduğu bilgisi eklendi.",
+   "Kaynaklar: Merhab hakkındaki rivayet farkı ve şiirlerin kaynağı belirtildi.",
+   "Not: TDV ve sunnah.com sayfaları erişim engeli (403) nedeniyle açılamadı. 628 tarihi, kuşatmanın günlerce sürmesi, Merhab'ı Hz. Ali'nin yenmesi ve ürünün yarısı şartı diğer kaynaklarla karşılaştırıldı; şiirlerin Sahîh-i Müslim'deki tam metni sayfadan okunamadı."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_Khaybar",
+   "https://www.islamveihsan.com/hz-alinin-r-a-yahudi-merhabi-yenmesi.html/amp",
+   "https://www.islamveihsan.com/hayberin-fethi.html/amp",
+   "https://hadithunlocked.com/bayhaqi:18346"
+  ]
+ },
+ "_plan_key": "ali-hayber-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

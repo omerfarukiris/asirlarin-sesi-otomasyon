@@ -1,0 +1,205 @@
+{
+ "title": "SANCAĞI KİM ALACAK?",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "alinti",
+ "structure": "soru_kancasi",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "scenes": [
+  {
+   "narration": "[calm] Günlerdir hiçbir hücum bu kapıyı açamıyor. Hurmalıkların ortasında, kayalık bir tepede sağlam bir kale: Kamus.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A massive 7th century Arabian stone and mudbrick fortress on a rocky hill, its heavy closed wooden gate in the center, dense green date palm groves below, dust drifting in front of the walls, blazing desert noon light, golden sand and ochre palette, low angle looking up at the gate, strong clear silhouette against a pale hot sky",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push toward the closed fortress gate, palm leaves swaying in a hot breeze, thin dust drifting across the foreground, heat shimmer over the rocks, steady painted 2D look"
+  },
+  {
+   "narration": "Yıl altı yüz yirmi sekiz. Müslümanlar, Medine'nin kuzeyindeki Hayber vahasını kuşatmış.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.7
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "HAYBER YOLU",
+    "alt": "628",
+    "noktalar": [
+     {
+      "ad": "Medine",
+      "yil": "",
+      "lon": 39.61,
+      "lat": 24.47
+     },
+     {
+      "ad": "Hayber",
+      "yil": "628",
+      "lon": 39.29,
+      "lat": 25.7
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Vahadaki kaleler birer birer alınıyor. En güçlüsü Kamus direniyor. Kuşatma uzuyor, yiyecek azalıyor. Bu kapıyı kim açacak?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A 7th century Arabian army camp at the edge of a date palm oasis, simple goat hair tents, a nearly empty leather food sack and wooden bowls in the foreground, tired men in plain robes and turbans sitting on the sand, all seen from behind, face not visible, a distant fortress on a rocky hill, harsh noon sun, ochre and dusty green palette, wide shot",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir akşam Peygamber Efendimiz ordusuna bir haber veriyor. [firm] “Yarın sancağı, Allah'ı ve Resulü'nü seven, Allah'ın ve Resulü'nün de sevdiği birine vereceğim.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A plain white cloth banner on a tall wooden pole planted in the sand, standing alone on a quiet dune, a simple distant tent far behind it, date palms on the horizon, deep amber and rose sunset sky, long soft shadows, calm reverent mood, empty landscape, low angle on the banner",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O gece ordugâhta herkes aynı şeyi konuşuyor: Sancak kime verilecek? Hz. Ömer sonradan, “Komutanlığı yalnız o gün istedim,” diyecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Night in a 7th century Arabian desert camp, small groups of men in robes and turbans sitting around low campfires, all seen from behind, face not visible, dark goat hair tents, tall palm silhouettes, a wide starry deep blue sky, warm orange firelight on the sand, wide shot from slightly above",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.65
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sabah hepsi umutla toplanıyor. Peygamber Efendimiz ise orada olmayan birini soruyor. [softly] “Ali nerede?”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Early morning in a desert camp, a large crowd of men in plain robes and turbans standing together, all seen from behind, face not visible, looking toward a plain white banner on a pole in the distance, an open empty gap in the middle of the crowd, pale gold sunrise light, palm trees, fine haze, eye level wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ali, Peygamber Efendimizin amcasının oğlu ve damadı. Ama o sabah gözleri ağrıyor. Bir sahabe onu elinden tutup getiriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Close view of two men's hands clasped, one man in a sand colored robe gently leading another man in a dark green robe by the hand along a sandy path between tents, both seen from behind, face not visible, framed from the shoulders down, soft morning light, date palms in the background, ochre and olive palette, tender respectful mood",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz onun için dua ediyor. [pause] Gözlerindeki ağrı, hiç olmamış gibi geçiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A quiet desert oasis in the early morning, tall date palms around a small spring, clear rippling water in the foreground, fresh green reeds, soft even daylight over the sand, pale peach sky, empty peaceful landscape, hopeful serene mood, low angle across the water toward the palms",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Allah'ın ve Resulü'nün sevdiği o kişi, Hz. Ali'ymiş. Sancak artık onun elinde. Emir açık: Önce kaledekileri İslam'a davet edecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Close-up of a man's strong hand gripping the wooden pole of a plain white cloth banner, dark green sleeve, the white cloth flowing in the wind above, only the hand and forearm in frame, bright warm desert sky behind, golden morning light on the wood grain, soft blurred palm grove in the distance",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ali, sancakla Kamus'un kapısına yürüyor. O kapıdan karşısına kim çıkacak? Sen o gece orada olsan, sancağı ister miydin? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A lone man in a dark green robe and turban walking up a rocky path toward a huge closed wooden fortress gate, holding a tall plain white cloth banner, seen from behind at a distance, face not visible, a sheathed sword at his side, towering ochre stone walls ahead, blazing noon sun, long view with the small figure against the enormous gate, tense hopeful mood",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bütün ordu o sancağı bekledi, ama sorulan isim orada yoktu.\n\nHicretin 7. yılında (628) Müslümanlar, Medine'nin kuzeyindeki Hayber vahasını kuşattı. Peygamber Efendimiz (s.a.v.), sancağı Allah'ı ve Resulü'nü seven, Allah'ın ve Resulü'nün de sevdiği birine vereceğini söyledi. Ertesi gün sancak, gözleri ağrıyan Hz. Ali'ye (r.a.) verildi. Olay Buhârî ve Müslim'de geçer.\n\n💬 Sen o gece orada olsan, sancağı ister miydin? Yorumlara yaz.\n\nSeri: Hz. Ali ve Hayber — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzali #hayber #islamtarihi #sahabe #asrısaadet #siyer #asırlarınsesi",
+ "sources": [
+  "Buhârî, Megâzî (Hayber Gazvesi), 4210 ve Cihâd, 2942: sancak hadisi, “Ali nerede?” sorusu, gözlerinin iyileşmesi, önce İslam'a davet emri",
+  "Buhârî, Megâzî, 4196: Hayber kuşatmasında şiddetli açlık",
+  "Müslim, Fezâilü's-sahâbe, 2405 ve 2407 (Hz. Ali'nin faziletleri): sancak hadisi ve Hz. Ömer'in “Komutanlığı yalnız o gün istedim” sözü",
+  "Müslim, Cihâd, 1807 (Seleme b. Ekva' rivayeti): Hz. Ali'nin gözleri ağrırken Seleme tarafından yedilerek getirilmesi",
+  "TDV İslâm Ansiklopedisi, “Hayber” maddesi"
+ ],
+ "summary": "Ana soru: Alınamayan kalenin sancağı neden gözleri ağrıyan Hz. Ali'ye verildi? 628'de Hayber kuşatmasında kaleler birer birer alınır, en güçlüsü Kamus direnir ve ordunun yiyeceği azalır. Peygamber Efendimiz, sancağı Allah'ın ve Resulü'nün sevdiği birine vereceğini söyler. Sabah gözleri ağrıyan Hz. Ali elinden tutularak getirilir, duayla iyileşir; sözdeki kişi odur ve sancağı alır. Bölüm, Hz. Ali önce İslam'a davet emriyle Kamus'un kapısına yürürken ve kapıdan karşısına kimin çıkacağı sorusuyla biter.",
+ "_factcheck": {
+  "changes": [
+   "8. sahne image_prompt: Peygamber Efendimizin dua ettiği anda ışık huzmesi kutsal kişiyi temsil ediyor gibi anlaşılmasın diye güneş huzmeleri çıkarıldı; pınar ve hurmalık manzarası kaldı.",
+   "sources: hadis numaraları eklendi (Buhârî 4196, 4210; Müslim 1807, 2405, 2407).",
+   "Anlatım değiştirilmedi: tarih, yer, sancak hadisi, Hz. Ömer'in sözü, göz ağrısı ve davet emri kaynaklarla uyumlu; yaklaşık 169 kelime."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/hayber",
+   "https://sunnah.com/bukhari:4210",
+   "https://sunnah.com/bukhari:4196",
+   "https://dorar.net/h/5HH6p1s7",
+   "https://sunnah.com/muslim/44/52-54",
+   "https://surahquran.com/Hadith-125998.html",
+   "https://en.wikipedia.org/wiki/Battle_of_Khaybar"
+  ]
+ },
+ "_plan_key": "ali-hayber-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

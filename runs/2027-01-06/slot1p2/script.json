@@ -1,0 +1,208 @@
+{
+ "title": "DÜĞÜN GÜNÜ DÜŞEN KALE",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "teal_gece",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bilecik Kalesi, kapısını düşmanına kendi eliyle açıyor. Yıl, bin iki yüz doksan dokuz diye bilinir. Yüklü öküzler avluya giriyor.",
+   "image_prompt": "Wide low-angle view of a small Byzantine hilltop stone fortress in northwestern Anatolia, late 13th century, at teal blue twilight. The heavy wooden gate stands wide open with warm torchlight glowing from inside. A line of oxen loaded with large rolled felt bundles walks up the stone ramp into the gate, led by a few cloaked figures seen from behind, faces not visible. Two guards with spears stand aside at the gate, small and distant. Deep teal shadows, amber torch glow, thin mist on the hillside.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İçeride az nöbetçi var. Kalenin Bizanslı beyi, yani tekfur, adamlarının çoğuyla düğünde. Kimse şüphelenmiyor; Osman Gazi eşyasını her yıl buraya bırakıyor.",
+   "image_prompt": "High view from the top of a late 13th century Byzantine stone wall at teal twilight. One lone guard in a simple iron helmet and dark cloak leans on his spear, seen from behind, face not visible. The long wall walk beside him is empty. Far below in a meadow, small wedding tents and tiny warm lantern lights glow among trees. Dark teal hills, soft amber points of light, calm and quiet mood.",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Osman Gazi, sınırdaki küçük bir beyliğin başında. Kendisine tuzak kuran tekfurun düğününde, ama aklı kalede. Orayı kuşatmadan almak istiyor.",
+   "image_prompt": "An outdoor wedding feast in a meadow at dusk, northwestern Anatolia, late 13th century. In the foreground a Turkic frontier chieftain with a white wrapped turban over a tall red felt cap and a dark blue kaftan stands seen from behind, face not visible. Across a long low table with bread and copper bowls sits a Byzantine lord in a deep red cloak, half in shadow. Lanterns hang from tree branches. On a dark hill far behind them the silhouette of a stone fortress. Teal night colors with amber lantern light.",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.25
+    ],
+    [
+     0.7,
+     0.28
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Avluda yükler indiriliyor. Rivayete göre keçelerin içinden eşya değil, Osman Gazi'nin yiğitleri çıkıyor. Kadın kılığına giren yiğitler ise düğünde, onun yanında.",
+   "image_prompt": "Inside a torchlit stone fortress courtyard at night, late 13th century. Large felt bundles lie half unrolled on the cobblestones. Two Turkic warriors in felt caps and dark kaftans rise out of the unrolled felt with curved swords in their hands, seen from behind, faces not visible. A round shield rests on the ground beside them. An ox stands in the dark background. Warm amber light on steel, deep teal shadows.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle",
+    "embers"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yardıma gelecek asker uzakta, düğünde. Yiğitler surlara koşuyor, Bilecik içeriden ele geçiriliyor.",
+   "image_prompt": "Inside a Byzantine fortress courtyard at night, late 13th century. A group of Turkic warriors in felt caps, leather armor and dark kaftans run up a stone stairway toward the wall walk with swords and round shields, seen from behind, faces not visible. A few spears and an iron helmet lie abandoned on the steps. Torches burn on the walls, sparks drift in the air, a teal night sky with a crescent moon above the tower.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çayırda Osman Gazi atına binip uzaklaşıyor. Kaçıyor gibi görünüyor. Tekfur onu kaçırmak istemiyor, atlılarıyla peşine düşüyor.",
+   "image_prompt": "Wide side view of a moonlit valley road in northwestern Anatolia, late 13th century. In front a small group of Turkic riders with white turbans over red felt caps gallop away, seen from behind, faces not visible. Far behind them a larger group of Byzantine horsemen with spears and red cloaks chase through rising dust. Distant wedding lanterns glow small on the horizon. Teal moonlight, dark trees along the road, strong sense of speed.",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Oysa bu kaçış bir oyun. Anlatılana göre Osman Gazi'nin adamları yolda pusuda. [pause] Kaçan duruyor, geri dönüyor.",
+   "image_prompt": "View from behind dark rocks and pine trees above a narrow valley road at night, late 13th century Anatolia. Hidden Turkic warriors with bows and round shields crouch in the foreground, seen from behind, faces not visible. Below on the moonlit road one rider in a dark blue kaftan and white turban has turned his rearing horse around to face a distant cloud of dust. Cold teal moonlight, thin mist between the rocks, tense stillness.",
+   "motion": "rise",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Tekfur yakalanıp öldürülüyor. Tuzağı kuran, hem kalesini hem canını kaybediyor.",
+   "image_prompt": "Quiet aftermath on a valley road at the first hint of dawn, late 13th century. A deep red Byzantine cloak and an ornate iron helmet lie on the dusty ground beside a fallen sword. A riderless saddled horse stands with its head lowered a few steps behind. On the far hill the dark silhouette of a stone fortress with small torches burning on its walls. Teal shadows, a thin amber line of light on the horizon, dust settling.",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ardından komşu kale Yarhisar da alınıyor. Sınırdaki küçük beylik, kaleleri olan bir devlete dönüşmeye başlıyor.",
+   "image_prompt": "Panoramic dawn view over green hills of northwestern Anatolia, late 13th century. A second small stone fortress stands on a rocky hill. A long column of Turkic horsemen in felt caps and kaftans rides up the winding path toward its open gate, small and distant, seen from behind, faces not visible. Round felt nomad tents and grazing sheep in the valley below. Teal morning mist with soft golden light on the walls.",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Osman Gazi, Bilecik surlarından ovaya bakıyor. Bu surları yıkması gerekmedi. Kapıyı ona nöbetçiler açtı. Sence kaleyi alan kılıç mıydı, akıl mı? Yorumlara yaz.",
+   "image_prompt": "A Turkic frontier chieftain in a dark blue kaftan and a white wrapped turban over a tall red felt cap stands on top of an undamaged stone fortress wall at sunrise, seen from behind, face not visible. One hand rests on the stone battlement, a sheathed curved sword hangs at his side. Before him a vast misty plain with a winding river and distant blue hills. Late 13th century Anatolia, teal shadows giving way to warm golden light, calm and majestic.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Surları aşılması zor bir kale, bir düğün gününde kuşatma kurulmadan el değiştirdi.\n\nBilecik ve Yarhisar'ın alınışı geleneksel olarak 1299'a tarihlenir. Keçelere saklanan yiğitler, kılık değiştirenler, sahte kaçış ve pusu ise Osmanlı kroniklerine dayanan rivayetlerdir. Bu kaleler, küçük uç beyliğinin devlete dönüşmesinde önemli bir adım sayılır.\n\n💬 Sence kaleyi alan kılıç mıydı, akıl mı? Yorumlara yaz.\n\nSeri: Osman Gazi ve Bilecik Düğünü — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#osmangazi #bilecik #osmanlı #osmanlıtarihi #kuruluş #tarih #islamtarihi",
+ "sources": [
+  "Âşıkpaşazâde, Tevârîh-i Âl-i Osman (Bilecik ve Yarhisar'ın alınışı bahsi; rivayet)",
+  "Neşrî, Kitâb-ı Cihannümâ (Osman Gazi bahsi; rivayet)",
+  "TDV İslâm Ansiklopedisi, \"Osman I\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Bilecik\" maddesi",
+  "Hakan Erdem, \"Bizans ucunda düğün ve entrika mevsimi\", Karar (kroniklerdeki düğün anlatısının değerlendirmesi)"
+ ],
+ "summary": "Ana soru: Osman Gazi, surları aşılması zor bir kaleyi kuşatmadan nasıl aldı? Bilecik'in Bizanslı beyi (tekfur) adamlarının çoğuyla düğündeyken az sayıdaki nöbetçi, her yılki emanet kafilesini içeri alır. Rivayete göre keçelerin içinden Osman Gazi'nin yiğitleri çıkar ve kale içeriden ele geçirilir; kadın kılığına giren yiğitler ise düğünde Osman Gazi'nin yanındadır. Osman Gazi kaçıyormuş gibi yaparak tekfuru pusuya çeker; tekfur yakalanıp öldürülür. Ardından Yarhisar da alınır, sınırdaki küçük beylik devlete dönüşmeye başlar. Seri, Osman Gazi'nin Bilecik surlarından ovaya bakışıyla kapanır.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 4: Ulaşılabilen kaynak (Hakan Erdem'in kronik anlatısını aktaran yazısı) keçelerin içinde silah değil savaşçı olduğunu söylüyor; anlatım ve image_prompt buna göre düzeltildi.",
+   "Sahne 4: Kadın kılığına giren yiğitlerin kalede değil, Osman Gazi'yle düğün yerinde olduğu aktarılıyor; cümle düzeltildi, görselden yere atılmış örtüler çıkarıldı.",
+   "Sahne 8: Tekfurun 'çarpışmada' öldüğü bilgisi, kaynaktaki anlatıma göre 'yakalanıp öldürülüyor' yapıldı.",
+   "Açıklama ve özet aynı bilgilere göre düzeltildi; sources alanına Hakan Erdem'in yazısı eklendi.",
+   "Not: 1299 tarihi, tekfurların Osman Gazi'ye tuzağı ve Bilecik ile Yarhisar'ın baskınla alınışı TDV 'Bilecik' maddesinin arama özetiyle uyumlu; TDV sayfaları doğrudan açılamadı (403).",
+   "Not: Yoldaki pusu ulaşılan kaynaklarda açıkça doğrulanamadı (Osman Gazi'nin Kaldırık deresinde durduğu ve tekfurun orada yakalandığı geçiyor); 'Anlatılana göre' kaydıyla bırakıldı.",
+   "Not: Âşıkpaşazâde ve Neşrî'nin asıl metinlerine ulaşılamadı. 1. bölüm keçelere silah saklandığını söylüyorsa bu bölümle uyumu kontrol edilmeli."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/bilecik",
+   "https://www.karar.com/bizans-ucunda-dugun-ve-entrika-mevsimi-991121",
+   "https://belleten.gov.tr/tam-metin/2716/tur",
+   "https://kureansiklopedi.com/tr/detay/osman-i",
+   "https://www.karar.com/yazarlar/hakan-erdem/osmanin-hurucu-iii-7935"
+  ]
+ },
+ "_plan_key": "osman-gazi-bilecik-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
