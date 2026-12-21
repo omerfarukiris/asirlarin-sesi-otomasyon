@@ -1316,3 +1316,23 @@ Traceback (most recent call last):
     raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
 RuntimeError: image 1: QA üç kez reddetti
 
+2026-12-21 02:36:39 produce 2026-12-23 slot1p2: Hz. Bilal Kâbe'nin Üstünde 2/3
+2026-12-21 02:36:39 reusing existing script
+2026-12-21 02:37:03 yakın çekim 5 sahneden 5 tanesi kendi resmini aldı
+2026-12-21 03:26:16 resim (yerel FLUX) 2866 sn
+2026-12-21 03:26:28 image 1 QA fail: ["Arka planda kubbeli bir yapı var. 7. yüzyılın başında Medine'deki ilk mescidin kubbesi yoktu; tarihe aykırı ve tarifteki 'alçak kerpiç duvarlı, hurma kütüklü sade mescit' ile çelişiyor.", 'Duvarlardaki süslü metal fenerler dönemine göre fazla gösterişli; tarifte birkaç basit kandil isteniyor.', 'Sol taraftaki küçük uzak figürlerden birkaçı kameraya dönük gibi duruyor; yüz ayrıntısı seçilmiyor ama sınırda.']
+2026-12-21 04:14:33 resim (yerel FLUX) 2864 sn
+2026-12-21 04:14:44 image 1 QA fail: ["Mescit tarife ve döneme uymuyor: alçak kerpiç duvarlı, hurma kütüğü ve yaprak çatılı sade açık mescit yerine kubbeli, taş yapı, kiremit saçaklı bir cami çizilmiş. 7. yüzyıl başı Medine'sinde (Mescid-i Nebevi'nin ilk hâli) kubbe yoktu.", 'Kubbenin tepesinde hilal alem var; bu dönemde hilal simgesi kullanılmıyordu.']
+2026-12-21 05:03:07 resim (yerel FLUX) 2880 sn
+2026-12-21 05:03:16 image 1 QA fail: ['Sağ alt köşede okunur yazı/filigran benzeri metin var ("©T7. 12 HideAt2or" gibi).', 'Tarifle ve tarihle uyumsuz: erken dönem Mescid-i Nebevi alçak kerpiç duvarlı, hurma kütüğü ve yaprak çatılı sade bir yapıydı; görselde altın kubbeli, süslü, kemerli anıtsal bir cami var (anakronizm).', 'Avlu kapalı taş duvarlı bir meydan gibi; tarifteki hurma bahçeleri arasındaki açık mescit hissi zayıf.']
+2026-12-21 05:03:16 produce slot1p2 FAILED: image 1: QA üç kez reddetti
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1008, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 766, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 477, in make_images
+    raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
+RuntimeError: image 1: QA üç kez reddetti
+

@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[calm] Mescit hazır, ama çağrı yok. Medine'de, hurma ağaçlarının arasında yeni bir hayat başlıyor. Müslümanlar buraya Mekke'den hicret etmiş.",
-   "image_prompt": "Early 7th-century Medina at dusk, a humble open-air mosque with low mud-brick walls and a roof of palm trunks and palm fronds, a few oil lamps flickering, several men in simple robes arriving from different directions at scattered moments, all seen from behind and far away, faces not visible, no central figure, palm groves around, deep teal evening sky with warm amber lamplight, warm hand-painted 2D storybook illustration, wide establishing shot, no text, no letters",
+   "image_prompt": "Early 7th-century Medina at dusk, a humble open-air mosque with low mud-brick walls and a roof of palm trunks and palm fronds, a few oil lamps flickering, several men in long simple robes walking toward it from different directions, small and distant, seen from behind with faces turned away, palm groves all around, deep teal evening sky with warm amber lamplight, warm hand-painted 2D storybook illustration, wide establishing shot, clean image",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -33,9 +33,8 @@
   },
   {
    "narration": "Namaz vakti gelince herkes tahminle toplanıyor. Kimi erken geliyor, kimi geç kalıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "Afternoon in early Medina, a dusty path between low mud-brick houses and tall palm trees leading to a humble palm-roofed mosque, one man in a long robe hurrying along the path seen from behind, two others already sitting quietly inside the shaded mosque in the distance, long shadows on the sand, empty courtyard waiting, teal shadows and soft warm sunlight, warm hand-painted 2D storybook illustration, high side angle, clean image",
+   "motion": "drift",
    "focus": [
     0.3,
     0.65
@@ -49,7 +48,7 @@
   },
   {
    "narration": "Aralarında Bilal de var. Bir zamanlar Mekke'de köleydi, şimdi özgür. İnsanları namaza ne toplayacak?",
-   "image_prompt": "Night courtyard of a humble early mosque with palm-trunk pillars and a palm-frond roof, a circle of men in simple robes and turbans seated on mats and talking, all seen from behind, faces not visible, in the foreground a tall dark-skinned man in a plain white robe and white turban seen from behind, face not visible, a single oil lamp in the middle of the circle, a clay water jug and a rolled mat nearby, deep teal shadows with warm golden lamplight, warm hand-painted 2D storybook illustration, medium wide shot, no text",
+   "image_prompt": "Night courtyard of a humble early mosque with palm-trunk pillars and a palm-frond roof, a circle of men in simple robes and turbans seated on mats, all seen from behind with faces in deep shadow, in the foreground a tall dark-skinned man in a plain white robe and white turban seen from behind, his face turned away, a single oil lamp in the middle of the circle, a clay water jug and a rolled mat nearby, deep teal shadows with warm golden lamplight, warm hand-painted 2D storybook illustration, medium wide shot, clean image",
    "motion": "pan_right",
    "focus": [
     0.35,
@@ -69,9 +68,8 @@
   },
   {
    "narration": "Sahabe toplanıp konuşuyor. “Çan çalalım” diyen var. “Boru öttürelim” diyen var. Yüksekte ateş yakmayı önerenler de var. Karar çıkmıyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Close view of a woven palm mat inside a humble early mosque at night, a small brass bell, a curved animal horn trumpet and a bundle of dry firewood laid side by side on the mat as ideas being weighed, the hands and robed knees of seated men around them at the edges of the frame, an oil lamp casting warm golden light, palm-trunk pillar behind, deep teal shadows, warm hand-painted 2D storybook illustration, overhead close-up, clean image",
+   "motion": "pan_right",
    "focus": [
     0.55,
     0.6
@@ -90,7 +88,7 @@
   },
   {
    "narration": "O gece Abdullah bin Zeyd rüyasında elinde çan tutan bir adam görüyor. Çanı satın almak istiyor. Adam soruyor: [softly] “Sana bundan daha hayırlısını göstereyim mi?” Ve ezanın sözlerini okuyor.",
-   "image_prompt": "A modest mud-brick room in early Medina at night, a man in simple robes asleep on a woven mat, seen from behind, face not visible, pale moonlight streaming through a small window, a small brass hand bell resting on the floor near the mat, a soft dreamlike teal glow filling the room, a clay oil lamp gone dim, warm hand-painted 2D storybook illustration, quiet intimate composition, no text",
+   "image_prompt": "A modest mud-brick room in early Medina at night, a man in simple robes asleep on a woven mat, lying with his back to the viewer, face turned toward the wall, pale moonlight streaming through a small window, a small brass hand bell resting on the floor near the mat, a soft dreamlike teal glow filling the room, a clay oil lamp burning low, warm hand-painted 2D storybook illustration, quiet intimate composition, clean image",
    "motion": "drift",
    "focus": [
     0.5,
@@ -105,9 +103,8 @@
   },
   {
    "narration": "Sabah Abdullah, Peygamber Efendimiz'e (s.a.v.) koşup rüyasını anlatıyor. Cevap net: [firm] “Bu, inşallah hak bir rüyadır.”",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Early morning in Medina, a man in a simple robe hurrying along a narrow sandy lane toward the open wooden door of a humble mud-brick house beside the palm-roofed mosque, seen from behind, warm golden light spilling softly from the doorway, palm fronds overhead, fresh blue-teal morning sky, dew on the sand, warm hand-painted 2D storybook illustration, low angle from behind, the doorway as the bright focal point, clean image",
+   "motion": "drift",
    "focus": [
     0.62,
     0.72
@@ -121,7 +118,7 @@
   },
   {
    "narration": "Görevi kimin alacağı da belli oluyor. [firm] “Kalk, Bilal'e öğret. Onun sesi seninkinden daha gür.”",
-   "image_prompt": "Pre-dawn over early Medina, a tall dark-skinned man in a plain white robe and white turban standing on a high flat mud-brick rooftop, seen from behind, face not visible, hands raised near his ears, below him rows of low mud-brick houses, palm trees and the palm-roofed mosque, a faint pale line of dawn on the horizon, last stars fading in a deep teal sky, a few lamps glowing in windows, warm hand-painted 2D storybook illustration, wide shot from behind and slightly below, no text",
+   "image_prompt": "Pre-dawn inside the palm-roofed courtyard of the early Medina mosque, two men in simple robes standing side by side seen from behind, one in a plain robe gesturing as if reciting words, the other a tall dark-skinned man in a plain white robe and white turban listening attentively with his head slightly bowed, faces turned away, a single oil lamp on a palm-trunk pillar, deep teal sky between the fronds, warm golden lamplight, warm hand-painted 2D storybook illustration, medium shot, clean image",
    "motion": "rise",
    "focus": [
     0.5,
@@ -145,9 +142,8 @@
   },
   {
    "narration": "Bilal en yüksek damlardan birine çıkıyor. O gür ses Medine'nin üstüne yayılıyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Pre-dawn over early Medina, a tall dark-skinned man in a plain white robe and white turban standing on a high flat mud-brick rooftop, seen from behind, hands raised near his ears, below him rows of low mud-brick houses, palm trees and the palm-roofed mosque, a faint pale line of dawn on the horizon, last stars fading in a deep teal sky, a few lamps glowing in windows, warm hand-painted 2D storybook illustration, wide shot from behind and slightly below, clean image",
+   "motion": "pan_right",
    "focus": [
     0.5,
     0.3
@@ -161,9 +157,8 @@
   },
   {
    "narration": "Kızgın kumlarda inleyen köle, artık İslam'ın ilk müezzini. Peki bu ses Mekke'de de yükselecek mi? Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz. Devamı profilde.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Sunrise over early Medina seen from far above, a lone small figure in a white robe and white turban on a high mud-brick rooftop, tiny and seen from behind, men in robes coming out of their houses and walking along the lanes toward the palm-roofed mosque, endless palm groves and soft golden light spreading across the town, distant desert hills on the southern horizon, teal sky warming to gold, warm hand-painted 2D storybook illustration, high bird's-eye view, hopeful mood, clean image",
+   "motion": "push_in",
    "focus": [
     0.6,
     0.55
