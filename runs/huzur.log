@@ -1491,29 +1491,5 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 19:34:46 publish slot1: nothing approved
 2026-12-22 19:34:52 youtube 2026-12-12-1p2 -> https://youtube.com/shorts/rVmtWGAOma0
 2026-12-22 19:34:56 bekçi kuruldu: 2026-12-23 19:00
-2026-12-22 19:37:52 publish slot1: nothing approved
-2026-12-22 19:41:07 published 2026-12-22-1p2 -> https://www.instagram.com/reel/DhQe2EkKXfS/
-2026-12-22 19:41:11 bekçi bitti: 2026-12-22 19:00 (yayınlandı)
-2026-12-22 20:47:31 publish slot2: nothing approved
-2026-12-22 20:47:39 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-22 20:47:58 facebook 2026-12-22-1 -> 1494533866202732
-2026-12-22 20:48:15 facebook 2026-12-22-1p2 -> 1880440653298067
-2026-12-22 21:49:07 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-22 22:56:08 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-22 22:56:16 analytics: 39 videos
-2026-12-23 00:15:00 produce 2026-12-25 slot1: Tuğrul Bey ve Dandanakan 2/2
-2026-12-23 00:16:52 flow edit: Uzunluk: anlatım yaklaşık 190 kelimeydi, üst sınır 170. Hiçbir halka çıkarılmadan yaklaşık 165 kelimeye indirildi.; Yazı dili: 'hanedan', 'meşru sayılması', 'unvan', 'mesele ağır', 'yönünü çeviriyor' gibi ifadeler sohbet diline çevrildi.; 8. sahne: halifenin onayını anlatan cümle uzundu ve ders veri
-2026-12-23 00:19:00 yakın çekim 0 sahneden 0 tanesi kendi resmini aldı
-2026-12-23 00:19:24 image 3 QA fail: ['Gökyüzünde üç ayrı ay/güneş var (biri büyük, kraterli dolunay; ikisi küçük). Fiziksel olarak saçma, bilim kurgu havası veriyor ve tarihî sahneyi bozuyor.', 'Küçük sapma: tarifte tek başına otlayan bir at var, resimde uzakta bir atlı ve sağ kenarda yarım kesilmiş ikinci bir at görünüyor.']
-2026-12-23 00:19:42 image 4 QA fail: ['İsimsiz kalabalıkta yüz seçiliyor: sol üstte oturan sakallı, başı açık beyin yüzü (göz, burun, sakal) ışıkta görünüyor. Sağdaki iki yaşlı beyin yüzleri de kısmen seçiliyor.', 'Ön solda beyaz örtülü figür kadın gibi duruyor. Tarifte yalnızca kaftanlı ve kürk başlıklı erkek beyler var.']
-2026-12-23 00:20:00 image 5 QA fail: ["Elde dört değil beş ok var; anlatım açıkça 'dört ok' diyor.", "Halıda ikiye kırılmış tek ok yerine üç ok duruyor; 'ok kolayca kırılıyor' anlatımı görünmüyor.", 'Oklar bozuk çizilmiş: tüylerin ucundan ayrıca sivri uç çıkıyor, yerdeki okların da iki ucu sivri.', 'Demeti büken iki el yerine tek el var; oklar zorlanmıyor, yalnızca tutuluyor.', 'Sağda tarifte olmayan, gri örtülü bir figür var; yüzü yandan seçiliyor ve hikâyede karşılığı yok.']
-2026-12-23 00:20:15 image 5 QA fail: ['İki el birbirine kaynamış: parmaklar sol elden sağ ele kesintisiz uzanıyor, sol elin kendi parmakları ve başparmağı ayırt edilmiyor. Yakın planda ve odak noktasında olduğu için bozukluk belli oluyor.', "Halının üzerindeki ok kırık değil, tek parça duruyor. Anlatımdaki 'ok kolayca kırılıyor' ve tarifteki 'iki parça kırık ok' gösterilmemiş.", 'Okların yapısı bozuk: yerdeki okun tüyleri ve ucu aynı tarafta, yanında kopuk bir tüy var. Demetin üstünde dört oktan fazla tüylü uç görünüyor.']
-2026-12-23 00:20:23 image 5 QA fail: ["Ana öğe eksik: sıkıca tutulan dört okluk demet yok. Ellerde dağınık duran üç ok var ve eller okları bükmeye zorlanmıyor; anlatımdaki 'dört ok bir araya gelince kırılmıyor' anı anlaşılmıyor.", 'Okların yapısı bozuk: tüyler okun arka ucunda değil, sivri ucun hemen yanında. Sağdaki okta hiç tüy yok; oklar kalem ya da fırça gibi görünüyor.', "Halının üzerinde ikiye kırılmış tek ok yerine, iki ucu da sivri, kırılmamış iki ok duruyor; 'ok kolayca kırılıyor' anlatımıyla uyuşmuyor."]
-2026-12-23 00:20:23 image 5: QA üç kez reddetti, sahne 4. resmin yakın çekimi oldu
-2026-12-23 00:20:36 image 7 QA fail: ['Kırmızı kaftanlı Selçuklu beyinin elindeki asa haç biçiminde görünüyor; Müslüman bir Selçuklu beyi için uygunsuz ve yanıltıcı.', 'Kardeşlerin yol ayrımında ayrılması görünmüyor: iki atlı yan yana, aynı yolda ve aynı yöne gidiyor. Sahnenin ana öğesi eksik.', 'Her kardeşin peşinden giden Türkmen atlı grupları yok; yalnızca önde tek bir atlı var.']
-2026-12-23 00:20:58 image 8 QA fail: ["Sağ alt köşede, masanın ön yüzünde okunur imza/filigran benzeri bir yazı var ('alctiak' gibi); görselde yazı, logo veya filigran olmamalı.", "Tarifte arka planda sırtı dönük tek bir hükümdar isteniyordu; görselde iki tam figür ve sağ kenarda kesilmiş üçüncü bir figür var, Tuğrul Bey'in hangisi olduğu anlaşılmıyor (ikincil sorun)."]
-2026-12-23 00:21:08 image 8 QA fail: ['Arkadaki hükümdarın (Tuğrul Bey) başında boynuzlu miğfer var. 11. yüzyıl Selçuklu sultanına uymuyor, gülünç ve yanlış bir görüntü veriyor.', 'Sağ kenardaki koyu nesnenin üzerinde harfe benzeyen işaretler var.', 'Tarifteki yağ lambası, hokka ve kırmızı mum görünmüyor. Mum titremesi efektinin (0.75, 0.55) denk geldiği yerde ışık kaynağı yok.', 'Sağ kenarda gövdesi kesilmiş, ne olduğu anlaşılmayan mavi kumaşlı bir figür parçası var.']
-2026-12-23 00:23:03 kod sahnesi 9: harita 9.46 sn
-2026-12-23 00:23:23 canlı resim: 6 sahne, 0 kervan/gemi
-2026-12-23 00:43:35 otomatik onay: 2026-12-25-1
-2026-12-23 00:43:37 sent for approval: 2026-12-25-1
+2026-12-22 19:36:59 bekçi başladı: 2026-12-23 19:00
+2026-12-23 00:47:01 bekçi devretti: 2026-12-23 19:00
