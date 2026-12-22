@@ -649,5 +649,21 @@
   "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
   "music_start": 56.0,
   "media_id": "18107366246537513"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "1p2",
+  "series_id": "kilicarslan-miryokefalon",
+  "part": 2,
+  "title": "GEÇİTTE KIRILAN KOL",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "alinti",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 6.0,
+  "media_id": "18451121926181455"
  }
 ]

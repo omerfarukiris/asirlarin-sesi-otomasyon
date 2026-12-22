@@ -6338,7 +6338,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 90.2,
@@ -6390,7 +6390,10 @@
   "pending_container": {
    "id": "18091560200557701",
    "at": "2026-12-22T19:28:33.378676+03:00"
-  }
+  },
+  "media_id": "18451121926181455",
+  "permalink": "https://www.instagram.com/reel/DhQe2EkKXfS/",
+  "published_at": "2026-12-22T19:41:07.510506+03:00"
  },
  {
   "id": "2026-12-24-1",
