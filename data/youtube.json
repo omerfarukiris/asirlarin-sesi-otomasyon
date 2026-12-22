@@ -1,27 +1,26 @@
 {
- "2026-12-05-1": {
+ "m:18009529517794514": {
   "deneme": 1,
   "yukleniyor_at": null,
-  "seri": "alparslan-malazgirt",
-  "kuyruk_id": "2026-12-07-2p3",
-  "guncel": "2026-12-15T19:41:14.001945+03:00",
-  "video_id": "XmRhhfF60LQ",
-  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
+  "seri": "yavuz-hadim",
+  "kuyruk_id": "2026-12-09-1p2",
+  "guncel": "2026-12-17T18:22:33.300598+03:00",
+  "video_id": "amdzBn2StLg",
+  "url": "https://youtube.com/shorts/amdzBn2StLg",
   "hata": null,
-  "yuklendi_at": "2026-12-17T18:22:33.300472+03:00",
-  "muzik": "yt-pixabay-592449"
+  "yuklendi_at": "2026-12-16T18:29:24.055047+03:00",
+  "muzik": "yt-pixabay-532238"
  },
- "m:18085753823358076": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kosova-1389",
-  "kuyruk_id": "2026-12-15-1p2",
-  "guncel": "2026-12-21T18:42:45.178515+03:00",
-  "video_id": "NCSKuk81G6E",
-  "url": "https://youtube.com/shorts/NCSKuk81G6E",
-  "hata": null,
-  "yuklendi_at": "2026-12-21T18:42:45.178361+03:00",
-  "muzik": "yt-pixabay-592449"
+ "m:18122514764046980": {
+  "video_id": "qn91wdJf5lw",
+  "url": "https://youtube.com/shorts/qn91wdJf5lw",
+  "seri": "ukbe-okyanus",
+  "kuyruk_id": "2026-12-11-2",
+  "yuklendi_at": "2026-12-14T23:59:00+03:00",
+  "muzik": "yt-pixabay-397424",
+  "not_": "telifsiz yeniden yükleme",
+  "guncel": "2026-12-15T19:45:12.875257+03:00",
+  "deneme": 0
  },
  "m:18095700758235303": {
   "deneme": 1,
@@ -35,27 +34,29 @@
   "yuklendi_at": "2026-12-21T18:42:35.677506+03:00",
   "muzik": "yt-pixabay-592449"
  },
- "2026-12-07-2": {
+ "m:18160031215478129": {
   "deneme": 1,
   "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:30.552017+03:00",
-  "video_id": "aCZ0drC1V84",
-  "url": "https://youtube.com/shorts/aCZ0drC1V84",
+  "seri": "kanuni-zigetvar",
+  "kuyruk_id": "2026-12-10-2",
+  "guncel": "2026-12-19T18:57:39.899959+03:00",
+  "video_id": "jJZ7Z3MfW6c",
+  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
   "hata": null,
-  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
- },
- "m:18009529517794514": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "yavuz-hadim",
-  "kuyruk_id": "2026-12-09-1p2",
-  "guncel": "2026-12-17T18:22:33.300598+03:00",
-  "video_id": "amdzBn2StLg",
-  "url": "https://youtube.com/shorts/amdzBn2StLg",
-  "hata": null,
-  "yuklendi_at": "2026-12-16T18:29:24.055047+03:00",
+  "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
   "muzik": "yt-pixabay-532238"
+ },
+ "2026-12-05-1": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p3",
+  "guncel": "2026-12-15T19:41:14.001945+03:00",
+  "video_id": "XmRhhfF60LQ",
+  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
+  "hata": null,
+  "yuklendi_at": "2026-12-17T18:22:33.300472+03:00",
+  "muzik": "yt-pixabay-592449"
  },
  "m:18351415525281218": {
   "deneme": 1,
@@ -67,25 +68,6 @@
   "url": "https://youtube.com/shorts/DkufZtwiorE",
   "hata": null,
   "yuklendi_at": "2026-12-15T19:40:59.787743+03:00"
- },
- "m:18127683526948557": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
-  "hata": null,
-  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
- },
- "2026-12-11-1p2": {
-  "deneme": 3,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-15T15:04:01.085872+03:00",
-  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1p2', '--clobber']' returned non-zero exit status 1.",
-  "sonraki": "2026-12-15T15:34:01.085760+03:00"
  },
  "m:17955315834084386": {
   "deneme": 1,
@@ -99,87 +81,7 @@
   "yuklendi_at": "2026-12-18T20:18:39.531906+03:00",
   "muzik": "yt-pixabay-489145"
  },
- "2026-12-06-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "yavuz-hadim",
-  "kuyruk_id": "2026-12-09-1p2",
-  "guncel": "2026-12-17T18:22:33.300598+03:00",
-  "video_id": "amdzBn2StLg",
-  "url": "https://youtube.com/shorts/amdzBn2StLg",
-  "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
- },
- "m:18006538991806605": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "barbaros-preveze",
-  "kuyruk_id": "2026-12-12-2",
-  "guncel": "2026-12-20T18:38:28.711562+03:00",
-  "video_id": "1EUQJ-_cOe4",
-  "url": "https://youtube.com/shorts/1EUQJ-_cOe4",
-  "hata": null,
-  "yuklendi_at": "2026-12-20T18:38:28.711436+03:00",
-  "muzik": "yt-pixabay-397424"
- },
- "m:18134672009513331": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
-  "hata": null,
-  "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
-  "muzik": "yt-pixabay-532238"
- },
- "m:17979127230170414": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
-  "hata": null,
-  "yuklendi_at": "2026-12-17T18:22:33.300472+03:00",
-  "muzik": "yt-pixabay-592449"
- },
- "m:17912179644333817": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "alparslan-malazgirt",
-  "kuyruk_id": "2026-12-07-2p3",
-  "guncel": "2026-12-15T19:41:14.001945+03:00",
-  "video_id": "XmRhhfF60LQ",
-  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
-  "hata": null,
-  "yuklendi_at": "2026-12-15T19:41:14.001855+03:00"
- },
- "m:18160031215478129": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
-  "hata": null,
-  "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
-  "muzik": "yt-pixabay-532238"
- },
- "2026-12-11-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": false,
-  "guncel": "2026-12-12T13:38:48.409688+03:00",
-  "video_id": "RCT_kCStavk",
-  "url": "https://youtube.com/shorts/RCT_kCStavk",
-  "hata": null,
-  "yuklendi_at": "2026-12-12T13:38:48.409569+03:00"
- },
- "2026-12-07-1": {
+ "2026-12-07-2": {
   "deneme": 1,
   "yukleniyor_at": null,
   "eski": true,
@@ -187,7 +89,18 @@
   "video_id": "aCZ0drC1V84",
   "url": "https://youtube.com/shorts/aCZ0drC1V84",
   "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
+ },
+ "m:18127683526948557": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "kanuni-zigetvar",
+  "kuyruk_id": "2026-12-10-2",
+  "guncel": "2026-12-19T18:57:39.899959+03:00",
+  "video_id": "jJZ7Z3MfW6c",
+  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
+  "hata": null,
+  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
  },
  "m:18078871295775492": {
   "deneme": 1,
@@ -201,15 +114,102 @@
   "yuklendi_at": "2026-12-18T20:18:39.531906+03:00",
   "muzik": "yt-pixabay-489145"
  },
- "m:18122514764046980": {
-  "video_id": "qn91wdJf5lw",
-  "url": "https://youtube.com/shorts/qn91wdJf5lw",
-  "seri": "ukbe-okyanus",
-  "kuyruk_id": "2026-12-11-2",
-  "yuklendi_at": "2026-12-14T23:59:00+03:00",
-  "muzik": "yt-pixabay-397424",
-  "not_": "telifsiz yeniden yükleme",
-  "guncel": "2026-12-15T19:45:12.875257+03:00",
-  "deneme": 0
+ "m:17979127230170414": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "kanuni-zigetvar",
+  "kuyruk_id": "2026-12-10-2",
+  "guncel": "2026-12-19T18:57:39.899959+03:00",
+  "video_id": "jJZ7Z3MfW6c",
+  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
+  "hata": null,
+  "yuklendi_at": "2026-12-17T18:22:33.300472+03:00",
+  "muzik": "yt-pixabay-592449"
+ },
+ "2026-12-11-1p2": {
+  "deneme": 3,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-15T15:04:01.085872+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1p2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1p2', '--clobber']' returned non-zero exit status 1.",
+  "sonraki": "2026-12-15T15:34:01.085760+03:00"
+ },
+ "2026-12-06-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "yavuz-hadim",
+  "kuyruk_id": "2026-12-09-1p2",
+  "guncel": "2026-12-17T18:22:33.300598+03:00",
+  "video_id": "amdzBn2StLg",
+  "url": "https://youtube.com/shorts/amdzBn2StLg",
+  "hata": null,
+  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "2026-12-07-1": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:30.552017+03:00",
+  "video_id": "aCZ0drC1V84",
+  "url": "https://youtube.com/shorts/aCZ0drC1V84",
+  "hata": null,
+  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
+ },
+ "m:18085753823358076": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "kosova-1389",
+  "kuyruk_id": "2026-12-15-1p2",
+  "guncel": "2026-12-21T18:42:45.178515+03:00",
+  "video_id": "NCSKuk81G6E",
+  "url": "https://youtube.com/shorts/NCSKuk81G6E",
+  "hata": null,
+  "yuklendi_at": "2026-12-21T18:42:45.178361+03:00",
+  "muzik": "yt-pixabay-592449"
+ },
+ "2026-12-11-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": false,
+  "guncel": "2026-12-12T13:38:48.409688+03:00",
+  "video_id": "RCT_kCStavk",
+  "url": "https://youtube.com/shorts/RCT_kCStavk",
+  "hata": null,
+  "yuklendi_at": "2026-12-12T13:38:48.409569+03:00"
+ },
+ "m:17912179644333817": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "alparslan-malazgirt",
+  "kuyruk_id": "2026-12-07-2p3",
+  "guncel": "2026-12-15T19:41:14.001945+03:00",
+  "video_id": "XmRhhfF60LQ",
+  "url": "https://youtube.com/shorts/XmRhhfF60LQ",
+  "hata": null,
+  "yuklendi_at": "2026-12-15T19:41:14.001855+03:00"
+ },
+ "m:18134672009513331": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "kanuni-zigetvar",
+  "kuyruk_id": "2026-12-10-2",
+  "guncel": "2026-12-19T18:57:39.899959+03:00",
+  "video_id": "jJZ7Z3MfW6c",
+  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
+  "hata": null,
+  "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
+  "muzik": "yt-pixabay-532238"
+ },
+ "m:18006538991806605": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "barbaros-preveze",
+  "kuyruk_id": "2026-12-12-2",
+  "guncel": "2026-12-20T18:38:28.711562+03:00",
+  "video_id": "1EUQJ-_cOe4",
+  "url": "https://youtube.com/shorts/1EUQJ-_cOe4",
+  "hata": null,
+  "yuklendi_at": "2026-12-20T18:38:28.711436+03:00",
+  "muzik": "yt-pixabay-397424"
  }
 }
