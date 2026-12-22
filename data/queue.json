@@ -5691,7 +5691,7 @@
    ],
    "amb": "ates.mp3"
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 119.2,
@@ -5740,7 +5740,23 @@
    "at": "2026-12-20T12:47:58.864991+03:00",
    "sure": 119.2,
    "sonuc": "ok"
-  }
+  },
+  "ig_parcalar": [
+   {
+    "media_id": "18107366246537513",
+    "permalink": "https://www.instagram.com/reel/DhQcCLIK-mz/",
+    "timestamp": "2026-12-22T16:04:33+0000"
+   },
+   {
+    "media_id": "17881091952583258",
+    "permalink": "https://www.instagram.com/reel/DhQcXXZKUL6/",
+    "timestamp": "2026-12-22T16:07:26+0000"
+   }
+  ],
+  "publish_tries": 0,
+  "media_id": "18107366246537513",
+  "permalink": "https://www.instagram.com/reel/DhQcCLIK-mz/",
+  "published_at": "2026-12-22T19:07:32.237100+03:00"
  },
  {
   "id": "2026-12-22-1p2",
@@ -6368,7 +6384,9 @@
    "at": "2026-12-21T12:01:31.326570+03:00",
    "sure": 90.2,
    "sonuc": "ok"
-  }
+  },
+  "publish_tries": 1,
+  "retry_after": "2026-12-22T19:39:48.719115+03:00"
  },
  {
   "id": "2026-12-24-1",
