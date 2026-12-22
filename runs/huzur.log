@@ -1373,3 +1373,6 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 05:31:43 bekçi başladı: 2026-12-22 19:00
 2026-12-22 10:41:45 bekçi devretti: 2026-12-22 19:00
 2026-12-22 10:43:11 bekçi başladı: 2026-12-22 19:00
+2026-12-22 15:08:19 ig: story 18091517660557701: uploading 6 MB (tier 0)
+2026-12-22 15:08:57 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
+2026-12-22 15:09:12 ig: story 18091517729557701: uploading 4 MB (tier 1)
