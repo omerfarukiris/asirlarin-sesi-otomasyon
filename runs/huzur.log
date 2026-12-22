@@ -1477,3 +1477,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 19:24:16 ig: container 18091559672557701: uploading 3 MB (720p tier 2)
 2026-12-22 19:24:55 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-22 19:24:55 bekçi: 2026-12-22-1p2 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
+2026-12-22 19:24:57 publish slot1: nothing approved
