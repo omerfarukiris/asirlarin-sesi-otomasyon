@@ -1498,3 +1498,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 20:47:39 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
 2026-12-22 20:47:58 facebook 2026-12-22-1 -> 1494533866202732
 2026-12-22 20:48:15 facebook 2026-12-22-1p2 -> 1880440653298067
+2026-12-22 21:49:07 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
