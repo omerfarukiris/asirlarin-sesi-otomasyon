@@ -1,63 +1,141 @@
 {
- "title": "FATİH AYASOFYA'DA",
- "badge": "BÖLÜM 1/1",
- "hook_type": "duygusal_an",
- "structure": "kronolojik",
+ "title": "BİR ZAFERDEN DEVLETE",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "karar_ani",
+ "structure": "karar_ani",
  "palette": "altin_safak",
- "mood": "destan",
+ "mood": "umut",
  "scenes": [
   {
-   "narration": "[tense] Bin yıllık surların üstünde yeni bir sancak. Yirmi dokuz mayıs, bin dört yüz elli üç. Şafak daha yeni sökmüş.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn palette (amber, honey gold, soft rose, deep ochre shadows). Massive ancient Byzantine double land walls of Constantinople with crenellated towers at first light, smoke drifting from the moat, a plain red Ottoman banner with no text or symbols raised on top of a broken tower, tiny distant soldiers seen from behind climbing the rubble, rising sun glowing behind the city domes in the far background, wide low-angle shot, dramatic but dignified, no text, no letters, no faces visible.",
+   "narration": "[calm] Yeni sultanın bir başkenti bile yok. Bin kırk yılının mayısı, Horasan. Güneş, kaçan Gazneli ordusunun çadırları üstüne doğuyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. A lone 11th century Seljuk Turkmen leader in a long dark blue caftan and fur-trimmed cap stands on a low sand ridge, seen from behind, looking over a vast abandoned Ghaznavid army camp in the Khorasan desert. Dozens of empty plain cream and crimson tents with bare wooden poles, some collapsed, scattered saddles and wooden chests in the foreground. Huge golden sunrise, soft peach and amber sky, long shadows, low wide angle.",
    "motion": "push_in",
-   "focus": [
-    0.55,
-    0.3
-   ],
-   "fx": [
-    "embers",
-    "mist"
-   ],
-   "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle camera push toward the walls, the red banner waving softly in the dawn wind, thin smoke and mist drifting along the moat, warm sunlight slowly brightening; no new people, no faces, no text, no dialogue, no music."
-  },
-  {
-   "narration": "İstanbul bin yıldır bir imparatorluğun başkenti. Elli üç gündür kuşatma altında. Bu şafakta son hücum başarıyor, surlar aşılıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.25
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Ordunun başında yirmi bir yaşında bir sultan var. Sultan İkinci Mehmed. Öğleden sonra atıyla Topkapı'dan şehre giriyor. Yanında vezirleri ve âlimler yürüyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon palette (amber, honey gold, deep ochre). A young Ottoman sultan in a white turban and rich kaftan riding a white horse through a great arched stone gate of the city walls, seen from behind, face not visible; behind him a small group of viziers and scholars in turbans and robes walking, all seen from behind; dust glowing in slanted sunlight, broken stones by the gate, the city's rooftops and a distant great dome ahead, medium-wide shot, no text, no letters on banners.",
-   "motion": "pan_right",
    "focus": [
     0.5,
     0.55
    ],
    "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "başkenti"
+   ],
+   "headline": "1040 | BAŞKENTSİZ SULTAN",
+   "accent": "gold"
+  },
+  {
+   "narration": "Türkmen atlıları ganimeti topluyor. Dün koca bir orduyu yendiler. Ama Gazneliler hâlâ güçlü, geri dönebilirler.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. 11th century Turkmen horsemen in felt caps and long quilted caftans, seen from behind at a distance, leading horses and loaded camels between abandoned plain cream and crimson Ghaznavid royal tents. In the foreground, open wooden chests with folded silk, bronze vessels and slightly curved sabers lying on the sand. Golden morning light, dusty amber air, distant empty desert horizon, eye-level angle.",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
     "dust"
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "ganimeti"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Herkes aynı şeyi merak ediyor. Bu kadar emek verdiği şehre genç sultan ne yapacak? Sultan önce tek bir yere gidiyor.",
-   "reuse": 3,
+   "narration": "Tuğrul Bey savaş meydanında sultan ilan edildi. Göçebe bir bey, bu zaferi nasıl devlete çevirecek?",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Close view from behind of an 11th century Seljuk ruler in a long deep blue caftan with gold trim and a fur-trimmed cap, his head turned toward the horizon, resting one hand on a simple carved wooden throne standing on a worn red carpet in the open desert. Beyond the throne, an endless empty steppe under a glowing golden sky, a single grazing horse far away. Quiet, solitary mood, low angle.",
+   "motion": "rise",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "devlete"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Beyler büyük mecliste, kurultayda toplanıyor. Bu toprakları kim, nasıl yönetecek? Aile bölünürse zafer de elden gider.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. High overhead view inside a large round felt tent, 11th century Seljuk Turkmen chiefs, all men in long caftans and fur-trimmed caps, sitting in a circle on patterned red carpets, seen from above and behind, heads bowed in shadow. A shaft of golden daylight falls from the round roof opening onto the empty center of the carpet. Wooden lattice walls, hanging sabers, copper bowls. Warm amber and deep blue tones.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "kurultayda"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Rivayete göre Tuğrul Bey kardeşine bir ok veriyor. Ok kolayca kırılıyor. [pause] Dört ok bir araya gelince kırılmıyor.",
    "image_prompt": "",
    "motion": "close_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "Dört",
+    "ok"
+   ],
+   "headline": "DÖRT OK | KIRILMIYOR",
+   "accent": "gold"
+  },
+  {
+   "narration": "Beyler anlıyor: Tek kalan kırılır. Ülke aile içinde paylaştırılıyor. Herkesin bölgesi ayrı, sultanı tek.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Three 11th century Seljuk lords in long blue, crimson and ochre caftans and fur-trimmed caps standing shoulder to shoulder outside a great round felt tent, seen from behind, looking at a wide landscape that opens into green valleys on one side and golden desert on the other. Saddled horses with simple leather harness waiting beside them. Bright morning light, hopeful golden sky, wide angle.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "paylaştırılıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Kardeşi Çağrı Bey doğuda, Horasan'da kalıyor. Gazneliler dönerse karşılarında onu bulacak. Tuğrul Bey ise batıya yöneliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. High bird's-eye view of two 11th century Seljuk brothers on horseback parting ways at a fork in a desert road, seen from behind. One in a long crimson caftan rides toward the rising sun and distant mudbrick fortress walls, the other in a long deep blue caftan rides toward far blue mountains. Small groups of Turkmen riders in felt caps, bows and quivers at their belts, follow each of them. Golden sunrise light, long shadows.",
+   "motion": "pan_left",
    "focus": [
     0.5,
     0.45
@@ -67,164 +145,127 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "batıya"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Yıkık sokaklardan geçiyor. Karşısında dev bir kubbe yükseliyor. Ayasofya. Sultan kapının önünde atından iniyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden late-afternoon palette (amber, honey gold, soft rose). The Byzantine church Hagia Sophia in 1453 with its plain massive dome and buttresses, no minarets, no mosques anywhere; in front of its great bronze doors a young Ottoman sultan in white turban has just dismounted beside his white horse, seen from behind, face not visible, one hand reaching down toward the earth; quiet empty square with scattered stones, a few turbaned attendants far behind, low sun casting long shadows, wide shot looking up at the dome, no text, no letters.",
-   "motion": "rise",
+   "narration": "Şimdi sultanlığının tanınması gerek. Bunun yolu Bağdat'taki Abbasi halifesinden geçiyor. Tuğrul Bey halifeye bir mektup yazdırıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. Close view over the shoulder of an 11th century Persian scribe, a man in a long cream robe and turban, seen from behind, holding a reed pen above a clean, empty sheet of cream parchment on a low wooden desk. Inkwell, red wax, a leather letter tube and a small glowing oil lamp beside it. In the background, a standing ruler in a deep blue caftan, his back turned, in soft shadow. Warm golden felt tent interior.",
+   "motion": "push_in",
    "focus": [
     0.5,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Rivayete göre yerden bir avuç toprak alıyor. Toprağı tevazuyla sarığının üstüne serpiyor. Sonra ağır adımlarla içeri giriyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.48,
-    0.7
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "İçeride bir asker yerdeki mermeri kırmaya çalışıyor. Sultan bunu görüyor. Ve onu hemen durduruyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden palette (amber, honey gold, warm marble whites). Vast interior of Hagia Sophia in 1453 under its enormous dome, beams of golden light falling through the ring of dome windows onto colored marble floor, no Islamic or Christian text visible; in the foreground a soldier seen from behind raising a hammer over a marble floor slab, and a young sultan in white turban and kaftan stepping forward with his raised hand, seen from behind, face not visible; huge columns, hanging oil lamps, dust floating in the light, wide shot, no text, no letters.",
-   "motion": "drift",
-   "focus": [
-    0.45,
-    0.6
-   ],
-   "fx": [
-    "dust",
-    "candle"
-   ],
-   "lights": [
-    [
-     0.2,
-     0.35
-    ],
-    [
-     0.8,
-     0.35
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Kaynaklara göre sultanın emri açık. Ganimet askerin olabilir. Binalar ise artık sultanındır, onlara dokunulmayacak.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.42,
-    0.62
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Sonra kubbenin altında ezan okunmasını emrediyor. Dokuz asırlık bina camiye dönüyor. Üç gün sonra burada ilk cuma namazı kılınıyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.5,
-    0.18
+    0.65
    ],
    "fx": [
     "candle"
    ],
    "lights": [
     [
-     0.2,
-     0.35
-    ],
-    [
-     0.8,
-     0.35
+     0.75,
+     0.55
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "mektup"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
-   "narration": "Şehirde kalan halka aman veriliyor. Sultan, şehrin yeniden yerleşmesini emrediyor.",
-   "reuse": 5,
+   "narration": "Ona bağlılığını bildiriyor. Adaletle hükmettiğini anlatıyor. Sultan olarak tanınmak istiyor. Ve mektup Bağdat yoluna çıkıyor.",
+   "reuse": 8,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
     0.5,
-    0.3
+    0.65
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "HALİFEYE MEKTUP",
+    "alt": "Horasan'dan Bağdat'a",
+    "noktalar": [
+     {
+      "ad": "Merv",
+      "yil": "1040",
+      "lon": 62.19,
+      "lat": 37.66
+     },
+     {
+      "ad": "Bağdat",
+      "yil": "",
+      "lon": 44.36,
+      "lat": 33.31
+     }
+    ]
+   },
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
+  },
+  {
+   "narration": "Tuğrul Bey'in gözü artık batıda. Zaferi kılıç getirdi. [pause] Devleti ise birlik, paylaşılan görev ve adalet kurdu. [calm] Sence bir devleti asıl ne kurar? Yorumlara yaz.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, vertical composition. An 11th century Seljuk ruler in a long deep blue caftan and fur-trimmed cap sits on a white horse at the edge of a high cliff, seen from behind in near silhouette, gazing toward a far western horizon. Far below, a tiny lone messenger rider follows a winding road across a golden plain toward distant blue mountains. Vast glowing sky with soft amber clouds, hopeful epic mood, wide angle.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
    ],
    "fx": [
     "mist"
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Genç sultan şehri yıkmaya değil, başkent yapmaya gelmişti. [pause] O günden sonra adı Fatih oldu. [calm] Sen o gün Ayasofya'da olsan ne hissederdin? Yorumlara yaz.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.62,
-    0.3
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "birlik"
    ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
+   "headline": "DEVLETİ | BİRLİK KURDU",
+   "accent": "gold"
   }
  ],
- "caption": "Elli üç gün kuşattığı şehre giren 21 yaşındaki sultan ilk iş olarak ne yaptı?\n\n29 Mayıs 1453'te surlar aşıldı. Sultan II. Mehmed aynı gün Topkapı'dan şehre girip Ayasofya'ya gitti ve kaynaklara göre mermeri kıran bir askeri durdurdu. Ayasofya camiye çevrildi, ilk cuma namazı 1 Haziran'da kılındı; rivayete göre sultan tevazuyla sarığına toprak serpti.\n\n💬 Sen o gün Ayasofya'da olsan ne hissederdin? Yorumlara yaz.\n\nSeri: Fatih'in İstanbul'a Girdiği Gün — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#Fatih #İstanbulunFethi #Ayasofya #FatihSultanMehmed #Osmanlı #İslamTarihi #1453",
+ "caption": "Savaşı kazandılar, ama ellerinde ne bir başkent ne de tanınmış bir unvan vardı.\n\n1040'taki Dandanakan zaferinden sonra Selçuklu beyleri kurultayda toplandı ve ülkeyi aile içinde paylaştırdı. Çağrı Bey doğuda, Horasan'da kaldı; Tuğrul Bey batıya yöneldi. Abbasi halifesine bir mektup gönderilerek bağlılık bildirildi ve yeni devletin tanınması istendi. Ok hikâyesi rivayettir.\n\n💬 Sence bir devleti asıl ne kurar? Yorumlara yaz.\n\nSeri: Tuğrul Bey ve Dandanakan — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TuğrulBey #ÇağrıBey #Dandanakan #Selçuklu #TürkTarihi #İslamTarihi #AsırlarınSesi",
  "sources": [
-  "Dukas, Historia Turcobyzantina (Ayasofya'da mermeri kıran askerin durdurulması, 'ganimet sizin, binalar benim' sözü, ezan ve namaz)",
-  "Tursun Bey, Târîh-i Ebü'l-Feth (sultanın şehre ve Ayasofya'ya girişi)",
-  "Kritovulos, Tarih-i Sultan Mehmed Han-ı Sânî (şehrin yeniden iskânı, halka aman)",
-  "TDV İslâm Ansiklopedisi, 'Ayasofya Camii' ve 'Mehmed II (Fâtih)' maddeleri (Halil İnalcık, Semavi Eyice)",
-  "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar"
+  "Râvendî, Râhatü's-sudûr (kurultay, ok rivayeti, halifeye mektup)",
+  "TDV İslâm Ansiklopedisi, \"Dandanakan Savaşı\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Tuğrul Bey\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Çağrı Bey\" maddesi",
+  "Belleten, \"Yeni Paraların Işığında Kuruluş Devri Selçuklularında Hâkimiyet Münasebetleri Hakkında Bazı Düşünceler\" (kurultay, ülkenin paylaşımı)"
  ],
- "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı? 29 Mayıs 1453 şafağında surlar aşılıyor. 21 yaşındaki II. Mehmed öğleden sonra vezirleri ve âlimlerle Topkapı'dan şehre giriyor ve doğruca Ayasofya'ya gidiyor. Rivayete göre sarığına toprak serpiyor. İçeride mermeri kıran askeri durdurup ganimetin askerin, binaların ise sultanın olduğunu söylüyor, ezan okutuyor; üç gün sonra ilk cuma namazı kılınıyor. Şehirde kalan halka aman veriyor ve şehrin yeniden yerleşmesini emrediyor. Şehri yıkmaya değil, başkent yapmaya gelmişti; adı Fatih oldu.",
+ "summary": "Ana soru: Savaşı kazanan göçebe beyler, bir zaferi nasıl bir devlete çevirdi? Dandanakan'dan sonra Selçuklu beyleri kurultayda toplandı. Rivayete göre Tuğrul Bey, tek okun kırıldığını, dört okun bir arada kırılmadığını göstererek birliğin önemini anlattı. Ülke aile içinde paylaştırıldı: Çağrı Bey Horasan'da Gaznelilere karşı kaldı, Tuğrul Bey batıya yöneldi. Tuğrul Bey, Bağdat'taki Abbasi halifesine bağlılığını bildiren, adaletle hükmettiğini anlatan ve tanınma isteyen bir mektup gönderdi. Cevap: zaferi kılıç getirdi, devleti birlik, paylaşılan görev ve adalet kurdu. Mektuptan doğrudan alıntı yapılmadı. Savaş, sultan ilanı, kurultay, paylaşım ve bağlılık mektubu web'de doğrulandı; ok rivayeti yalnızca popüler kaynaklarda bulundu, mektubun adaletle ilgili kısmı ve Merv'den gönderildiği web'de teyit edilemedi.",
  "_factcheck": {
   "changes": [
-   "7. sahneden sonraki sahne: Dukas'a göre sultan binaların şehrin değil kendisinin olduğunu söylüyor; 'Binalar ise artık şehrindir' cümlesi 'Binalar ise artık sultanındır' yapıldı.",
-   "10. sahne: Ayasofya'ya sığınanlara can güvenliği verildiği kesin değil, kaynaklarda o kişilerin esir alındığı da geçiyor. Cümle doğrulanmış bilgiye çevrildi: şehirde kalan halka aman veriliyor, şehrin yeniden yerleşmesi emrediliyor.",
-   "Özet (summary) bu iki düzeltmeye göre güncellendi.",
-   "Kontrol edildi, doğru: 29 Mayıs 1453; kuşatma 53 gün (6 Nisan–29 Mayıs); II. Mehmed 21 yaşında (doğumu 30 Mart 1432); öğleden sonra Topkapı'dan (St. Romanos) giriş; Ayasofya yaklaşık 916 yıllık (537), yani 'dokuz asırlık'; ilk cuma namazı 1 Haziran 1453, üç gün sonra; Dukas'ta mermeri kıran askerin durdurulması ve ezan okutulması geçiyor; sarığa toprak serpme 'rivayete göre' olarak doğru verilmiş.",
-   "Teknik kontrol: yaklaşık 195 kelime ve 11 sahne (tek bölüm sınırında), 4 yeni resim, reuse sahneleri hep önceki sahneyi gösteriyor ve close_* hareketli, veo yalnız 1. sahnede, başlık 17 karakter, 'rivayete göre' tek kez geçiyor, kutsal kişi kuralına aykırı bir şey yok."
+   "Sahne 9 haritası: Merv'in koordinatı bugünkü Merı (Mary) şehrini gösteriyordu; tarihî Merv'e çekildi (lon 61.83 → 62.19).",
+   "Sahne 9: 'Adaletle hükmedeceğine söz veriyor' → 'Adaletle hükmettiğini anlatıyor'. Mektupta gelecek için söz verildiği doğrulanamadı.",
+   "Sahne 10: Aynı sebeple 'adalet sözü' → 'adalet'.",
+   "Özet, bu düzeltmelere ve kontrolün gerçek sonucuna göre güncellendi.",
+   "NOT (doğrulandı): 23 Mayıs 1040 tarihi, savaşın son gününde sultan ilanı, ganimet, kurultay, ülkenin hanedan içinde paylaşılması, Çağrı Bey'in Merv merkezli Horasan'da kalması ve halifeye bağlılık mektubu.",
+   "NOT (kısmen doğrulandı): Ok hikâyesi yalnızca popüler kaynaklarda bulundu, Râvendî'nin metni açılamadı; 'rivayete göre' ifadesi korundu. Mektubun Merv'den gönderildiği kaynakta açıkça görülmedi; kurultayın Merv'de toplanmasına dayanıyor. Mektubun adaletle ilgili kısmı da web'de teyit edilemedi."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/ayasofya-camii",
-   "https://islamansiklopedisi.org.tr/mehmed-ii",
-   "https://islamansiklopedisi.org.tr/istanbul--fetih",
-   "https://www.britannica.com/event/Fall-of-Constantinople-1453",
-   "https://www.britannica.com/biography/Mehmed-II-Ottoman-sultan"
+   "https://kureansiklopedi.com/tr/detay/dandanakan-savasi",
+   "https://kureansiklopedi.com/tr/detay/tugrul-bey",
+   "https://kureansiklopedi.com/tr/detay/cagri-bey",
+   "https://belleten.gov.tr/eng/full-text/2605/tur",
+   "https://www.islamveihsan.com/tugrul-bey-kimdir.html",
+   "https://tr.wikipedia.org/wiki/Dandanakan_Muharebesi"
   ]
  },
- "_plan_key": "fatih-istanbula-giris-1",
+ "_plan_key": "tugrul-dandanakan-2",
  "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }

@@ -6869,5 +6869,162 @@
    "sure": 82.7,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-25-1",
+  "date": "2026-12-25",
+  "slot": "1",
+  "publish_at": "2026-12-25 19:00",
+  "slot_label": "25.12 19:00",
+  "title": "Tuğrul Bey ve Dandanakan 2/2",
+  "series_id": "tugrul-dandanakan",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-25/slot1/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nSavaşı kazandılar, ama ellerinde ne bir başkent ne de tanınmış bir unvan vardı.\n\n1040'taki Dandanakan zaferinden sonra Selçuklu beyleri kurultayda toplandı ve ülkeyi aile içinde paylaştırdı. Çağrı Bey doğuda, Horasan'da kaldı; Tuğrul Bey batıya yöneldi. Abbasi halifesine bir mektup gönderilerek bağlılık bildirildi ve yeni devletin tanınması istendi. Ok hikâyesi rivayettir.\n\n💬 Sence bir devleti asıl ne kurar? Yorumlara yaz.\n\nSeri: Tuğrul Bey ve Dandanakan — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TuğrulBey #ÇağrıBey #Dandanakan #Selçuklu #TürkTarihi #İslamTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "2536578916631704",
+   "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "keman",
+     "ud",
+     "bendir"
+    ],
+    "neden": "Baştan sona doğu/Türk makam tınılarına sahip keman melodisi, ud ve ritimde bendir eşliğinde geleneksel ve tasavvufi bir hava sunmaktadır. İslam tarihi içerikleri için oldukça uygundur."
+   },
+   "start": 107.1,
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 81.06
+    }
+   ],
+   "amb": "ates.mp3",
+   "sahne": [
+    {
+     "f": "ruzgar.mp3",
+     "t": 0.0,
+     "d": 9.57,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 9.57,
+     "d": 8.88,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 9.57,
+     "d": 8.88,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 18.45,
+     "d": 6.66,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 42.19,
+     "d": 8.17,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 50.36,
+     "d": 8.66,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 50.36,
+     "d": 8.66,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 75.7,
+     "d": 12.0,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 89.7,
+   "lufs": -14.1,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-25",
+   "slot": "1",
+   "series_id": "tugrul-dandanakan",
+   "series_title": "Tuğrul Bey ve Dandanakan",
+   "part": 2,
+   "parts": 2,
+   "topic": "Dandanakan zaferinden sonra, Merv yakınındaki Selçuklu ordugâhı: Tuğrul ve Çağrı Bey yeni devleti nasıl kurdu ve Bağdat'taki halifeye ne yazdı?",
+   "ana_soru": "Savaşı kazanan göçebe beyler, bir zaferi nasıl bir devlete çevirdi?",
+   "baglam": "Mayıs 1040'ta Horasan'da, Dandanakan çölünde Gazneli ordusu dağılmış, Sultan Mesud kaçmıştır. Sultan ilan edilen Tuğrul Bey'in elinde ne bir başkent ne de tanınmış bir unvan vardır. Gazneliler hâlâ güçlüdür. Yeni beylerin, devlet olduklarını bütün İslam dünyasına kabul ettirmeleri gerekir.",
+   "beats": "1) Zaferin ertesi günü ordugâh: ganimet toplanır, beyler kurultayda bir araya gelir; soru şudur: bu topraklar nasıl yönetilecek? 2) Karar: ülke kardeşler ve akrabalar arasında paylaştırılır; Çağrı Bey doğuda, Horasan'da kalıp Gaznelilere karşı durur, Tuğrul Bey batıya yönelir. 3) Tuğrul Bey Abbasi halifesine bir mektup gönderir; adalet ve itaat sözü verir, tanınmayı ister. 4) Sonuç: Selçuklu, bir göçebe birliği olmaktan çıkıp devlet olarak yola çıkar; Tuğrul'un yüzü artık batıya, Bağdat'a dönüktür.",
+   "kesin_rivayet": "Kesin: 1040 Dandanakan zaferi, kurultay ve toprakların doğu-batı diye paylaşılması (Çağrı doğuda, Tuğrul batıda), halifeye mektup/fetihname gönderilmesi. Rivayet ya da ayrıntısı tartışmalı: kurultaydaki konuşmalar, mektubun tam metni, ok-yay sembolleri. Mektuptan doğrudan alıntı yapılmaz, içeriği dolaylı anlatılır. Ordu sayıları verilmez.",
+   "quote": "",
+   "question": "Bir savaşı kazanmak yetiyor mu, yoksa bir devleti asıl ne kurar?",
+   "baslangic_ani": "Zaferin ertesi sabahı, Dandanakan'daki boş Gazneli ordugâhı.",
+   "bitis_ani": "Mektup Bağdat yoluna çıkar, Tuğrul batıya bakar; serinin sonu.",
+   "category": "fetih",
+   "era": "Selçuklu",
+   "hook_type": "karar_ani",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "umut"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "karar_ani",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
+   "mood": "umut",
+   "title": "BİR ZAFERDEN DEVLETE",
+   "summary": "Ana soru: Savaşı kazanan göçebe beyler, bir zaferi nasıl bir devlete çevirdi? Dandanakan'dan sonra Selçuklu beyleri kurultayda toplandı. Rivayete göre Tuğrul Bey, tek okun kırıldığını, dört okun bir arada kırılmadığını göstererek birliğin önemini anlattı. Ülke aile içinde paylaştırıldı: Çağrı Bey Horasan'da Gaznelilere karşı kaldı, Tuğrul Bey batıya yöneldi. Tuğrul Bey, Bağdat'taki Abbasi halifesine bağlılığını bildiren, adaletle hükmettiğini anlatan ve tanınma isteyen bir mektup gönderdi. Cevap: zaferi kılıç getirdi, devleti birlik, paylaşılan görev ve adalet kurdu. Mektuptan doğrudan alıntı yapılmadı. Savaş, sultan ilanı, kurultay, paylaşım ve bağlılık mektubu web'de doğrulandı; ok rivayeti yalnızca popüler kaynaklarda bulundu, mektubun adaletle ilgili kısmı ve Merv'den gönderildiği web'de teyit edilemedi."
+  },
+  "video_asset": "2026-12-25-1.mp4",
+  "images_asset": "2026-12-25-1_gorseller.tar",
+  "tg_message_id": 331,
+  "oto_onay": "2026-12-23T00:43:35.263015+03:00"
  }
 ]
