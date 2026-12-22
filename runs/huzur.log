@@ -1483,3 +1483,4 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 19:28:33 bekçi: 2026-12-22-1p2 önceden yüklendi (18091560200557701)
 2026-12-22 19:28:35 publish slot1: nothing approved
 2026-12-22 19:32:21 publish slot1: bekçi çalıştırması yayınlıyor, atlandı
+2026-12-22 19:33:04 ig: story 18091560833557701: uploading 6 MB (tier 0)
