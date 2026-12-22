@@ -572,5 +572,37 @@
   "parts": 2,
   "done": 0,
   "summaries": {}
+ },
+ "osman-gazi-bilecik": {
+  "id": "osman-gazi-bilecik",
+  "title": "Osman Gazi ve Bilecik Düğünü",
+  "parts": 2,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Osman Gazi, kendisini ele geçirmek için kurulan düğüne neden gitmeyi kabul etti? Rivayete göre güçlenmesinden korkan tekfurlar onu Bilecik tekfurunun düğününde ele geçirmek ister; tekfurlarla aynı çevreden olan dostu Köse Mihal tuzağı haber verir. Osman Gazi, tuzağı bildiği anlaşılmasın diye daveti kabul eder ve her yılki gibi eşyasını kaleye bırakmak ister. Düğün için kaleden ayrılacak olan tekfur, eski bir âdet olduğu için şüphelenmeden kabul eder. Bölüm, Osman Gazi'nin de bir planı olduğu söylenip yüklü öküzler ve örtülü kafile kale kapısına yaklaşırken, yüklerin içinde ne olduğu sorusuyla biter.",
+   "2": "Ana soru: Osman Gazi, surları aşılması zor bir kaleyi kuşatmadan nasıl aldı? Bilecik'in Bizanslı beyi (tekfur) adamlarının çoğuyla düğündeyken az sayıdaki nöbetçi, her yılki emanet kafilesini içeri alır. Rivayete göre keçelerin içinden Osman Gazi'nin yiğitleri çıkar ve kale içeriden ele geçirilir; kadın kılığına giren yiğitler ise düğünde Osman Gazi'nin yanındadır. Osman Gazi kaçıyormuş gibi yaparak tekfuru pusuya çeker; tekfur yakalanıp öldürülür. Ardından Yarhisar da alınır, sınırdaki küçük beylik devlete dönüşmeye başlar. Seri, Osman Gazi'nin Bilecik surlarından ovaya bakışıyla kapanır."
+  }
+ },
+ "birinci-kilicarslan-1101": {
+  "id": "birinci-kilicarslan-1101",
+  "title": "I. Kılıçarslan ve Üç Haçlı Ordusu",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
+ },
+ "ebubekir-butun-mali": {
+  "id": "ebubekir-butun-mali",
+  "title": "Hz. Ebubekir Evinde Ne Bıraktı?",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
+ },
+ "kanuni-rodos": {
+  "id": "kanuni-rodos",
+  "title": "Kanuni ve Rodos Şövalyeleri",
+  "parts": 2,
+  "done": 0,
+  "summaries": {}
  }
 }
