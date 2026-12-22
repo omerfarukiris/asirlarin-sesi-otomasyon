@@ -1,16 +1,12 @@
 {
- "18114886688206899": {
-  "cevap_id": "18140642656638145",
-  "video": "2026-12-12-2p2",
-  "yorum": "ölüm geliyor",
-  "cevap": "Preveze'de Haçlı donanmasının hissettiği tam olarak buydu! Değerli yorumunuz için teşekkürler. ⚓",
-  "at": "2026-12-15T15:46:17.346723+03:00",
-  "guncel": "2026-12-15T15:46:17.346767+03:00",
-  "deneme": 0
- },
  "17956724946306676": {
   "cevap_id": "elle",
   "guncel": "2026-12-18T08:14:28.659483+03:00",
+  "deneme": 0
+ },
+ "18247852612316343": {
+  "atla": true,
+  "guncel": "2026-12-15T15:47:28.543840+03:00",
   "deneme": 0
  },
  "18648601684059672": {
@@ -55,9 +51,13 @@
   "guncel": "2026-12-15T15:47:21.668731+03:00",
   "deneme": 0
  },
- "18247852612316343": {
-  "atla": true,
-  "guncel": "2026-12-15T15:47:28.543840+03:00",
+ "18114886688206899": {
+  "cevap_id": "18140642656638145",
+  "video": "2026-12-12-2p2",
+  "yorum": "ölüm geliyor",
+  "cevap": "Preveze'de Haçlı donanmasının hissettiği tam olarak buydu! Değerli yorumunuz için teşekkürler. ⚓",
+  "at": "2026-12-15T15:46:17.346723+03:00",
+  "guncel": "2026-12-15T15:46:17.346767+03:00",
   "deneme": 0
  }
 }
