@@ -141,29 +141,6 @@
   "yuklendi_at": "2026-12-18T20:18:39.531906+03:00",
   "muzik": "yt-pixabay-489145"
  },
- "m:17919237120595542": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "osman-rume-kuyusu",
-  "kuyruk_id": "2026-12-12-1",
-  "guncel": "2026-12-22T19:34:40.388411+03:00",
-  "video_id": "dpxumjLJyfc",
-  "url": "https://youtube.com/shorts/dpxumjLJyfc",
-  "hata": null,
-  "yuklendi_at": "2026-12-22T19:34:40.388271+03:00",
-  "muzik": "yt-pixabay-499769"
- },
- "2026-12-06-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "yavuz-hadim",
-  "kuyruk_id": "2026-12-09-1p2",
-  "guncel": "2026-12-17T18:22:33.300598+03:00",
-  "video_id": "amdzBn2StLg",
-  "url": "https://youtube.com/shorts/amdzBn2StLg",
-  "hata": null,
-  "yuklendi_at": "2026-12-09T22:06:30.551779+03:00"
- },
  "m:18085753823358076": {
   "deneme": 1,
   "yukleniyor_at": null,
@@ -208,14 +185,49 @@
   "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
   "muzik": "yt-pixabay-532238"
  },
- "m:18127683526948557": {
+ "m:17919237120595542": {
   "deneme": 1,
   "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
+  "seri": "osman-rume-kuyusu",
+  "kuyruk_id": "2026-12-12-1",
+  "guncel": "2026-12-22T19:34:40.388411+03:00",
+  "video_id": "dpxumjLJyfc",
+  "url": "https://youtube.com/shorts/dpxumjLJyfc",
+  "hata": null,
+  "yuklendi_at": "2026-12-22T19:34:40.388271+03:00",
+  "muzik": "yt-pixabay-499769"
+ },
+ "m:18009529517794514": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "yavuz-hadim",
+  "kuyruk_id": "2026-12-09-1p2",
+  "guncel": "2026-12-17T18:22:33.300598+03:00",
+  "video_id": "amdzBn2StLg",
+  "url": "https://youtube.com/shorts/amdzBn2StLg",
+  "hata": null,
+  "yuklendi_at": "2026-12-16T18:29:24.055047+03:00",
+  "muzik": "yt-pixabay-532238"
+ },
+ "m:18353633617283835": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "seri": "osman-rume-kuyusu",
+  "kuyruk_id": "2026-12-12-1p2",
+  "guncel": "2026-12-22T19:34:50.960531+03:00",
+  "video_id": "rVmtWGAOma0",
+  "url": "https://youtube.com/shorts/rVmtWGAOma0",
+  "hata": null,
+  "yuklendi_at": "2026-12-22T19:34:50.960371+03:00",
+  "muzik": "yt-pixabay-499769"
+ },
+ "2026-12-07-2": {
+  "deneme": 1,
+  "yukleniyor_at": null,
+  "eski": true,
+  "guncel": "2026-12-09T22:06:30.552017+03:00",
+  "video_id": "aCZ0drC1V84",
+  "url": "https://youtube.com/shorts/aCZ0drC1V84",
   "hata": null,
   "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
  },
