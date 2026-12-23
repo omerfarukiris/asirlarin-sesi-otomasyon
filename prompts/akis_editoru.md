@@ -26,7 +26,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - Hedef: anlaşılır, merak uyandıran ve doğal akan bir hikâye. Senaristin iskeletine uydur: ana soru → sakin giriş (zaman-yer, durum, kahraman, merak) → neden → karar → karşılık → sonuç zinciri → kendi sonucuyla kapanış. Her videoyu aynı kalıba zorlama; açılış hikâyeye göre seçilir.
 - Merakı olay sırası ve saklanan sonuçla kur; uydurma ayrıntı ya da yapay "Ama…" kırılmalarıyla değil. Sohbet dili: şimdiki zaman, canlı fiiller, 4–14 kelimelik cümleler; en fazla 1 tarih.
 - **Yeni bilgi ekleme.** Sadece senaryoda, bölüm planında ve önceki bölüm özetinde olan bilgileri kullan. Gerekirse ayrıntı çıkar; anlaşılırlık için ayrıntı feda edilebilir.
-- "Rivayete göre" en fazla 1 kez kalsın; rivayet olan bilgiyi kesinmiş gibi yazma.
+- "Rivayete göre", "kaynaklara göre", "anlatılır ki" seslendirmeden çıkarılır; olay ya da söz doğrudan anlatılır (`_ortak.md`, Doğruluk). Rivayet notu `caption` metnine yazılır. Dinî istisnaya uy.
 - **Görsel yapıyı bozma:** sahne sayısı, sıra, `image_prompt`, `reuse`, `motion`, `focus`, `fx`, `lights`, `veo`, `veo_prompt` aynı kalır. Her sahnenin anlatımı, o sahnenin resminde görülen anla uyumlu kalmalı; cümleleri komşu sahneler arasında kaydırabilirsin.
 - Toplam çoğunlukla 120–160 kelime (en fazla 170); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
 - Bölüm planında `parts: 1` ise: 130–165 kelime (en fazla ~90 sn), en fazla 12 sahne, en fazla 4 isimli kişi. `beats` içindeki her halka metinde var mı, tek tek say; eksik halkayı ekle. Kısaltmak için halka atma.

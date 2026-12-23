@@ -453,6 +453,10 @@ class Scene:
         self.clip = ClipReader(base / sc["clip"]) if sc.get("clip") and (base / sc["clip"]).exists() else None
         self.fx = SceneFX(sc.get("fx"), sc.get("lights"))
         self.seed = sum(map(ord, sc["image"])) % 4
+        self.canli_ic = None
+        if sc.get("canlandir") and not self.clip:   # cloth, fire, clouds move inside the painting (23 Dec 2026)
+            from media.canlandir import Canlandir
+            self.canli_ic = Canlandir(self.img, sc["canlandir"])
 
     def frame(self, t):
         if self.clip:  # code-drawn map / number card: real time, no camera moves or particles on top
@@ -467,7 +471,8 @@ class Scene:
         # every 5.5 s inside a painting, with a small push, looked like the video was stuttering
         dur = self.end - self.start
         lt = (t - self.start + XF) / (dur + 2 * XF)
-        fr = self.fx.apply(camera(self.img, lt, self.motion, self.focus), t)
+        resim = self.canli_ic.kare(t - self.start) if self.canli_ic else self.img
+        fr = self.fx.apply(camera(resim, lt, self.motion, self.focus), t)
         return fr
 
 

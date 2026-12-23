@@ -73,7 +73,7 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 - Tarih en fazla 1 kez. Rakamlar yazıyla ("yedi yüz").
 - İsimler: Sahnede rol alan kişiler; her kişi ilk geçtiğinde tek cümleyle tanıtılır. Aynı kişi her bölümde aynı adla anılır.
 - "Hz." ve saygı ifadeleri doğru yazılır. Seslendirmede "(r.a.)" okunmaz (otomatik silinir). "(s.a.v.)" yerine anlatımda "Peygamber Efendimiz" de.
-- **Uydurma yok:** Kaynakta olmayan konuşma, iç düşünce, duygu ya da ayrıntı ekleme. Doğrudan alıntı sadece kaynakta geçiyorsa olur ve `sources` alanına yazılır. Tartışmalı gerekçeyi kesin gibi söyleme: "kaynaklara göre" / "rivayete göre" de. Kesin olanı kesin söyle.
+- **Uydurma yok:** Kaynakta olmayan konuşma, iç düşünce, duygu ya da ayrıntı ekleme. Doğrudan alıntı sadece kaynakta geçiyorsa olur ve `sources` alanına yazılır. Seslendirmede "kaynaklara göre" / "rivayete göre" deme; yaygın rivayeti hikâye gibi anlat ve `caption` sonuna "… rivayetlerde geçer." notunu yaz. Kaynakların çeliştiği gerekçeyi kullanma. Dinî istisna: `_ortak.md`, Doğruluk.
 - Merakı uydurma ayrıntıyla değil, olayların sırasıyla ve saklanan sonuçla kur.
 
 ### Yorum sorusu (15 Ara 2026, kullanıcı onayı: büyüme için)

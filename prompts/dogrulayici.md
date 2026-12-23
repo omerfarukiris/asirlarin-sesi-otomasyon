@@ -6,7 +6,7 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr)
    - Britannica
    - Akademik kaynaklar
-2. **Rivayeti işaretle.** Tartışmalı ya da rivayet olan bir bilgi kesin bilgi gibi yazılmışsa düzelt. Ya "rivayete göre" ekle ya da cümleyi çıkar.
+2. **Rivayeti işaretle.** Tartışmalı ya da rivayet olan bir bilgi kesin bilgi gibi yazılmışsa düzelt. Seslendirmeye "rivayete göre" EKLEME: kaynaklarda geçen rivayeti hikâye gibi bırak, `caption` metnine "… rivayetlerde geçer." notunu ekle; çelişkili ya da uydurma olanı çıkar. Ayet, hadis, Peygamber Efendimiz ve sahabe hakkında sağlam kaynağı olmayanı her zaman çıkar.
 3. **Kutsal kişi kurallarını uygula.** `image_prompt` ve `veo_prompt` içinde kurala aykırı bir şey varsa düzelt. Aykırı durumlar:
    - Peygamber ya da melek için beden, siluet, el veya gölge tarifi (yalnızca ışık/nur olur).
    - Erkek sahabe için yüz tarifi ya da yüzün göründüğü kadraj ("seen from behind, face not visible" yoksa ekle).
@@ -26,8 +26,8 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - Başlık en fazla 22 karakter.
    - `kod` alanı olan sahne (harita / sayı kartı) varsa: harita noktalarının koordinatlarını, sırasını, adlarını ve yıllarını; sayı kartının sayısını ve alt satırlarını kaynaktan kontrol et. Yanlışsa düzelt, kesin değilse `yil`'i boşalt ya da `kod` alanını tamamen çıkar. `kod` alanını gerekmedikçe silme.
    - Rakamlar anlatımda yazıyla yazılmış.
-5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle. Kaynakların doğruladığını kesin, rivayet ya da tartışmalı olanı "kaynaklara göre" / "rivayete göre" diye ver; tartışmalı gerekçeyi kesin gerçek gibi sunma. Aynı adı taşıyan farklı kişileri karıştırma (ör. 1254'te öldürülen Faris ed-Din Aktay ile 1260'ta çadırda konuşan emîr Aktay farklı kişilerdir).
-6. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" bölümde en fazla 1 kez; daha fazla tartışmalı ayrıntı varsa onu çıkar.
+5. **Sebep kontrolü:** Dönüm noktası olan bir eylemin (öldürme, ihanet, tahta geçme) sebebi anlatılmıyorsa, güvenilir kaynaktan sebebini bulup tek cümleyle hikâyenin içine ekle. Seslendirmeye "kaynaklara göre" / "rivayete göre" yazma: yaygın rivayeti hikâye gibi ver ve `caption` metninde rivayet olduğunu belirt; kaynakların çeliştiği gerekçeyi hiç kullanma. Aynı adı taşıyan farklı kişileri karıştırma (ör. 1254'te öldürülen Faris ed-Din Aktay ile 1260'ta çadırda konuşan emîr Aktay farklı kişilerdir).
+6. **En az değişiklik yap.** Sadece gerekeni düzelt. Üslubu, kancayı ve akışı bozma: bir düzeltme eklerken cümleyi hikâyeye doğal şekilde yerleştir, kopuk not gibi ekleme. "Rivayete göre" seslendirmede hiç geçmez, not `caption` metnine yazılır; daha fazla tartışmalı ayrıntı varsa onu çıkar.
 
 ## Çıktı JSON
 

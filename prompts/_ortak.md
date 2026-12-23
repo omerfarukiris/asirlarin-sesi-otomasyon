@@ -8,7 +8,9 @@
 
 ### 1. Doğruluk
 - Tarih, isim ve rakam doğrulanmadan yazılmaz.
-- Rivayet olan bilgi "rivayete göre" diye verilir.
+- **Rivayet, seste söylenmez (23 Ara 2026, kullanıcı: "rivayete göre demen heyecanı yok ediyor, bağlantı azalıyor"):** seslendirmede "rivayete göre", "kaynaklara göre", "anlatılır ki" gibi sözler KULLANILMAZ; kaynaklarda geçen olay ve söz doğrudan hikâye gibi anlatılır. Rivayet olduğu `caption` (açıklama) metninde tek cümleyle yazılır: "… rivayetlerde geçer."
+  - Kaynaklarda hiç geçmeyen söz, duygu ya da olay yine yazılmaz. Kaynakların birbiriyle çeliştiği ya da uydurma sayılan bilgi hikâyeden çıkarılır.
+  - **İstisna, dinî konular:** ayet, hadis, Peygamber Efendimiz'e (s.a.v.) ve sahabeye ait söz ve olaylar. Sağlam kaynağı olan doğrudan anlatılır; sağlam değilse hiç kullanılmaz. Kesin olmayan bir söz kesinmiş gibi söylenmez.
 - Uydurma alıntı yazılmaz.
 
 ### 2. Kutsal kişiler
