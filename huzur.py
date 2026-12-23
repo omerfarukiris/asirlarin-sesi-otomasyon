@@ -447,6 +447,16 @@ class ResimYok(RuntimeError):
     """No free picture service could draw now (daily quota, outage): not the video's fault."""
 
 
+PALET_RENK = {   # FLUX paints the palette's name into the picture as text ("ALTIN SAFAK", 23 Dec 2026)
+    "altin_safak": "honey gold, amber, ochre and pale cream", "teal_gece": "deep teal shadows with warm amber light",
+    "kizil_savas": "deep crimson, rust, dark brown and glowing orange", "karli_mavi": "cool blue, white and soft grey",
+    "col_oglesi": "bright sand, ochre, burnt orange and pale sky"}
+
+
+def renkler(palette):
+    return PALET_RENK.get(str(palette).strip(), "warm harmonious earth tones")
+
+
 def edep(sc):
     """The clothing sentence itself brings people into a scene that should have none."""
     return "A quiet still view of the place itself, historically accurate." if sc.get("insansiz") else FLUX_EDEP
@@ -490,14 +500,14 @@ def make_images(script, run: Path):
             raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
         # 20 Dec 2026: FLUX reads rule text literally (a "column of light" and a bare-shouldered woman appeared
         # from SACRED_RULES), so it gets only positive wording; the Claude QA still checks SACRED_RULES
-        prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {edep(sc)}"
+        prompt = f"{STYLE_PREFIX}Colours: {renkler(palette)}. Scene: {sc['image_prompt']}. {edep(sc)}"
         cizildi, son_hata, sorunlar = False, "", []
         yedek = any(scenes[k].get("image") for k in range(i))
         for attempt in range(6 if yedek else 8):  # the first scene has no earlier picture to fall back on
             if attempt and attempt % 2 == 0:      # two refusals of one prompt: write a simpler one, then two more
                 if sorunlar and tarif_yenile(sc, sorunlar, attempt // 2):
                     log(f"image {i + 1}: tarif sadeleştirildi")
-                    prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {edep(sc)}"
+                    prompt = f"{STYLE_PREFIX}Colours: {renkler(palette)}. Scene: {sc['image_prompt']}. {edep(sc)}"
                     sorunlar = []
             if not cizildi and attempt >= 3:
                 continue   # nothing can be drawn at all (quota): no use asking on
