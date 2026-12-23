@@ -7148,7 +7148,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 94.0,
@@ -7198,7 +7198,14 @@
    "sonuc": "hata",
    "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
    "uyarildi": true
-  }
+  },
+  "pending_container": {
+   "id": "18091749539557701",
+   "at": "2026-12-23T19:04:04.333703+03:00"
+  },
+  "media_id": "18448789240181905",
+  "permalink": "https://www.instagram.com/reel/DhTA2BIt19g/",
+  "published_at": "2026-12-23T19:04:42.306041+03:00"
  },
  {
   "id": "2026-12-23-1",
@@ -7308,7 +7315,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 86.4,
@@ -7360,7 +7367,10 @@
   "pending_container": {
    "id": "18091744136557701",
    "at": "2026-12-23T18:28:32.719676+03:00"
-  }
+  },
+  "media_id": "18102908270426908",
+  "permalink": "https://www.instagram.com/reel/DhS8wqoNsIN/",
+  "published_at": "2026-12-23T19:02:08.209129+03:00"
  },
  {
   "id": "2026-12-23-1p2",
@@ -7448,7 +7458,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 81.9,
@@ -7499,6 +7509,9 @@
   "pending_container": {
    "id": "18091744256557701",
    "at": "2026-12-23T18:29:43.000262+03:00"
-  }
+  },
+  "media_id": "18508447618099107",
+  "permalink": "https://www.instagram.com/reel/DhS85thNMUJ/",
+  "published_at": "2026-12-23T19:02:38.890531+03:00"
  }
 ]

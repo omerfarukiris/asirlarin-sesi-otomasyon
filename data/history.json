@@ -665,5 +665,53 @@
   "music_id": "u-jenerik-dirilis-ertugrul-dizi-muzikleri",
   "music_start": 6.0,
   "media_id": "18451121926181455"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "1",
+  "series_id": "bilal-kabe-ezan",
+  "part": 1,
+  "title": "TAŞIN ALTINDAKİ SES",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "duygusal_an",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "music_id": "658899457775904",
+  "music_start": null,
+  "media_id": "18102908270426908"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "1p2",
+  "series_id": "bilal-kabe-ezan",
+  "part": 2,
+  "title": "İLK EZANIN SESİ",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "soru_kancasi",
+  "palette": "teal_gece",
+  "mood": "huzur",
+  "music_id": "658899457775904",
+  "music_start": 86.4,
+  "media_id": "18508447618099107"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "1p3",
+  "series_id": "bilal-kabe-ezan",
+  "part": 3,
+  "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "music_id": "540038253374475",
+  "music_start": 0.0,
+  "media_id": "18448789240181905"
  }
 ]
