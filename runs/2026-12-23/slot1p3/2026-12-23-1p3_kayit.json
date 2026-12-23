@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-23-1p3",
+ "date": "2026-12-23",
+ "slot": "1p3",
+ "publish_at": "2026-12-23 19:00",
+ "slot_label": "23.12 19:00",
+ "title": "Hz. Bilal Kâbe'nin Üstünde 3/3",
+ "series_id": "bilal-kabe-ezan",
+ "part": 3,
+ "parts": 3,
+ "video": "runs/2026-12-23/slot1p3/reel.mp4",
+ "caption": "◀ Önceki bölümler profilde 👆\n\nİşkence gördüğü şehre döndüğünde Bilal ne yaptı?\nHicretin sekizinci yılında Müslümanlar Mekke'ye neredeyse kan dökülmeden girdi ve genel af ilan edildi. Kâbe'deki putlar temizlendi. Peygamber Efendimiz'in (s.a.v.) isteğiyle Hz. Bilal (r.a.) Kâbe'nin damına çıktı ve fetih ezanını okudu.\n💬 Sen o gün orada olsan ne hissederdin? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Kabe #Ezan #Sahabe #İslamTarihi #AsrıSaadet",
+ "music": {
+  "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
+  "title": "Zahid Bizi Ta'n Eyleme ⧸ Zikirli (Enstrümantal)",
+  "mood": "huzun",
+  "heard": "Ud, ney, kanun ve oryantal yaylılar ile kadın vokal mırıltı/ağıt içeren hüzünlü ve epik enstrümantal müzik.",
+  "starts": [
+   19,
+   33,
+   63,
+   105,
+   149
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "mırıltı/koro",
+    "not": "Dramatik kadın vokal mırıltısı ve yaylı girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 63,
+    "tur": "enstrümantal",
+    "not": "Ud ve ney baskın ana duygusal melodi ve ritim"
+   },
+   {
+    "bas": 63,
+    "bit": 105,
+    "tur": "enstrümantal",
+    "not": "Yaylılar ve perküsyon eşliğinde derinleşen tema"
+   },
+   {
+    "bas": 105,
+    "bit": 135,
+    "tur": "enstrümantal",
+    "not": "Yumuşak ve duygusal geçüş melodisi"
+   },
+   {
+    "bas": 135,
+    "bit": 149,
+    "tur": "mırıltı/koro",
+    "not": "Yükselen dramatik vokal ağıt bölümü"
+   },
+   {
+    "bas": 149,
+    "bit": 186,
+    "tur": "enstrümantal",
+    "not": "Zirve yapan coşkulu ve hüzünlü ana tema tekrarı"
+   },
+   {
+    "bas": 186,
+    "bit": 202,
+    "tur": "çıkış",
+    "not": "Vokal mırıltısı ile sönümlenen kapanış"
+   }
+  ],
+  "length": 202,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "bendir"
+   ],
+   "neden": "Geleneksel tasavvuf ve Türk makam müziği enstrümanları (ud, ney, kanun, bendir) ön plandadır."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 63.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 76.95
+   }
+  ],
+  "amb": null,
+  "sahne": [
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 0.0,
+    "d": 11.26,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 11.26,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 11.26,
+    "d": 11.08,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 11.26,
+    "d": 11.08,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 22.34,
+    "d": 10.34,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 22.34,
+    "d": 10.34,
+    "v": 0.09,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 94.0,
+  "lufs": -14.4,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-23",
+  "slot": "1p3",
+  "series_id": "bilal-kabe-ezan",
+  "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+  "part": 3,
+  "parts": 3,
+  "topic": "Hicretin 8. yılı, Mekke'nin fethi: şehir neredeyse kansız alınıyor, Kâbe putlardan temizleniyor, Bilal Kâbe'nin damına çıkıp ezan okuyor",
+  "ana_soru": "Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı?",
+  "beats": "1) Müslümanlar Mekke'ye giriyor; şehir neredeyse kansız alınıyor, birkaç kişi dışında genel af ilan ediliyor. 2) Kâbe putlardan temizleniyor. 3) Peygamber Efendimiz'in (s.a.v.) isteğiyle Bilal Kâbe'nin damına çıkıyor (karar). 4) Bir zamanlar 'Ehad' diye inlediği şehirde, Allah'ın birliğini en yüksek yerden ilan ediyor (sonuç).",
+  "baglam": "Hicretin 8. yılı (630). Mekke'den kaçmak zorunda kalan Müslümanlar, büyük bir orduyla şehre geri dönüyor. Aralarında bir zamanlar bu şehrin kumlarında işkence gören Bilal de var.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: Mekke'nin fethi (h. 8), genel af, putların temizlenmesi, Bilal'in Kâbe'nin üstünde ezan okuması. Ümeyye o sırada yaşamıyordu (Bedir'de ölmüştü); 'Ümeyye'nin evinin önünde' gibi uydurma ayrıntı yok. Peygamber Efendimiz çizilmez, yalnız sembol.",
+  "question": "",
+  "baslangic_ani": "Müslüman ordusunun Mekke'ye girişi",
+  "bitis_ani": "Kâbe'nin üstünden yükselen ezan; seri biter.",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
+  "summary": "Ana soru: Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı? Hicretin sekizinci yılında, bir Ramazan günü, on bin kişilik ordu Mekke'ye kılıçları kınında giriyor. Şehir neredeyse kan dökülmeden alınıyor ve rivayete göre 'Gidiniz, hepiniz serbestsiniz' denerek genel af ilan ediliyor. Kâbe'deki 360 put yıkılıyor. Peygamber Efendimiz'in isteğiyle Bilal Kâbe'nin damına çıkıp fetih ezanını okuyor. Seri, bir zamanlar 'Ehad' diye inlediği yerde Allah'ın birliğini ilan etmesiyle bitiyor. Bu bölüme sığmayanlar tek iplik kuralı yüzünden anlatılmadı: affın dışında tutulan birkaç kişi ve ezan sırasında Kureyşlilerin söyledikleri."
+ },
+ "video_asset": "2026-12-23-1p3.mp4",
+ "images_asset": "2026-12-23-1p3_gorseller.tar",
+ "tg_message_id": 132,
+ "oto_onay": "2026-12-23T12:56:10.159388+03:00"
+}

@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[calm] Hicretin sekizinci yılı, bir Ramazan günü, Mekke'nin tepeleri. Eski bir köle, işkence gördüğü şehre dönüyor. On bin kişilik bir ordu burada bekliyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. A vast army of riders and camels on rocky desert hills, seen from behind with faces turned away, looking down at the ancient valley city of Mecca: simple flat-roofed mud-brick houses and, at the center, the Kaaba as a small plain dark cube draped in dark cloth within an open sandy courtyard. Above the army rise plain solid black banners and plain solid white banners on tall wooden poles. Long golden shadows, soft dust, palette of amber, ochre, soft rose and pale gold. Wide high-angle shot.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, golden dawn light. A vast 7th-century Arabian army of men in long plain robes, cloaks and wrapped turbans, riding camels and horses on rocky desert hills, seen from behind with faces turned away, looking down at the ancient valley city of Mecca: flat-roofed mud-brick houses and, at the center, the Kaaba as a small plain dark cube in an open sandy courtyard. Above the army rise plain solid black banners and plain solid white banners on wooden poles. Long golden shadows, soft dust, amber, ochre and pale gold palette. Wide high-angle shot.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -19,7 +19,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "köle"
+   ],
+   "headline": "MEKKE'YE | DÖNÜŞ",
+   "accent": "gold"
   },
   {
    "narration": "Bu şehir bir zamanlar onları kovmuştu. Ordunun içinde siyah tenli bir adam var: Bilal. Yıllar önce bu kumlarda göğsüne taş konan köle.",
@@ -34,11 +40,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Bilal"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Mekke'de kapılar kapalı. Yıllarca işkence edenler şimdi yenilmiş. Herkes intikam bekliyor. Ama atlılar şehre kılıçları kınında giriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late morning golden light. A narrow street of ancient Mecca lined with mud-brick houses and closed wooden doors, a few men in robes standing in deep doorway shadows. At the end of the street riders on horses and camels enter calmly in a long line, seen from behind with faces turned away, swords resting in leather scabbards at their belts, a plain solid black banner carried at the front. Dust floating in sunbeams, palette of amber, ochre and pale gold. Eye-level street shot.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late morning golden light. A narrow street of ancient Mecca lined with mud-brick houses and closed wooden doors, a few men in long robes standing in deep doorway shadows, faces in shade. Along the street 7th-century Arabian riders in long plain robes, cloaks and wrapped turbans enter calmly on horses and camels in a long line, seen from behind with faces turned away, straight swords resting in leather scabbards at their belts, one plain solid black cloth banner carried at the front. Dust floating in sunbeams, amber, ochre and pale gold palette. Eye-level street shot.",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -49,7 +61,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "intikam"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Şehir neredeyse kan dökülmeden alınıyor. Rivayete göre Peygamber Efendimiz Mekkelilere şöyle diyor. [softly] “Gidiniz, hepiniz serbestsiniz.”",
@@ -62,12 +80,18 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "serbestsiniz"
+   ],
+   "headline": "HEPİNİZ | SERBESTSİNİZ",
+   "accent": "gold"
   },
   {
    "narration": "Sıra Kâbe'ye geliyor. Etrafında üç yüz altmış put var. Putlar tek tek yere iniyor. Avluda bir ayet yankılanıyor: “Hak geldi, batıl yok oldu.”",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, bright midday golden light. The open sandy courtyard around the Kaaba, a simple ancient dark cube draped in dark cloth. Many crude stone and wooden idols lie toppled and broken on the ground around it, clouds of dust rising and glowing in the sunlight. A crowd of men in plain robes stands at a distance, seen from behind with faces turned away. Palette of warm gold, ochre and soft white. Wide low-angle shot.",
-   "motion": "rise",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.55
@@ -77,12 +101,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "üç yüz altmış"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kâbe yeniden yalnızca Allah'a ibadetin yeri oluyor. Şimdi sıra fetih ezanına geliyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, serene afternoon golden light. The Kaaba, a simple ancient dark cube draped in dark cloth, standing alone in a clean, swept sandy courtyard, the ground smooth and empty, soft settling dust glowing in the light. Low mud-brick houses and rocky hills in the background under a clear pale-gold sky. A peaceful, sacred stillness. Palette of honey gold, amber and soft cream. Wide symmetrical eye-level shot.",
-   "motion": "drift",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.62,
     0.7
@@ -92,12 +123,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 5,
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz, Bilal'den Kâbe'nin damına çıkmasını istiyor. Bilal yukarı tırmanıyor. Bütün Mekke başını kaldırıp ona bakıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, golden afternoon light. A tall dignified dark-skinned man in a simple white robe and white turban climbs onto the flat roof of the Kaaba, a simple ancient dark cube draped in dark cloth, seen from behind with his face turned away, his silhouette against a glowing golden sky. Below, a large crowd fills the open sandy courtyard, all seen from behind, heads raised toward him. Mud-brick houses and rocky hills around. Palette of amber, honey gold and soft rose. Low-angle wide shot.",
-   "motion": "pull_out",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.3
@@ -107,12 +143,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 6,
+   "image": "s4.png",
+   "vurgu": [
+    "damına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Bir zamanlar bu şehirde “Ehad, Ehad” diye inliyordu. Şimdi aynı ses en yüksekten yükseliyor: “Allahu ekber.”",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, glowing late afternoon light. Close silhouette of a tall dark-skinned man in a white robe and turban standing on the flat roof of the Kaaba, seen from behind, hands cupped near his ears as he calls the adhan, his robe moving in a soft breeze. Beyond him the whole ancient city of Mecca and its rocky hills spread out under a vast sky of gold and rose, warm sun rays streaming across. Palette of amber, rose and pale gold. Low-angle shot from behind.",
-   "motion": "pan_right",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.25
@@ -122,12 +165,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 7,
+   "image": "s4.png",
+   "vurgu": [
+    "Ehad, Ehad"
+   ],
+   "headline": "AYNI SES | EN YÜKSEKTEN",
+   "accent": "gold"
   },
   {
    "narration": "Kumlarda ezilen köle, şimdi Mekke'nin en yüksek yerinde. Allah'ın birliği bütün şehre duyuluyor. Sen o gün orada olsan ne hissederdin? Yorumlara yaz.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, sunset golden light. A sweeping bird's-eye view of the ancient valley city of Mecca, flat-roofed mud-brick houses glowing warm, the small dark cube of the Kaaba at the center with a tiny white-robed figure standing on its roof. Thin smoke from hearths and soft dust drift over the rooftops, the rocky hills edged in gold, the army's plain black and white banners small on the hills. Palette of amber, honey gold and soft rose. Wide aerial shot.",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.2
@@ -135,7 +185,12 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 8,
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "İşkence gördüğü şehre döndüğünde Bilal ne yaptı?\nHicretin sekizinci yılında Müslümanlar Mekke'ye neredeyse kan dökülmeden girdi ve genel af ilan edildi. Kâbe'deki putlar temizlendi. Peygamber Efendimiz'in (s.a.v.) isteğiyle Hz. Bilal (r.a.) Kâbe'nin damına çıktı ve fetih ezanını okudu.\n💬 Sen o gün orada olsan ne hissederdin? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Kabe #Ezan #Sahabe #İslamTarihi #AsrıSaadet",
