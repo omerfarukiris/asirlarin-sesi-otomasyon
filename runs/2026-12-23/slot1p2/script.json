@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[calm] Mescit hazır, ama çağrı yok. Medine'de, hurma ağaçlarının arasında yeni bir hayat başlıyor. Müslümanlar buraya Mekke'den hicret etmiş.",
-   "image_prompt": "Early 7th-century Medina at dusk, a humble open-air mosque with low mud-brick walls and a roof of palm trunks and palm fronds, a few oil lamps flickering, several men in long simple robes walking toward it from different directions, small and distant, seen from behind with faces turned away, palm groves all around, deep teal evening sky with warm amber lamplight, warm hand-painted 2D storybook illustration, wide establishing shot, clean image",
+   "image_prompt": "Early 7th-century Medina at dusk, a low mud-brick courtyard with a shade of palm trunks and palm fronds, clay oil lamps glowing, palm trees around, deep teal evening sky",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -29,11 +29,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "insansiz": true,
+   "vurgu": [
+    "çağrı"
+   ],
+   "headline": "MESCİT HAZIR | ÇAĞRI YOK",
+   "accent": "gold"
   },
   {
    "narration": "Namaz vakti gelince herkes tahminle toplanıyor. Kimi erken geliyor, kimi geç kalıyor.",
-   "image_prompt": "Afternoon in early Medina, a dusty path between low mud-brick houses and tall palm trees leading to a humble palm-roofed mosque, one man in a long robe hurrying along the path seen from behind, two others already sitting quietly inside the shaded mosque in the distance, long shadows on the sand, empty courtyard waiting, teal shadows and soft warm sunlight, warm hand-painted 2D storybook illustration, high side angle, clean image",
+   "image_prompt": "A man in a long plain robe and white turban hurrying along a sandy path through a dense grove of tall date palms in golden late afternoon light, seen from behind, long shadows across the path, quiet and warm",
    "motion": "drift",
    "focus": [
     0.3,
@@ -44,11 +51,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "insansiz": false,
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Aralarında Bilal de var. Bir zamanlar Mekke'de köleydi, şimdi özgür. İnsanları namaza ne toplayacak?",
-   "image_prompt": "Night courtyard of a humble early mosque with palm-trunk pillars and a palm-frond roof, a circle of men in simple robes and turbans seated on mats, all seen from behind with faces in deep shadow, in the foreground a tall dark-skinned man in a plain white robe and white turban seen from behind, his face turned away, a single oil lamp in the middle of the circle, a clay water jug and a rolled mat nearby, deep teal shadows with warm golden lamplight, warm hand-painted 2D storybook illustration, medium wide shot, clean image",
+   "image_prompt": "Night among tall date palm trunks, one small clay oil lamp glowing on a woven mat on the sand, the dark backs and white turbans of a few seated men around it seen from behind as quiet silhouettes, starry deep teal sky, warm amber lamplight",
    "motion": "pan_right",
    "focus": [
     0.35,
@@ -64,11 +76,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "insansiz": false,
+   "vurgu": [
+    "özgür"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sahabe toplanıp konuşuyor. “Çan çalalım” diyen var. “Boru öttürelim” diyen var. Yüksekte ateş yakmayı önerenler de var. Karar çıkmıyor.",
-   "image_prompt": "Close view of a woven palm mat inside a humble early mosque at night, a small brass bell, a curved animal horn trumpet and a bundle of dry firewood laid side by side on the mat as ideas being weighed, the hands and robed knees of seated men around them at the edges of the frame, an oil lamp casting warm golden light, palm-trunk pillar behind, deep teal shadows, warm hand-painted 2D storybook illustration, overhead close-up, clean image",
+   "image_prompt": "Close view of a woven palm mat on the ground at night, a small plain brass bell, a curved ram horn and a small bundle of dry firewood lying side by side, a small clay oil lamp glowing beside them, warm amber lamplight, deep teal shadows",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -84,11 +103,19 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "insansiz": true,
+   "vurgu": [
+    "Çan",
+    "Boru"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O gece Abdullah bin Zeyd rüyasında elinde çan tutan bir adam görüyor. Çanı satın almak istiyor. Adam soruyor: [softly] “Sana bundan daha hayırlısını göstereyim mi?” Ve ezanın sözlerini okuyor.",
-   "image_prompt": "A modest mud-brick room in early Medina at night, a man in simple robes asleep on a woven mat, lying with his back to the viewer, face turned toward the wall, pale moonlight streaming through a small window, a small brass hand bell resting on the floor near the mat, a soft dreamlike teal glow filling the room, a clay oil lamp burning low, warm hand-painted 2D storybook illustration, quiet intimate composition, clean image",
+   "image_prompt": "A simple empty mud-brick room at night, bright moonlight streaming through a small square window onto a woven sleeping mat and a folded blanket, a small plain brass bell on the floor in the light, soft dreamlike teal glow, quiet and mysterious",
    "motion": "drift",
    "focus": [
     0.5,
@@ -99,11 +126,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "insansiz": true,
+   "vurgu": [
+    "ezanın"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sabah Abdullah, Peygamber Efendimiz'e (s.a.v.) koşup rüyasını anlatıyor. Cevap net: [firm] “Bu, inşallah hak bir rüyadır.”",
-   "image_prompt": "Early morning in Medina, a man in a simple robe hurrying along a narrow sandy lane toward the open wooden door of a humble mud-brick house beside the palm-roofed mosque, seen from behind, warm golden light spilling softly from the doorway, palm fronds overhead, fresh blue-teal morning sky, dew on the sand, warm hand-painted 2D storybook illustration, low angle from behind, the doorway as the bright focal point, clean image",
+   "image_prompt": "Early morning in an oasis town, a narrow sandy lane between low mud-brick houses, a man in a long plain robe and turban walking quickly away toward a bright golden light at the end of the lane, seen from behind, palm fronds overhead, fresh teal sky",
    "motion": "drift",
    "focus": [
     0.62,
@@ -114,11 +148,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "insansiz": false,
+   "vurgu": [
+    "hak",
+    "rüyadır"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Görevi kimin alacağı da belli oluyor. [firm] “Kalk, Bilal'e öğret. Onun sesi seninkinden daha gür.”",
-   "image_prompt": "Pre-dawn inside the palm-roofed courtyard of the early Medina mosque, two men in simple robes standing side by side seen from behind, one in a plain robe gesturing as if reciting words, the other a tall dark-skinned man in a plain white robe and white turban listening attentively with his head slightly bowed, faces turned away, a single oil lamp on a palm-trunk pillar, deep teal sky between the fronds, warm golden lamplight, warm hand-painted 2D storybook illustration, medium shot, clean image",
+   "image_prompt": "Two men in long plain robes and white turbans standing side by side among tall date palms before dawn, both seen from behind, looking toward the first golden light over the open desert horizon, deep teal sky with a few stars",
    "motion": "rise",
    "focus": [
     0.5,
@@ -138,11 +180,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "insansiz": false,
+   "vurgu": [
+    "gür"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bilal en yüksek damlardan birine çıkıyor. O gür ses Medine'nin üstüne yayılıyor.",
-   "image_prompt": "Pre-dawn over early Medina, a tall dark-skinned man in a plain white robe and white turban standing on a high flat mud-brick rooftop, seen from behind, hands raised near his ears, below him rows of low mud-brick houses, palm trees and the palm-roofed mosque, a faint pale line of dawn on the horizon, last stars fading in a deep teal sky, a few lamps glowing in windows, warm hand-painted 2D storybook illustration, wide shot from behind and slightly below, clean image",
+   "image_prompt": "A lone tall man in a long white robe and white turban standing on the edge of a flat stone rooftop before sunrise, seen from behind, hands raised beside his head, wide soft dawn sky with clouds, low hills far below, majestic and calm",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -153,11 +202,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "insansiz": false,
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kızgın kumlarda inleyen köle, artık İslam'ın ilk müezzini. Peki bu ses Mekke'de de yükselecek mi? Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz. Devamı profilde.",
-   "image_prompt": "Sunrise over early Medina seen from far above, a lone small figure in a white robe and white turban on a high mud-brick rooftop, tiny and seen from behind, men in robes coming out of their houses and walking along the lanes toward the palm-roofed mosque, endless palm groves and soft golden light spreading across the town, distant desert hills on the southern horizon, teal sky warming to gold, warm hand-painted 2D storybook illustration, high bird's-eye view, hopeful mood, clean image",
+   "image_prompt": "Sunrise over an endless green grove of tall date palms, soft golden rays spreading over the palm crowns, white doves flying across a luminous sky, low bare desert hills on the horizon, teal sky warming to gold, hopeful and peaceful wide landscape",
    "motion": "push_in",
    "focus": [
     0.6,
@@ -174,7 +228,14 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "insansiz": true,
+   "vurgu": [
+    "müezzini"
+   ],
+   "headline": "İSLAM'IN | İLK MÜEZZİNİ",
+   "accent": "gold"
   }
  ],
  "caption": "Medine'de mescit hazırdı, ama insanları namaza neyle çağıracaklarını bilmiyorlardı.\nSahabe çan, boru ve ateş yakmayı konuştu; bir karar çıkmadı. Abdullah bin Zeyd (r.a.) rüyasında ezanın sözlerini duydu. Peygamber Efendimiz (s.a.v.) \"Bu, inşallah hak bir rüyadır\" buyurdu ve sesi daha gür olduğu için görevi Hz. Bilal'e (r.a.) verdi. Böylece Bilal İslam'ın ilk müezzini oldu.\n💬 Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #Ezan #İlkMüezzin #Medine #AsrıSaadet #Sahabe #İslamTarihi #AsırlarınSesi",

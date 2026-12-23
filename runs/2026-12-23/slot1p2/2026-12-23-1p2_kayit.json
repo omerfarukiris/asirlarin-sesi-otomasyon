@@ -1,0 +1,130 @@
+{
+ "id": "2026-12-23-1p2",
+ "date": "2026-12-23",
+ "slot": "1p2",
+ "publish_at": "2026-12-23 19:00",
+ "slot_label": "23.12 19:00",
+ "title": "Hz. Bilal Kâbe'nin Üstünde 2/3",
+ "series_id": "bilal-kabe-ezan",
+ "part": 2,
+ "parts": 3,
+ "video": "runs/2026-12-23/slot1p2/reel.mp4",
+ "caption": "▶ 3. bölüm profilde 👆\n\nMedine'de mescit hazırdı, ama insanları namaza neyle çağıracaklarını bilmiyorlardı.\nSahabe çan, boru ve ateş yakmayı konuştu; bir karar çıkmadı. Abdullah bin Zeyd (r.a.) rüyasında ezanın sözlerini duydu. Peygamber Efendimiz (s.a.v.) \"Bu, inşallah hak bir rüyadır\" buyurdu ve sesi daha gür olduğu için görevi Hz. Bilal'e (r.a.) verdi. Böylece Bilal İslam'ın ilk müezzini oldu.\n💬 Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 2/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #Ezan #İlkMüezzin #Medine #AsrıSaadet #Sahabe #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "658899457775904",
+  "title": "Hijaz Taqsim (feat. Yair Dalal) – Jim Santi Owen (Producer)",
+  "mood": "huzun",
+  "heard": "keman, yaylılar, bağlama / ud",
+  "source": "ig_audio katalog (titiz seçim)",
+  "approved": true,
+  "n": 6,
+  "blocked": {
+   "by": "kullanıcı",
+   "reason": "yabancı katalog müziği istenmiyor"
+  },
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "ud",
+    "kanun"
+   ],
+   "neden": "Geleneksel Türk makam müziği üslubunda icra edilen, tasavvuf ve tarih temalarına uygun etnik enstrümantal yapıda bir eserdir."
+  },
+  "embedded": true,
+  "start": 86.4
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 71.71
+   }
+  ],
+  "amb": null,
+  "sahne": [
+   {
+    "f": "ates.mp3",
+    "t": 24.56,
+    "d": 9.19,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 33.75,
+    "d": 13.08,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 55.38,
+    "d": 6.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 67.93,
+    "d": 12.0,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 81.9,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-23",
+  "slot": "1p2",
+  "series_id": "bilal-kabe-ezan",
+  "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+  "part": 2,
+  "parts": 3,
+  "topic": "Medine: hicretten sonra namaza çağırmanın yolu aranıyor; ezan belirleniyor ve gür sesi yüzünden görev Bilal'e veriliyor, ilk müezzin oluyor",
+  "ana_soru": "Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu?",
+  "beats": "1) Hicretten sonra Medine'de Müslümanlar namaz vaktinde toplanmanın bir yolunu arıyor (çan, boru, ateş önerileri). 2) Abdullah bin Zeyd rüyasında ezanın sözlerini duyuyor; Peygamber Efendimiz (s.a.v.) bunu onaylıyor (karar). 3) Sesi daha gür olduğu için ezanı okuma görevi Bilal'e veriliyor (karşılık). 4) Bilal Medine'de ilk ezanı okuyor ve ilk müezzin oluyor (sonuç). Kapanış sorusu: doğduğu şehir Mekke'de de bu ezanı okuyabilecek miydi?",
+  "baglam": "Bilal artık özgürdür ve Müslümanlarla birlikte Medine'ye hicret etmiştir. Yeni şehirde mescit kurulmuştur ama insanları namaza çağıracak bir işaret henüz yoktur.",
+  "quote": "",
+  "kesin_rivayet": "Kesin (sahih hadis): ezanın Abdullah bin Zeyd'in rüyasıyla belirlenmesi, sesi gür olduğu için Bilal'e verilmesi. Peygamber Efendimiz hiçbir şekilde çizilmez (yalnızca Mescid-i Nebevi sembolü). Abdullah bin Zeyd'in yüzü görünmez.",
+  "question": "Bilal'in sesi bir gün Mekke'de, Kâbe'de yükselecek miydi?",
+  "baslangic_ani": "Medine'de namaza çağırma sorununun konuşulması",
+  "bitis_ani": "Medine'de ilk ezanın okunması. Açık soru: Mekke'de de okuyabilecek mi?",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "soru_kancasi",
+  "palette": "teal_gece",
+  "mood": "huzur"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "soru",
+  "structure": "soru_kancasi",
+  "palette": "teal_gece",
+  "mood": "huzur",
+  "title": "İLK EZANIN SESİ",
+  "summary": "Ana soru: Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu? Medine'de mescit hazırdır ama namaza çağıran bir işaret yoktur; herkes tahminle toplanır. Bilal de artık özgür olarak oradadır. Sahabe çan, boru ve ateş önerilerini konuşur, karar çıkmaz. Abdullah bin Zeyd rüyasında çan tutan bir adamdan ezanın sözlerini duyar. Peygamber Efendimiz (s.a.v.) 'Bu, inşallah hak bir rüyadır' der ve sesi daha gür olduğu için Bilal'e öğretilmesini ister. Bilal en yüksek damlardan birinde ilk ezanı okur ve İslam'ın ilk müezzini olur. Açık soru: bu ses Mekke'de de yükselecek mi? Hz. Ömer'in de aynı rüyayı görmesi tek iplik kuralı yüzünden anlatılmadı."
+ },
+ "video_asset": "2026-12-23-1p2.mp4",
+ "images_asset": "2026-12-23-1p2_gorseller.tar",
+ "tg_message_id": 337,
+ "oto_onay": "2026-12-23T15:08:55.564255+03:00"
+}
