@@ -2009,6 +2009,17 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 20023,
     "ig_reels_video_view_total_time": 780907
+   },
+   "72": {
+    "views": 67,
+    "reach": 35,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 19686,
+    "ig_reels_video_view_total_time": 925242
    }
   },
   "18514954219103415": {
@@ -2133,6 +2144,17 @@
     "mood": "destan",
     "title": "GEÇİTTEKİ BARIŞ",
     "summary": "Ana soru: Barış teklifini küçümseyen imparator, birkaç gün sonra neden barış isteyen taraf oldu? Manuel Komnenos, Kılıçarslan'ın barış teklifini reddedip Konya'ya yürüyor. Kılıçarslan ovada savaşmıyor; ordusunu dağlara çekiyor, yolları ve otlakları kullanılmaz hâle getiriyor. Bizans ordusu Miryokefalon yakınındaki dar geçitte iki yandan pusuya düşüyor; uzun kolu bölünüyor, arabaları ve kuşatma makineleri sıkışıyor. Gece Manuel geri çekilmeyi düşünüyor ve yenilgiyi Malazgirt'e benzetiyor. Ertesi gün Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor."
+   },
+   "24": {
+    "views": 183,
+    "reach": 125,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 21838,
+    "ig_reels_video_view_total_time": 2860853
    }
   },
   "18451121926181455": {
@@ -2167,28 +2189,123 @@
     "mood": "destan",
     "title": "GEÇİTTE KIRILAN KOL",
     "summary": "Ana soru: Barışı küçümseyen imparator birkaç gün sonra neden barış isteyen taraf oldu? Miryokefalon geçidinde Selçuklu pususu Bizans'ın uzun kolunu bölüyor; arabalar ve makineler dar yolda sıkışıyor. Gece ordusu bölünmüş Manuel geri çekilmeyi düşünüyor ve kaynaklara göre yenilgiyi Malazgirt'e benzetiyor. Sabah, ordusunu kurtarmanın başka yolu kalmadığı için Kılıçarslan'ın iki sınır kalesinin yıkılması şartıyla önerdiği barışı kabul edip geri dönüyor. Bizans bir daha Anadolu'nun içlerine böyle bir sefer düzenleyemiyor."
+   },
+   "24": {
+    "views": 1361,
+    "reach": 1152,
+    "likes": 25,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 25,
+    "ig_reels_avg_watch_time": 31412,
+    "ig_reels_video_view_total_time": 37097603
+   }
+  },
+  "18448789240181905": {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 3/3",
+   "plan": {
+    "date": "2026-12-23",
+    "slot": "1p3",
+    "series_id": "bilal-kabe-ezan",
+    "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+    "part": 3,
+    "parts": 3,
+    "topic": "Hicretin 8. yılı, Mekke'nin fethi: şehir neredeyse kansız alınıyor, Kâbe putlardan temizleniyor, Bilal Kâbe'nin damına çıkıp ezan okuyor",
+    "ana_soru": "Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı?",
+    "beats": "1) Müslümanlar Mekke'ye giriyor; şehir neredeyse kansız alınıyor, birkaç kişi dışında genel af ilan ediliyor. 2) Kâbe putlardan temizleniyor. 3) Peygamber Efendimiz'in (s.a.v.) isteğiyle Bilal Kâbe'nin damına çıkıyor (karar). 4) Bir zamanlar 'Ehad' diye inlediği şehirde, Allah'ın birliğini en yüksek yerden ilan ediyor (sonuç).",
+    "baglam": "Hicretin 8. yılı (630). Mekke'den kaçmak zorunda kalan Müslümanlar, büyük bir orduyla şehre geri dönüyor. Aralarında bir zamanlar bu şehrin kumlarında işkence gören Bilal de var.",
+    "quote": "",
+    "kesin_rivayet": "Kesin: Mekke'nin fethi (h. 8), genel af, putların temizlenmesi, Bilal'in Kâbe'nin üstünde ezan okuması. Ümeyye o sırada yaşamıyordu (Bedir'de ölmüştü); 'Ümeyye'nin evinin önünde' gibi uydurma ayrıntı yok. Peygamber Efendimiz çizilmez, yalnız sembol.",
+    "question": "",
+    "baslangic_ani": "Müslüman ordusunun Mekke'ye girişi",
+    "bitis_ani": "Kâbe'nin üstünden yükselen ezan; seri biter.",
+    "category": "sahabe",
+    "era": "Asr-ı Saadet",
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "altin_safak",
+    "mood": "umut"
+   },
+   "meta": {
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "altin_safak",
+    "mood": "umut",
+    "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
+    "summary": "Ana soru: Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı? Hicretin sekizinci yılında, bir Ramazan günü, on bin kişilik ordu Mekke'ye kılıçları kınında giriyor. Şehir neredeyse kan dökülmeden alınıyor ve rivayete göre 'Gidiniz, hepiniz serbestsiniz' denerek genel af ilan ediliyor. Kâbe'deki 360 put yıkılıyor. Peygamber Efendimiz'in isteğiyle Bilal Kâbe'nin damına çıkıp fetih ezanını okuyor. Seri, bir zamanlar 'Ehad' diye inlediği yerde Allah'ın birliğini ilan etmesiyle bitiyor. Bu bölüme sığmayanlar tek iplik kuralı yüzünden anlatılmadı: affın dışında tutulan birkaç kişi ve ezan sırasında Kureyşlilerin söyledikleri."
+   }
+  },
+  "18102908270426908": {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 1/3",
+   "plan": {
+    "date": "2026-12-23",
+    "slot": "1",
+    "series_id": "bilal-kabe-ezan",
+    "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+    "part": 1,
+    "parts": 3,
+    "topic": "Mekke: köle Bilal Müslüman olunca efendisi Ümeyye bin Halef onu kızgın kumlara yatırıyor; Bilal yalnızca 'Ehad' diyor, Hz. Ebubekir onu satın alıp azat ediyor",
+    "ana_soru": "Hiçbir gücü olmayan bir köle, ağır işkenceye nasıl dayandı ve nasıl özgür oldu?",
+    "beats": "1) Ümeyye, kölesi Bilal'in Müslüman olduğunu öğreniyor ve dininden döndürmeye karar veriyor. 2) Öğle sıcağında onu kızgın kumlara yatırıyor, göğsüne taş koyduruyor (karar). 3) Bilal yalnızca 'Ehad, Ehad' diyor (karşılık). 4) Hz. Ebubekir onu Ümeyye'den satın alıp azat ediyor (sonuç). Kapanış sorusu: özgür kalan bu sesin Mekke'de yeniden duyulacağı bir gün gelecek miydi?",
+    "baglam": "Mekke, İslam'ın ilk yılları. Müslümanlar azdır; korumasız olanlar, özellikle köleler, ağır eziyet görür. Habeşli köle Bilal de efendisinin izni olmadan Müslüman olmuştur.",
+    "quote": "Ehad, Ehad (Allah birdir)",
+    "kesin_rivayet": "Kesin (siyer kaynakları): Ümeyye'nin işkencesi, kızgın kum ve taş, 'Ehad' sözü, Hz. Ebubekir'in satın alıp azat etmesi. Ödenen bedel rivayetlerde farklı, verilmez. Hz. Bilal'in yüzü görünmez; Peygamber Efendimiz çizilmez.",
+    "question": "Bu sesin Mekke'de yeniden duyulacağı bir gün gelecek miydi?",
+    "baslangic_ani": "Ümeyye'nin Bilal'in Müslüman olduğunu öğrenmesi",
+    "bitis_ani": "Bilal'in azat edilip özgür kalması. Açık soru: bu ses bir gün Mekke'de yükselecek mi?",
+    "category": "sahabe",
+    "era": "Asr-ı Saadet",
+    "hook_type": "duygusal_an",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "huzun"
+   },
+   "meta": {
+    "hook_type": "duygusal_an",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "huzun",
+    "title": "TAŞIN ALTINDAKİ SES",
+    "summary": "Ana soru: Hiçbir gücü olmayan bir köle, ağır işkenceye nasıl dayandı ve nasıl özgür oldu? Ümeyye bin Halef, Müslüman olduğunu öğrendiği kölesi Bilal'i kızgın kuma yatırtıp göğsüne taş koyduruyor; Bilal imanıyla dayanıyor ve yalnızca “Ehad” diyor. Hz. Ebubekir, Ümeyye'yle konuşup bedelini vererek onu alıyor ve azat ediyor. Bölüm, özgür kalan Bilal'in sesinin Mekke'de yeniden yükselip yükselmeyeceği sorusuyla kapanıyor."
+   }
+  },
+  "18508447618099107": {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 2/3",
+   "plan": {
+    "date": "2026-12-23",
+    "slot": "1p2",
+    "series_id": "bilal-kabe-ezan",
+    "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+    "part": 2,
+    "parts": 3,
+    "topic": "Medine: hicretten sonra namaza çağırmanın yolu aranıyor; ezan belirleniyor ve gür sesi yüzünden görev Bilal'e veriliyor, ilk müezzin oluyor",
+    "ana_soru": "Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu?",
+    "beats": "1) Hicretten sonra Medine'de Müslümanlar namaz vaktinde toplanmanın bir yolunu arıyor (çan, boru, ateş önerileri). 2) Abdullah bin Zeyd rüyasında ezanın sözlerini duyuyor; Peygamber Efendimiz (s.a.v.) bunu onaylıyor (karar). 3) Sesi daha gür olduğu için ezanı okuma görevi Bilal'e veriliyor (karşılık). 4) Bilal Medine'de ilk ezanı okuyor ve ilk müezzin oluyor (sonuç). Kapanış sorusu: doğduğu şehir Mekke'de de bu ezanı okuyabilecek miydi?",
+    "baglam": "Bilal artık özgürdür ve Müslümanlarla birlikte Medine'ye hicret etmiştir. Yeni şehirde mescit kurulmuştur ama insanları namaza çağıracak bir işaret henüz yoktur.",
+    "quote": "",
+    "kesin_rivayet": "Kesin (sahih hadis): ezanın Abdullah bin Zeyd'in rüyasıyla belirlenmesi, sesi gür olduğu için Bilal'e verilmesi. Peygamber Efendimiz hiçbir şekilde çizilmez (yalnızca Mescid-i Nebevi sembolü). Abdullah bin Zeyd'in yüzü görünmez.",
+    "question": "Bilal'in sesi bir gün Mekke'de, Kâbe'de yükselecek miydi?",
+    "baslangic_ani": "Medine'de namaza çağırma sorununun konuşulması",
+    "bitis_ani": "Medine'de ilk ezanın okunması. Açık soru: Mekke'de de okuyabilecek mi?",
+    "category": "sahabe",
+    "era": "Asr-ı Saadet",
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "teal_gece",
+    "mood": "huzur"
+   },
+   "meta": {
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "teal_gece",
+    "mood": "huzur",
+    "title": "İLK EZANIN SESİ",
+    "summary": "Ana soru: Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu? Medine'de mescit hazırdır ama namaza çağıran bir işaret yoktur; herkes tahminle toplanır. Bilal de artık özgür olarak oradadır. Sahabe çan, boru ve ateş önerilerini konuşur, karar çıkmaz. Abdullah bin Zeyd rüyasında çan tutan bir adamdan ezanın sözlerini duyar. Peygamber Efendimiz (s.a.v.) 'Bu, inşallah hak bir rüyadır' der ve sesi daha gür olduğu için Bilal'e öğretilmesini ister. Bilal en yüksek damlardan birinde ilk ezanı okur ve İslam'ın ilk müezzini olur. Açık soru: bu ses Mekke'de de yükselecek mi? Hz. Ömer'in de aynı rüyayı görmesi tek iplik kuralı yüzünden anlatılmadı."
    }
   }
  },
  "summary": [
-  {
-   "title": "Alparslan ve Malazgirt 3/3",
-   "category": "fetih",
-   "hook": "sahne_ortasi",
-   "views": 9475,
-   "avg_watch_s": 48.0,
-   "shares_per_reach": 0.0004,
-   "saves_per_reach": 0.0019
-  },
-  {
-   "title": "Mus'ab bin Umeyr: İpekten Kefene 1/2",
-   "category": "sahabe",
-   "hook": "celiski",
-   "views": 105,
-   "avg_watch_s": 54.8,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "Mus'ab bin Umeyr: İpekten Kefene 2/2",
    "category": "sahabe",
@@ -2418,8 +2535,8 @@
    "title": "Halid bin Velid Görevden Alındığı Gün 1/1",
    "category": "sahabe",
    "hook": "duygusal_an",
-   "views": 53,
-   "avg_watch_s": 20.0,
+   "views": 67,
+   "avg_watch_s": 19.7,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2438,6 +2555,24 @@
    "hook": "celiski",
    "views": 151,
    "avg_watch_s": 16.2,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "II. Kılıçarslan ve Miryokefalon 1/2",
+   "category": "fetih",
+   "hook": "alinti",
+   "views": 183,
+   "avg_watch_s": 21.8,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "II. Kılıçarslan ve Miryokefalon 2/2",
+   "category": "fetih",
+   "hook": "alinti",
+   "views": 1361,
+   "avg_watch_s": 31.4,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   }
