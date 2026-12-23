@@ -443,6 +443,10 @@ def tekrarlari_ac(script):
     log(f"yakın çekim {len(eksik)} sahneden {n} tanesi kendi resmini aldı")
 
 
+class ResimYok(RuntimeError):
+    """No free picture service could draw now (daily quota, outage): not the video's fault."""
+
+
 def make_images(script, run: Path):
     import zlib
     from agents.llm import run_role
@@ -464,13 +468,16 @@ def make_images(script, run: Path):
         # 20 Dec 2026: FLUX reads rule text literally (a "column of light" and a bare-shouldered woman appeared
         # from SACRED_RULES), so it gets only positive wording; the Claude QA still checks SACRED_RULES
         prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {FLUX_EDEP}"
+        cizildi, son_hata = False, ""
         for attempt in range(3):  # free now: up to two redraws after the QA check
             try:
                 serbest_resim.image(prompt, out, seed=tohum + i * 101 + attempt * 7)
             except RuntimeError as e:
                 log(f"image {i + 1} error: {e}")
+                son_hata = str(e)
                 prompt += "\nSafe, respectful, no people's faces."
                 continue
+            cizildi = True
             qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
                           tools=("Read",), timeout=300)
             if qa.get("ok"):
@@ -482,6 +489,10 @@ def make_images(script, run: Path):
             # approved painting; with none before it the video cannot be made
             out.unlink(missing_ok=True)
             onceki = [k for k in range(i) if scenes[k].get("image") and (run / scenes[k]["image"]).exists()]
+            # 23 Dec 2026: an empty quota burned both attempts of a whole series in minutes and it never aired.
+            # Wait for the quota; only a video of today/tomorrow goes on with close-ups of what it already has.
+            if not cizildi and (not onceki or run.parent.name > (now().date() + dt.timedelta(days=1)).isoformat()):
+                raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
             if not onceki:
                 raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
             sc.update(reuse=onceki[-1] + 1, image_prompt="", motion="close_in")
@@ -693,11 +704,17 @@ def auto_checks(video: Path):
 SCRIPT_RULES = "2026-12-09-tempo"   # narration rules version: scripts written under older rules are rewritten
 
 
+UZUN_KELIME = 185   # episodes are 120–165 words (18 Dec 2026)
+
+
 def get_script(sp, run: Path, force=False):
     """Existing script for this plan slot, or a new one (then old images/clips/voice are dropped)."""
     key = f"{sp['series_id']}-{sp['part']}"
     old = load_json(run / "script.json", None)
-    if old and not force and old.get("_plan_key") == key and old.get("_kural") == SCRIPT_RULES:
+    uzun = old and len(" ".join(sc.get("narration") or "" for sc in old.get("scenes", [])).split()) > UZUN_KELIME
+    if uzun:   # written for the old single-video trial: Instagram would cut it in two, and part 1 told the whole story
+        log(f"eski uzun senaryo yeniden yazılıyor: {key}")
+    if old and not force and not uzun and old.get("_plan_key") == key and old.get("_kural") == SCRIPT_RULES:
         log("reusing existing script")
         return old
     series = load_json(SERIES, {})
@@ -874,6 +891,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
 # from its stored record, never re-made; a second preview only when the owner asked (redo / music).
 URETIM = DATA / "uretim.json"
 MAX_DENEME = 2
+KOTA_HAKKI = 3
 KILIT_SAAT = 3
 
 
@@ -944,8 +962,12 @@ def uretim_engeli(item_id, elle=False):
     at = r.get("uretiliyor_at")
     if at and now() - dt.datetime.fromisoformat(at) < dt.timedelta(hours=KILIT_SAAT):
         return f"başka bir yerde üretiliyor ({at[:16]})"
-    if not elle and r.get("deneme", 0) >= MAX_DENEME:
-        return f"deneme sınırı doldu ({r['deneme']}/{MAX_DENEME})"
+    if not elle and r.get("bekle_kadar", "") > now().isoformat():
+        return f"ücretsiz resim kotası bekleniyor ({r['bekle_kadar'][:16]})"
+    # attempts lost to an empty picture quota do not count (at most KOTA_HAKKI of them, so never a loop)
+    hak = MAX_DENEME + min(r.get("kota", 0), KOTA_HAKKI)
+    if not elle and r.get("deneme", 0) >= hak:
+        return f"deneme sınırı doldu ({r['deneme']}/{hak})"
     return None
 
 
@@ -962,16 +984,33 @@ def uretim_baslat(item_id, elle=False):
     return None
 
 
+def uretim_kota(item_id, hata):
+    """The free picture quota was empty: free the lock and wait until it resets (03:00 TR), at most KOTA_HAKKI times."""
+    r = load_json(URETIM, {}).get(item_id, {})
+    if r.get("kota", 0) >= KOTA_HAKKI:
+        uretim_bitti(item_id, False, hata)
+        return
+    t = now()
+    acilis = t.replace(hour=3, minute=10, second=0, microsecond=0)
+    if acilis <= t:
+        acilis += dt.timedelta(days=1)
+    if item_id[:10] <= acilis.date().isoformat():   # airs before or on that day: look again soon, not tomorrow
+        acilis = min(acilis, t + dt.timedelta(hours=2))
+    _uretim_yaz(item_id, uretiliyor_at=None, bitti_at=None, kota=r.get("kota", 0) + 1, bekle_kadar=acilis.isoformat())
+    log(f"üretim beklemede {item_id}: resim kotası boş, {acilis:%d.%m %H:%M} sonrası yeniden denenecek")
+
+
 def uretim_bitti(item_id, ok, hata=""):
     r = _uretim_yaz(item_id, uretiliyor_at=None, bitti_at=now().isoformat() if ok else None)
     if ok:
         return
-    if r.get("deneme", 0) >= MAX_DENEME and not r.get("uyari"):
+    hak = MAX_DENEME + min(r.get("kota", 0), KOTA_HAKKI)
+    if r.get("deneme", 0) >= hak and not r.get("uyari"):
         _uretim_yaz(item_id, uyari=now().isoformat())
         notify(f"🛑 {item_id} üretilemedi ({r['deneme']} deneme), elle bakılmalı. Kendiliğinden bir daha "
                f"denenmeyecek.\nSon hata: {redact(hata)[:250]}")
-    elif r.get("deneme", 0) < MAX_DENEME:
-        notify(f"⚠️ {item_id} üretilemedi (deneme {r.get('deneme', 0)}/{MAX_DENEME}): {redact(hata)[:250]}\n"
+    elif r.get("deneme", 0) < hak:
+        notify(f"⚠️ {item_id} üretilemedi (deneme {r.get('deneme', 0)}/{hak}): {redact(hata)[:250]}\n"
                "Bir sonraki çalışmada bir kez daha denenecek.")
 
 
@@ -1007,11 +1046,11 @@ def oto_onay(item):
     return item
 
 
-def produce(date: dt.date, slots=("1", "2"), test=False):
+def produce(date: dt.date, slots=("1", "2"), test=False, elle=False):
     from publish import telegram
     for slot in slots:
         iid = item_id_for(date, slot)
-        if not test and uretim_baslat(iid):
+        if not test and uretim_baslat(iid, elle=elle):
             continue
         try:
             item = produce_one(date, slot, test=test)
@@ -1038,6 +1077,8 @@ def produce(date: dt.date, slots=("1", "2"), test=False):
             log(f"produce slot{slot} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
             if test:
                 notify(f"⚠️ test videosu üretilemedi: {redact(str(e))[:300]}")
+            elif isinstance(e, ResimYok):
+                uretim_kota(iid, str(e))
             else:
                 uretim_bitti(iid, False, str(e))
 
@@ -2455,6 +2496,24 @@ def produce_due(dates):
             _produce_missing(dt.date.fromisoformat(d) if isinstance(d, str) else d)
 
 
+def uret_elle(tarih):
+    """Make a day's videos that were NEVER made because the attempt limit filled up (run by hand only).
+    A video that is in the queue or stored as an asset is left alone (never made twice)."""
+    fh = _lock()
+    if not fh:
+        log("produce already running")
+        return
+    with fh:
+        _veri("pull")
+        date, have = dt.date.fromisoformat(tarih), _assets()
+        for s in planned_slots(tarih):
+            iid = item_id_for(date, s)
+            if f"{iid}.mp4" in have or any(i["id"] == iid for i in load_json(QUEUE, [])):
+                log(f"uret-elle: {iid} zaten var, atlandı")
+                continue
+            produce(date, (s,), elle=True)
+
+
 def _produce_missing(date):
     if True:  # kept indentation
         missing = [s for s in planned_slots(date.isoformat()) if not any(
@@ -2914,6 +2973,7 @@ def main():
         "selftest": selftest,
         "muzik-ekle": lambda: __import__("tools.muzik_ekle", fromlist=["main"]).main(),
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
+        "uret-elle": lambda: uret_elle(a.arg),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
         "resim-dene": lambda: resim_dene(a.arg),
