@@ -1,0 +1,28 @@
+# Senaryo ve anlatım araştırması — 23 Aralık 2026
+Kullanıcı: "40 yıllık senarist gibi, Nolan gibi sahneyi kurgula; anlatım tekniklerinin insanlar üzerindeki etkisini de araştır."
+
+## Bulgular ve bizdeki karşılığı
+| Teknik | Dayanak | Bizde nasıl |
+|---|---|---|
+| Bilgiyi ne zaman verdiğin | Nolan: yönetmen sihirbaza benzer; seyirciye neyi, ne zaman söylediğimiz ve kimin gözünden soktuğumuz ([Emanuel Levy röportajı](https://emanuellevy.com/interviews/prestige-with-christopher-nolan-4/)) | Sonucu değil soruyu öne al; en güçlü bilgiyi geç ver |
+| Vaat, dönüş, final | The Prestige üç bölümlü sihir yapısı ([Empire](https://www.empireonline.com/movies/features/the-prestige-inside-christopher-nolan-movie-magic-trick/)) | Sıradan bir eşya göster (ok) → anlamını değiştir → sonda geri getir |
+| "Ve sonra" yok; "ama / bu yüzden" | Parker ve Stone ([Go Into The Story](https://gointothestory.blcklst.com/writing-advice-from-matt-stone-and-trey-parker-30941b2cd98c/)) | Her sahne geçişinde sınanır |
+| Sürpriz değil gerilim | Hitchcock'un masa altındaki bombası ([özet](https://www.vitoniou.com/blog/hitchcock-suspense-vs-surprise)) | İzleyen esirin kim olduğunu bilir, kararı bilmez |
+| Merak boşluğu | Loewenstein 1994 ([inceleme](https://pmc.ncbi.nlm.nih.gov/articles/PMC4635443/)): az ve eksik bilgi merakı artırır | Açılışta tek soru, cevap son cümlede |
+| Gerilim dikkati daraltır | Bezdek ve Gerrig ([çalışma](https://www.researchgate.net/publication/318771266_The_Effect_of_Suspense_on_Brain_Activation_and_Memory_During_Naturalistic_Viewing)); uygun müzik gerilimi artırır | Dip noktada müzik kısılır |
+| Hikâyeye kapılma | Green ve Brock 2000, van Laer meta-analizi ([özet](https://openaccess.city.ac.uk/id/eprint/6755/1/SSRN-id2033192.pdf)): dikkat dağıtan şey etkiyi azaltır | Az isim, az sayı, tek bakış açısı |
+| Anlaşılır anlatım beyinleri eşler | Stephens, Silbert, Hasson 2010 ([PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2922522/)) | Kulakla bir kerede anlaşılmayan cümle yazılmaz |
+| Doğrudan söz | Ses canlandırması dolaylı sözden güçlü ([çalışma](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3680483/)) | Kaynaktaki sözler tırnak içinde, kısa |
+| Önemli sözden önce durak | Durak sonrası söz daha iyi tanınıyor; kanıt karışık ([çalışma](https://www.research.ed.ac.uk/en/publications/listening-to-the-sound-of-silence-disfluent-silent-pauses-in-spee/)) | Dönüş cümlesinden önce kısa durak |
+| Paylaştıran duygu | Berger ve Milkman 2012 ([JMR](https://journals.sagepub.com/doi/10.1509/jmr.10.0353)): hayranlık, öfke, kaygı paylaşılır; hüzün daha az | Final hayranlık + sarsıntı taşır |
+
+Uyarı: kısa video "tutma" rehberlerinin çoğu pazarlama blogu; sayıları kanıt sayılmadı.
+
+## Yazım yöntemi (6 adım)
+1. Tek dramatik soru yaz (evet/hayır cevabı olsun). 2. Tek eşya/simge seç. 3. Halkaları "ama / bu yüzden" ile diz. 4. Dip noktayı ve dönüşü bul. 5. Simgeyi sonda yeni anlamıyla getir. 6. İki dış göze okut (senarist + hızlı kaydıran izleyici), kopan yerleri düzelt (`claude -p`).
+
+## "Dört Ok" tarih kaynakları
+- Ok sahnesi: Râvendî'ye göre Tuğrul Bey oku kardeşi **Çağrı Bey**'e verir; dört ok kırılmaz ([ESOGÜ Tarih Dergisi 2021](https://dergipark.org.tr/tr/download/article-file/1747633)).
+- İlk isyan ve af (1049): iki seçenek, İbrahim sultanın yanında kalmayı seçer; İbnü'l-Esîr'den ([Toksoy 2020](https://dergipark.org.tr/tr/download/article-file/1383146)).
+- İkinci isyan (1058–59): Nusaybin kuşatması sırasında; sultan yenilip Rey'e çekilir; Çağrı Bey'e mektup: "Kardeşim hakkımı almaya ve saltanatımı yıkmaya çalışıyor; yardım ve imdadınıza mutlak ihtiyacım var"; Alparslan, Kavurd, Yakutî gelir; Alparslan esir alır; yay kirişi (aynı makale).
+- Sadeleştirme: Hemedan'daki ilk çarpışmayı sultan kazandı, sonra yenildi; metinde tek çarpışma. Mîrhând o sırada Çağrı Bey'in öldüğünü yazar.
