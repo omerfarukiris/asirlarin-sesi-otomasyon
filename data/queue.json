@@ -7237,73 +7237,37 @@
   "video": "runs/2026-12-23/slot1/reel.mp4",
   "caption": "▶ 2. bölüm profilde 👆\n\nGöğsünde kocaman bir taş, dilinde tek bir kelime: Ehad.\n\nHabeşli Bilal, İslam'ın ilk yıllarında Mekke'de Müslüman olan kölelerdendi. Efendisi Ümeyye bin Halef onu dininden döndürmek için öğle sıcağında kızgın kumlara yatırdı, göğsüne büyük bir taş koydurdu. Hz. Bilal (r.a.) “Ehad, Ehad” demeyi bırakmadı; Hz. Ebubekir (r.a.) bedelini verip onu aldı ve azat etti.\n\n💬 Seni en çok hangi an etkiledi? Yorumlara yaz.\n\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n\n#hzbilal #bilalihabeşi #hzebubekir #sahabe #islamtarihi #mekke #asrısaadet",
   "music": {
-   "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
-   "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
+   "audio_id": "658899457775904",
+   "title": "Hijaz Taqsim (feat. Yair Dalal) – Jim Santi Owen (Producer)",
    "mood": "huzun",
-   "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
-   "starts": [
-    0,
-    32,
-    102,
-    164,
-    205
-   ],
-   "sections": [
-    {
-     "bas": 0,
-     "bit": 32,
-     "tur": "giriş",
-     "not": "Yavaş, derin ve duygusal Ney taksimi"
-    },
-    {
-     "bas": 32,
-     "bit": 102,
-     "tur": "enstrümantal",
-     "not": "Hüzünlü ve huzur verici Ney melodisi"
-    },
-    {
-     "bas": 102,
-     "bit": 164,
-     "tur": "enstrümantal",
-     "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
-    },
-    {
-     "bas": 164,
-     "bit": 225,
-     "tur": "mırıltı/koro",
-     "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
-    },
-    {
-     "bas": 225,
-     "bit": 282,
-     "tur": "çıkış",
-     "not": "Tempolu enstrümantal ve ritmik final"
-    }
-   ],
-   "length": 282,
-   "source": "kullanıcı",
-   "priority": true,
+   "heard": "keman, yaylılar, bağlama / ud",
+   "source": "ig_audio katalog (titiz seçim)",
    "approved": true,
+   "n": 6,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
    "soz_tarama": {
     "sozlu": false,
     "diller": [],
-    "dini_icerik": "islami",
+    "dini_icerik": "yok",
     "kilise_havasi": false,
     "anlasilan_sozler": ""
    },
    "tarz_tarama": {
-    "gelenek": "ilahi_tasavvuf",
+    "gelenek": "turk_makam",
     "bati_havasi": false,
     "noel_kilise_havasi": false,
     "ana_calgilar": [
-     "ney",
+     "keman",
      "ud",
-     "bendir"
+     "kanun"
     ],
-    "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
+    "neden": "Geleneksel Türk makam müziği üslubunda icra edilen, tasavvuf ve tarih temalarına uygun etnik enstrümantal yapıda bir eserdir."
    },
-   "onay_at": "2026-12-09T23:45:41.446198+03:00",
-   "start": 32.0,
    "embedded": true
   },
   "sfx": {
@@ -7409,7 +7373,8 @@
   },
   "video_asset": "2026-12-23-1.mp4",
   "images_asset": "2026-12-23-1_gorseller.tar",
-  "tg_message_id": 334,
-  "oto_onay": "2026-12-23T13:33:47.613634+03:00"
+  "reset_at": "2026-12-23T14:11:40.434405+03:00",
+  "tg_message_id": 335,
+  "oto_onay": "2026-12-23T14:12:23.661988+03:00"
  }
 ]
