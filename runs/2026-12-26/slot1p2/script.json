@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "[tense] Zırhlı şövalyeler, ordunun başındaki kralı dinlemiyor. Yıl bin üç yüz doksan altı, Niğbolu önünde, Tuna kıyısında bir eylül sabahı. Kalabalık Haçlı ordusu savaş düzenine giriyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, dawn over a wide river valley beside the Danube in September 1396, a medieval fortress on a cliff in the distance, rows of heavily armored European knights on horseback seen from behind in the foreground, lances raised, red and crimson banners without any text or symbols, smoke and dust in the air, deep crimson, burnt orange and dark steel palette, low wide angle, dramatic warm light",
+   "image_prompt": "Hand-painted 2D storybook illustration, September dawn in 1396 over the wide Danube river valley, a medieval stone fortress on a cliff in the distance, rows of French knights in late 14th century plate armor on horseback seen from behind in the foreground, lances raised, blue banners with golden fleurs-de-lis, farther away Hungarian troops under red and white horizontally striped banners, light smoke and dust, deep crimson, burnt orange and dark steel colors, low wide angle, dramatic warm light",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -24,7 +24,7 @@
   },
   {
    "narration": "Ordunun başında Macar Kralı Sigismund var. Önce hafif piyadeyi göndermek istiyor. Ağır zırhlı şövalyeler sonra, dinç hâlde girsin istiyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, a medieval Hungarian king in plate armor and a crimson cloak standing in a war tent opening, seen from behind and side, face in shadow, pointing toward a hill, commanders around him seen from behind, a map table with wooden markers, crimson and steel palette, morning light through the tent, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, a medieval Hungarian king in late 14th century plate armor and a long crimson cloak standing in the opening of a war tent, seen from behind, face turned away in shadow, pointing toward a distant green hill, armored commanders around him seen from behind, a wooden table with small carved wooden markers, a red and white horizontally striped Hungarian banner beside the tent, crimson and steel colors, soft morning light",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -39,7 +39,7 @@
   },
   {
    "narration": "Fransız şövalyeleri ise şeref peşinde. İlk hücumu başkasına bırakmak istemiyorlar. Atlarını mahmuzlayıp ileri atılıyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, French knights in shining plate armor charging forward on galloping warhorses, seen from behind and side, faces hidden by closed helmets, plain colored pennants without text, dust clouds rising, crimson and gold sky, dynamic low angle, sense of reckless speed",
+   "image_prompt": "Hand-painted 2D storybook illustration, French knights in shining late 14th century plate armor charging forward on galloping warhorses, seen from behind and side, faces hidden by closed pointed visor helmets, blue surcoats and blue pennants with golden fleurs-de-lis, lances lowered, thick dust clouds rising under the hooves, crimson and gold morning sky, dynamic low angle, sense of reckless speed",
    "motion": "handheld",
    "focus": [
     0.55,
@@ -54,7 +54,7 @@
   },
   {
    "narration": "Önlerindeki hafif Osmanlı birlikleri dağılıyor. Şövalyeler zaferi kazandıklarını sanıyor. Ama yokuşta sivri kazıklar bekliyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, a long grassy slope rising toward a hilltop, rows of sharpened wooden stakes planted diagonally in the ground halfway up the slope, distant light Ottoman horsemen riding away uphill seen from behind, armored knights approaching at the bottom, crimson evening-like light, dust haze, wide shot, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, close low view of a row of sharpened wooden stakes planted diagonally in a long grassy slope, light Ottoman horsemen in turbans and long kaftans riding away uphill in the distance seen from behind, French knights in plate armor with blue pennants approaching small at the bottom of the slope, warm crimson and amber morning light, dust haze, deep wide composition",
    "motion": "rise",
    "focus": [
     0.5,
@@ -100,7 +100,7 @@
   },
   {
    "narration": "[pause] Tepede onları Osmanlı Sultanı Yıldırım Bayezid bekliyor. Yanındaki süvariler hiç yorulmamış. Sultanın işaretiyle hücuma geçiyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, an Ottoman sultan in a white turban and crimson kaftan on a dark horse on a hilltop, seen from behind, face not visible, rows of fresh Ottoman cavalry with plain red banners without text behind the crest, looking down at the slope, dramatic crimson sky, heroic wide shot",
+   "image_prompt": "Hand-painted 2D storybook illustration, an Ottoman sultan in a large white turban and long crimson kaftan on a dark horse on a hilltop, seen from behind, face turned away toward the slope below, beside him rows of fresh Ottoman cavalry in mail armor, pointed steel helmets and round shields, tall solid plain red banners flying above them, dramatic crimson and gold morning sky, heroic wide shot",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -115,7 +115,7 @@
   },
   {
    "narration": "[excited] Yorgun şövalyeler karşı koyamıyor. Haçlı ordusunun en güçlü kolu tepede kırılıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, Ottoman cavalry charging down a hilltop into tired armored knights, dust and motion, swords and lances, figures seen from distance and behind, faces not visible, no gore, crimson and gold palette, dynamic diagonal composition",
+   "image_prompt": "Hand-painted 2D storybook illustration, Ottoman cavalry in mail armor, pointed steel helmets and long kaftans charging down a hilltop with curved sabers and round shields under solid plain red banners, tired French knights in heavy plate armor and blue surcoats stepping back on foot below, figures seen from a distance and from behind, swirling dust and motion, crimson and gold colors, dynamic diagonal composition",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -131,7 +131,7 @@
   },
   {
    "narration": "Arkadan Macar ordusu yetişiyor. Bu kez Osmanlı saflarındaki Sırp süvarileri yandan vuruyor. Ordu çözülüyor, askerler Tuna'ya doğru kaçıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, a wide battlefield seen from a high angle, a cavalry force striking an army from the side, the army breaking and soldiers fleeing toward a wide river in the distance, dust clouds, plain banners without text, crimson and steel palette, epic wide shot",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide battlefield from a high bird's-eye angle, a wedge of Serbian heavy cavalry in mail and plate armor with long lances striking a Hungarian army from the side, Hungarian ranks under red and white horizontally striped banners breaking apart, small soldiers running toward the wide Danube river in the distance, great dust clouds, crimson, burnt orange and steel colors, epic wide shot",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -146,7 +146,7 @@
   },
   {
    "narration": "Sigismund bir gemiye atlıyor. Gemi Tuna'da uzaklaşırken Niğbolu'nun kapısı açılıyor. Kalabalık ordu, yorgun şövalyeleri dinç süvarilere yollayan sabırsızlık yüzünden bir günde dağılmış. [calm] Sen şövalyelerin yerinde olsan bekler miydin? Yorumlara yaz.",
-   "image_prompt": "Hand-painted 2D storybook illustration, a small medieval ship sailing away on the wide Danube river at sunset, a cloaked figure seen from behind on its deck, on the far bank a fortress on a cliff with its great wooden gate opening, warm crimson and golden light on the water, calm wide shot, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, a small medieval wooden ship with a plain cream sail moving away on the wide Danube river at sunset, a man in a long crimson cloak seen from behind on its deck, on the far bank a medieval stone fortress on a cliff with its great wooden gate standing open, warm crimson and golden light reflecting on the calm water, quiet wide shot",
    "motion": "pan_left",
    "focus": [
     0.45,
