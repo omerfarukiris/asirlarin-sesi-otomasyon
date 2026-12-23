@@ -7753,6 +7753,11 @@
   },
   "video_asset": "2026-12-25-1b.mp4",
   "reset_at": "2026-12-24T01:22:48.485622+03:00",
-  "kullanici_onayi": "24 Ara 2026, sohbette: \"beğendim yayınla\""
+  "kullanici_onayi": "24 Ara 2026, sohbette: \"beğendim yayınla\"",
+  "ig_prova": {
+   "at": "2026-12-24T01:25:59.575976+03:00",
+   "sure": 76.3,
+   "sonuc": "ok"
+  }
  }
 ]
