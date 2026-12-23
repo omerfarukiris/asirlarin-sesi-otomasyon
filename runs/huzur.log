@@ -1634,3 +1634,9 @@ Traceback (most recent call last):
     raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
 ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU quota (105s requested vs. 97s left). Try again in 18:38:58. Aut
 
+2026-12-23 15:16:51 produce 2026-12-24 slot1p2: IV. Murad ve Bağdat 2/2
+2026-12-23 15:16:52 görseller yedekten alındı: 2026-12-24-1p2_gorseller.tar
+2026-12-23 15:16:52 reusing existing script
+2026-12-23 15:16:52 canlı resim: 9 sahne, 0 kervan/gemi
+2026-12-23 15:36:00 otomatik onay: 2026-12-24-1p2
+2026-12-23 15:36:03 resim-yenile bitti: 2026-12-24-1p2 (approved)
