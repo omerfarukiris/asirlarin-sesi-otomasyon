@@ -1493,18 +1493,5 @@ RuntimeError: gorsel_kontrol failed:
 2026-12-22 19:34:56 bekçi kuruldu: 2026-12-23 19:00
 2026-12-22 19:36:59 bekçi başladı: 2026-12-23 19:00
 2026-12-23 00:47:01 bekçi devretti: 2026-12-23 19:00
-2026-12-23 03:30:23 ig: container 18091630805557701: uploading 6 MB (720p tier 0)
-2026-12-23 03:31:01 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-23 03:31:33 ig: container 18091630994557701: uploading 4 MB (720p tier 1)
-2026-12-23 03:32:11 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-23 03:32:40 ig: container 18091631117557701: uploading 3 MB (720p tier 2)
-2026-12-23 03:33:07 ig: upload complete, Instagram is processing
-2026-12-23 03:33:07 ig prova: 2026-12-25-1 (90 sn) Instagram kabul etti
-2026-12-23 03:35:07 flow edit: Uzunluk: anlatım yaklaşık 220 kelimeydi, 165 kelime sınırını aşıyordu. Olay halkaları korunarak yaklaşık 165 kelimeye indirildi.; Sahne 1: açılış cümlesi 8 kelimeydi, 7 kelimeye indi. Tepe zaten resimde göründüğü için anlatımdan çıkarıldı.; Sahne 2: 'gelmiş, elinden çıkmıştı, durduramamıştı' zinciri
-2026-12-23 03:36:40 bank: voiced 2027-01-07 slot1 (I. Kılıçarslan ve Üç Haçlı Ordusu 1/2)
-2026-12-23 03:38:31 flow edit: Sebep-sonuç bağı zayıf: ilk ordunun kim tarafından dağıtıldığı söylenmiyordu ('kuzeyde dağıldı'). Kılıçarslan ve Türk beyleri olarak yazıldı.; 1. sahnenin ilk cümlesi kısa ve çarpıcı, korundu. Kahraman ve merak sorusu 2. sahnede netleştirildi.; 3. sahnede karar soyut kalıyordu ('birleşmeden karşılam
-2026-12-23 03:40:03 bank: voiced 2027-01-07 slot1p2 (I. Kılıçarslan ve Üç Haçlı Ordusu 2/2)
-2026-12-23 03:41:34 flow edit: Uzunluk: anlatım yaklaşık 185 kelimeydi, tek video sınırı 165. Tekrar eden cümleler çıkarılıp yaklaşık 165 kelimeye indirildi; beş olay halkasının hepsi duruyor.; Ses etiketi: 10 etiket vardı, sınır 4. Yalnızca girişte, Hz. Ömer'in kararında ve doruk cevabında bırakıldı.; Sahne 2: 'Çünkü' ile başlay
-2026-12-23 03:42:53 bank: voiced 2027-01-08 slot1 (Hz. Ebubekir Evinde Ne Bıraktı? 1/1)
-2026-12-23 03:44:35 flow edit: Açılış: 'bu surları' belirsizdi, izleyici hangi surlar olduğunu bilmiyordu. İlk cümleye 'Rodos surları' eklendi (6 kelime).; Giriş: zaman-yer, durum, kahraman ve merak sırası doğruydu, korundu. Yıl cümlesi kısaltıldı.; Kişi bağı: 'Büyük dedesinin ordusu' ifadesinde Fatih'i kastettiği hemen anlaşılmı
-2026-12-23 03:46:43 bank: voiced 2027-01-09 slot1 (Kanuni ve Rodos Şövalyeleri 1/2)
+2026-12-23 00:48:33 bekçi başladı: 2026-12-23 19:00
+2026-12-23 05:58:34 bekçi devretti: 2026-12-23 19:00
