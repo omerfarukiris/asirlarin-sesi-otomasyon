@@ -35,3 +35,15 @@ Uyarı: kısa video "tutma" rehberlerinin çoğu pazarlama blogu; sayıları kan
 - **Kurallar:** düz zaman; herkes gerekmeden önce tek cümleyle tanıtılır; her isyan/karar sebebiyle verilir; benzetme olaydan SONRA gelir; aynı eşya her dönüşte başkasının eylemiyle anlam değiştirir.
 - Kurulan skill'ler (MIT, okunup denetlendi): `storytelling` (artemnovitckii/content-skills), `storytelling-hooks`, `retention-audit` (yaxeen/storytelling-skills), `sw-scene-craft`, `sw-story-structure`, `sw-dialogue` (jtydhr88/screenwriting-skills).
 - `tools/dinleyici_sinavi.py DOSYA`: metni cümle cümle, geri saramayan bir dinleyici ve bir kurgu ustası gibi sınar.
+
+## Dinleme araştırması: bu hikâyeyi beğenilen anlatıcılar nasıl anlatıyor?
+Yöntem: YouTube konuşma metinleri ve en çok beğenilen yorumlar okundu (metinler saklanmadı).
+| Video | İzlenme | Ne yapıyor |
+|---|---|---|
+| [Talha Uğurluel, "Roma'yı ilk yenen Selçuklu beyi neden idam edildi?"](https://www.youtube.com/watch?v=WDJGYDh9vOM) | 460 bin | Çelişkili soru; önce kahramanlık, sonra düşüş; dinleyiciyle sohbet |
+| [Talha Uğurluel, "İbrahim Yınal gerçekte kimdi?"](https://www.youtube.com/watch?v=ROcy_5cTVqQ) | 106 bin | Soru-cevap; yay kirişi ve töre gibi somut ayrıntı |
+| [TRT, "Yınal Bey'in ölümü"](https://www.youtube.com/watch?v=4YXD74z0FW4) | 565 bin | İki kardeş yüz yüze; ikisi de haklı |
+| [Hak Tarih, "İbrahim Yınal'ın ölümü"](https://www.youtube.com/watch?v=v5Npxd_v1J0) | 194 bin | Ansiklopedi gibi; en beğenilen yorum "daha yavaş anlat" |
+
+**Yorumların ortak dili:** "ilk kez hain denen bir karakterden nefret etmedim", "haklıyken haksız duruma düştü", "üçünüz birlik olsaydınız kimse duramazdı".
+**Tarz:** 1) çelişkili soruyla aç; 2) kahramanı önce sevdir; 3) iki tarafın da haklı sebebini ver; 4) dinleyiciye soru sor ("Kime yazar dersin?"); 5) masalsı geniş zaman ("uzatır, kırar"); 6) bir somut ayrıntı (yay kirişi, töre); 7) kaybın acısıyla bitir. Kişi taklidi yapılmaz, yalnız yöntem alınır.
