@@ -547,7 +547,8 @@ def render(sb_path, out_path):
         stdin=subprocess.PIPE)
 
     n_frames = int(total * FPS)
-    for n in range(n_frames):
+    # "kare": [first, last) renders only a piece, to be spliced into a finished video (23 Dec 2026)
+    for n in range(*(sb.get("kare") or (0, n_frames))):
         t = n / FPS
         idx = next((i for i, s in enumerate(scenes) if t < s.end), len(scenes) - 1)
         fr = scenes[idx].frame(t)
