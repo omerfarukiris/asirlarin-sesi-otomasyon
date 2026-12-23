@@ -182,6 +182,8 @@ def image(prompt: str, out: Path, seed: int = 7) -> Path:
     """Draw one picture for free: the Space first (seconds), the local model if the Space is busy or out of quota."""
     hatalar = []
     for ad, f in (("cloudflare", cloudflare), ("hf", hf), ("sdcpp", sdcpp)):   # owner's pick: schnell everywhere
+        if ad == "sdcpp" and os.environ.get("GITHUB_ACTIONS") and not os.environ.get("SDCPP_BULUT"):
+            continue   # ~49 min a picture on the cloud CPU: it blocks every other job (23 Dec 2026); wait for the quota
         for deneme in range(2 if ad == "hf" else 1):
             try:
                 return f(prompt, out, seed)
