@@ -6864,7 +6864,12 @@
   "images_asset": "2026-12-24-1p2_gorseller.tar",
   "reset_at": "2026-12-23T15:35:31.899268+03:00",
   "tg_message_id": 339,
-  "oto_onay": "2026-12-23T15:36:00.348192+03:00"
+  "oto_onay": "2026-12-23T15:36:00.348192+03:00",
+  "ig_prova": {
+   "at": "2026-12-23T15:37:53.101492+03:00",
+   "sure": 82.7,
+   "sonuc": "ok"
+  }
  },
  {
   "id": "2026-12-25-1",
@@ -7186,7 +7191,14 @@
   "images_asset": "2026-12-23-1p3_gorseller.tar",
   "reset_at": "2026-12-23T14:42:07.979667+03:00",
   "tg_message_id": 336,
-  "oto_onay": "2026-12-23T14:42:54.410759+03:00"
+  "oto_onay": "2026-12-23T14:42:54.410759+03:00",
+  "ig_prova": {
+   "at": "2026-12-23T15:37:53.101492+03:00",
+   "sure": 94.0,
+   "sonuc": "hata",
+   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
+   "uyarildi": true
+  }
  },
  {
   "id": "2026-12-23-1",
@@ -7339,7 +7351,12 @@
   "images_asset": "2026-12-23-1_gorseller.tar",
   "reset_at": "2026-12-23T14:11:40.434405+03:00",
   "tg_message_id": 335,
-  "oto_onay": "2026-12-23T14:12:23.661988+03:00"
+  "oto_onay": "2026-12-23T14:12:23.661988+03:00",
+  "ig_prova": {
+   "at": "2026-12-23T15:37:53.101492+03:00",
+   "sure": 86.4,
+   "sonuc": "ok"
+  }
  },
  {
   "id": "2026-12-23-1p2",
@@ -7469,6 +7486,11 @@
   "video_asset": "2026-12-23-1p2.mp4",
   "images_asset": "2026-12-23-1p2_gorseller.tar",
   "tg_message_id": 337,
-  "oto_onay": "2026-12-23T15:08:55.564255+03:00"
+  "oto_onay": "2026-12-23T15:08:55.564255+03:00",
+  "ig_prova": {
+   "at": "2026-12-23T15:37:53.101492+03:00",
+   "sure": 81.9,
+   "sonuc": "ok"
+  }
  }
 ]
