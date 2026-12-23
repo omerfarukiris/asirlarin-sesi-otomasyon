@@ -21,7 +21,7 @@ import traceback
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from config import (CLOUD, DATA, ROOT, RUNS, SACRED_RULES, SLOTS, STYLE_PREFIX, TZ, block, load_json, redact,
+from config import (CLOUD, DATA, ROOT, RUNS, SACRED_RULES, SERI_ILK, SLOTS, STYLE_PREFIX, TZ, block, load_json, redact,
                     save_json, slot_time)
 
 TZI = ZoneInfo(TZ)
@@ -95,7 +95,7 @@ def plan_week(start: dt.date | None = None, quiet=False, istek=""):
     lines = [f"🗓 <b>Haftalık plan</b>\n{plan.get('week_note', '')}\n"]
     for s in plan["slots"]:
         if s["date"] >= start.isoformat():
-            lines.append(f"{s['date'][5:]} {slot_time(s['slot'])} · {s['series_title']} {s['part']}/{s['parts']}")
+            lines.append(f"{s['date'][5:]} {bolum_zamani(s):%H:%M} · {s['series_title']} {s['part']}/{s['parts']}")
     if not quiet:
         notify("\n".join(lines))
     log(f"planned {len(plan['slots'])} slots from {start}")
@@ -208,7 +208,7 @@ def series_music(sp):
 def write_script(sp, prev_summary):
     from agents.llm import run_role
     hist = load_json(HISTORY, [])[-14:]
-    when = "hemen şimdi, profilde (serinin bütün bölümleri aynı anda yayınlanıyor)"
+    when = "hemen şimdi, profilde (serinin bölümleri aynı akşam birer saat arayla yayınlanıyor)"
     from media import budget
     task = json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
                        "yeni_resim_hakki": SERBEST_RESIM_HAKKI,
@@ -909,7 +909,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
     if chk["problems"]:
         log(f"auto-check problems: {chk['problems']}")
     caption = script["caption"]
-    if sp["parts"] > 1:  # all parts go out together: send viewers to the profile for the rest
+    if sp["parts"] > 1:  # the parts air the same evening: send viewers to the profile for the rest
         lead = (f"▶ {sp['part'] + 1}. bölüm profilde 👆" if sp["part"] < sp["parts"]
                 else f"◀ Önceki bölüm{'ler' if sp['parts'] > 2 else ''} profilde 👆")
         if not caption.startswith(("▶", "◀")):
@@ -1177,31 +1177,43 @@ def publish_slot(slot: str, date: dt.date | None = None):
 # files. So a "bekle" run is dispatched up to 4 h ahead: it uploads the videos ~50 min early, publishes at the
 # minute, and starts the watcher for the next slot. It holds a lock in data/uretim.json ("yayin-DATE-BLOCK").
 BEKCI_ONCE_DK = 50
-ARALIKLI_BASLANGIC = "2026-12-26"   # from this day the parts of a series air apart
-ARALIK_DK = 120                     # first part 19:00, last part 21:00
+ARALIKLI_BASLANGIC = "2026-12-24"   # from this day the parts of a series air apart
+ARALIK_DK = 60                      # parts at 19:00, 20:00, 21:00 … (owner, 24 Dec 2026)
+OLU_DURUM = ("rejected", "obsolete_old_style")
 BEKCI_ILERI_SAAT = 4     # the watcher starts waiting actively this many hours before its slot
 BEKCI_ZINCIR_SAAT = 26   # but it is started (and sleeps / hands over) up to this far ahead: a chain, not cron
 
 
+def _bolum_no(slot):
+    return int(str(slot).partition("p")[2] or 1)
+
+
+def bolum_sayisi(date_s, blk):
+    """How many parts air in this block that day (plan and queue; cancelled videos do not count)."""
+    kuyruk = [j for j in load_json(QUEUE, []) if j["date"] == date_s and block(j["slot"]) == blk and not j.get("test")]
+    iptal = {str(j["slot"]) for j in kuyruk if j["state"] in OLU_DURUM}
+    canli = {str(j["slot"]) for j in kuyruk if j["state"] not in OLU_DURUM}
+    slotlar = canli | {x for x in planned_slots(date_s) if block(x) == blk and x not in iptal}
+    return max([_bolum_no(x) for x in slotlar], default=1)
+
+
 def _slot_dt(date, blk):
-    hh, mm = map(int, slot_time(blk).split(":"))   # follows the weekly time analysis
+    """First publish minute of a day's block: 18:30 for a single video, 19:00 when the story is split."""
+    saat = slot_time(blk)
+    if blk == ANA_BLOK_SLOT and (date.isoformat() < ARALIKLI_BASLANGIC or bolum_sayisi(date.isoformat(), blk) > 1):
+        saat = SERI_ILK
+    hh, mm = map(int, saat.split(":"))
     return dt.datetime.combine(date, dt.time(hh, mm), tzinfo=TZI)
 
 
 def bolum_zamani(i):
-    """When this video airs. Owner, 23 Dec 2026: parts of a series no longer go out together (in 8 of 14 two-part
-    series one part got almost no views); from ARALIKLI_BASLANGIC the first airs at 19:00, the last at 21:00."""
+    """When this video airs. Owner, 24 Dec 2026: a single video at 18:30; the parts of a split story one hour apart
+    (19:00, 20:00, 21:00 …), never together (in 8 of 14 two-part series one part got almost no views)."""
     date = dt.date.fromisoformat(i["date"])
     at = _slot_dt(date, block(i["slot"]))
     if i["date"] < ARALIKLI_BASLANGIC or i.get("test"):
         return at
-    def sira(slot):
-        return int(str(slot).partition("p")[2] or 1)
-    blk, n = block(i["slot"]), sira(i["slot"])
-    son = max([n] + [sira(x) for x in planned_slots(i["date"]) if block(x) == blk]
-              + [sira(j["slot"]) for j in load_json(QUEUE, []) if j["date"] == i["date"] and block(j["slot"]) == blk
-                 and not j.get("test") and j["state"] not in ("rejected", "obsolete_old_style")])
-    return at + dt.timedelta(minutes=round(ARALIK_DK * (n - 1) / max(1, son - 1)))
+    return at + dt.timedelta(minutes=ARALIK_DK * (_bolum_no(i["slot"]) - 1))
 
 
 def _bekci_ogeleri(date, blk):
@@ -1250,7 +1262,7 @@ def bekle(arg):
     at = _slot_dt(date, blk)
     key = f"yayin-{date_s}-{blk}"
     os.environ["HUZUR_BEKCI"] = key
-    log(f"bekçi başladı: {date_s} {SLOTS[blk]}")
+    log(f"bekçi başladı: {date_s} {at:%H:%M}")
     # far away (e.g. tomorrow 16:00 after tonight's 20:00): sleep up to ~5 h, then hand over to a fresh run
     # (GitHub stops a job after 6 h, and its own cron triggers mostly never come; 11 Dec 2026)
     bitis = now() + IS_SURESI
@@ -1258,11 +1270,12 @@ def bekle(arg):
         if now() >= bitis:
             r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle", "-f", f"arg={arg}"],
                                cwd=ROOT, capture_output=True, text=True)
-            log(f"bekçi devretti: {date_s} {SLOTS[blk]}" if r.returncode == 0 else f"bekçi devredemedi: {r.stderr[-200:]}")
+            log(f"bekçi devretti: {date_s} {at:%H:%M}" if r.returncode == 0 else f"bekçi devredemedi: {r.stderr[-200:]}")
             return
         time.sleep(600)
     yayinlandi, son_nabiz = False, None
-    sira = at   # the next part's own time
+    # the next part's own time (a run taking over at 20:40 must still wait for the 21:00 part, 24 Dec 2026)
+    sira = max(at, min((bolum_zamani(i) for i in _bekci_ogeleri(date, blk) if i["state"] == "approved"), default=at))
     while now() < sira + dt.timedelta(minutes=90):
         if (not son_nabiz or now() - son_nabiz > dt.timedelta(minutes=15)
                 or now() >= sira - dt.timedelta(minutes=60 if sira == at else 6)):
@@ -1306,7 +1319,7 @@ def bekle(arg):
     _veri("pull")
     _uretim_yaz(key, uretiliyor_at=None, bitti_at=now().isoformat())
     _veri("push")
-    log(f"bekçi bitti: {date_s} {SLOTS[blk]} ({'yayınlandı' if yayinlandi else 'yayınlanacak onaylı video yoktu ya da olmadı'})")
+    log(f"bekçi bitti: {date_s} {at:%H:%M} ({'yayınlandı' if yayinlandi else 'yayınlanacak onaylı video yoktu ya da olmadı'})")
     bekci_kur()
 
 
@@ -1370,10 +1383,9 @@ def zamanli(arg):
 
 
 def saat_analizi():
-    """Weekly: when are OUR followers online (Instagram insight "online_followers", hourly)? Move the daily
-    publish time to the best hour between 12:00 and 22:00 if it beats the current one by 15 %+ (11 Dec 2026,
-    owner: "saatini en çok ne zaman etkileşim geliyorsa o zaman olsun"). Until Instagram gives that data
-    (it needs enough followers), the time stays 19:00 from the rival analysis."""
+    """Weekly: when are OUR followers online (Instagram insight "online_followers", hourly)? Only tells the owner
+    when an hour between 12:00 and 22:00 beats the current one by 15 %+; the time itself is fixed by the owner
+    (24 Dec 2026: "18.30 kesin")."""
     import requests
     from collections import defaultdict
     from publish import instagram
@@ -1398,11 +1410,9 @@ def saat_analizi():
     cur = aday.get(int(simdi[:2]), 0)
     yeni = f"{max(12, en - 1):02d}:00"   # post an hour before the peak so the video is fresh when they arrive
     if yeni != simdi and aday[en] > cur * 1.15:
-        st = load_json(STATE, {})
-        st["yayin_saati"] = yeni
-        save_json(STATE, st)
-        notify(f"🕖 Takipçilerin en çok {en:02d}:00'te çevrimiçi. Günlük yayın saati {simdi} → {yeni} yapıldı.")
-        log(f"saat analizi: {simdi} -> {yeni}")
+        notify(f"🕖 Takipçilerin en çok {en:02d}:00'te çevrimiçi. Yayın saati {simdi} olarak kaldı; "
+               f"istersen {yeni} yapabilirim.")
+        log(f"saat analizi: öneri {simdi} -> {yeni} (saat değişmedi)")
         return yeni
     log(f"saat analizi: en yoğun {en:02d}:00, saat {simdi} kaldı")
     return None
@@ -1430,7 +1440,7 @@ def bekci_kur():
             _veri("push")
             r = subprocess.run(["gh", "workflow", "run", "otomasyon.yml", "-f", "komut=bekle",
                                 "-f", f"arg={d.isoformat()}-{blk}"], cwd=ROOT, capture_output=True, text=True)
-            log(f"bekçi kuruldu: {d} {SLOTS[blk]}" if r.returncode == 0 else f"bekçi kurulamadı: {r.stderr[-200:]}")
+            log(f"bekçi kuruldu: {d} {at:%H:%M}" if r.returncode == 0 else f"bekçi kurulamadı: {r.stderr[-200:]}")
             return   # one watcher at a time: the nearest slot
 
 def yayin_bekliyor(i):
@@ -1471,7 +1481,7 @@ def _publish_slot(slot: str, date: dt.date | None = None):
             if st.get(f"seri-bekliyor-{item['series_id']}") != now().date().isoformat():
                 st[f"seri-bekliyor-{item['series_id']}"] = now().date().isoformat()
                 save_json(STATE, st)
-                notify("⏳ Seri birlikte yayınlanacak, şu bölümlerin onayı bekleniyor: " + ", ".join(missing))
+                notify("⏳ Seri aynı akşam yayınlanacak, şu bölümlerin onayı bekleniyor: " + ", ".join(missing))
             continue
         publish_series(group)
         return
@@ -1845,6 +1855,12 @@ def yt_muzik_sec(item):
     return m
 
 
+def _sus_tasi(item, m):
+    """The silences timed to the narration (music "sus") belong to the video: the royalty-free copy keeps them."""
+    sus = (item.get("music") or {}).get("sus")
+    return dict(m, sus=sus) if sus else m
+
+
 def yt_surumu(item):
     """The video for YouTube with the Instagram music swapped for a royalty-free track (Instagram's catalogue
     music is not licensed on YouTube; Content ID would take the revenue). Narration-only copy + new bed + the
@@ -1878,7 +1894,7 @@ def yt_surumu(item):
         return None, None
     out = run / f"{item['id']}__youtube.mp4"
     try:
-        mix.mix(ses, m, out, sfx=item.get("sfx"))
+        mix.mix(ses, _sus_tasi(item, m), out, sfx=item.get("sfx"))
     finally:
         ses.unlink(missing_ok=True)
     return out, m
@@ -2845,7 +2861,7 @@ def tick():
     except Exception as e:  # noqa: BLE001
         log(f"copyright watch failed: {e}")
 
-    # 3c2) weekly: move the daily publish time to when our followers are online
+    # 3c2) weekly: tell the owner when our followers are online (the publish time stays)
     if t.weekday() == 0 and st.get("saat-analizi") != today:
         st["saat-analizi"] = today
         save_json(STATE, st)
@@ -2940,7 +2956,7 @@ def _bot_handlers():
         elif t == "/plan":
             plan = load_json(PLAN, {"slots": []})
             today = now().date().isoformat()
-            telegram.send_text("\n".join(f"{s['date'][5:]} {slot_time(s['slot'])} · {s['series_title']} "
+            telegram.send_text("\n".join(f"{s['date'][5:]} {bolum_zamani(s):%H:%M} · {s['series_title']} "
                                          f"{s['part']}/{s['parts']}" for s in plan["slots"] if s["date"] >= today)
                                or "Plan yok")
         elif t == "/saglik":

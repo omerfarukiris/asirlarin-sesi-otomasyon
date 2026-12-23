@@ -51,6 +51,10 @@ def merge(ours, theirs):
     for name in ("state.json", "series.json", "bank.json"):
         m = dict(load(theirs, name, {}))
         m.update(load(ours, name, {}))
+        if name == "series.json":   # a record changed on purpose ("reset_at") beats an older copy (24 Dec 2026)
+            for k, v in load(theirs, name, {}).items():
+                if v.get("reset_at", "") > m[k].get("reset_at", ""):
+                    m[k] = v
         out[name] = m
 
     # production attempts/lock per video: the newer record wins, the attempt count never goes down

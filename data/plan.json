@@ -1039,25 +1039,21 @@
   {
    "date": "2026-12-25",
    "slot": "1",
-   "series_id": "tugrul-dandanakan",
-   "series_title": "Tuğrul Bey ve Dandanakan",
-   "part": 2,
-   "parts": 2,
-   "topic": "Dandanakan zaferinden sonra, Merv yakınındaki Selçuklu ordugâhı: Tuğrul ve Çağrı Bey yeni devleti nasıl kurdu ve Bağdat'taki halifeye ne yazdı?",
-   "ana_soru": "Savaşı kazanan göçebe beyler, bir zaferi nasıl bir devlete çevirdi?",
-   "baglam": "Mayıs 1040'ta Horasan'da, Dandanakan çölünde Gazneli ordusu dağılmış, Sultan Mesud kaçmıştır. Sultan ilan edilen Tuğrul Bey'in elinde ne bir başkent ne de tanınmış bir unvan vardır. Gazneliler hâlâ güçlüdür. Yeni beylerin, devlet olduklarını bütün İslam dünyasına kabul ettirmeleri gerekir.",
-   "beats": "1) Zaferin ertesi günü ordugâh: ganimet toplanır, beyler kurultayda bir araya gelir; soru şudur: bu topraklar nasıl yönetilecek? 2) Karar: ülke kardeşler ve akrabalar arasında paylaştırılır; Çağrı Bey doğuda, Horasan'da kalıp Gaznelilere karşı durur, Tuğrul Bey batıya yönelir. 3) Tuğrul Bey Abbasi halifesine bir mektup gönderir; adalet ve itaat sözü verir, tanınmayı ister. 4) Sonuç: Selçuklu, bir göçebe birliği olmaktan çıkıp devlet olarak yola çıkar; Tuğrul'un yüzü artık batıya, Bağdat'a dönüktür.",
-   "kesin_rivayet": "Kesin: 1040 Dandanakan zaferi, kurultay ve toprakların doğu-batı diye paylaşılması (Çağrı doğuda, Tuğrul batıda), halifeye mektup/fetihname gönderilmesi. Rivayet ya da ayrıntısı tartışmalı: kurultaydaki konuşmalar, mektubun tam metni, ok-yay sembolleri. Mektuptan doğrudan alıntı yapılmaz, içeriği dolaylı anlatılır. Ordu sayıları verilmez.",
-   "quote": "",
-   "question": "Bir savaşı kazanmak yetiyor mu, yoksa bir devleti asıl ne kurar?",
-   "baslangic_ani": "Zaferin ertesi sabahı, Dandanakan'daki boş Gazneli ordugâhı.",
-   "bitis_ani": "Mektup Bağdat yoluna çıkar, Tuğrul batıya bakar; serinin sonu.",
-   "category": "fetih",
+   "series_id": "ibrahim-yinal",
+   "series_title": "İbrahim Yınal",
+   "part": 1,
+   "parts": 1,
+   "topic": "Pasinler 1048 – Rey 1059: Bizans'ı yenen İbrahim Yınal, kardeşi Tuğrul Bey'e iki kez isyan eder; ikincisinde affedilmez.",
+   "ana_soru": "Bizans'ı yenen İbrahim Yınal'ı kendi kardeşi neden öldürttü?",
+   "kesin_rivayet": "Kesin: 1048 Pasinler zaferi, Hemedan anlaşmazlığı, iki isyan, Alparslan’ın yardımı, yay kirişiyle öldürülmesi (1059). Rivayet: ok demeti sahnesi.",
+   "quote": "Bir arada durursak kimse bizi kıramaz.",
+   "question": "Sen olsan affeder miydin?",
+   "category": "padisah",
    "era": "Selçuklu",
-   "hook_type": "karar_ani",
-   "structure": "karar_ani",
-   "palette": "altin_safak",
-   "mood": "umut"
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
   },
   {
    "date": "2026-12-26",
@@ -1560,5 +1556,5 @@
    "mood": "umut"
   }
  ],
- "made_at": "2026-12-22T02:05:30.563873+03:00"
+ "made_at": "2026-12-24T01:23:19.005430+03:00"
 }

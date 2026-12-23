@@ -82,7 +82,7 @@ Aynı gün Hz. Ömer videosunun ilk anlatımı beğenilmedi: olaylar liste gibi 
 - Yasak: siyasi, mezhep ya da başka milletlere karşı taraf tutturan sorular; "beğen, takip et" dilenmesi.
 
 ### Seri bölümleri
-- Serinin bütün bölümleri aynı saatte, 1. bölümden başlayarak birlikte yayınlanır. "Yarın / bu akşam" deme.
+- Serinin bölümleri aynı akşam birer saat arayla, 1. bölümden başlayarak yayınlanır. "Yarın / bu akşam" deme.
 - **Bölümler tek hikâyenin ardışık sahneleridir.** Bölüm n, bölüm n−1'in bittiği anın hemen devamıdır. Arada zaman geçtiyse bunu ilk cümlede açıkça söyle ("Zaferden kırk gün sonra, Kahire yolunda…").
 - **2. ve sonraki bölümler "Geçen bölümde…", "Hatırlarsanız…", "Kaldığımız yerden…" ile ASLA başlamaz.** Doğrudan yeni sahneye gir. Gerekli hatırlatmayı yeni olayın içine tek yan cümleyle yerleştir:
   - Yanlış: "Geçen bölümde Kutuz'un Moğolları durdurduğunu söylemiştik. Şimdi o yolda ne olduğuna bakalım."

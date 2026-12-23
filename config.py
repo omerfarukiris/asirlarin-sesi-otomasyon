@@ -11,8 +11,10 @@ ASSETS = ROOT / "assets"
 SECRETS_DIR = Path.home() / ".config" / "huzur-notlar"
 
 TZ = "Europe/Istanbul"
-SLOTS = {"1": "19:00", "2": "20:00"}          # publish times (TR)
-# 11 Dec 2026, owner: ONE series a day, at 19:00 (rival analysis: 19:00 is the strongest, most consistent hour).
+SLOTS = {"1": "18:30", "2": "20:00"}          # publish times (TR)
+# 24 Dec 2026, owner: normally one video a day at 18:30 sharp; a story split into parts airs at 19:00, 20:00 (21:00 …),
+# never two at the same minute (huzur.bolum_zamani). Earlier: 11 Dec 2026, one series a day at 19:00.
+SERI_ILK = "19:00"                            # first part of a split story
 # Block "2" stays only so older queue items keep a time; nothing new is planned there.
 ANA_BLOK = "1"
 AKTIF_BLOKLAR = ("1",)
@@ -25,16 +27,10 @@ def block(slot) -> str:
 
 
 def slot_time(slot) -> str:
-    """Publish time of a slot. The main block can be moved by the weekly time analysis (state "yayin_saati")."""
-    b = block(slot)
-    if b == ANA_BLOK:
-        try:
-            s = json.loads((DATA / "state.json").read_text()).get("yayin_saati")
-            if s and len(s) == 5 and s[2] == ":":
-                return s
-        except (OSError, ValueError):
-            pass
-    return SLOTS[b]
+    """Base publish time of a slot's block (fixed by the owner). The exact time of a part: huzur.bolum_zamani."""
+    return SLOTS[block(slot)]
+
+
 VIDEO_W, VIDEO_H, FPS = 1080, 1920, 30
 TARGET_SECONDS = (35, 50)
 

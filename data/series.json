@@ -358,7 +358,7 @@
  "tugrul-dandanakan": {
   "id": "tugrul-dandanakan",
   "title": "Tuğrul Bey ve Dandanakan",
-  "parts": 2,
+  "parts": 1,
   "done": 1,
   "summaries": {
    "1": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı."
@@ -366,7 +366,8 @@
   "drafts": {
    "1": "Ana soru: Küçük bir göçebe ordusu, filleri ve kalabalık ordusu olan Gazneli sultanını nasıl yendi? Bin kırk yılı mayısında Sultan Mesud, Horasan'a yerleşen Selçuklu Türkmenlerini atmak için çölden Merv'e yürüdü. Tuğrul ve Çağrı Bey açık savaşa girmedi; yol üstündeki kuyuları kullanılmaz hâle getirdi ve gece gündüz akınlarla orduyu dinlendirmedi. Günlerce susuz yürüyen ordu Dandanakan Kalesi'nde de su bulamadı. Çarpışmada Selçuklu atlıları her yandan saldırdı, bazı birlikler çekildi, Mesud bir süre direndikten sonra kaçtı ve ordugâh Selçuklulara kaldı. Savaş alanında Tuğrul Bey sultan ilan edildi ve Selçuklu Devleti kuruldu. Cevap: ordu önce susuzluk ve yorgunlukla yenildi. Ordu sayıları tartışmalı olduğu için verilmedi; taht sahnesinin ayrıntısı rivayet olarak anlatıldı.",
    "2": "Ana soru: Savaşı kazanan göçebe beyler, bir zaferi nasıl bir devlete çevirdi? Dandanakan'dan sonra Selçuklu beyleri kurultayda toplandı. Rivayete göre Tuğrul Bey, tek okun kırıldığını, dört okun bir arada kırılmadığını göstererek birliğin önemini anlattı. Ülke aile içinde paylaştırıldı: Çağrı Bey Horasan'da Gaznelilere karşı kaldı, Tuğrul Bey batıya yöneldi. Tuğrul Bey, Bağdat'taki Abbasi halifesine bağlılığını bildiren, adaletle hükmettiğini anlatan ve tanınma isteyen bir mektup gönderdi. Cevap: zaferi kılıç getirdi, devleti birlik, paylaşılan görev ve adalet kurdu. Mektuptan doğrudan alıntı yapılmadı. Savaş, sultan ilanı, kurultay, paylaşım ve bağlılık mektubu web'de doğrulandı; ok rivayeti yalnızca popüler kaynaklarda bulundu, mektubun adaletle ilgili kısmı ve Merv'den gönderildiği web'de teyit edilemedi."
-  }
+  },
+  "reset_at": "2026-12-24T01:23:19.005430+03:00"
  },
  "halid-gorevden-alinma": {
   "id": "halid-gorevden-alinma",
@@ -589,6 +590,16 @@
   "summaries": {},
   "drafts": {
    "1": "Ana soru: Fatih'in ordusunu durduran Rodos surları Kanuni'yi de durduracak mı? 1522'de yirmi yedi yaşındaki Kanuni, İstanbul-Mısır deniz yolunu kesen şövalyelerin elindeki Rodos'u bizzat kuşatır. Toplar, lağım tünelleri ve eylül sonundaki büyük hücum surları aşmaya yetmez. Yağmurlar başlar, siperler suyla dolar; ama Kanuni dönmez. Bunca emekten sonra kuşatma yarım bırakılmaz, divanda ordunun kışı Rodos'ta geçirmesine karar verilir. Bölüm, padişah yağmur altında surlara bakarken önce kimin pes edeceği sorusuyla kapanır."
+  }
+ },
+ "ibrahim-yinal": {
+  "id": "ibrahim-yinal",
+  "title": "İbrahim Yınal",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
   }
  }
 }

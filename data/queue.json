@@ -6603,7 +6603,7 @@
   },
   "video_asset": "2026-12-24-1.mp4",
   "images_asset": "2026-12-24-1_gorseller.tar",
-  "reset_at": "2026-12-23T19:24:18.051068+03:00",
+  "reset_at": "2026-12-24T01:23:19.005430+03:00",
   "tg_message_id": 350,
   "oto_onay": "2026-12-23T19:24:47.881650+03:00",
   "ig_prova": {
@@ -6618,8 +6618,8 @@
   "id": "2026-12-24-1p2",
   "date": "2026-12-24",
   "slot": "1p2",
-  "publish_at": "2026-12-24 19:00",
-  "slot_label": "24.12 19:00",
+  "publish_at": "2026-12-24 20:00",
+  "slot_label": "24.12 20:00",
   "title": "IV. Murad ve Bağdat 2/2",
   "series_id": "dorduncu-murad-bagdat",
   "part": 2,
@@ -6819,7 +6819,7 @@
   },
   "video_asset": "2026-12-24-1p2.mp4",
   "images_asset": "2026-12-24-1p2_gorseller.tar",
-  "reset_at": "2026-12-23T15:35:31.899268+03:00",
+  "reset_at": "2026-12-24T01:23:19.005430+03:00",
   "tg_message_id": 339,
   "oto_onay": "2026-12-23T15:36:00.348192+03:00",
   "ig_prova": {
@@ -6941,7 +6941,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "rejected",
   "test": false,
   "checks": {
    "duration": 89.7,
@@ -6988,7 +6988,9 @@
    "at": "2026-12-23T03:30:21.174889+03:00",
    "sure": 89.7,
    "sonuc": "ok"
-  }
+  },
+  "reset_at": "2026-12-24T01:23:19.005430+03:00",
+  "not_": "24 Ara 2026: kullanıcı beğenmedi; yerine İbrahim Yınal (2026-12-25-1b)"
  },
  {
   "id": "2026-12-23-1p3",
@@ -7485,5 +7487,272 @@
    "matches": [],
    "checked": "2026-12-23T21:16:51.385641+03:00"
   }
+ },
+ {
+  "id": "2026-12-25-1b",
+  "date": "2026-12-25",
+  "slot": "1",
+  "publish_at": "2026-12-25 18:30",
+  "slot_label": "25.12 18:30",
+  "title": "İbrahim Yınal 1/1",
+  "series_id": "ibrahim-yinal",
+  "part": 1,
+  "parts": 1,
+  "video": "runs/2026-12-25/slot1/reel.mp4",
+  "caption": "Savaş kazanan bir Türk komutanını düşmanı değil, kendi kardeşi öldürttü.\n\nİbrahim Yınal, 1048'de Pasinler'de Bizans ordusunu yendi. Kendi aldığı Hemedan şehri yüzünden kardeşi Sultan Tuğrul Bey ile arası açıldı. İlk isyanında affedildi. İkinci isyanı 1059'da, genç Alparslan'ın da yardımıyla bastırıldı ve bu kez af çıkmadı.\n\n💬 Sen Tuğrul Bey'in yerinde olsan affeder miydin? Yorumlara yaz.\n\nKaynak notu: Savaş, iki isyan ve İbrahim Yınal'ın yay kirişiyle öldürülmesi tarih kaynaklarında geçer (İbnü'l-Esîr). Ok demeti sahnesi rivayettir. İki kardeşin annesi birdir.\n\nYapay zekâ ile görselleştirilmiştir.\n\n#İbrahimYınal #TuğrulBey #Alparslan #Selçuklu #TürkTarihi #İslamTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+   "title": "Endülüs 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+   "mood": "destan",
+   "heard": "Epik Doğu enstrümantali, ud, ney, davul perküsyon ve yaylılar (sözsüz)",
+   "starts": [
+    0,
+    19,
+    57,
+    77
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 19,
+     "tur": "giriş",
+     "not": "Tempolu perküsyon ve ritim girişi"
+    },
+    {
+     "bas": 19,
+     "bit": 57,
+     "tur": "enstrümantal",
+     "not": "Ana ud ve ritm eşliğinde epik anlatım melodisi"
+    },
+    {
+     "bas": 57,
+     "bit": 77,
+     "tur": "enstrümantal",
+     "not": "Dramatik ve coşkulu yükseliş bölümü"
+    },
+    {
+     "bas": 77,
+     "bit": 96,
+     "tur": "enstrümantal",
+     "not": "Sakin ve duygusal ud solosu geçişi"
+    },
+    {
+     "bas": 96,
+     "bit": 115,
+     "tur": "enstrümantal",
+     "not": "Görkemli ve güçlü ana temanın tekrarı"
+    },
+    {
+     "bas": 115,
+     "bit": 148,
+     "tur": "çıkış",
+     "not": "Yavaşlayan ve sönümlenen akustik kapanış"
+    }
+   ],
+   "length": 149,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ud",
+     "bağlama",
+     "kudüm",
+     "bendir"
+    ],
+    "neden": "Geleneksel ud, saz ve tasavvuf ritimleriyle tamamen Doğu/İslam tarihine uygundur."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 20.0,
+   "sus": [
+    [
+     61.230999999999995,
+     62.812
+    ],
+    [
+     71.394,
+     72.244
+    ]
+   ],
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [],
+   "amb": null,
+   "sahne": [
+    {
+     "f": "toynak.mp3",
+     "t": 0.0,
+     "d": 6.86,
+     "v": 0.2,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 0.0,
+     "d": 6.86,
+     "v": 0.08,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 12.95,
+     "d": 2.93,
+     "v": 0.12,
+     "yatak": true
+    },
+    {
+     "f": "ok_kirilma.mp3",
+     "t": 17.86,
+     "v": 0.75
+    },
+    {
+     "f": "ok_kirilma.mp3",
+     "t": 20.52,
+     "v": 0.75
+    },
+    {
+     "f": "ahsap_gicirti.mp3",
+     "t": 21.54,
+     "v": 0.5
+    },
+    {
+     "f": "ates.mp3",
+     "t": 23.71,
+     "d": 4.31,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 31.2,
+     "d": 2.07,
+     "v": 0.32,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 31.2,
+     "d": 2.07,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "kilic_cekme.mp3",
+     "t": 44.82,
+     "v": 0.38
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 44.19,
+     "d": 2.29,
+     "v": 0.28,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 49.05,
+     "d": 3.9,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 52.95,
+     "d": 1.61,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 54.56,
+     "d": 1.3,
+     "v": 0.28,
+     "yatak": true
+    },
+    {
+     "f": "at_kisnemesi.mp3",
+     "t": 56.55,
+     "v": 0.26
+    },
+    {
+     "f": "toynak.mp3",
+     "t": 55.86,
+     "d": 1.89,
+     "v": 0.2,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 59.06,
+     "d": 4.38,
+     "v": 0.12,
+     "yatak": true
+    },
+    {
+     "f": "bendir.mp3",
+     "t": 62.79,
+     "v": 0.4
+    },
+    {
+     "f": "yay.mp3",
+     "t": 64.34,
+     "v": 0.4
+    },
+    {
+     "f": "ok_kirilma.mp3",
+     "t": 71.74,
+     "v": 0.85
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 76.3,
+   "lufs": -14.4,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-25",
+   "slot": "1",
+   "series_id": "ibrahim-yinal",
+   "series_title": "İbrahim Yınal",
+   "part": 1,
+   "parts": 1,
+   "topic": "Pasinler 1048 – Rey 1059: Bizans'ı yenen İbrahim Yınal, kardeşi Tuğrul Bey'e iki kez isyan eder; ikincisinde affedilmez.",
+   "ana_soru": "Bizans'ı yenen İbrahim Yınal'ı kendi kardeşi neden öldürttü?",
+   "kesin_rivayet": "Kesin: 1048 Pasinler zaferi, Hemedan anlaşmazlığı, iki isyan, Alparslan’ın yardımı, yay kirişiyle öldürülmesi (1059). Rivayet: ok demeti sahnesi.",
+   "quote": "Bir arada durursak kimse bizi kıramaz.",
+   "question": "Sen olsan affeder miydin?",
+   "category": "padisah",
+   "era": "Selçuklu",
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "kronolojik",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "BİR OK DEMETİ",
+   "summary": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
+  },
+  "video_asset": "2026-12-25-1b.mp4",
+  "reset_at": "2026-12-24T01:22:48.485622+03:00",
+  "kullanici_onayi": "24 Ara 2026, sohbette: \"beğendim yayınla\""
  }
 ]
