@@ -14,6 +14,7 @@ Sana bir bölümün sahneleri verilir: anlatım (`narration`), varsa resim tarif
    - Bu sahnede sancak doğal değilse sancak ekleme.
 
 Kurallar (her tarif için):
+- Kutsal yer ve eşya (`_ortak.md` 2b) geçiyorsa en özenli tarifi yaz. Kâbe için: "the Kaaba, a majestic perfect cube with straight sharp edges, fully covered from top to ground by a smooth taut black cloth, in a wide clean sandy courtyard, reverent serene mood".
 - Tarif olumlu yazılır; "no X / without X" gibi olumsuz ifade KULLANMA (resim modeli olumsuzu tersine anlıyor). Modern bayrağı yasaklamak için "no Turkish flag" yazma; doğru sancağı olumlu tarif et.
 - İnsanlar: uzun ve kapalı dönem kıyafetli erkekler, arkadan ya da uzaktan, yüzleri dönük veya gölgede. Kadın figürü çizilmez; peygamber ve sahabe için `_ortak.md` kuralları geçerli.
 - 40–90 kelime, tek kare, yazı yok.

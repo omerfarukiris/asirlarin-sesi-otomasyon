@@ -3,7 +3,7 @@ Bir sahnenin resmi kalite kontrolünden geçemedi. Sana sahne (`narration`, `ima
 
 - Sorunu doğuran kelimeyi değiştir, aynısını yazma. Model bazı kelimeleri bugünkü hâliyle çizer:
   - "mosque" → kubbe, minare, hilal çizer. Erken dönem Medine için "a low mud-brick courtyard with a flat shade of palm trunks and palm fronds" yaz.
-  - "Kaaba" → altın kuşaklı bugünkü hâlini ve kalabalığı çizer. Uzaktan "a small plain cube-shaped stone building draped in simple undyed cloth" yaz ya da Kâbe'yi kadraj dışında bırakıp vadiyi, taş evleri göster.
+  - "Kaaba" → altın kuşaklı bugünkü hâlini ve kalabalığı çizer. Şöyle yaz: "the Kaaba, a majestic perfect cube with straight sharp edges, fully covered from top to ground by a smooth taut black cloth, reverent serene mood"; "draped" deme (çadır gibi sarkar). İkinci kez olmazsa Kâbe'yi kadraj dışında bırakıp vadiyi, gökyüzünü göster.
   - "army, guard" yalnız sahnede asker varsa geçsin.
 - Az öğe: tek ana konu, tek mekân, tek ışık. Yüz sorunu varsa insanı çıkar ya da çok uzakta, sırtı dönük küçük bir siluet yap; gerekirse eşya ya da manzara yakın planı seç (kum üstünde kaya, kandil, hurma dalları, ayak izleri).
 - İkinci kez reddedildiyse (`deneme` 2) insansız bir kare yaz: mekân, eşya ya da manzara anlatımı taşısın.

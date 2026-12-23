@@ -22,6 +22,13 @@
 - **Kadın sahabe, ehl-i beytin kadınları, Hz. Meryem, peygamber hanımları ve kızları:** Yalnızca küçük amber ışık olarak gösterilir (fx `amber_light`). Yanlarında kendilerine ait bir nesne bulunabilir.
 - **Peygamber kıssaları:** Şimdilik yapılmaz.
 
+### 2b. Kutsal yerler ve eşyalar (23 Ara 2026, kullanıcı: "dini objelere gereğinden fazla önem ver, Kâbe gibi")
+Kâbe, Mescid-i Haram, Mescid-i Nebevî, Mescid-i Aksâ, Kur'an-ı Kerim, Hacerülesved, sancak-ı şerif ve kutsal emanetler en yüksek özenle gösterilir. Şüphe varsa çizilmez.
+- **Kâbe:** düzgün, dik kenarlı, vakur bir küp; örtüsü baştan yere kadar gergin, temiz ve bütün. Çadır gibi sarkan, yırtık, açılmış ya da altından tuğla görünen örtü; kubbe, baca, duman, eğri duvar; üstünde resim, heykel ya da uydurma yazı olmaz. Kadrajda temiz, sakin ve saygın durur; önünü eşya ya da hayvan kapatmaz.
+- **Mescitler:** kendi dönemindeki hâliyle, temiz ve bakımlı; yıkık, kirli ya da başka bir dinin yapısına benzer çizilmez.
+- **Kur'an-ı Kerim:** rahle üstünde ya da elde, yüksekte ve temiz; yerde, ayak hizasında ya da saçılmış olmaz. Sayfasında uydurma yazı okunmaz (kapalı ya da uzaktan).
+- Yakıştıramadığın anda yapıyı kadraj dışında bırak: gökyüzü, vadi, ışık, güvercinler.
+
 ### 3. Diğer insanlar
 - Sahabe olmayan sultanlar, komutanlar ve âlimler stilize 2D çizimle gösterilebilir. Tercih edilen kadrajlar: arkadan, uzaktan, el ve nesne yakın planı.
 - İsimsiz kalabalık uzaktan ya da arkadan gösterilir; yüzler görünmez.
