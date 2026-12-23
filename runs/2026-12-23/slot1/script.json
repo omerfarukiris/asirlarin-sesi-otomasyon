@@ -8,7 +8,7 @@
  "scenes": [
   {
    "narration": "Mekke'de bir köle, efendisine boyun eğmiyor. İslam'ın ilk yılları. Güneş, Kâbe'nin etrafındaki taş evleri kavuruyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, early 7th century Mecca at blazing midday. A lone tall man in a simple worn undyed long robe and cloth head wrap stands upright and dignified in the foreground, seen from behind, face not visible. Beyond him, a small ancient valley town of low rough stone and mud-brick houses around a plain modest cube-shaped Kaaba draped in simple cloth, on open sandy ground, bare rocky mountains behind. Scorching golden-white sunlight, heat haze, ochre, sand and pale turquoise sky palette, low wide angle, vertical composition",
+   "image_prompt": "A single tiny distant silhouette of a man in a long plain undyed robe and cloth head wrap, standing upright on a sandy rise, his back fully turned to the viewer. Below him, a narrow desert valley with a few low flat-roofed cube houses of rough stone and mud-brick, bare rocky mountains behind. Blazing white-gold midday sun, heat haze, ochre sand, pale turquoise sky, wide vertical view, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -22,11 +22,13 @@
    "veo_prompt": "Very slow gentle push-in from behind the standing man toward the ancient valley town. His robe and head wrap move softly in a hot breeze, fine dust drifts across the sand, heat haze shimmers over the stone houses. The man stays still and keeps facing away from the camera. Hand-painted 2D storybook style, natural ambient motion only.",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "insansiz": false,
+   "image": "s1.png"
   },
   {
    "narration": "Müslümanlar daha bir avuç insan. Arkasında kabilesi olmayanlar, en ağır eziyeti görüyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, narrow alley between rough stone houses in early 7th century Mecca. A few men in simple modest long robes and head wraps walk close together in the shade, seen from behind, faces not visible. At the sunlit far end of the alley, distant silhouettes of wealthy tribesmen in richer cloaks stand watching. Strong contrast of deep brown shade and burning golden light, clay jars and a palm-wood door on the side, eye-level vertical composition",
+   "image_prompt": "A quiet narrow lane between two low rough mud-brick walls in an ancient desert settlement. In the middle distance, three small men in plain loose undyed robes and simple wrapped turbans walk slowly away, backs turned, wide space between them, empty hands at their sides. Deep brown shade in front, warm golden sunlight on bare rocky hills and open sky ahead. One clay jar by the wall. Eye-level vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -40,7 +42,9 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "insansiz": false,
+   "image": "s2.png"
   },
   {
    "narration": "Habeşli Bilal bir köle. Ne malı var, ne koruyanı. Kalbinde ise yepyeni bir iman var. Bu iman ona neye mal olacak?",
@@ -58,11 +62,12 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s3.png"
   },
   {
    "narration": "Efendisi Ümeyye bin Halef, Mekke'nin ileri gelenlerinden. Kölesinin Müslüman olduğunu öğreniyor. Onu dininden döndürmeye karar veriyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a wealthy heavyset 7th century Meccan chieftain in a rich dark red and gold cloak and large turban, standing in the doorway of a grand stone house, seen from behind over the shoulder, one hand clenched at his side. Below him in the bright courtyard, a distant small figure in a plain robe stands upright, turned away, face not visible. Carved wooden door, woven rugs, bronze vessels, tense long shadows, burning ochre light, high angle vertical composition",
+   "image_prompt": "A single wealthy 7th century Meccan chieftain seen from behind, broad back filling the frame, wearing a heavy dark red cloak with gold trim and a large wrapped turban, facing a rough stone wall inside a dim room. One bronze oil lamp glows on a low wooden table beside him, casting his long tense shadow across the wall, burning ochre light, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.45,
@@ -76,7 +81,9 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "insansiz": false,
+   "image": "s4.png"
   },
   {
    "narration": "Öğle vakti Bilal'i vadiye çıkarıyor. Kum, ateş gibi. Onu sırtüstü yatırtıyor. Göğsüne kocaman bir taş koyduruyor.",
@@ -94,7 +101,8 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s5.png"
   },
   {
    "narration": "Ümeyye başında dikiliyor. [firm] “Ya ölünceye kadar böyle kalırsın, ya da Muhammed'i inkâr edersin.”",
@@ -112,7 +120,8 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s6.png"
   },
   {
    "narration": "Taşın altından tek kelime geliyor. [softly] “Ehad. Ehad.” Yani Allah birdir. Eziyet sürüyor, cevap hiç değişmiyor.",
@@ -130,7 +139,8 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s7.png"
   },
   {
    "narration": "Bir gün oradan Hz. Ebubekir geçiyor. Peygamber Efendimiz'in en yakın dostu. Ümeyye'ye soruyor. [firm] “Bu zavallı için Allah'tan korkmuyor musun?”",
@@ -148,7 +158,8 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s8.png"
   },
   {
    "narration": "Ümeyye sertleşiyor. [defiant] “Onu sen bozdun. Öyleyse sen kurtar!” Hz. Ebubekir kabul ediyor, bedelini verip Bilal'i alıyor.",
@@ -166,11 +177,12 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "image": "s9.png"
   },
   {
    "narration": "Sonra onu azat ediyor. İmanıyla dayanan Bilal artık özgür. Bu ses Mekke'de yeniden yükselecek mi? Seni en çok hangi an etkiledi? Yorumlara yaz. Devamı profilde.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, a tall slender dark-skinned man in a plain undyed long robe and cloth head wrap stands upright and free on a rocky hill, seen from behind, face not visible, robe moving in the breeze. Far below in the valley, the small ancient town of Mecca with low stone houses around a plain modest cube-shaped Kaaba on open sandy ground. Soft late afternoon golden light breaking through thin clouds, long shadows, warm sand and pale turquoise palette, peaceful and hopeful mood, wide vertical composition",
+   "image_prompt": "A tall slender dark-skinned man in a plain undyed long robe and cloth head wrap stands upright on a rocky hilltop, seen from behind at a distance, face turned away toward the horizon, robe moving in the breeze. Before him a wide empty desert valley and layered bare mountains, soft golden late afternoon light breaking through thin clouds, long shadows, warm sand and pale turquoise palette, peaceful hopeful mood, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -184,7 +196,9 @@
    "veo_prompt": "",
    "vurgu": "",
    "headline": "",
-   "accent": ""
+   "accent": "",
+   "insansiz": false,
+   "image": "s10.png"
   }
  ],
  "caption": "Göğsünde kocaman bir taş, dilinde tek bir kelime: Ehad.\n\nHabeşli Bilal, İslam'ın ilk yıllarında Mekke'de Müslüman olan kölelerdendi. Efendisi Ümeyye bin Halef onu dininden döndürmek için öğle sıcağında kızgın kumlara yatırdı, göğsüne büyük bir taş koydurdu. Hz. Bilal (r.a.) “Ehad, Ehad” demeyi bırakmadı; Hz. Ebubekir (r.a.) bedelini verip onu aldı ve azat etti.\n\n💬 Seni en çok hangi an etkiledi? Yorumlara yaz.\n\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n\n#hzbilal #bilalihabeşi #hzebubekir #sahabe #islamtarihi #mekke #asrısaadet",

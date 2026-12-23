@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-23-1",
+ "date": "2026-12-23",
+ "slot": "1",
+ "publish_at": "2026-12-23 19:00",
+ "slot_label": "23.12 19:00",
+ "title": "Hz. Bilal Kâbe'nin Üstünde 1/3",
+ "series_id": "bilal-kabe-ezan",
+ "part": 1,
+ "parts": 3,
+ "video": "runs/2026-12-23/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nGöğsünde kocaman bir taş, dilinde tek bir kelime: Ehad.\n\nHabeşli Bilal, İslam'ın ilk yıllarında Mekke'de Müslüman olan kölelerdendi. Efendisi Ümeyye bin Halef onu dininden döndürmek için öğle sıcağında kızgın kumlara yatırdı, göğsüne büyük bir taş koydurdu. Hz. Bilal (r.a.) “Ehad, Ehad” demeyi bırakmadı; Hz. Ebubekir (r.a.) bedelini verip onu aldı ve azat etti.\n\n💬 Seni en çok hangi an etkiledi? Yorumlara yaz.\n\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 1/3\nYapay zekâ ile görselleştirilmiştir.\n\n#hzbilal #bilalihabeşi #hzebubekir #sahabe #islamtarihi #mekke #asrısaadet",
+ "music": {
+  "audio_id": "u-ercan-irmak-demedim-mi-official-audio",
+  "title": "Ercan Irmak - Demedim Mi？ (Official Audio)",
+  "mood": "huzun",
+  "heard": "Ney solo ile başlayan, ardından tempolu ritim ve koro mırıltısıyla yükselen geleneksel tasavvufi/tarihi enstrümantal müzik.",
+  "starts": [
+   0,
+   32,
+   102,
+   164,
+   205
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 32,
+    "tur": "giriş",
+    "not": "Yavaş, derin ve duygusal Ney taksimi"
+   },
+   {
+    "bas": 32,
+    "bit": 102,
+    "tur": "enstrümantal",
+    "not": "Hüzünlü ve huzur verici Ney melodisi"
+   },
+   {
+    "bas": 102,
+    "bit": 164,
+    "tur": "enstrümantal",
+    "not": "Darbuka ve ritim katılımı ile tempolu tarihi atmosfer"
+   },
+   {
+    "bas": 164,
+    "bit": 225,
+    "tur": "mırıltı/koro",
+    "not": "Vokal mırıltı/koro eşliğinde ritmik coşkulu bölüm"
+   },
+   {
+    "bas": 225,
+    "bit": 282,
+    "tur": "çıkış",
+    "not": "Tempolu enstrümantal ve ritmik final"
+   }
+  ],
+  "length": 282,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir"
+   ],
+   "neden": "Parça baştan sona ney taksimi ve ardından ney-ud eşliğinde geleneksel tasavvuf/makam ritmiyle devam eden, tamamen Doğu/İslam kültürüne uygun geleneksel enstrümantal bir eserdir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 32.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [],
+  "amb": null,
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 8.24,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 8.24,
+    "d": 6.26,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 23.06,
+    "d": 8.7,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 39.86,
+    "d": 6.23,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 55.3,
+    "d": 9.41,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 55.3,
+    "d": 9.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 64.71,
+    "d": 8.03,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 72.74,
+    "d": 12.0,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 86.4,
+  "lufs": -14.3,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-23",
+  "slot": "1",
+  "series_id": "bilal-kabe-ezan",
+  "series_title": "Hz. Bilal Kâbe'nin Üstünde",
+  "part": 1,
+  "parts": 3,
+  "topic": "Mekke: köle Bilal Müslüman olunca efendisi Ümeyye bin Halef onu kızgın kumlara yatırıyor; Bilal yalnızca 'Ehad' diyor, Hz. Ebubekir onu satın alıp azat ediyor",
+  "ana_soru": "Hiçbir gücü olmayan bir köle, ağır işkenceye nasıl dayandı ve nasıl özgür oldu?",
+  "beats": "1) Ümeyye, kölesi Bilal'in Müslüman olduğunu öğreniyor ve dininden döndürmeye karar veriyor. 2) Öğle sıcağında onu kızgın kumlara yatırıyor, göğsüne taş koyduruyor (karar). 3) Bilal yalnızca 'Ehad, Ehad' diyor (karşılık). 4) Hz. Ebubekir onu Ümeyye'den satın alıp azat ediyor (sonuç). Kapanış sorusu: özgür kalan bu sesin Mekke'de yeniden duyulacağı bir gün gelecek miydi?",
+  "baglam": "Mekke, İslam'ın ilk yılları. Müslümanlar azdır; korumasız olanlar, özellikle köleler, ağır eziyet görür. Habeşli köle Bilal de efendisinin izni olmadan Müslüman olmuştur.",
+  "quote": "Ehad, Ehad (Allah birdir)",
+  "kesin_rivayet": "Kesin (siyer kaynakları): Ümeyye'nin işkencesi, kızgın kum ve taş, 'Ehad' sözü, Hz. Ebubekir'in satın alıp azat etmesi. Ödenen bedel rivayetlerde farklı, verilmez. Hz. Bilal'in yüzü görünmez; Peygamber Efendimiz çizilmez.",
+  "question": "Bu sesin Mekke'de yeniden duyulacağı bir gün gelecek miydi?",
+  "baslangic_ani": "Ümeyye'nin Bilal'in Müslüman olduğunu öğrenmesi",
+  "bitis_ani": "Bilal'in azat edilip özgür kalması. Açık soru: bu ses bir gün Mekke'de yükselecek mi?",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "duygusal_an",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "duygusal_an",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "huzun",
+  "title": "TAŞIN ALTINDAKİ SES",
+  "summary": "Ana soru: Hiçbir gücü olmayan bir köle, ağır işkenceye nasıl dayandı ve nasıl özgür oldu? Ümeyye bin Halef, Müslüman olduğunu öğrendiği kölesi Bilal'i kızgın kuma yatırtıp göğsüne taş koyduruyor; Bilal imanıyla dayanıyor ve yalnızca “Ehad” diyor. Hz. Ebubekir, Ümeyye'yle konuşup bedelini vererek onu alıyor ve azat ediyor. Bölüm, özgür kalan Bilal'in sesinin Mekke'de yeniden yükselip yükselmeyeceği sorusuyla kapanıyor."
+ },
+ "video_asset": "2026-12-23-1.mp4",
+ "images_asset": "2026-12-23-1_gorseller.tar",
+ "tg_message_id": 334,
+ "oto_onay": "2026-12-23T13:33:47.613634+03:00"
+}
