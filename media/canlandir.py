@@ -25,6 +25,8 @@ class Canlandir:
         self.spec = [dict(s, m=self._maske(s)) for s in spec]
         k = cv2.resize(self.src, (self.w, self.h), interpolation=cv2.INTER_AREA).astype(np.float32)
         ates = np.clip((k[..., 0] - 150) / 70, 0, 1) * np.clip((k[..., 0] - k[..., 2] - 80) / 60, 0, 1)
+        # only small lights flicker: a whole orange wall or sunset sky turned into a marbled pattern (23 Dec 2026)
+        ates = ates * np.clip(1.3 - 3.2 * cv2.GaussianBlur(ates, (0, 0), 13), 0, 1)
         self.sicak = cv2.GaussianBlur(cv2.dilate(ates, np.ones((3, 3))), (0, 0), 3.0)
         r = np.random.default_rng(9)
         self.faz = cv2.resize(r.uniform(0, 6.28, (42, 24)).astype(np.float32), (self.w, self.h), interpolation=cv2.INTER_NEAREST)
