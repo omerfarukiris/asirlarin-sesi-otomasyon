@@ -588,10 +588,13 @@ def render(sb_path, out_path):
                 fr = over(fr, img, y, a)
         if t > total - 2.0:
             fr = over(fr, endc, 520, min(1, (t - (total - 2.0)) / 0.4))
-        for s, e, starts, imgs in subs:
-            if s - 0.1 <= t <= e + 0.2:
+        for j, (s, e, starts, imgs) in enumerate(subs):
+            son = e + 0.2
+            if j + 1 < len(subs):   # gone before the next phrase starts to appear: two phrases never overlap
+                son = min(son, max(s + 0.2, subs[j + 1][0] - 0.1))
+            if s - 0.1 <= t <= son:
                 k = max(0, sum(1 for st in starts if st <= t) - 1)
-                a = min(1, (t - s + 0.1) / 0.15) * min(1, (e + 0.2 - t) / 0.2)
+                a = min(1, (t - s + 0.1) / 0.15) * min(1, (son - t) / 0.08)
                 fr = over(fr, imgs[k], SUB_Y, a)
         enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
     enc.stdin.close()
