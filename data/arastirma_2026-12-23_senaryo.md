@@ -26,3 +26,12 @@ Uyarı: kısa video "tutma" rehberlerinin çoğu pazarlama blogu; sayıları kan
 - İlk isyan ve af (1049): iki seçenek, İbrahim sultanın yanında kalmayı seçer; İbnü'l-Esîr'den ([Toksoy 2020](https://dergipark.org.tr/tr/download/article-file/1383146)).
 - İkinci isyan (1058–59): Nusaybin kuşatması sırasında; sultan yenilip Rey'e çekilir; Çağrı Bey'e mektup: "Kardeşim hakkımı almaya ve saltanatımı yıkmaya çalışıyor; yardım ve imdadınıza mutlak ihtiyacım var"; Alparslan, Kavurd, Yakutî gelir; Alparslan esir alır; yay kirişi (aynı makale).
 - Sadeleştirme: Hemedan'daki ilk çarpışmayı sultan kazandı, sonra yenildi; metinde tek çarpışma. Mîrhând o sırada Çağrı Bey'in öldüğünü yazar.
+
+## Ek: neden hâlâ kopuk geliyordu? (kullanıcı: "bir anda ilk kopan … oldu diyorsun, kafa karışıyor")
+- **Kendi verimiz:** en çok izlenen Alparslan 3/3 (9.475 izlenme, ort. 48 sn) tek çadırda, tek sahnede, düz zamanda geçiyor. Bizim taslakta 5 zaman ve 3 kişi atlaması vardı.
+- Zaman ve kişi değişimi okuma/anlama süresini uzatıyor (event-indexing: [çalışma](https://link.springer.com/article/10.3758/BF03195811)).
+- Bilinen → yeni kuralı: her cümle bilinen bir şeyle başlar, yeni bilgiyi sona koyar ([Clark ve Haviland](https://web.stanford.edu/~clark/1970s/Clark,%20H.H.%20_%20Haviland,%20S.E.%20_Comprehension%20and%20the%20given-new%20contract_%201977.pdf)).
+- Nedensel zincirdeki olaylar daha iyi hatırlanır ([Trabasso](https://eric.ed.gov/?id=EJ323878)).
+- **Kurallar:** düz zaman; herkes gerekmeden önce tek cümleyle tanıtılır; her isyan/karar sebebiyle verilir; benzetme olaydan SONRA gelir; aynı eşya her dönüşte başkasının eylemiyle anlam değiştirir.
+- Kurulan skill'ler (MIT, okunup denetlendi): `storytelling` (artemnovitckii/content-skills), `storytelling-hooks`, `retention-audit` (yaxeen/storytelling-skills), `sw-scene-craft`, `sw-story-structure`, `sw-dialogue` (jtydhr88/screenwriting-skills).
+- `tools/dinleyici_sinavi.py DOSYA`: metni cümle cümle, geri saramayan bir dinleyici ve bir kurgu ustası gibi sınar.
