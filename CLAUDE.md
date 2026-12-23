@@ -251,3 +251,11 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - **Laptop işçisi (21 Ara 2026):** `media/laptop.py`. Laptopta `tools/laptop_kur.ps1` (programlar, FLUX) ve `tools/laptop_isci_kur.ps1` (işçi, Başlangıç klasöründen açılır) çalıştırılır. Çekim işleri `isler` release'inden gider gelir; laptopun kendi anahtar çiftiyle şifrelidir, `MEDYA_KEY` laptopa verilmez.
   - `make_blender_clips` önce laptopu dener. Laptop 4 dk içinde işi almazsa Mac'te yerel Blender, bulutta 2D oklar kullanılır.
   - Laptoptaki kod kendiliğinden güncellenmez; ikinci betik yeniden çalıştırılınca güncellenir.
+
+## 23 Ara 2026 değişiklikleri
+- **Bölümler arayla (kullanıcı kararı Claude'a bıraktı):** 26 Ara'dan itibaren ilk bölüm 19:00, son bölüm 21:00; aradakiler eşit aralıkla (`huzur.bolum_zamani`, `ARALIKLI_BASLANGIC`, `ARALIK_DK`). Sebep: 72 saatlik verisi olan 14 iki bölümlük serinin 8'inde bir bölüm neredeyse hiç izlenmedi. Bekçi tek çalıştırmada bütün bölümleri kendi saatinde yayınlar. **2 Ocak'ta karşılaştır;** bir bölüm yine düşük kalıyorsa ertesi gün düzenine geç.
+- **Kutsal yer ve eşya (kullanıcı: "dini objelere gereğinden fazla önem ver, Kâbe gibi"):** `_ortak.md` 2b. Kâbe'nin örtüsü yere kadar bütün, küp düzgün; küçük kusur bile ret. Şüphede kadraj dışında bırak.
+- **Reddedilen resim:** iki retten sonra tarif sadeleştirilir (`prompts/resim_yeniden.md`, `tarif_yenile`); ilk sahnede 8, diğerlerinde 6 deneme.
+- **Resim kotası:** kota boşken deneme hakkı yanmaz (`ResimYok`, `uretim_kota`). Mac'ten elle resim denemesi aynı günlük kotayı harcar; bulut üretimi sürerken yapma.
+- FLUX'a palet adı değil renkler gider (`renkler`): ad resme yazı olarak çıkıyordu.
+- Komutlar: `uret-elle TARİH` (hiç üretilmemiş videolar), `resim-yenile KİMLİK` (aynı senaryo ve sesle, tekrar eden sahnelere yeni resim). 185 kelimeden uzun eski senaryolar yeniden yazılır (`UZUN_KELIME`).

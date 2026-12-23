@@ -909,9 +909,10 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
         caption += "\n\nYapay zekâ ile görselleştirilmiştir."
     if not item_id:  # ids are date-slot; never take over another video's record (dates were shifted once)
         item_id = item_id_for(date, slot)
+    saat = bolum_zamani({"date": date.isoformat(), "slot": slot, "test": test}).strftime("%H:%M")
     item = {"id": item_id, "date": date.isoformat(), "slot": slot,
-            "publish_at": f"{date.isoformat()} {slot_time(slot)}", "slot_label": ("🧪 TEST · " if test else "") +
-            f"{date:%d.%m} {slot_time(slot)}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
+            "publish_at": f"{date.isoformat()} {saat}", "slot_label": ("🧪 TEST · " if test else "") +
+            f"{date:%d.%m} {saat}", "title": f"{sp['series_title']} {sp['part']}/{sp['parts']}",
             "series_id": sp["series_id"], "part": sp["part"], "parts": sp["parts"], "video": str(video),
             "caption": caption,
             "music": music, "sfx": sfx_ev, "state": "produced", "test": test, "checks": chk, "plan": sp, "cover_ms": cover_ms,
@@ -1167,6 +1168,8 @@ def publish_slot(slot: str, date: dt.date | None = None):
 # files. So a "bekle" run is dispatched up to 4 h ahead: it uploads the videos ~50 min early, publishes at the
 # minute, and starts the watcher for the next slot. It holds a lock in data/uretim.json ("yayin-DATE-BLOCK").
 BEKCI_ONCE_DK = 50
+ARALIKLI_BASLANGIC = "2026-12-26"   # from this day the parts of a series air apart
+ARALIK_DK = 120                     # first part 19:00, last part 21:00
 BEKCI_ILERI_SAAT = 4     # the watcher starts waiting actively this many hours before its slot
 BEKCI_ZINCIR_SAAT = 26   # but it is started (and sleeps / hands over) up to this far ahead: a chain, not cron
 
@@ -1174,6 +1177,22 @@ BEKCI_ZINCIR_SAAT = 26   # but it is started (and sleeps / hands over) up to thi
 def _slot_dt(date, blk):
     hh, mm = map(int, slot_time(blk).split(":"))   # follows the weekly time analysis
     return dt.datetime.combine(date, dt.time(hh, mm), tzinfo=TZI)
+
+
+def bolum_zamani(i):
+    """When this video airs. Owner, 23 Dec 2026: parts of a series no longer go out together (in 8 of 14 two-part
+    series one part got almost no views); from ARALIKLI_BASLANGIC the first airs at 19:00, the last at 21:00."""
+    date = dt.date.fromisoformat(i["date"])
+    at = _slot_dt(date, block(i["slot"]))
+    if i["date"] < ARALIKLI_BASLANGIC or i.get("test"):
+        return at
+    def sira(slot):
+        return int(str(slot).partition("p")[2] or 1)
+    blk, n = block(i["slot"]), sira(i["slot"])
+    son = max([n] + [sira(x) for x in planned_slots(i["date"]) if block(x) == blk]
+              + [sira(j["slot"]) for j in load_json(QUEUE, []) if j["date"] == i["date"] and block(j["slot"]) == blk
+                 and not j.get("test") and j["state"] not in ("rejected", "obsolete_old_style")])
+    return at + dt.timedelta(minutes=round(ARALIK_DK * (n - 1) / max(1, son - 1)))
 
 
 def _bekci_ogeleri(date, blk):
@@ -1234,8 +1253,10 @@ def bekle(arg):
             return
         time.sleep(600)
     yayinlandi, son_nabiz = False, None
-    while now() < at + dt.timedelta(minutes=90):
-        if not son_nabiz or now() - son_nabiz > dt.timedelta(minutes=15) or now() >= at - dt.timedelta(minutes=60):
+    sira = at   # the next part's own time
+    while now() < sira + dt.timedelta(minutes=90):
+        if (not son_nabiz or now() - son_nabiz > dt.timedelta(minutes=15)
+                or now() >= sira - dt.timedelta(minutes=60 if sira == at else 6)):
             _veri("pull")
             _uretim_yaz(key, uretiliyor_at=now().isoformat())   # heartbeat: other runs leave this slot alone
             _veri("push")
@@ -1244,6 +1265,8 @@ def bekle(arg):
         hazir = [i for i in items if i["state"] == "approved" and not yayin_bekliyor(i)]
         if not items and now() > at:
             break
+        bekleyen = [bolum_zamani(i) for i in hazir]
+        sira = min(bekleyen, default=sira)
         if now() >= at - dt.timedelta(minutes=BEKCI_ONCE_DK):
             for it in hazir:
                 try:
@@ -1251,10 +1274,11 @@ def bekle(arg):
                 except Exception as e:  # noqa: BLE001  publishing will upload again
                     log(f"bekçi: {it['id']} önceden yüklenemedi: {redact(str(e))[:200]}")
             _veri("push")
-        if now() >= at and hazir:
+        hazir = [i for i in hazir if bolum_zamani(i) <= now()]
+        if hazir:
             q = load_json(QUEUE, [])
             for i in q:   # skip Instagram's 30-min retry pause, but keep a hold someone set for later
-                if i["id"] in {h["id"] for h in hazir} and i.get("retry_after", "") <= (at + dt.timedelta(minutes=35)).isoformat():
+                if i["id"] in {h["id"] for h in hazir} and i.get("retry_after", "") <= (max(at, bolum_zamani(i)) + dt.timedelta(minutes=35)).isoformat():
                     i.pop("retry_after", None)
             save_json(QUEUE, q)
             publish_slot(blk, date)
@@ -1262,12 +1286,13 @@ def bekle(arg):
             if not [i for i in _bekci_ogeleri(date, blk) if i["state"] == "approved"]:
                 yayinlandi = True
                 break
+            sira = min((bolum_zamani(i) for i in _bekci_ogeleri(date, blk) if i["state"] == "approved"), default=sira)
         if now() >= bitis:   # still waiting / retrying when the job is about to be killed
             _uretim_yaz(key, uretiliyor_at=now().isoformat())
             _veri("push")
             _devret("bekle", arg)
             return
-        gap = (at - now()).total_seconds()
+        gap = (sira - now()).total_seconds()
         time.sleep(300 if gap > 300 else max(20, gap) if gap > 0 else 180)
     _veri("pull")
     _uretim_yaz(key, uretiliyor_at=None, bitti_at=now().isoformat())
@@ -1413,7 +1438,7 @@ def _publish_slot(slot: str, date: dt.date | None = None):
     key = lambda i: (i["date"], slot_time(i["slot"]), i["slot"])  # noqa: E731
     here = (date.isoformat(), slot_time(slot))
     due = sorted((i for i in q if not i.get("test") and i["state"] == "approved" and not yayin_bekliyor(i)
-                  and key(i)[:2] <= here
+                  and key(i)[:2] <= here and (bolum_zamani(i) <= now() or i["date"] < ARALIKLI_BASLANGIC)
                   and i.get("retry_after", "") <= now().isoformat()), key=key)
     own = next((i for i in q if i["date"] == date.isoformat() and block(i["slot"]) == block(slot)
                 and not i.get("test") and i["state"] in ("sent", "produced")), None)
@@ -1456,6 +1481,9 @@ def series_group(q, item):
 def publish_series(group):
     """Part 1 first, then 2, 3 … (owner's choice: the story is posted in reading order)."""
     for it in sorted(group, key=lambda i: int(i.get("part", 0))):
+        if it["date"] >= ARALIKLI_BASLANGIC and bolum_zamani(it) > now():
+            log(f"seri: {it['id']} kendi saatini bekliyor ({bolum_zamani(it):%H:%M})")
+            return
         q = load_json(QUEUE, [])
         cur = next(i for i in q if i["id"] == it["id"])
         cur.pop("retry_after", None)
@@ -2729,7 +2757,7 @@ def tick():
     gap_ok = not last_pub or (t - dt.datetime.fromisoformat(last_pub)).total_seconds() > 7200
     late = [i for i in load_json(QUEUE, []) if i["state"] == "approved" and not i.get("test") and not yayin_bekliyor(i)
             and i.get("retry_after", "") <= t.isoformat()
-            and f"{i['date']} {slot_time(i['slot'])}" <= t.strftime("%Y-%m-%d %H:%M")]
+            and bolum_zamani(i) <= t]
     # a series cut short by a failed upload continues at once (8 Dec 2026: Mus'ab 2/2 waited 2 h for the gap)
     q_all = load_json(QUEUE, [])
     cont = late and any(j.get("series_id") == late[0].get("series_id") and j["state"] == "published"
@@ -2748,11 +2776,11 @@ def tick():
         for i in q_all:
             if i.get("test") or i["state"] != "approved" or i.get("gec_alarm"):
                 continue
-            at = dt.datetime.fromisoformat(f"{i['date']}T{slot_time(i['slot'])}").replace(tzinfo=t.tzinfo)
+            at = bolum_zamani(i)
             if dt.timedelta(minutes=40) < t - at < dt.timedelta(hours=20):
                 i["gec_alarm"] = t.isoformat()
                 save_json(QUEUE, q_all)
-                notify(f"🚨 <b>{i['title']}</b> {slot_time(i['slot'])} yayınına çıkamadı; yeniden deniyorum "
+                notify(f"🚨 <b>{i['title']}</b> {at:%H:%M} yayınına çıkamadı; yeniden deniyorum "
                        f"(deneme {i.get('publish_tries', 0)}). Gerekirse iki bölüm hâlinde çıkacak.")
     except Exception as e:  # noqa: BLE001
         log(f"gecikme alarmı failed: {e}")
