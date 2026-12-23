@@ -1,34 +1,33 @@
 {
- "title": "SULTAN YAYA YÜRÜDÜ",
- "badge": "",
- "hook_type": "celiski",
- "structure": "karar_ani",
- "palette": "karli_mavi",
- "mood": "umut",
+ "title": "NİĞBOLU TESLİM OLMADI",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "teal_gece",
+ "mood": "destan",
  "scenes": [
   {
-   "narration": "[calm] On birinci yüzyıl. Bağdat'ın kapısında soğuk bir kış sabahı.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, cold winter morning outside the brick gates of medieval Baghdad, 11th century. A Seljuk sultan in a fur-trimmed blue kaftan and tall felt cap, seen from behind, face not visible, walks on foot holding the bridle of a white mount. On the mount sits the Abbasid caliph in plain black robes and black turban, seen from behind, face not visible. Behind them a long line of mounted Seljuk riders, faces not visible, plain black and blue banners without any writing. Frost on the road, pale blue and snow-white palette, soft golden sunrise touching the gate towers, low camera angle from behind, rich details: the bridle in the hand, the horse's hooves, the gate arch, the banners, the distant domes.",
+   "narration": "[calm] Binlerce zırhlı şövalye Tuna'yı geçiyor. Bin üç yüz doksan altı yazında Macar kralı Sigismund, Fransız şövalyelerle birlikte Osmanlı topraklarına giriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late medieval year 1396, wide low-angle view of the broad Danube river at dawn, many wooden boats and rafts carrying armored knights and horses across the water, closed steel helmets covering every face, lances catching pale golden light, simple Hungarian banners of horizontal red and white stripes, misty dark green hills on the far shore, deep teal water and blue-green sky",
    "motion": "push_in",
    "focus": [
-    0.45,
-    0.6
+    0.5,
+    0.5
    ],
    "fx": [
-    "mist",
-    "snow"
+    "mist"
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in from behind, light snow drifting, banners softly moving in the wind, mist rolling along the ground, the figures walk slowly forward without turning, no faces visible, no new people, no text."
+   "veo_prompt": "Slow gentle camera push forward over the wide river, boats drift slowly across the water, soft ripples, mist moving over the surface, banners waving lightly in the wind, no faces turning, no new people, no text, no dialogue, no music"
   },
   {
-   "narration": "Bağdat, Dicle'nin kıyısında soğuk bir kışa uyanıyor. Burada Abbasi halifesi Kaim yaşıyor. Adı büyük, gücü ise kalmamış. Peki doğunun en güçlü sultanı bu şehirde neden yaya yürüyecek?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, wide view of medieval Abbasid Baghdad on the Tigris river at winter dawn, round brick city walls, a caliph's palace with a green dome and arched courtyards, small boats on the cold river, palm trees dusted with frost, thin smoke from chimneys, pale icy blue sky with soft amber light on the domes, karli mavi palette of blues and whites, high wide-angle view, no text, no people faces visible.",
-   "motion": "pan_right",
+   "narration": "Nehir boyundaki kaleler birer birer düşüyor. Sıra, sarp bir yamacın üstündeki Niğbolu'da. Kaleyi Doğan Bey ve askerleri koruyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century stone fortress with high walls and square towers on a steep rocky cliff above the wide Danube river, one small solid plain red cloth banner on the tallest tower, a few tiny guards in white turbans on the battlements seen from far away, teal evening sky, warm amber torchlight in the narrow windows, view from below the cliff",
+   "motion": "rise",
    "focus": [
-    0.55,
-    0.45
+    0.5,
+    0.35
    ],
    "fx": [
     "mist"
@@ -38,12 +37,133 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Selçuklu Sultanı Tuğrul Bey, birkaç yıl önce halifenin çağrısıyla şehre gelmiş. O günden beri halifenin koruyucusu o. Şimdi ise çok uzakta.",
-   "reuse": 2,
+   "narration": "Yardım ise çok uzakta. Sultan Yıldırım Bayezid, ordusuyla İstanbul'u kuşatıyor. Doğan Bey o gelene kadar dayanabilecek mi?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, year 1396, Ottoman army camp of cream and dark red round tents on a grassy plain before the massive triple stone land walls of a medieval Byzantine city, a sultan in a long dark green kaftan and large white turban standing on a small hill, seen from behind, looking toward the walls, low Byzantine church domes and terracotta roofs in the hazy distance, teal dusk sky with soft golden horizon",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Haçlılar kaleyi dört yandan sarıyor. Ama Doğan Bey kapıları açmıyor. Çünkü bu kale düşerse ordunun önü açılacak.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, Ottoman commander in chainmail, long dark blue kaftan and white turban standing on the battlements of a stone fortress, seen from behind, one hand resting on the stone wall, below him a vast ring of striped blue and white crusader tents and campfires around the cliff, boats on the river, deep teal night, small amber fires, high angle over-the-shoulder view",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şövalyeler merdivenlerle surlara tırmanıyor. Fakat duvarlar yüksek, yamaç dik. Surları yıkacak büyük silahları yok. Her hücum geri dönüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century siege, European knights in steel plate armor and closed helmets seen from behind, climbing long wooden ladders against a very high stone fortress wall on a steep rocky slope, shields raised, small distant Ottoman defenders in white turbans with round shields on the battlements above, dust and smoke in the air, dramatic low angle looking up the wall, teal shadows and warm orange torchlight",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu yüzden kaleyi aç bırakmayı seçiyorlar. Günler geçiyor, ordugâhta sofralar kuruluyor. Sultanın yetişeceğine pek ihtimal vermiyorlar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century crusader camp at night, long wooden table with bread, fruit and metal plates between striped blue and white tents, knights in long surcoats sitting around it, all seen from behind, helmets and swords left leaning against a tent, one solid plain blue French banner, dark fortress silhouette on the cliff in the background, teal night sky with stars, warm amber lantern light",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Oysa haber Bayezid'e çoktan ulaştı. Sultan, Niğbolu'yu yalnız bırakmıyor. İstanbul kuşatmasını bırakıp kuzeye dönüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, year 1396, Ottoman sultan in a long dark green kaftan and large white turban riding a white horse at the head of a long column of cavalry, all seen from behind, solid plain red and solid plain white cloth banners, dust rising behind the horses, distant Byzantine stone city walls fading away at the side, wide green plain under a teal dawn sky with a golden horizon",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yol uzun ama ordu hızlı ilerliyor. Kale hâlâ teslim olmadı.",
+   "reuse": 7,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.6,
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "BAYEZİD'İN YÜRÜYÜŞÜ",
+    "alt": "1396",
+    "noktalar": [
+     {
+      "ad": "İstanbul",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Edirne",
+      "yil": "",
+      "lon": 26.56,
+      "lat": 41.68
+     },
+     {
+      "ad": "Niğbolu",
+      "yil": "1396",
+      "lon": 24.89,
+      "lat": 43.7
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Ve sonunda, karşı tepelerde sancaklar beliriyor. [pause] Osmanlı sancakları. Doğan Bey dayandı, sultan yetişti.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, long line of Ottoman cavalry appearing on the ridge of rolling green hills, distant dark silhouettes of riders in turbans against a glowing low golden sun, many solid plain red and solid plain white cloth banners waving in the wind, teal mist filling the valley below, stone fortress wall edge in the near foreground, epic wide view",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
     0.4
    ],
    "fx": [
@@ -54,161 +174,46 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Doğuda kardeşi İbrahim Yınal ona isyan etmiş. Tuğrul ordusunu alıp kardeşinin peşine düşüyor. Bağdat korumasız kalıyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a Seljuk army camp on a snowy Iranian plateau at dusk, round felt tents, horses with blankets, campfires glowing. In the foreground a Seljuk sultan in a fur-trimmed kaftan stands seen from behind, face not visible, holding a folded letter with a wax seal, looking toward distant snowy mountains. Plain blue banners without any writing, cold blue and white palette with warm orange campfire light, medium-wide shot, rich details: the sealed letter, the banners, the horses, the tents.",
-   "motion": "drift",
-   "focus": [
-    0.4,
-    0.55
-   ],
-   "fx": [
-    "snow",
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[tense] Bu boşluğu bekleyen biri var. İsyancı bir komutan: Besasiri. Askerleriyle şehre giriyor. Camilerde hutbe artık Abbasi halifesi adına okunmuyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, night in medieval Baghdad, armed riders with torches entering through a massive brick city gate, seen from behind, faces not visible, their commander on a dark horse in front, also seen from behind. Frightened townspeople watching from distant doorways, faces in shadow, women fully covered. Cold deep blue night with flickering orange torchlight on wet stones, a mosque dome in the background, tense atmosphere, low angle, no text, no writing on banners.",
-   "motion": "handheld",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "embers",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Halife Kaim sarayından çıkarılıyor. Fırat kıyısındaki küçük Âne kasabasına gönderiliyor. Bağdat'ın halifesi artık bir sürgün.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.35,
-    0.55
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Sürgündeki halife Tuğrul'a bir mektup yolluyor. Yardım istiyor. Tuğrul mektubu okuyor. Ama önce kardeşinin isyanını bastırıyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.42,
-    0.6
-   ],
-   "fx": [
-    "snow"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[excited] Sonra ordusuyla Irak'a yürüyor. Besasiri bu ordunun karşısında durmuyor. Savaşmadan Bağdat'tan çekiliyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.7,
-    0.35
-   ],
-   "fx": [
-    "snow",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Tuğrul, halifeyi Âne'den getirtiyor. İki adam şehrin kapısında buluşuyor. [pause] Ve Tuğrul atından iniyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_right",
+   "narration": "Haçlı ordugâhında tartışma çıkıyor. Kral temkinli davranmak istiyor, Fransız şövalyeler en önde saldırmak. [calm] Sence ilk hamleyi kim yapacak? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, inside a large open crusader command tent, a king in a long red cloak with a simple gold crown and several knights in steel plate armor standing around a wooden table, all seen from behind, one knight pointing with a gauntlet toward distant hills lined with tiny solid red banners, swords and helmets on the table, teal morning light outside, warm lantern glow inside",
+   "motion": "push_in",
    "focus": [
     0.55,
-    0.45
+    0.4
    ],
    "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Halifenin bineğinin yularını eline alıyor. Kaynaklara göre onu sarayın kapısına kadar yaya götürüyor. Ordu arkalarından sessizce geliyor. Herkes görüyor: Sultan, halifenin önünde yürüyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.42,
-    0.62
-   ],
-   "fx": [
-    "snow"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bir yıllık sürgünden sonra halife sarayına dönüyor. Kısa süre sonra Selçuklu birlikleri Besasiri'ye yetişiyor. Besasiri savaşta ölüyor, isyan bitiyor. Tuğrul halifeyi ordusuyla geri getirdi. Ama akıllarda kalan, o yaya yürüyüş oldu. Sen Tuğrul'un yerinde olsan atından iner miydin? Yorumlara yaz.",
-   "reuse": 2,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.62,
-    0.38
-   ],
-   "fx": [
-    "mist"
+    "dust"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   }
  ],
- "caption": "Doğunun en güçlü sultanı neden bir başkasının bineğini yaya çekti?\n\nBesasiri'nin isyanıyla Bağdat'tan çıkarılan Abbasi halifesi Kaim (Kāim-Biemrillâh), Fırat kıyısındaki Âne'ye sürgün edildi. Selçuklu Sultanı Tuğrul Bey önce kardeşi İbrahim Yınal'ın isyanını bastırdı, sonra Irak'a yürüdü. Besasiri savaşmadan çekildi, kısa süre sonra da savaşta öldü. Tuğrul, halifeyi şehrine geri getirirken atından indi ve onun bineğinin yularını tuttu.\n\n💬 Sen Tuğrul'un yerinde olsan atından iner miydin? Yorumlara yaz.\n\nSeri: Tuğrul Bey Halifenin Atını Çekti — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#TuğrulBey #Selçuklu #Bağdat #İslamTarihi #TürkTarihi #Abbasiler #Tarih #AsırlarınSesi",
+ "caption": "Kuşatılmış bir kale, uzaktaki bir sultan ve kapıları açmayan bir komutan.\n\n1396'da Macar kralı Sigismund'un önderliğindeki Haçlı ordusu Tuna boyunca ilerleyip Niğbolu'yu kuşattı. Kaleyi Doğan Bey savundu. İstanbul'u kuşatmakta olan Yıldırım Bayezid, kuşatmayı bırakıp ordusuyla Niğbolu'ya yetişti.\n\n💬 Sence ilk hamleyi kim yapacak? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #DoğanBey #İslamTarihi #Tarih #AsırlarınSesi",
  "sources": [
-  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, h. 450–451 yılları",
-  "TDV İslâm Ansiklopedisi, \"Tuğrul Bey\" maddesi (Besâsîrî'nin Kûfe yakınında öldürülmesi)",
-  "TDV İslâm Ansiklopedisi, \"Besâsîrî\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Kāim-Biemrillâh\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Gāşiye\" maddesi (Ocak 1060, Bâbünnûbî kapısında Tuğrul'un halifenin bineğinin dizginini tutup yaya yürümesi)"
+  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\", \"Niğbolu\" ve \"Bayezid I\" maddeleri",
+  "Neşrî, Kitâb-ı Cihannümâ",
+  "Johannes Schiltberger, Seyahatname (Niğbolu Savaşı'na katılan tanık)",
+  "David Nicolle, Nicopolis 1396"
  ],
- "summary": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Tuğrul, kardeşi İbrahim Yınal'ın isyanıyla uğraşırken isyancı komutan Besasiri Bağdat'ı alıyor. Halife Kaim Âne'ye sürgün ediliyor ve Tuğrul'dan yardım istiyor. Tuğrul önce kardeşinin isyanını bastırıyor, sonra Irak'a yürüyor; Besasiri savaşmadan çekiliyor. Tuğrul halifeyi şehrin kapısında karşılıyor, atından iniyor ve kaynaklara göre bineğin yularını tutarak onu sarayına kadar yaya götürüyor. Halife bir yıllık sürgünden sonra dönüyor, Besasiri savaşta öldürülüyor. Cevap: Tuğrul halifeyi ordusuyla geri getirdi, ama akıllarda kalan bu saygı yürüyüşü oldu. Not: Kaynaklarda binek bazen katır, bazen at diye geçtiği için anlatımda \"binek\" denildi. Yular sahnesinin ayrıntısı \"kaynaklara göre\" diye verildi.",
+ "summary": "Ana soru: Kuşatılan kalede Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar kralı Sigismund ve Fransız şövalyeler Tuna'yı geçip Niğbolu'yu kuşatır; Doğan Bey ordunun önü açılmasın diye kapıları açmaz, hücumlar geri döner ve Haçlılar kaleyi aç bırakmayı seçer. Haberi alan Bayezid İstanbul kuşatmasını bırakıp yetişir, sancakları tepelerde görünür. Haçlı ordugâhında kral temkinli davranmak, Fransız şövalyeler ise en önde saldırmak ister; ilk hamleyi kimin yapacağı açık kalır.",
  "_factcheck": {
   "changes": [
-   "Sahne 1: anlatım videonun sonunu (yaya yürüyüşü) başta gösteriyordu; 'sonu başta gösterip geri dönme yok' ve 'sakin giriş' kuralı için zaman-yer görüntüsüyle açılan bir cümleye çevrildi. Sultanın yürüyüşü merak cümlesi olarak sahne 2'ye taşındı.",
-   "Sahne 2: 'On birinci yüzyıl' tekrarı çıkarıldı (artık sahne 1'de). Girişin sonuna somut bir merak cümlesi eklendi.",
-   "Sahne 9: 'şehrin dışında buluşuyor' yerine 'şehrin kapısında' yazıldı. TDV'ye göre Tuğrul halifeyi Bâbünnûbî kapısında karşıladı.",
-   "Sahne 11: Besasiri yakalanmadı, Kûfe yakınında yenilip öldürüldü (TDV, Tuğrul Bey ve Besâsîrî maddeleri). Cümle buna göre düzeltildi.",
-   "Sahne 11: 'İslam'ın koruyucusu olarak anılmasını o yaya yürüyüş sağladı' cümlesi tartışmalı bir yorumu kesin gerçek gibi veriyordu; 'akıllarda kalan o yaya yürüyüş oldu' diye yumuşatıldı.",
-   "Caption: 'savaşta öldü' bilgisi eklendi."
+   "Sahne 1: Kopuk duran 'Bin üç yüz doksan altı yazı.' cümlesi sonraki cümleye bağlandı (geçiş kuralı 1b).",
+   "Sahne 2: 'küçük bir birlik' ifadesi 'askerleri' yapıldı; birliğin sayısı için kaynak bulunamadı.",
+   "Sahne 4: Haçlıların resmen teslim istediği bilgisi kaynaklarda bulunamadı, çıkarıldı; kuşatma ve Doğan Bey'in kapıları açmaması kaldı.",
+   "Sahne 9: 'bir sabah' ifadesi 'sonunda' yapıldı; Bayezid 24 Eylül'de Niğbolu yakınında ordugâh kurdu, varış saati kaynaklarda belirtilmiyor. Resim tarifindeki 'early morning' ve 'sunrise' ifadeleri de buna göre düzeltildi.",
+   "Kaynaklar: TDV'nin 'Niğbolu Savaşı' maddesi eklendi.",
+   "Not: TDV ve World History sayfaları doğrudan açılamadı (403); bu iki kaynak arama sonucundaki alıntılardan kontrol edildi. Merdiven ayrıntısı yalnız Wikipedia'daki Boucicaut anlatımına dayanıyor."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/besasiri",
-   "https://islamansiklopedisi.org.tr/kaim-biemrillah",
-   "https://islamansiklopedisi.org.tr/tugrul-bey",
-   "https://islamansiklopedisi.org.tr/gasiye"
+   "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+   "https://kureansiklopedi.com/tr/detay/nigbolu-savasi",
+   "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+   "https://www.worldhistory.org/trans/tr/1-17534/nigbolu-muharebesi"
   ]
  },
- "_plan_key": "tugrul-halife-bagdat-1",
+ "_plan_key": "yildirim-nigbolu-1",
  "_kural": "2026-12-09-tempo",
  "_kod_butce": true
 }
