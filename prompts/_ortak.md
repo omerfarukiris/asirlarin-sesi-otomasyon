@@ -13,6 +13,13 @@
   - **İstisna, dinî konular:** ayet, hadis, Peygamber Efendimiz'e (s.a.v.) ve sahabeye ait söz ve olaylar. Sağlam kaynağı olan doğrudan anlatılır; sağlam değilse hiç kullanılmaz. Kesin olmayan bir söz kesinmiş gibi söylenmez.
 - Uydurma alıntı yazılmaz.
 
+### 1b. Geçişler (23 Ara 2026, kullanıcı: "bir anda konu değişikliğine gidiliyor")
+Her olay bir öncekinin sonucu ya da sebebi olarak gelir; izleyen "bu nereden çıktı?" dememeli.
+- Yeni tarih, yer ya da kişi tek başına kopuk cümleyle açılmaz ("Yıl bin kırk. Selçuklu…", "İbrahim Yınal. En güçlü…"). Önceki cümleye bağlanır: "Bu öğüdün tam zamanı. Çünkü daha yeni…", "O kardeş, İbrahim Yınal."
+- Zaman atlaması sebebiyle verilir: "Yıllar sonra isyan ediyor" değil, "Ama o af onu durdurmuyor. Yıllar sonra yine isyan ediyor."
+- Sahneler arasında şu sınama yapılır: iki sahnenin arasına "bu yüzden", "ama" ya da "çünkü" konabiliyorsa bağ vardır; yalnız "sonra" konabiliyorsa geçiş yeniden yazılır. Bu bağlaçların hepsini metne yazmak gerekmez, anlam bağı yeter.
+- Hikâyenin başındaki söz ya da eşya sona doğru geri dönerse bütünlük güçlenir.
+
 ### 2. Kutsal kişiler
 - **Peygamberler, melekler, Hz. Muhammed (s.a.v.):** Hiçbir şekilde çizilmez. Beden, siluet, el, gölge, arkadan görünüş yoktur.
 - **Bir peygamber sahnede gerekiyorsa:** Yalnızca beyaz-altın ışık sütunu konur (fx `light_column`).
