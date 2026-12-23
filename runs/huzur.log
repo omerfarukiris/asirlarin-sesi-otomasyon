@@ -1736,74 +1736,14 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-23 19:01:19 ig: container 18091749086557701: uploading 3 MB (720p tier 2)
 2026-12-23 19:01:56 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-23 19:01:56 bekçi: 2026-12-23-1p3 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
-2026-12-23 19:02:00 produce 2026-12-24 slot1: IV. Murad ve Bağdat 1/2
-2026-12-23 19:02:01 görseller yedekten alındı: 2026-12-24-1_gorseller.tar
-2026-12-23 19:02:01 reusing existing script
-2026-12-23 19:04:00 kod sahnesi 4: harita 10.29 sn
-2026-12-23 19:04:20 canlı resim: 8 sahne, 0 kervan/gemi
-2026-12-23 19:24:48 otomatik onay: 2026-12-24-1
-2026-12-23 19:24:50 resim-yenile bitti: 2026-12-24-1 (approved)
-2026-12-23 21:13:26 publish slot1: nothing approved
-2026-12-23 21:13:26 publish slot2: nothing approved
-2026-12-23 21:14:00 ig: container 18091767587557701: uploading 6 MB (720p tier 0)
-2026-12-23 21:14:38 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-23 21:15:08 ig: container 18091767614557701: uploading 4 MB (720p tier 1)
-2026-12-23 21:15:45 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-23 21:16:11 ig: container 18091767680557701: uploading 3 MB (720p tier 2)
-2026-12-23 21:16:49 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-23 21:16:56 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-23 21:17:15 facebook 2026-12-19-1 -> 996499839949566
-2026-12-23 21:17:32 facebook 2026-12-21-1p2 -> 1894724401554221
-2026-12-23 21:37:32 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-23 21:37:48 facebook 2026-12-23-1 -> 1038790358653243
-2026-12-23 21:38:03 facebook 2026-12-23-1p2 -> 3123164498075592
-2026-12-23 21:43:09 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
-2026-12-23 21:43:27 facebook 2026-12-23-1p3 -> 2653533691727203
-2026-12-23 22:52:38 yorum cevaplandı (2026-12-23-1p3): Hz. Bilal'in hikâyesi gerçekten yürekleri titretiyor. Duygunuzu paylaştığınız için teşekkür ederiz 🤍
-2026-12-23 22:52:46 analytics: 41 videos
-2026-12-24 00:01:36 produce 2026-12-26 slot1: Yıldırım Bayezid ve Niğbolu 1/2
-2026-12-24 00:01:36 eski uzun senaryo yeniden yazılıyor: yildirim-nigbolu-1
-2026-12-24 00:03:24 flow edit: Fransız şövalyeler son sahnede tanıtılmadan ortaya çıkıyordu; sonraki bölümde belirleyici oldukları için 1. sahnede tanıtıldılar.; Metin kelime sınırını aşıyordu; yan ayrıntılar kısaltıldı (yaklaşık 168 kelime), hiçbir olay halkası atılmadı.; 'Rumeli' fazladan bir yer adıydı; çıkarıldı, yürüyüşü har
-2026-12-24 00:04:48 yakın çekim 0 sahneden 0 tanesi kendi resmini aldı
-2026-12-24 00:05:00 image 1 QA fail: ['Sancakların ortasında uydurma altın renkli yuvarlak bir arma var; kırmızı-beyaz-kırmızı üç bantlı düzen, tarifteki çok çizgili kırmızı-beyaz Macar sancağına uymuyor ve modern bayrağı andırıyor.', 'Sağ alt tarafta, suyun üstünde imzaya benzeyen soluk bir karalama var.', 'Askerlerin sırtında yazıyı ya da mührü andıran desenli kare yamalar var; dönemin şövalye zırhına uymuyor.']
-2026-12-24 00:05:26 image 2 QA fail: ["Osmanlı'nın koruduğu kalenin duvarında, sağ ortada haç biçiminde belirgin bir işaret var; hikâyedeki tarafa uymuyor.", 'Ön plandaki mızrak kimse tutmadan, hiçbir yere dayanmadan kendi başına dik duruyor.', 'Surdaki en soldaki nöbetçinin gövdesi mazgalın arkasında kalması gerekirken duvarın önüne taşıyor, havada asılı gibi görünüyor.', 'Tarifteki geniş Tuna Nehri neredeyse hiç görünmüyor; yalnızca solda ufukta ince bir ışık çizgisi var.']
-2026-12-24 00:05:47 image 2 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:05:50 image 2: tarif sadeleştirildi
-2026-12-24 00:06:11 image 2 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:06:33 image 2 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:06:54 image 2 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:07:16 image 2 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:07:16 image 2: QA hepsini reddetti, sahne 1. resmin yakın çekimi oldu
-2026-12-24 00:07:37 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:07:58 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:08:19 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:08:19 produce slot1 FAILED: image 3: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1121, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 854, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 537, in make_images
-    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
-ResimYok: image 3: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-
-2026-12-24 00:08:19 üretim beklemede 2026-12-26-1: resim kotası boş, 24.12 03:10 sonrası yeniden denenecek
-2026-12-24 00:08:21 produce 2026-12-26 slot1p2: Yıldırım Bayezid ve Niğbolu 2/2
-2026-12-24 00:08:21 reusing existing script
-2026-12-24 00:08:38 yakın çekim 0 sahneden 0 tanesi kendi resmini aldı
-2026-12-24 00:08:59 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:09:20 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:09:41 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-24 00:09:41 produce slot1p2 FAILED: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1121, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 854, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 537, in make_images
-    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
-ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-
-2026-12-24 00:09:41 üretim beklemede 2026-12-26-1p2: resim kotası boş, 24.12 03:10 sonrası yeniden denenecek
+2026-12-23 19:02:08 published 2026-12-23-1 -> https://www.instagram.com/reel/DhS8wqoNsIN/
+2026-12-23 19:02:39 published 2026-12-23-1p2 -> https://www.instagram.com/reel/DhS85thNMUJ/
+2026-12-23 19:02:59 ig: container 18091749371557701: uploading 6 MB (720p tier 0)
+2026-12-23 19:03:37 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-23 19:03:37 ig: container 18091749539557701: uploading 4 MB (720p tier 1)
+2026-12-23 19:04:04 ig: upload complete, Instagram is processing
+2026-12-23 19:04:42 published 2026-12-23-1p3 -> https://www.instagram.com/reel/DhTA2BIt19g/
+2026-12-23 19:05:06 bekçi bitti: 2026-12-23 19:00 (yayınlandı)
+2026-12-23 19:05:10 bekçi kuruldu: 2026-12-24 19:00
+2026-12-23 19:06:26 bekçi başladı: 2026-12-24 19:00
+2026-12-24 00:16:28 bekçi devretti: 2026-12-24 19:00
