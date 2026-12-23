@@ -1754,3 +1754,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-23 21:16:56 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
 2026-12-23 21:17:15 facebook 2026-12-19-1 -> 996499839949566
 2026-12-23 21:17:32 facebook 2026-12-21-1p2 -> 1894724401554221
+2026-12-23 21:37:32 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
