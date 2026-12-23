@@ -552,16 +552,18 @@ def render(sb_path, out_path):
         idx = next((i for i, s in enumerate(scenes) if t < s.end), len(scenes) - 1)
         fr = scenes[idx].frame(t)
         cut_prev = idx > 0 and t < scenes[idx].start + XF
-        if idx + 1 < len(scenes) and t > scenes[idx].end - XF:  # first half of the transition
+        kes = lambda i: 0 < i < len(scenes) and sb["scenes"][i].get("kes")   # noqa: E731  hard cut into scene i
+        if idx + 1 < len(scenes) and t > scenes[idx].end - XF and not kes(idx + 1):  # first half of the transition
             kind = TRANS[idx % len(TRANS)]
             k = 0.5 * (t - (scenes[idx].end - XF)) / XF
             fr = transition(kind, fr, scenes[idx + 1].frame(t), k)
-        elif cut_prev:  # second half
+        elif cut_prev and not kes(idx):  # second half
             kind = TRANS[(idx - 1) % len(TRANS)]
             k = 0.5 + 0.5 * (t - scenes[idx].start) / XF
             fr = transition(kind, scenes[idx - 1].frame(t), fr, k)
         fr = fr * VIG + GRAIN[n % 6]
-        fr *= min(1.0, t / 0.5) * min(1.0, (total - t) / 0.8)
+        # "giris_hizli": the hook starts at full light, no fade from black (23 Dec 2026)
+        fr *= (1.0 if sb.get("giris_hizli") else min(1.0, t / 0.5)) * min(1.0, (total - t) / 0.8)
         if not heads and t < 3.2:
             fr = over(fr, card, 230, min(1, t / 0.4) * min(1, (3.2 - t) / 0.4))
         if tag is not None and t < total - 2.0:

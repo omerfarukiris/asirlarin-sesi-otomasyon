@@ -749,11 +749,11 @@ SCRIPT_RULES = "2026-12-09-tempo"   # narration rules version: scripts written u
 UZUN_KELIME = 185   # episodes are 120–165 words (18 Dec 2026)
 
 
-def get_script(sp, run: Path, force=False):
+def get_script(sp, run: Path, force=False, uzun_kalsin=False):
     """Existing script for this plan slot, or a new one (then old images/clips/voice are dropped)."""
     key = f"{sp['series_id']}-{sp['part']}"
     old = load_json(run / "script.json", None)
-    uzun = old and len(" ".join(sc.get("narration") or "" for sc in old.get("scenes", [])).split()) > UZUN_KELIME
+    uzun = old and not uzun_kalsin and len(" ".join(sc.get("narration") or "" for sc in old.get("scenes", [])).split()) > UZUN_KELIME
     if uzun:   # written for the old single-video trial: Instagram would cut it in two, and part 1 told the whole story
         log(f"eski uzun senaryo yeniden yazılıyor: {key}")
     if old and not force and not uzun and old.get("_plan_key") == key and old.get("_kural") == SCRIPT_RULES:
@@ -801,9 +801,18 @@ def restore_images(item_id, run: Path):
         if r.returncode != 0 or not tar.exists():
             return
         import tarfile
+        anlat = lambda d: [sc.get("narration") for sc in (d or {}).get("scenes", [])]   # noqa: E731
+        simdiki = load_json(run / "script.json", None)
         with tarfile.open(tar) as tf:
             tf.extractall(run, filter="data")
         tar.unlink()
+        if simdiki and anlat(simdiki) != anlat(load_json(run / "script.json", None)):
+            # the story was rewritten after these pictures were stored (24 Dec IV. Murad 1/2): they do not fit it
+            for f in run.glob("s*.png"):
+                f.unlink()
+            save_json(run / "script.json", simdiki)
+            log(f"yedek görseller eski metne ait, kullanılmadı: {name}")
+            return
         for f in run.glob("s*_kod.*"):  # code scenes are re-drawn with the current map/card look
             f.unlink()
         log(f"görseller yedekten alındı: {name}")
@@ -827,7 +836,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
     eski_tekrar = tekrar_sayisi(load_json(run / "script.json", {"scenes": []})) if koru else 0
     if koru or not item_id:
         restore_images(item_id or item_id_for(date, slot), run)
-    script = get_script(sp, run, force=bool(item_id) and not koru)
+    script = get_script(sp, run, force=bool(item_id) and not koru, uzun_kalsin=bool(koru))
     if koru:   # same script and voice; only the scenes that repeat an earlier picture get their own
         for sc in script["scenes"] if koru is True else ():
             if sc.get("reuse") and not sc.get("kod"):

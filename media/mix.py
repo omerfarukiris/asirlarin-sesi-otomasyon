@@ -148,7 +148,9 @@ def mix(voice_video: Path, music: dict, out: Path, sfx=None):
     fade_out = max(0.0, vid_len - 2.5)
     bed = BED_LUFS - (2 if music.get("priority") else 0) - (2 if music.get("ilahi") else 0)  # sung ilahis lower still: words must not fight the narration
     fc = (f"[1:a]atrim=0:{vid_len:.2f},asetpts=PTS-STARTPTS,"
-          f"loudnorm=I={bed}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5[bed];"
+          f"loudnorm=I={bed}:TP=-6:LRA=7,afade=t=in:d=1.5,afade=t=out:st={fade_out:.2f}:d=2.5"
+          + "".join(f",volume='if(between(t,{a:.2f},{b:.2f}),0.04,1)':eval=frame" for a, b in music.get("sus", []))
+          + f"[bed];"   # "sus": [(from, to)] the music holds its breath before a turning point (23 Dec 2026)
           f"[0:a][bed]amix=inputs=2:duration=first:normalize=0[vm]")
     from media import sfx as _sfx   # headline swoosh, climax drum hit, soft ambience (10 Dec 2026)
     xin, xch, xlab = _sfx.filter_parts(sfx, 2, vid_len)
