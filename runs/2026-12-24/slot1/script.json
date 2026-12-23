@@ -19,7 +19,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the great brick city walls, thin mist drifting over the river, water moving softly, palm leaves swaying in a light breeze, golden dawn light, no people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle push-in toward the great brick city walls, thin mist drifting over the river, water moving softly, palm leaves swaying in a light breeze, golden dawn light, no people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "vurgu": [
+    "aşamadı"
+   ],
+   "headline": "1638 | BAĞDAT SURLARI",
+   "accent": "gold"
   },
   {
    "narration": "Bağdat on dört yıldır İran'daki Safevilerin elinde. Osmanlı şehri iki kez kuşatmış, ikisinde de geri dönmüş.",
@@ -34,7 +40,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Safevilerin"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sultan Dördüncü Murad çocukken tahta çıkmış, Bağdat birkaç ay sonra kaybedilmiş. Şimdi yirmi altı yaşında. Bu şehri o nasıl alacak?",
@@ -47,7 +59,13 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "yirmi altı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Önceki kuşatmaları vezirler yönetmişti. Bu kez ordunun başına Sultan kendisi geçiyor. İstanbul'dan Bağdat'a aylarca yürüyorlar.",
@@ -98,7 +116,13 @@
       "lat": 33.31
      }
     ]
-   }
+   },
+   "image": "s3.png",
+   "vurgu": [
+    "kendisi"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kasımda çadırlar surların önüne kuruluyor. Önlerinde hendek ve kalın duvarlar var. Hemen hücum etseler çok asker ölecek. Önce surlar dövülecek.",
@@ -113,7 +137,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "hendek"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Siperler kazılıyor, toplar yerleştiriliyor. [pause] Sonra ateş başlıyor. Gülleler haftalarca aynı duvarlara iniyor.",
@@ -129,7 +159,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "Gülleler"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Rivayete göre Sultan her akşam siperleri dolaşıyor. İçerideki askerler de direniyor.",
@@ -144,7 +180,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Aralığın sonuna doğru surlarda gedikler açılıyor. Ve genel hücum emri veriliyor.",
@@ -160,7 +200,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "genel hücum"
+   ],
+   "headline": "GENEL | HÜCUM EMRİ",
+   "accent": "red"
   },
   {
    "narration": "En önde Sadrazam Tayyar Mehmed Paşa var. Sultandan sonraki en yetkili adam. [pause] Askerinin başında gediğe doğru yürüyor.",
@@ -176,7 +222,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "Tayyar Mehmed"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sultan kendisi geldi ve surlar açılana kadar ayrılmadı. Peki bu hücum Bağdat'ı almaya yetecek mi? Sen orada olsan gediğe ilk koşanlardan olur muydun? Yorumlara yaz. Devamı profilde.",
@@ -191,7 +243,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "İki ordunun alamadığı şehrin önüne bu kez Sultan kendisi geldi.\n\nBağdat 1624'te Safevilerin eline geçti. 1626 ve 1630 kuşatmaları sonuç vermedi. IV. Murad, Kasım 1638'de ordunun başında şehri kuşattı; surlar haftalarca top ateşi altında kaldı. Sultanın siperleri dolaştığı bilgisi rivayet olarak aktarılmıştır.\n\n💬 Sen orada olsan gediğe ilk koşanlardan olur muydun? Yorumlara yaz.\n\nSeri: IV. Murad ve Bağdat — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#ivmurad #bağdat #osmanlı #osmanlıtarihi #islamtarihi #tarih #padişah",

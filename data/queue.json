@@ -6411,74 +6411,80 @@
   "part": 1,
   "parts": 2,
   "video": "runs/2026-12-24/slot1/reel.mp4",
-  "caption": "▶ 2. bölüm profilde 👆\n\nİki ordunun alamadığı şehri, sadrazamını kaybettiği günün ertesinde aldı.\nBağdat 1624'te Osmanlı'nın elinden çıktı; ardından gönderilen iki büyük ordu şehri geri alamadı. 1638'de Sultan IV. Murad seferi bizzat yönetti. Son hücumda Sadrazam Tayyar Mehmed Paşa şehit düştü. Sultan mührü Kemankeş Kara Mustafa Paşa'ya verdi ve şehir 25 Aralık 1638'de teslim oldu. Zaferin hatırası Topkapı Sarayı'ndaki Bağdat Köşkü bugün hâlâ ayakta.\n💬 Sen sultanın yerinde olsan o gün geri çekilir miydin? Yorumlara yaz.\nSeri: IV. Murad ve Bağdat — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n#IVMurad #Bağdat #OsmanlıTarihi #Padişah #BağdatKöşkü #Topkapı #Tarih #AsırlarınSesi",
+  "caption": "▶ 2. bölüm profilde 👆\n\nİki ordunun alamadığı şehrin önüne bu kez Sultan kendisi geldi.\n\nBağdat 1624'te Safevilerin eline geçti. 1626 ve 1630 kuşatmaları sonuç vermedi. IV. Murad, Kasım 1638'de ordunun başında şehri kuşattı; surlar haftalarca top ateşi altında kaldı. Sultanın siperleri dolaştığı bilgisi rivayet olarak aktarılmıştır.\n\n💬 Sen orada olsan gediğe ilk koşanlardan olur muydun? Yorumlara yaz.\n\nSeri: IV. Murad ve Bağdat — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#ivmurad #bağdat #osmanlı #osmanlıtarihi #islamtarihi #tarih #padişah",
   "music": {
-   "audio_id": "u-feat-sufism-home",
-   "title": "سيد احمد الرفاعي تاج الاقطاب (feat. Sufism Home)",
+   "audio_id": "u-saad-bagdade",
+   "title": "Saad Bagdade",
    "mood": "destan",
-   "heard": "Erkek solo ve koro vokaller, tempolu def/erbane ritimleri ve geleneksel tasavvufi ezgi",
+   "heard": "Ritmik bendir/perküsyon ve koro eşliğinde coşkulu tasavvuf zikri ve vokal ilahi",
    "starts": [
     0,
-    79,
-    150,
-    293
+    18,
+    37,
+    75
    ],
    "sections": [
     {
      "bas": 0,
-     "bit": 15,
+     "bit": 18,
      "tur": "giriş",
-     "not": "Solo vokal mawawil girişi ve hafif def ritmi"
+     "not": "Ritmik davul/bendir vuruşları ve koro zikri başlangıcı"
     },
     {
-     "bas": 15,
-     "bit": 79,
-     "tur": "sözlü kıta",
-     "not": "Solo erkek vokal ve ritmik def eşliğinde anlatım"
-    },
-    {
-     "bas": 79,
-     "bit": 150,
+     "bas": 18,
+     "bit": 37,
      "tur": "nakarat",
-     "not": "Coşkulu koro ve hareketli ritmik nakarat bölümü"
+     "not": "Coşkulu erkek koro nakaratı (Hayy Allah Ahmed Rifa'i)"
     },
     {
-     "bas": 150,
-     "bit": 232,
+     "bas": 37,
+     "bit": 57,
      "tur": "sözlü kıta",
-     "not": "Ritmik tempo ile devam eden solo vokal kıtası"
+     "not": "Erkek solo vokal kıta okuması"
     },
     {
-     "bas": 232,
-     "bit": 293,
+     "bas": 57,
+     "bit": 115,
      "tur": "nakarat",
-     "not": "Vokal ve koro etkileşimli tempolu bölüm"
+     "not": "Koro zikir ve nakarat tekrarı"
     },
     {
-     "bas": 293,
-     "bit": 345,
+     "bas": 115,
+     "bit": 133,
      "tur": "mırıltı/koro",
-     "not": "Yoğun ritim ve koro zikir nakaratı"
+     "not": "İkinci döngü coşkulu koro girişi"
     },
     {
-     "bas": 345,
-     "bit": 367,
+     "bas": 133,
+     "bit": 152,
+     "tur": "nakarat",
+     "not": "Ritmik ana nakarat tekrarı"
+    },
+    {
+     "bas": 152,
+     "bit": 171,
+     "tur": "sözlü kıta",
+     "not": "Solo vokal ikinci kıta"
+    },
+    {
+     "bas": 171,
+     "bit": 148,
      "tur": "çıkış",
-     "not": "Yavaşlayan zikir ve sakinleşen çıkış"
+     "not": "Genel koro ve bitiş zikri"
     }
    ],
-   "length": 368,
+   "length": 149,
    "source": "kullanıcı",
    "priority": true,
    "approved": true,
    "soz_tarama": {
     "sozlu": true,
     "diller": [
-     "Arapça"
+     "ar"
     ],
     "dini_icerik": "islami",
     "kilise_havasi": false,
-    "anlasilan_sozler": "Sayyid Ahmad Rifa'i, Allah Allah"
+    "anlasilan_sozler": "سيد أحمد الرفاعي يا الله"
    },
    "tarz_tarama": {
     "gelenek": "ilahi_tasavvuf",
@@ -6486,122 +6492,72 @@
     "noel_kilise_havasi": false,
     "ana_calgilar": [
      "vokal",
-     "koro",
      "bendir",
-     "kudüm"
+     "ritim"
     ],
-    "neden": "Geleneksel tasavvuf/zikir ritimleri ve vokal kaside/ilahi icrası içeren, İslami içeriklere uygun geleneksel bir parçadır."
+    "neden": "Geleneksel tempolu ilahi/zikir formunda, erkek koro vokalleri ve ritim sazlar içeren tasavvufi eser."
    },
-   "onay_at": "2026-12-10T13:52:32.900917+03:00",
+   "onay_at": "2026-12-10T13:52:32.900815+03:00",
    "soz_izin": true,
-   "start": 293.0,
+   "start": 18.0,
    "embedded": true
   },
   "sfx": {
    "ev": [
     {
      "f": "vurgu.mp3",
-     "t": 85.81
+     "t": 64.86
     }
    ],
    "amb": null,
    "sahne": [
     {
-     "f": "bayrak_dongu.mp3",
-     "t": 0.0,
-     "d": 10.22,
-     "v": 0.09,
-     "yatak": true
-    },
-    {
-     "f": "ates.mp3",
-     "t": 0.0,
-     "d": 10.22,
-     "v": 0.1,
-     "yatak": true
-    },
-    {
-     "f": "bayrak_dongu.mp3",
-     "t": 16.77,
-     "d": 8.78,
-     "v": 0.09,
-     "yatak": true
-    },
-    {
      "f": "ruzgar.mp3",
-     "t": 16.77,
-     "d": 8.78,
+     "t": 18.15,
+     "d": 9.28,
      "v": 0.05,
      "yatak": true
     },
     {
-     "f": "ates.mp3",
-     "t": 16.77,
-     "d": 8.78,
-     "v": 0.1,
-     "yatak": true
-    },
-    {
-     "f": "ates.mp3",
-     "t": 25.55,
-     "d": 8.41,
-     "v": 0.1,
-     "yatak": true
-    },
-    {
-     "f": "ates.mp3",
-     "t": 33.96,
-     "d": 6.74,
-     "v": 0.1,
-     "yatak": true
-    },
-    {
      "f": "ordu_toynak.mp3",
-     "t": 46.34,
-     "d": 7.01,
+     "t": 36.62,
+     "d": 10.23,
      "v": 0.16,
      "yatak": true
     },
     {
      "f": "bayrak_dongu.mp3",
-     "t": 46.34,
-     "d": 7.01,
+     "t": 36.62,
+     "d": 10.23,
      "v": 0.09,
      "yatak": true
     },
     {
      "f": "ates.mp3",
-     "t": 46.34,
-     "d": 7.01,
-     "v": 0.1,
-     "yatak": true
-    },
-    {
-     "f": "bayrak_dongu.mp3",
-     "t": 53.35,
-     "d": 8.41,
-     "v": 0.09,
-     "yatak": true
-    },
-    {
-     "f": "ates.mp3",
-     "t": 53.35,
-     "d": 8.41,
+     "t": 36.62,
+     "d": 10.23,
      "v": 0.1,
      "yatak": true
     },
     {
      "f": "ordu_toynak.mp3",
-     "t": 61.76,
-     "d": 4.92,
+     "t": 60.81,
+     "d": 5.3,
      "v": 0.16,
      "yatak": true
     },
     {
-     "f": "bayrak_dongu.mp3",
-     "t": 61.76,
-     "d": 4.92,
-     "v": 0.09,
+     "f": "ruzgar.mp3",
+     "t": 60.81,
+     "d": 5.3,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 74.25,
+     "d": 12.0,
+     "v": 0.16,
      "yatak": true
     }
    ]
@@ -6609,8 +6565,8 @@
   "state": "approved",
   "test": false,
   "checks": {
-   "duration": 103.9,
-   "lufs": -14.3,
+   "duration": 89.2,
+   "lufs": -14.0,
    "problems": []
   },
   "plan": {
@@ -6638,24 +6594,18 @@
   },
   "cover_ms": 150,
   "script_meta": {
-   "hook_type": "tarih_yer",
-   "structure": "kronolojik",
-   "palette": "teal_gece",
+   "hook_type": "sasirtici_rakam",
+   "structure": "karar_ani",
+   "palette": "altin_safak",
    "mood": "destan",
-   "title": "SADRAZAM DÜŞÜNCE",
-   "summary": "Ana soru: İki kuşatmanın alamadığı Bağdat'ı, sadrazamını kaybettiği günün ertesinde Sultan nasıl aldı? On dört yıldır Safevi garnizonunun elindeki Bağdat'ın önüne Kasım 1638'de IV. Murad orduyu bizzat getirdi. Haftalarca top atışıyla gedikler açıldı, sultan siperleri dolaştı. Büyük hücumda en önde savaşan Sadrazam Tayyar Mehmed Paşa şehit düştü. Sultan geri çekilmedi; mührü hemen Kemankeş Kara Mustafa Paşa'ya verdi ve saldırı sürdü. Şehrin komutanı ertesi gün teslim oldu. Zaferin hatırası Topkapı'daki Bağdat Köşkü bugün hâlâ ayakta."
+   "title": "SULTAN KENDİSİ GELDİ",
+   "summary": "Ana soru: İki ordunun alamadığı şehri almak için Sultan neden kendisi geldi ve ne yaptı? Vezirlerin yönettiği iki kuşatma sonuçsuz kalınca IV. Murad ordunun başına geçip Kasım 1638'de Bağdat'ı kuşatıyor ve haftalarca süren top ateşiyle surlarda gedikler açılıyor. Bölüm, genel hücum başlarken Sadrazam Tayyar Mehmed Paşa askerinin başında gediğe yürürken bitiyor; açık soru hücumun şehri almaya yetip yetmeyeceği."
   },
   "video_asset": "2026-12-24-1.mp4",
   "images_asset": "2026-12-24-1_gorseller.tar",
-  "tg_message_id": 323,
-  "oto_onay": "2026-12-22T01:18:28.280617+03:00",
-  "ig_kesim": 53.06,
-  "ig_bol": true,
-  "ig_prova": {
-   "at": "2026-12-22T01:50:01.994924+03:00",
-   "sure": 103.9,
-   "sonuc": "ok"
-  }
+  "reset_at": "2026-12-23T19:24:18.051068+03:00",
+  "tg_message_id": 350,
+  "oto_onay": "2026-12-23T19:24:47.881650+03:00"
  },
  {
   "id": "2026-12-24-1p2",
