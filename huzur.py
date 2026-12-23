@@ -829,7 +829,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
         restore_images(item_id or item_id_for(date, slot), run)
     script = get_script(sp, run, force=bool(item_id) and not koru)
     if koru:   # same script and voice; only the scenes that repeat an earlier picture get their own
-        for sc in script["scenes"]:
+        for sc in script["scenes"] if koru is True else ():
             if sc.get("reuse") and not sc.get("kod"):
                 sc.pop("image", None)
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
@@ -843,7 +843,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
         cap_new_images(script, limit)
         save_json(run / "script.json", script)
         make_images(script, run)
-    if koru and tekrar_sayisi(script) >= eski_tekrar:
+    if koru is True and tekrar_sayisi(script) >= eski_tekrar:
         raise RuntimeError("yeni resim çizilemedi, eski video duruyor")
     make_veo(script, run, part=sp["part"], slot=slot)
     save_json(run / "script.json", script)
@@ -2597,7 +2597,15 @@ def uret_elle(tarih):
             produce(date, (s,), elle=True)
 
 
-def resim_yenile(item_id):
+def yeniden_kur(ids):
+    """By hand only: render waiting videos again (same script, voice and pictures) after a render fix,
+    e.g. the split figures and the jumping camera of 20-23 Dec 2026. ids: "ID1,ID2"."""
+    for iid in [x.strip() for x in ids.split(",") if x.strip()]:
+        resim_yenile(iid, kur=True)
+        _veri("push")
+
+
+def resim_yenile(item_id, kur=False):
     """By hand only (owner, 23 Dec 2026): a waiting video whose scenes repeat one picture is rendered again with
     new pictures, the same script and the same voice. The old video stays if anything fails."""
     from publish import telegram
@@ -2618,7 +2626,7 @@ def resim_yenile(item_id):
         if uretim_baslat(item_id, elle=True):
             return
         try:
-            yeni = produce_one(dt.date.fromisoformat(item["date"]), item["slot"], item_id=item_id, koru=True)
+            yeni = produce_one(dt.date.fromisoformat(item["date"]), item["slot"], item_id=item_id, koru="kur" if kur else True)
         except Exception as e:  # noqa: BLE001
             log(f"resim-yenile {item_id} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
             uretim_bitti(item_id, False, str(e))
@@ -3097,6 +3105,7 @@ def main():
         "muzik-ekle": lambda: __import__("tools.muzik_ekle", fromlist=["main"]).main(),
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "uret-elle": lambda: uret_elle(a.arg),
+        "yeniden-kur": lambda: yeniden_kur(a.arg),
         "resim-yenile": lambda: resim_yenile(a.arg),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),

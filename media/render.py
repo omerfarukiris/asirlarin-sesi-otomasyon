@@ -38,6 +38,12 @@ def ease(x):
     return x * x * (3 - 2 * x)
 
 
+def glide(x):
+    """Camera travel over a shot: almost constant speed, so it never stops before a cut (23 Dec 2026)."""
+    x = min(max(x, 0.0), 1.0)
+    return 0.8 * x + 0.2 * ease(x)
+
+
 # ---------------- camera ----------------
 MOTIONS = {
     "push_in": (1.00, 1.16, 0.0, 0.0),
@@ -57,7 +63,7 @@ MOTIONS = {
 
 def camera(img, t, motion, focus):
     z0, z1, dx, dy = MOTIONS.get(motion, MOTIONS["drift"])
-    e = ease(t)
+    e = glide(t)
     z = z0 + (z1 - z0) * e
     iw, ih = img.size
     fx, fy = focus
@@ -84,7 +90,7 @@ def camera(img, t, motion, focus):
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 _r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
 VIG = (1 - 0.42 * np.clip(_r - 0.55, 0, 1) ** 1.6)[..., None]
-GRAIN = [rng.normal(0, 3.0, (H, W, 1)).astype(np.float32) for _ in range(6)]
+GRAIN = [rng.normal(0, 1.2, (H, W, 1)).astype(np.float32) for _ in range(6)]
 
 
 class Particles:
@@ -457,18 +463,11 @@ class Scene:
             if i < len(self.veo):
                 return self.veo[i].astype(np.float32)
             # clip ran out: hold on still with gentle motion
-        # long scenes are cut into ~2.5 s shots of the same painting (wide -> close -> pan ...),
-        # like the rivals whose picture changes every 1-3 s
+        # one painting = one unbroken camera move (23 Dec 2026, owner: "video kasıyor"): the old hard re-framing
+        # every 5.5 s inside a painting, with a small push, looked like the video was stuttering
         dur = self.end - self.start
-        n = max(1, int(round(dur / SHOT)))
-        i = min(n - 1, max(0, int((t - self.start) / (dur / n))))
-        s0 = self.start + i * dur / n
-        motion = self.motion if i == 0 else SHOT_CYCLE[(i - 1 + self.seed) % len(SHOT_CYCLE)]
-        lt = (t - s0 + XF) / (dur / n + 2 * XF)
-        fr = self.fx.apply(camera(self.img, lt, motion, self.focus), t)
-        kick = t - s0
-        if 0 <= kick < 0.38:  # small push as each shot lands
-            fr = _zoom(fr, 1 + 0.045 * (1 - kick / 0.38) ** 2)
+        lt = (t - self.start + XF) / (dur + 2 * XF)
+        fr = self.fx.apply(camera(self.img, lt, self.motion, self.focus), t)
         return fr
 
 

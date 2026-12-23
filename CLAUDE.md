@@ -259,3 +259,5 @@ Para, şifre, doğrulama kodu, ödeme kullanıcıya aittir. Yeni ücretli servis
 - **Resim kotası:** kota boşken deneme hakkı yanmaz (`ResimYok`, `uretim_kota`). Mac'ten elle resim denemesi aynı günlük kotayı harcar; bulut üretimi sürerken yapma.
 - FLUX'a palet adı değil renkler gider (`renkler`): ad resme yazı olarak çıkıyordu.
 - Komutlar: `uret-elle TARİH` (hiç üretilmemiş videolar), `resim-yenile KİMLİK` (aynı senaryo ve sesle, tekrar eden sahnelere yeni resim). 185 kelimeden uzun eski senaryolar yeniden yazılır (`UZUN_KELIME`).
+- **Kamera (kullanıcı: "video kasıyor, figürler ikiye bölünüyor"):** 20 Ara'daki `canli.parallax` (gökyüzü kayması, amp 36) figür kenarını iki kez çiziyordu; `depth_ready` + küçük amp ile düzeldi. Bir resim = tek kesintisiz kamera hareketi (`render.glide`); sahne içi sert kadraj değişimi ve "vuruş" kalktı. Yeni bir kamera/efekt eklenince kareleri büyük boyda incele ve art arda kare farkını ölç.
+- `yeniden-kur KİMLİK,KİMLİK`: aynı senaryo, ses ve resimle yeniden render (render düzeltmesinden sonra).

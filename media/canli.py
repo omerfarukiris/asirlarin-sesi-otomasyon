@@ -30,24 +30,31 @@ def _grid(h, w):
 
 
 # ---------------------------------------------------------------- 2. parallax
-def parallax(frame, depth, t, seed=0, amp=36.0, dt=None):
-    """A slow 3D camera on a still painting (20 Dec 2026, owner: "sabit resimlerle ilerlemeyelim"):
-    near parts sway more than the far ones, the camera dollies in over the shot (near grows faster than
-    far), and the far sky drifts sideways like moving clouds. One clock, eased waves, nothing snaps."""
+def depth_ready(depth_img):
+    """Near parts are widened past their own edge and the step is softened (23 Dec 2026, owner: "figürler ikiye
+    bölünüyor"): the edge of a figure then lies inside one depth, so the figure moves as one piece and only the
+    plain ground around it stretches. Without this the edge of a figure was drawn a second time beside it."""
+    d = np.asarray(depth_img.convert("L"), np.uint8)
+    r = max(3, int(d.shape[1] * 0.045))
+    d = cv2.dilate(d, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+    return Image.fromarray(cv2.GaussianBlur(d, (0, 0), r * 0.5)).convert("RGB")
+
+
+def parallax(frame, depth, t, seed=0, amp=15.0, dt=None):
+    """A slow 3D camera on a still painting: near parts sway a little more than the far ones and come slightly
+    closer over the shot. The largest difference between near and far must stay well under depth_ready's margin
+    (~48 px), so no sky drift and a small amp (23 Dec 2026)."""
     h, w = depth.shape
     yy, xx = _grid(h, w)
     ph = seed * 1.7
     dt = t if dt is None else dt
-    px = amp * math.sin(2 * math.pi * 0.07 * t + ph)
-    py = amp * 0.35 * math.cos(2 * math.pi * 0.05 * t + ph)
+    px = amp * math.sin(2 * math.pi * 0.06 * t + ph)
+    py = amp * 0.3 * math.cos(2 * math.pi * 0.045 * t + ph)
     k = depth - 0.35                                   # far stays, near moves
-    dolly = 0.045 * (1 - math.exp(-dt / 6.0))          # eases in over the first seconds of the shot
-    zoom = 1 + (0.018 * (0.5 + 0.5 * math.sin(2 * math.pi * 0.04 * t + ph)) + dolly) * np.clip(k + 0.35, 0, 1.2)
-    far = np.clip((0.22 - depth) / 0.22, 0, 1)         # sky and the far horizon
-    drift = 70 * math.sin(2 * math.pi * dt / 48.0 + ph)   # clouds slide slowly within a shot
-    mx = (xx - w / 2) / zoom + w / 2 - px * k - drift * far
+    zoom = 1 + 0.018 * (1 - math.exp(-dt / 6.0)) * np.clip(depth, 0, 1)
+    mx = (xx - w / 2) / zoom + w / 2 - px * k
     my = (yy - h / 2) / zoom + h / 2 - py * k
-    return cv2.remap(frame, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR,
+    return cv2.remap(frame, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_CUBIC,
                      borderMode=cv2.BORDER_REFLECT)
 
 
@@ -308,7 +315,7 @@ def install(render, opts):
         self.depth_img = None
         dp = base / (sc["image"].rsplit(".", 1)[0] + "_depth.png") if sc.get("image") else None
         if OPTS.get("sahne") is not None and dp is not None and dp.exists():
-            self.depth_img = Image.open(dp).convert("L").resize(self.img.size, Image.BICUBIC).convert("RGB")
+            self.depth_img = depth_ready(Image.open(dp).convert("L").resize(self.img.size, Image.BICUBIC))
         self.birds = Birds(self.idx * 31 + 7, W, H) if self.conf.get("kus") else None
 
     def frame(self, t):
