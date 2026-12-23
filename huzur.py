@@ -447,6 +447,29 @@ class ResimYok(RuntimeError):
     """No free picture service could draw now (daily quota, outage): not the video's fault."""
 
 
+def edep(sc):
+    """The clothing sentence itself brings people into a scene that should have none."""
+    return "A quiet still view of the place itself, historically accurate." if sc.get("insansiz") else FLUX_EDEP
+
+
+def tarif_yenile(sc, sorunlar, deneme):
+    """23 Dec 2026: two whole episodes were lost because scene 1 was redrawn three times from the same prompt
+    ("mosque" always came out with a dome and a crescent). A simpler prompt that avoids what went wrong."""
+    from agents.llm import run_role
+    try:
+        c = run_role("resim_yeniden", json.dumps({"narration": sc.get("narration", ""), "image_prompt":
+                         sc["image_prompt"], "sorunlar": sorunlar, "deneme": deneme}, ensure_ascii=False),
+                         timeout=300)
+        yeni = (c.get("image_prompt") or "").strip()
+    except Exception as e:  # noqa: BLE001
+        log(f"tarif yenilenemedi: {redact(str(e))[:150]}")
+        return False
+    if len(yeni) < 40:
+        return False
+    sc["image_prompt"], sc["insansiz"] = yeni, c.get("insan") is False
+    return True
+
+
 def make_images(script, run: Path):
     import zlib
     from agents.llm import run_role
@@ -467,9 +490,17 @@ def make_images(script, run: Path):
             raise RuntimeError(f"scene {i + 1} has neither image_prompt nor a valid reuse")
         # 20 Dec 2026: FLUX reads rule text literally (a "column of light" and a bare-shouldered woman appeared
         # from SACRED_RULES), so it gets only positive wording; the Claude QA still checks SACRED_RULES
-        prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {FLUX_EDEP}"
-        cizildi, son_hata = False, ""
-        for attempt in range(3):  # free now: up to two redraws after the QA check
+        prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {edep(sc)}"
+        cizildi, son_hata, sorunlar = False, "", []
+        yedek = any(scenes[k].get("image") for k in range(i))
+        for attempt in range(4 if yedek else 8):  # the first scene has no earlier picture to fall back on
+            if attempt and attempt % 2 == 0:      # two refusals of one prompt: write a simpler one, then two more
+                if sorunlar and tarif_yenile(sc, sorunlar, attempt // 2):
+                    log(f"image {i + 1}: tarif sadeleştirildi")
+                    prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {edep(sc)}"
+                    sorunlar = []
+            if not cizildi and attempt >= 3:
+                continue   # nothing can be drawn at all (quota): no use asking on
             try:
                 serbest_resim.image(prompt, out, seed=tohum + i * 101 + attempt * 7)
             except RuntimeError as e:
@@ -483,6 +514,7 @@ def make_images(script, run: Path):
             if qa.get("ok"):
                 break
             log(f"image {i + 1} QA fail: {qa.get('problems')}")
+            sorunlar += [str(x)[:300] for x in qa.get("problems") or []]
             # FLUX takes "no X" as "X": only a fresh seed, no negative fix hints (20 Dec 2026)
         else:
             # a refused picture is NEVER used (sacred-figure rules): the scene becomes a close-up of an earlier
@@ -494,10 +526,10 @@ def make_images(script, run: Path):
             if not cizildi and (not onceki or run.parent.name > (now().date() + dt.timedelta(days=1)).isoformat()):
                 raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
             if not onceki:
-                raise RuntimeError(f"image {i + 1}: QA üç kez reddetti")
+                raise RuntimeError(f"image {i + 1}: QA bütün denemeleri reddetti")
             sc.update(reuse=onceki[-1] + 1, image_prompt="", motion="close_in")
             sc["image"] = scenes[onceki[-1]]["image"]
-            log(f"image {i + 1}: QA üç kez reddetti, sahne {onceki[-1] + 1}. resmin yakın çekimi oldu")
+            log(f"image {i + 1}: QA hepsini reddetti, sahne {onceki[-1] + 1}. resmin yakın çekimi oldu")
             continue
         sc["image"] = out.name
 
