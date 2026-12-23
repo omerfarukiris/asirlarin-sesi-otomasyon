@@ -493,7 +493,7 @@ def make_images(script, run: Path):
         prompt = f"{STYLE_PREFIX}Palette: {palette}. Scene: {sc['image_prompt']}. {edep(sc)}"
         cizildi, son_hata, sorunlar = False, "", []
         yedek = any(scenes[k].get("image") for k in range(i))
-        for attempt in range(4 if yedek else 8):  # the first scene has no earlier picture to fall back on
+        for attempt in range(6 if yedek else 8):  # the first scene has no earlier picture to fall back on
             if attempt and attempt % 2 == 0:      # two refusals of one prompt: write a simpler one, then two more
                 if sorunlar and tarif_yenile(sc, sorunlar, attempt // 2):
                     log(f"image {i + 1}: tarif sadeleştirildi")
@@ -801,16 +801,27 @@ def restore_images(item_id, run: Path):
         log(f"görsel yedeği alınamadı ({name}): {e}")
 
 
-def produce_one(date: dt.date, slot: str, test=False, item_id=None):
+def tekrar_sayisi(script):
+    """How many painted scenes only repeat an earlier scene's picture."""
+    r = [sc.get("image") for sc in script["scenes"] if not sc.get("kod")]
+    return len(r) - len(set(r))
+
+
+def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
     from media.render import render
     sp = slot_plan(date, slot)
     run = RUNS / date.isoformat() / f"slot{slot}"
     run.mkdir(parents=True, exist_ok=True)
     series = load_json(SERIES, {})
     log(f"produce {date} slot{slot}: {sp['series_title']} {sp['part']}/{sp['parts']}")
-    if not item_id:
-        restore_images(item_id_for(date, slot), run)
-    script = get_script(sp, run, force=bool(item_id))
+    eski_tekrar = tekrar_sayisi(load_json(run / "script.json", {"scenes": []})) if koru else 0
+    if koru or not item_id:
+        restore_images(item_id or item_id_for(date, slot), run)
+    script = get_script(sp, run, force=bool(item_id) and not koru)
+    if koru:   # same script and voice; only the scenes that repeat an earlier picture get their own
+        for sc in script["scenes"]:
+            if sc.get("reuse") and not sc.get("kod"):
+                sc.pop("image", None)
     script["badge"] = f"BÖLÜM {sp['part']}/{sp['parts']}" if sp["parts"] > 1 else ""
     prepare_kod(script)
     save_json(run / "script.json", script)
@@ -822,6 +833,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None):
         cap_new_images(script, limit)
         save_json(run / "script.json", script)
         make_images(script, run)
+    if koru and tekrar_sayisi(script) >= eski_tekrar:
+        raise RuntimeError("yeni resim çizilemedi, eski video duruyor")
     make_veo(script, run, part=sp["part"], slot=slot)
     save_json(run / "script.json", script)
     sb = build_storyboard(script, run)
@@ -2546,6 +2559,46 @@ def uret_elle(tarih):
             produce(date, (s,), elle=True)
 
 
+def resim_yenile(item_id):
+    """By hand only (owner, 23 Dec 2026): a waiting video whose scenes repeat one picture is rendered again with
+    new pictures, the same script and the same voice. The old video stays if anything fails."""
+    from publish import telegram
+    fh = _lock()
+    if not fh:
+        log("produce already running")
+        return
+    with fh:
+        _veri("pull")
+        item = next((i for i in load_json(QUEUE, []) if i["id"] == item_id), None)
+        if not item or item.get("state") not in ("approved", "sent"):
+            log(f"resim-yenile: {item_id} yayın bekleyen bir video değil")
+            return
+        yayin = dt.datetime.fromisoformat(item["publish_at"]).replace(tzinfo=now().tzinfo)
+        if now() > yayin - dt.timedelta(minutes=105):   # the watcher uploads 50 minutes before
+            log(f"resim-yenile: {item_id} yayına az kaldı, dokunulmadı")
+            return
+        if uretim_baslat(item_id, elle=True):
+            return
+        try:
+            yeni = produce_one(dt.date.fromisoformat(item["date"]), item["slot"], item_id=item_id, koru=True)
+        except Exception as e:  # noqa: BLE001
+            log(f"resim-yenile {item_id} FAILED: {e}\n{traceback.format_exc()[-1500:]}")
+            uretim_bitti(item_id, False, str(e))
+            return
+        yeni["reset_at"] = now().isoformat()
+        try:
+            yeni = telegram.send_for_approval(yeni)
+            _uretim_yaz(item_id, onizleme_msg=yeni["tg_message_id"])
+        except Exception as e:  # noqa: BLE001  a lost preview must not keep the video from airing
+            log(f"önizleme gönderilemedi: {redact(str(e))[:200]}")
+            yeni["state"] = "sent"
+        yeni = oto_onay(yeni)
+        save_json(QUEUE, [yeni if i["id"] == item_id else i for i in load_json(QUEUE, [])])
+        kayit_sakla(yeni)
+        uretim_bitti(item_id, True)
+        log(f"resim-yenile bitti: {item_id} ({yeni['state']})")
+
+
 def _produce_missing(date):
     if True:  # kept indentation
         missing = [s for s in planned_slots(date.isoformat()) if not any(
@@ -3006,6 +3059,7 @@ def main():
         "muzik-ekle": lambda: __import__("tools.muzik_ekle", fromlist=["main"]).main(),
         "produce-due": lambda: produce_due([a.arg] + a.more if a.arg else [date.isoformat()]),
         "uret-elle": lambda: uret_elle(a.arg),
+        "resim-yenile": lambda: resim_yenile(a.arg),
         "bank": lambda: print(voice_bank(int(a.arg) if a.arg else BANK_PER_DAY)),
         "health": lambda: print(health_report(send=False)),
         "resim-dene": lambda: resim_dene(a.arg),
