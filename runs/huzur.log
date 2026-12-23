@@ -1601,3 +1601,9 @@ RuntimeError: image 1: QA üç kez reddetti
 2026-12-23 13:42:49 canlı resim: 9 sahne, 0 kervan/gemi
 2026-12-23 14:12:24 otomatik onay: 2026-12-23-1
 2026-12-23 14:12:26 resim-yenile bitti: 2026-12-23-1 (approved)
+2026-12-23 14:12:31 produce 2026-12-23 slot1p3: Hz. Bilal Kâbe'nin Üstünde 3/3
+2026-12-23 14:12:33 görseller yedekten alındı: 2026-12-23-1p3_gorseller.tar
+2026-12-23 14:12:33 reusing existing script
+2026-12-23 14:12:45 canlı resim: 8 sahne, 0 kervan/gemi
+2026-12-23 14:42:54 otomatik onay: 2026-12-23-1p3
+2026-12-23 14:42:58 resim-yenile bitti: 2026-12-23-1p3 (approved)

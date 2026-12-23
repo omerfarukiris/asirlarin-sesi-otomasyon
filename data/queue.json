@@ -7045,65 +7045,18 @@
   "video": "runs/2026-12-23/slot1p3/reel.mp4",
   "caption": "◀ Önceki bölümler profilde 👆\n\nİşkence gördüğü şehre döndüğünde Bilal ne yaptı?\nHicretin sekizinci yılında Müslümanlar Mekke'ye neredeyse kan dökülmeden girdi ve genel af ilan edildi. Kâbe'deki putlar temizlendi. Peygamber Efendimiz'in (s.a.v.) isteğiyle Hz. Bilal (r.a.) Kâbe'nin damına çıktı ve fetih ezanını okudu.\n💬 Sen o gün orada olsan ne hissederdin? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Kabe #Ezan #Sahabe #İslamTarihi #AsrıSaadet",
   "music": {
-   "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
-   "title": "Zahid Bizi Ta'n Eyleme ⧸ Zikirli (Enstrümantal)",
-   "mood": "huzun",
-   "heard": "Ud, ney, kanun ve oryantal yaylılar ile kadın vokal mırıltı/ağıt içeren hüzünlü ve epik enstrümantal müzik.",
+   "audio_id": "540038253374475",
+   "title": "Laconia – Adam Griffith",
+   "mood": "destan",
+   "heard": "Bendir, Kudüm, Davul, Ney, Duduk, Yaylı Grubu, Senfonik Vurmalılar, Koro",
    "starts": [
-    19,
-    33,
-    63,
-    105,
-    149
+    0
    ],
-   "sections": [
-    {
-     "bas": 0,
-     "bit": 19,
-     "tur": "mırıltı/koro",
-     "not": "Dramatik kadın vokal mırıltısı ve yaylı girişi"
-    },
-    {
-     "bas": 19,
-     "bit": 63,
-     "tur": "enstrümantal",
-     "not": "Ud ve ney baskın ana duygusal melodi ve ritim"
-    },
-    {
-     "bas": 63,
-     "bit": 105,
-     "tur": "enstrümantal",
-     "not": "Yaylılar ve perküsyon eşliğinde derinleşen tema"
-    },
-    {
-     "bas": 105,
-     "bit": 135,
-     "tur": "enstrümantal",
-     "not": "Yumuşak ve duygusal geçüş melodisi"
-    },
-    {
-     "bas": 135,
-     "bit": 149,
-     "tur": "mırıltı/koro",
-     "not": "Yükselen dramatik vokal ağıt bölümü"
-    },
-    {
-     "bas": 149,
-     "bit": 186,
-     "tur": "enstrümantal",
-     "not": "Zirve yapan coşkulu ve hüzünlü ana tema tekrarı"
-    },
-    {
-     "bas": 186,
-     "bit": 202,
-     "tur": "çıkış",
-     "not": "Vokal mırıltısı ile sönümlenen kapanış"
-    }
-   ],
-   "length": 202,
-   "source": "kullanıcı",
-   "priority": true,
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
    "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
    "soz_tarama": {
     "sozlu": false,
     "diller": [],
@@ -7116,15 +7069,15 @@
     "bati_havasi": false,
     "noel_kilise_havasi": false,
     "ana_calgilar": [
-     "ud",
-     "kanun",
      "ney",
-     "bendir"
+     "kudüm",
+     "bendir",
+     "ud",
+     "kanun"
     ],
-    "neden": "Geleneksel tasavvuf ve Türk makam müziği enstrümanları (ud, ney, kanun, bendir) ön plandadır."
+    "neden": "Parça boyunca ney, kudüm, bendir ve geleneksel makam ezgileri öne çıkmakta, tasavvuf ve İslam tarihi konseptine uygun bir atmosfer sunmaktadır."
    },
-   "onay_at": "2026-12-09T23:45:41.446198+03:00",
-   "start": 63.0,
+   "start": 0.0,
    "embedded": true
   },
   "sfx": {
@@ -7177,6 +7130,20 @@
      "d": 10.34,
      "v": 0.09,
      "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 70.52,
+     "d": 9.77,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 80.29,
+     "d": 12.0,
+     "v": 0.05,
+     "yatak": true
     }
    ]
   },
@@ -7221,8 +7188,9 @@
   },
   "video_asset": "2026-12-23-1p3.mp4",
   "images_asset": "2026-12-23-1p3_gorseller.tar",
-  "tg_message_id": 132,
-  "oto_onay": "2026-12-23T12:56:10.159388+03:00"
+  "reset_at": "2026-12-23T14:42:07.979667+03:00",
+  "tg_message_id": 336,
+  "oto_onay": "2026-12-23T14:42:54.410759+03:00"
  },
  {
   "id": "2026-12-23-1",
