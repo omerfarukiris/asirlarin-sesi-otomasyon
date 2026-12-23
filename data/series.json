@@ -561,20 +561,30 @@
   "title": "I. Kılıçarslan ve Üç Haçlı Ordusu",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Başkentini kaybeden genç sultan, dört yıl sonra gelen Haçlı ordusunu nasıl yendi? Haçlılar Ankara'yı alıp esir önderlerini kurtarmak için kuzeydoğuya döner. I. Kılıçarslan, esiri elinde tutan eski rakibi Danişmend Gazi ve diğer Türk beyleriyle birleşir; yoldaki ekinler yakılır, sular kullanılmaz hâle getirilir. Aç ve susuz kalan ordu Merzifon yakınında ok yağmuruyla günlerce yıpratılır. Bazı komutanlar gece kaçınca ordu dağılır, ordugâh Türklere kalır. Bölüm, güneyden gelen haberle biter: yolda iki Haçlı ordusu daha vardır.",
+   "2": "Ana soru: Kılıçarslan bir yaz içinde üç Haçlı ordusunu nasıl durdurdu? İlk ordu dağıldıktan sonra Kılıçarslan ve Türk beyleri, birbirini beklemeden yürüyen diğer iki orduyu tek tek yakalamaya karar verir. İkinci ordu Konya'yı alamaz, kapatılmış kuyular yüzünden susuz kalır ve Ereğli yakınında ok yağmuru altında dağılır. Kısa süre sonra üçüncü ordu aynı yoldan susuz gelir, nehre koşarken pusuya düşer ve dağılır. Üç ordudan küçük gruplar kurtulur, kara yolu Haçlılara uzun süre güvenli olmaz, Konya Selçuklu'nun yeni merkezi olur. Seri burada kapanır."
+  }
  },
  "ebubekir-butun-mali": {
   "id": "ebubekir-butun-mali",
   "title": "Hz. Ebubekir Evinde Ne Bıraktı?",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'de yardım istendiği gün Hz. Ömer, iyilikte hep önde olan Hz. Ebubekir'i geçmek ister ve malının yarısını getirir; ailesine bir bu kadarını bıraktığını söyler. Hz. Ebubekir ise elindekinin hepsini getirir ve ailesine Allah'ı ve Resulü'nü bıraktığını söyler. Hz. Ömer onu hiçbir zaman geçemeyeceğini anlar; yarış saygıyla biter."
+  }
  },
  "kanuni-rodos": {
   "id": "kanuni-rodos",
   "title": "Kanuni ve Rodos Şövalyeleri",
   "parts": 2,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Fatih'in ordusunu durduran Rodos surları Kanuni'yi de durduracak mı? 1522'de yirmi yedi yaşındaki Kanuni, İstanbul-Mısır deniz yolunu kesen şövalyelerin elindeki Rodos'u bizzat kuşatır. Toplar, lağım tünelleri ve eylül sonundaki büyük hücum surları aşmaya yetmez. Yağmurlar başlar, siperler suyla dolar; ama Kanuni dönmez. Bunca emekten sonra kuşatma yarım bırakılmaz, divanda ordunun kışı Rodos'ta geçirmesine karar verilir. Bölüm, padişah yağmur altında surlara bakarken önce kimin pes edeceği sorusuyla kapanır."
+  }
  }
 }

@@ -1,0 +1,234 @@
+{
+ "title": "NEHİRDEKİ PUSU",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "sasirtici_rakam",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Bir yazda üç Haçlı ordusu. Yıl bin yüz bir. Anadolu bozkırında Türk atlıları güneye iniyor.",
+   "image_prompt": "Wide low-angle view of a large group of 12th century Seljuk Turkish horse archers galloping across the dry Anatolian steppe at sunset, seen from behind, faces not visible, composite bows and round shields on their backs, long dust trail glowing crimson and amber, distant bare mountains under a deep red sky, one plain dark red cloth banner without any symbol, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selçuklu sultanı Birinci Kılıçarslan ilk orduyu Türk beyleriyle dağıttı. İki ordu daha yolda. Onları nasıl durduracak?",
+   "image_prompt": "A young Seljuk sultan on a dark horse standing on a rocky hilltop, seen from behind, face not visible, wearing a deep red caftan over lamellar armor and a fur-trimmed cap, looking down over a vast plain where two separate faint dust columns rise far apart on the horizon, crimson and gold evening light, warm hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlılar ağır yüklerle, yavaş yürüyor. Ordular birbirini beklemiyor. Sultan ve beyler fırsatı görüyor: Onları tek tek yakalamak.",
+   "image_prompt": "High wide view of a long slow column of early 12th century Crusader foot soldiers and heavy wooden ox carts loaded with sacks and barrels, stretched across a dusty Anatolian plain, figures small and seen from behind, faces not visible, conical helmets, kite shields, plain undyed cloth banners, harsh amber light and reddish earth, warm hand-painted 2D storybook style",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İkinci ordu Konya'ya dayanıyor ama şehri alamıyor. Oradan Ereğli'ye yöneliyor.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "İKİNCİ ORDUNUN YOLU",
+    "alt": "1101 yazı",
+    "noktalar": [
+     {
+      "ad": "Konstantiniyye",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Ankara",
+      "yil": "",
+      "lon": 32.86,
+      "lat": 39.93
+     },
+     {
+      "ad": "Konya",
+      "yil": "",
+      "lon": 32.49,
+      "lat": 37.87
+     },
+     {
+      "ad": "Ereğli",
+      "yil": "1101",
+      "lon": 34.05,
+      "lat": 37.51
+     }
+    ]
+   }
+  },
+  {
+   "narration": "[tense] Yoldaki kuyular kapatılmış. Ağustos sıcağında askerler su arıyor, bulamıyor.",
+   "image_prompt": "Close view of an old stone well in a scorched steppe, completely filled with rocks and earth, a dry wooden bucket and a loose rope lying beside it, cracked ground, in the background a few exhausted medieval foot soldiers leaning on spears, seen from behind, faces not visible, blazing white-gold sun in a hazy red sky, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ereğli yakınında Türk atlıları yorgun orduyu kuşatıyor. Ok yağmuru başlıyor. İkinci ordu dağılıyor.",
+   "image_prompt": "Seljuk horse archers riding in a wide circle around a crowded medieval infantry formation on an open plain, archers in the foreground seen from behind drawing composite bows toward the sky, faces not visible, distant soldiers raising kite shields, many arrows in the air, swirling crimson dust, dramatic red and gold light, no blood, warm hand-painted 2D storybook style",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kısa süre sonra aynı yolda yeni bir toz bulutu. Üçüncü ordu geliyor, o da susuz.",
+   "image_prompt": "A lone Seljuk scout on horseback on a ridge, seen from behind, face not visible, watching a huge new dust cloud approach along a dry valley road, tiny silhouettes of a marching medieval army with spears inside the haze, early September light, burnt orange grass, deep red hills, warm hand-painted 2D storybook style",
+   "motion": "pull_out",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ereğli'de karşılarına bir nehir çıkıyor. Askerler suyu görünce saflarını bırakıp koşuyor.",
+   "image_prompt": "Crowd of thirsty medieval foot soldiers running in disorder down a slope toward a shining river lined with reeds and willows, seen from behind, faces not visible, spears and kite shields dropped on the dry ground in the foreground, bright golden reflections on the water, reddish steppe around, warm hand-painted 2D storybook style",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Kaynaklara göre Türk atlıları kıyıda pusuda. Düzen bozulunca oklar boşalıyor, atlılar hücuma kalkıyor. Üçüncü ordu da dağılıyor.",
+   "image_prompt": "Seljuk horsemen bursting out from tall reeds and willow trees beside a river, seen from behind and from the side in deep shadow, faces not visible, bows drawn and curved sabers raised, horses splashing through shallow water, arrows flying across the river toward distant scattered soldiers, fiery red sky, no blood, dynamic diagonal composition, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kıyıda yere düşmüş sancaklar kalıyor. Üç ordudan küçük gruplar kurtuluyor. Kara yolu Haçlılara uzun süre güvenli olmuyor.",
+   "image_prompt": "Quiet river bank after a battle at dusk, fallen plain undyed cloth banners, abandoned kite shields and broken spears lying among the reeds, no bodies, no blood, on a distant hill a line of Seljuk horsemen in silhouette with one plain dark red banner, calm water reflecting a crimson sky, warm hand-painted 2D storybook style",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Konya, Selçuklu'nun yeni merkezi oluyor. Kılıçarslan ve beyler, üç orduyu susuz bırakıp tek tek yendi. [calm] Sence üç ordu birleşseydi sonuç değişir miydi? Yorumlara yaz.",
+   "image_prompt": "Early 12th century walled city of Konya on a wide plain at golden dawn, stone and mudbrick walls with towers around a low central hill, flat-roofed houses, no domes, no minarets, a small group of Seljuk riders approaching the open gate, seen from behind, faces not visible, one plain dark red banner, soft red and gold light, warm hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Susuz kalan bir ordu nehri gördüğü anda ne olur?\n\n1101 yazında üç Haçlı ordusu Anadolu'ya ayrı ayrı girdi. İlki Merzifon yakınında, diğer ikisi ağustos sonu ve eylül başında Ereğli yakınında Türk beylerinin ortak gücü karşısında dağıldı. Kapatılan kuyular ve nehir kıyısındaki pusu, dönemin kroniklerine dayanır.\n\n💬 Sence üç ordu birleşseydi sonuç değişir miydi? Yorumlara yaz.\n\nSeri: I. Kılıçarslan ve Üç Haçlı Ordusu — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#kılıçarslan #selçuklu #anadoluselçuklu #haçlıseferleri #türktarihi #islamtarihi #konya #tarih",
+ "sources": [
+  "Işın Demirkent, Türkiye Selçuklu Hükümdarı Sultan I. Kılıç Arslan, Türk Tarih Kurumu",
+  "Steven Runciman, A History of the Crusades, cilt 2 (1101 Haçlı Seferleri bölümü)",
+  "Aachenli Albert, Historia Ierosolimitana (1101 seferi, dönem kroniği)"
+ ],
+ "summary": "Ana soru: Kılıçarslan bir yaz içinde üç Haçlı ordusunu nasıl durdurdu? İlk ordu dağıldıktan sonra Kılıçarslan ve Türk beyleri, birbirini beklemeden yürüyen diğer iki orduyu tek tek yakalamaya karar verir. İkinci ordu Konya'yı alamaz, kapatılmış kuyular yüzünden susuz kalır ve Ereğli yakınında ok yağmuru altında dağılır. Kısa süre sonra üçüncü ordu aynı yoldan susuz gelir, nehre koşarken pusuya düşer ve dağılır. Üç ordudan küçük gruplar kurtulur, kara yolu Haçlılara uzun süre güvenli olmaz, Konya Selçuklu'nun yeni merkezi olur. Seri burada kapanır.",
+ "_factcheck": {
+  "changes": [
+   "7. sahne: 'Birkaç hafta sonra' yerine 'Kısa süre sonra' yazıldı. İkinci ordu ağustosun ikinci yarısında, üçüncü ordu eylül başında yenildi; açıklama metniyle çelişki giderildi.",
+   "5. sahne: 'Kaynaklara göre' çıkarıldı. Kuyuların kullanılmaz hale getirilmesi taranan kaynaklarda destekleniyor; kalıp artık yalnızca nehir pusunda, bir kez geçiyor.",
+   "Not (değişiklik yok): Konya kuşatmasının sonuçsuz kalması, Ereğli'deki iki yenilgi, nehirde safların bozulması ve Konya'nın merkez oluşu ikincil kaynaklardan kontrol edildi. TDV'nin I. Kılıçarslan maddesi açılamadı (403); senaryonun kendi kaynakları (Demirkent, Runciman, Aachenli Albert) doğrudan okunmadı.",
+   "Not (değişiklik yok): Harita noktalarının sırası kaynaklardaki güzergâhla uyumlu. Koordinatlar genel coğrafya bilgisiyle kontrol edildi, web'den ayrıca aranmadı.",
+   "Not (değişiklik yok): 'yeni_resim_hakki' verilmemişti. 4 resim sınırı uygulanmadı, çünkü 20 Aralık 2026 kararıyla her sahne kendi resmini alıyor (video başı 12 hak); senaryoda 10 yeni resim var."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crusade_of_1101",
+   "https://en.wikipedia.org/wiki/Battles_of_Heraclea",
+   "https://the-orb.arlima.net/textbooks/crusade/1101.html",
+   "https://www.islamveihsan.com/sultan-1-kilic-arslan-kimdir.html"
+  ]
+ },
+ "_plan_key": "birinci-kilicarslan-1101-2",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

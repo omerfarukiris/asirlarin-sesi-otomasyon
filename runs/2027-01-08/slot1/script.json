@@ -1,0 +1,198 @@
+{
+ "title": "EVİNDE NE BIRAKTI?",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "soru",
+ "structure": "soru_kancasi",
+ "palette": "altin_safak",
+ "mood": "huzur",
+ "scenes": [
+  {
+   "narration": "[calm] İnsan bütün malını verirse, evine ne kalır? Medine'de, mescidin önünde insanlar toplanıyor. Gelenlerin elinde, evlerinden getirdikleri var.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, 7th century Medina at golden sunrise, a simple low mosque of mud brick with palm trunk columns and a flat palm-leaf roof, a line of men in plain long robes and turbans walking toward it carrying sacks, baskets of dates and folded cloth, all seen from behind, face not visible, large woven basket full of dates in the near foreground, long soft shadows on sandy ground, palm trees, amber and gold palette, low wide angle",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in, palm leaves swaying in a light morning breeze, fine golden dust drifting over the sand, robes moving softly, figures stay seen from behind, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Peygamber Efendimiz Müslümanlardan yardım istemiş. Çoğu anlatıma göre, zorlu Tebük Seferi'ne hazırlanıyorlar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide elevated view of 7th century Medina at dawn, small flat-roofed mud brick houses among dense palm groves, a few saddled camels resting beside water skins and grain sacks at the edge of town, a long empty desert road leading to distant hazy mountains, golden sky, amber, ochre and soft teal shadows",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer'in o günlerde eli geniş. Aklında ise bir dostu var: Hz. Ebubekir.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a tall dignified man in a plain cream robe and white turban standing in a narrow mud brick street of 7th century Medina, seen from behind, face not visible, wooden doors and clay jars along the walls, golden morning light pouring from the end of the street, palm tops above the flat roofs, medium shot at shoulder height",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ebubekir iyilikte hep en önde. Hz. Ömer içinden diyor ki: [firm] “Onu bir gün geçeceksem, bugün geçerim.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, two dignified men in plain long robes and turbans walking on a sandy path between palm trees in 7th century Arabia, one far ahead as a small distant silhouette, the other closer to the viewer, both seen from behind, face not visible, footprints in the sand leading forward, bright golden sunrise haze, deep perspective, low camera angle",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Malını ikiye ayırıyor. Yarısını ailesine bırakıyor. Öteki yarısını Peygamber Efendimiz'e getiriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of a simple 7th century mud brick house, household goods arranged in two equal piles on a woven palm mat, grain sacks, folded cloth, copper bowls and leather pouches on each side with a clear gap between them, close view of a man's hands in cream sleeves tying one sack with rope, soft golden light from a small window, high angle close-up",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz soruyor: “Ailene ne bıraktın?” Hz. Ömer cevap veriyor: “Bir bu kadarını.”",
+   "image_prompt": "Warm hand-painted 2D storybook still life, tied grain sacks, folded cloth and a leather pouch resting on the sandy ground beside a palm trunk column of a simple mud brick mosque in 7th century Medina, quiet courtyard empty of people, palm-leaf roof casting striped shadows, warm morning sunlight, amber and ochre palette, low close-up",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonra Hz. Ebubekir geliyor. O, malını ikiye ayırmamış. Elinde ne varsa hepsini getirmiş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a slender dignified man in a simple light brown robe and white turban walking along a sunlit mud brick street of 7th century Medina, carrying a large bundle on his shoulder and a sack in his hand, seen from behind, face not visible, long shadow stretching on the sand, palm trees and golden sky ahead, wide shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz aynı soruyu ona da soruyor: “Ey Ebubekir, ailene ne bıraktın?”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of a man's weathered hands in light brown sleeves setting down a cloth bundle on sandy ground, only the hands and sleeves in frame, beside it a clay jar, a copper bowl, folded garments and a small leather pouch, warm golden side light, soft shadows of palm leaves, shallow depth",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ebubekir'in cevabı kısa. [pause] [softly] “Onlara Allah'ı ve Resulü'nü bıraktım.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of a humble 7th century mud brick room, completely bare, empty wooden shelf, empty wall niche, a single woven palm mat on the clean earth floor, open wooden door letting a broad warm golden sunrise glow fall across the floor, peaceful and serene, palm tree visible outside, symmetrical wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer malının yarısını vermişti. Dostu ise geriye hiç mal ayırmamıştı. O günü sonradan Hz. Ömer anlatıyor: “Onu hiçbir zaman geçemem, dedim.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a tall dignified man in a cream robe and white turban standing still beside a palm trunk column, seen from behind, face not visible, one hand resting on the column, looking out toward a sunlit sandy courtyard with sacks and baskets, golden light outlining his shoulders, quiet respectful mood, medium shot",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yarış, iki dostun arasında saygıyla bitiyor. Hz. Ebubekir'in evinde mal kalmıyor; Allah ve Resulü'nün sevgisi kalıyor. Sen o gün ne getirirdin? Yorumlara yaz.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, two dignified men in plain robes and white turbans walking side by side along a palm-lined path at the edge of 7th century Medina, distant figures seen from behind, face not visible, low mud brick houses, glowing golden sky with soft clouds, long peaceful shadows, wide cinematic composition with large open sky",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Hz. Ömer malının yarısını getirdi. Peki Hz. Ebubekir ailesine ne bıraktı?\n\nPeygamber Efendimiz (s.a.v.) yardım istediğinde Hz. Ömer (r.a.), Hz. Ebubekir'i (r.a.) bu kez geçebileceğini düşünmüştü. Olayı kendi ağzından anlatır; rivayet Tirmizî ve Ebû Dâvûd'da geçer. Hadis metninde seferin adı yoktur; çoğu anlatıma göre Tebük Seferi'nin hazırlığıdır.\n\n💬 Sen o gün ne getirirdin? Yorumlara yaz.\n\nSeri: Hz. Ebubekir Evinde Ne Bıraktı? — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzebubekir #hzömer #sahabe #islamtarihi #medine #asrısaadet #asırlarınsesi",
+ "sources": [
+  "Tirmizî, Menâkıb, 3675 (hasen-sahih) — tırnak içindeki bütün sözler: Hz. Ömer'in kendi anlatımı, Peygamber Efendimiz'in soruları ve verilen cevaplar",
+  "Ebû Dâvûd, Zekât, 1678 — aynı rivayet",
+  "TDV İslâm Ansiklopedisi, Tebük Gazvesi — Hz. Ebû Bekir'in malının tamamını, Hz. Ömer'in yarısını getirmesi"
+ ],
+ "summary": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'de yardım istendiği gün Hz. Ömer, iyilikte hep önde olan Hz. Ebubekir'i geçmek ister ve malının yarısını getirir; ailesine bir bu kadarını bıraktığını söyler. Hz. Ebubekir ise elindekinin hepsini getirir ve ailesine Allah'ı ve Resulü'nü bıraktığını söyler. Hz. Ömer onu hiçbir zaman geçemeyeceğini anlar; yarış saygıyla biter.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: \"Herkesin elinde evinden getirdiği bir şey var\" kaynaklarda bu kesinlikte geçmediği için \"Gelenlerin elinde, evlerinden getirdikleri var\" yapıldı.",
+   "sources: Tırnak içindeki sözlerin hangi rivayete dayandığı yazıldı, TDV Tebük Gazvesi maddesi eklendi.",
+   "Not: Tirmizî 3675 numarası ve \"hasen-sahih\" hükmü arama sonuçlarıyla doğrulandı. Rivayetin Ebû Dâvûd'da geçtiği de doğrulandı, ancak 1678 numarası bu kontrolde ayrıca teyit edilemedi. TDV sayfası doğrudan açılamadı, içeriği arama özetinden kontrol edildi."
+  ],
+  "sources": [
+   "https://www.islamveihsan.com/tebuk-seferi-icin-infak-seferberligi.html",
+   "https://islamansiklopedisi.org.tr/tebuk-gazvesi",
+   "https://hadithprophet.com/hadith-61886.html",
+   "https://sorularlaislamiyet.com/node/170630"
+  ]
+ },
+ "_plan_key": "ebubekir-butun-mali-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

@@ -1,0 +1,230 @@
+{
+ "title": "DÖRT YIL SONRA",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "duygusal_an",
+ "structure": "kronolojik",
+ "palette": "col_oglesi",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Başkentini kaybeden sultan, yeni Haçlı ordusunu bekliyor. Yıl bin yüz bir, Anadolu'nun ortası. Ufukta dev bir toz bulutu yükseliyor.",
+   "image_prompt": "Year 1101, central Anatolia, scorching midday. A lone young Seljuk Turkish sultan on horseback stands on a dry golden hilltop, seen from behind, face not visible, wearing a deep red kaftan over lamellar armor, a turban-wrapped helmet, a curved composite bow and quiver at his side. Far below, a wide steppe plain with a huge rising dust cloud on the horizon from a distant marching army. Sandy gold, ochre and pale turquoise sky palette, low wide angle, strong sunlight, warm hand-painted 2D storybook style, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in from behind the rider on the hilltop. Wind moves the kaftan and the horse's mane, dry grass sways, the distant dust cloud slowly drifts on the horizon. The rider does not turn, no new people appear, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Bu, Kılıçarslan. Anadolu Selçuklularının genç sultanı. Dört yıl önce ilk Haçlı ordusu geldi. Zırhlı şövalyeleri durduramadı, başkenti elinden çıktı.",
+   "image_prompt": "Year 1097, a lakeside walled city with massive late Roman brick and stone walls and round towers beside a large calm lake, seen from a distant hill at dusty golden sunset. In the foreground a few Seljuk Turkish horsemen in kaftans and lamellar armor ride away, seen from behind, faces not visible, one plain red banner without any symbol lowered. Thin smoke rises near the walls. Ochre, amber and muted blue palette, wide high angle, no minarets, warm hand-painted 2D storybook style, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şimdi Avrupa'dan yeni bir ordu geliyor. Aynı düşmanı bu defa nasıl durduracak?",
+   "image_prompt": "Year 1101, a long column of Crusader knights and foot soldiers marching across a dry Anatolian steppe under harsh midday sun, seen from the side at a distance, faces not visible. Chainmail hauberks, conical nasal helmets, kite shields, long lances, a few plain white pennants with a simple red cross, ox-drawn supply wagons. Golden dust around the horses, bare ochre hills behind, pale sky. Early 12th century equipment, no plate armor, wide shot, warm hand-painted 2D storybook style, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlılar Ankara'yı alıp kuzeydoğuya dönüyor. Türklerin elindeki bir önderlerini kurtaracaklar.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "HAÇLILARIN YOLU",
+    "alt": "1101",
+    "noktalar": [
+     {
+      "ad": "Konstantiniyye",
+      "yil": "",
+      "lon": 28.98,
+      "lat": 41.01
+     },
+     {
+      "ad": "Ankara",
+      "yil": "1101",
+      "lon": 32.86,
+      "lat": 39.94
+     },
+     {
+      "ad": "Merzifon",
+      "yil": "1101",
+      "lon": 35.46,
+      "lat": 40.87
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Esiri tutan bey, Danişmend Gazi. Kılıçarslan'ın eski rakibi. Sultan çekişmeyi bırakıyor, onunla ve diğer Türk beyleriyle birleşiyor.",
+   "image_prompt": "Year 1101, interior of a large Turkish felt command tent in Anatolia, two Turkish leaders in rich kaftans, one deep red and one dark green, clasping forearms over a low wooden table, seen from behind and in shadow, faces not visible. Several other beys stand around in silhouette. Curved swords, bows and patterned carpets on the ground, bright desert sunlight pouring through the open tent flap showing horses outside. Golden ochre and warm brown palette, medium shot, warm hand-painted 2D storybook style, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hemen meydan savaşına girmiyorlar. Haçlıların yolundaki ekinler yakılıyor, sular kullanılmaz hâle getiriliyor.",
+   "image_prompt": "Year 1101, burning wheat fields in an Anatolian valley under a hazy midday sun, low orange flames and tall smoke columns moving across golden crops. In the foreground an old stone well blocked with heavy rocks, a broken wooden bucket beside it. Two Turkish horsemen in kaftans ride away in the distance, seen from behind, faces not visible. Ochre, burnt orange and smoky grey palette, low angle wide shot, warm hand-painted 2D storybook style, no text",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlılar günlerce yürüyor. Ağır zırhların içinde aç, susuz ve yorgunlar.",
+   "image_prompt": "Year 1101, exhausted Crusader foot soldiers and dismounted knights trudging through a cracked dry riverbed in Anatolia, seen from behind, faces not visible, backs bent, kite shields dragging, chainmail glinting in merciless sun. In the close foreground an empty leather water skin lies on cracked earth. Heat haze, scorched hills, bleached yellow and ochre palette, low camera angle near the ground, early 12th century equipment, warm hand-painted 2D storybook style, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Merzifon yakınında Türk atlıları dört yandan beliriyor. Ok yağdırıp uzaklaşıyorlar. Ağır şövalyeler yetişemiyor. Ordu günlerce böyle yıpranıyor.",
+   "image_prompt": "Year 1101, Turkish horse archers in kaftans and pointed fur-trimmed caps galloping in a wide circle around a tight Crusader formation on a dusty Anatolian plain, drawing curved composite bows, arrows arching across the sky. Riders in the foreground seen from behind, faces not visible. The Crusaders in the distance huddle behind kite shields, one plain red Turkish banner without any symbol. Golden dust, ochre hills, dramatic sunlight, dynamic wide shot, no blood, warm hand-painted 2D storybook style, no text",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonra bir gece, ordugâhta atlar eyerleniyor. [pause] Bazı Haçlı komutanları askerlerini bırakıp kaçıyor.",
+   "image_prompt": "Year 1101, night at a Crusader camp in Anatolia, a few cloaked knights leading saddled horses away between canvas tents, dark silhouettes seen from behind, faces not visible. Dying campfires glow orange, sleeping soldiers are vague shapes beside the tents, a thin moon above dark hills. Deep blue night with warm amber firelight, medium wide shot, early 12th century equipment, warm hand-painted 2D storybook style, no text",
+   "motion": "push_in",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "fx": [
+    "candle",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.7
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Başsız kalan ordu dağılıyor, ordugâh Türklere kalıyor. Kılıçarslan bu defa rakibiyle birleşip düşmanını yorarak kazanıyor.",
+   "image_prompt": "Year 1101, bright morning over an abandoned Crusader camp in Anatolia, empty canvas tents, overturned wagons, kite shields and lances left on the dusty ground. Turkish horsemen in kaftans enter the camp carrying plain red banners without any symbol, led by a rider in a deep red kaftan, all seen from behind, faces not visible. Golden sunlight, long shadows, ochre and warm red palette, wide elevated shot, no bodies, no blood, warm hand-painted 2D storybook style, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Güneyden haber geliyor: Yolda iki ordu daha var. Onlara kim yetişecek? [calm] Sen düşmanın yolunu mu beklerdin, savaşma biçimini mi değiştirirdin? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Year 1101, late afternoon on an Anatolian ridge, a Turkish messenger on a sweating horse arrives before a mounted sultan in a deep red kaftan, both seen from behind, faces not visible. Beyond them a vast southern plain opens toward distant mountains, with two separate faint dust trails rising far away on the horizon. Amber and ochre light, long shadows, wide cinematic composition, warm hand-painted 2D storybook style, no text",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Başkentini kaybeden genç sultan, dört yıl sonra gelen yeni Haçlı ordusunu nasıl dağıttı?\n\nAnadolu Selçuklu sultanı I. Kılıçarslan, 1097'de İznik'i kaybetmişti. 1101'de Anadolu'ya giren yeni Haçlı ordusuna karşı eski rakibi Danişmend Gazi ile birleşti ve orduyu Merzifon yakınında yendi. Savaşın tam yeri ve kaç gün sürdüğü kaynaklarda farklı aktarılır.\n\n💬 Sen düşmanın yolunu mu beklerdin, savaşma biçimini mi değiştirirdin? Yorumlara yaz.\n\nSeri: I. Kılıçarslan ve Üç Haçlı Ordusu — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#kılıçarslan #anadoluselçuklu #selçuklu #danişmendgazi #haçlıseferleri #türktarihi #islamtarihi #merzifon",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Kılıcarslan I\" maddesi",
+  "Işın Demirkent, 1101 Yılı Haçlı Seferleri",
+  "Osman Turan, Selçuklular Zamanında Türkiye",
+  "Steven Runciman, Haçlı Seferleri Tarihi, 2. cilt"
+ ],
+ "summary": "Ana soru: Başkentini kaybeden genç sultan, dört yıl sonra gelen Haçlı ordusunu nasıl yendi? Haçlılar Ankara'yı alıp esir önderlerini kurtarmak için kuzeydoğuya döner. I. Kılıçarslan, esiri elinde tutan eski rakibi Danişmend Gazi ve diğer Türk beyleriyle birleşir; yoldaki ekinler yakılır, sular kullanılmaz hâle getirilir. Aç ve susuz kalan ordu Merzifon yakınında ok yağmuruyla günlerce yıpratılır. Bazı komutanlar gece kaçınca ordu dağılır, ordugâh Türklere kalır. Bölüm, güneyden gelen haberle biter: yolda iki Haçlı ordusu daha vardır.",
+ "_factcheck": {
+  "changes": [
+   "5. sahne: 'komşu beylerle' yerine 'diğer Türk beyleriyle' yazıldı; kaynaklarda adı geçen müttefikler Halep hâkimi Rıdvan ve Harran emîri Karaca, komşu bey sayılmazlar.",
+   "summary: aynı ifade anlatımla uyumlu hâle getirildi.",
+   "Not (değişiklik değil): TDV 'Kılıcarslan I' sayfası doğrudan açılamadı (403); TDV bilgileri arama özetinden, savaşın ayrıntıları diğer kaynaklardan kontrol edildi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kilicarslan-i",
+   "https://islamansiklopedisi.org.tr/melik-gazi",
+   "https://en.wikipedia.org/wiki/Crusade_of_1101",
+   "https://en.wikipedia.org/wiki/Battle_of_Mersivan",
+   "https://dergipark.org.tr/en/download/article-file/3212718"
+  ]
+ },
+ "_plan_key": "birinci-kilicarslan-1101-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}

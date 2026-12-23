@@ -1,0 +1,200 @@
+{
+ "title": "RODOS SURLARI ÖNÜNDE",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "scenes": [
+  {
+   "narration": "[calm] Fatih'in gönderdiği ordu Rodos surlarını aşamamıştı. Kırk iki yıl sonra, ufukta yine Osmanlı yelkenleri görünüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. The colossal medieval stone walls and round towers of Rhodes harbor in the foreground, seen from a low angle at the water's edge, glowing in deep crimson and amber sunrise light. On the far horizon a long line of sixteenth-century Ottoman galleys with pale lateen sails emerges from sea haze. Calm dark red reflections on the water, two gulls, dramatic clouds.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the horizon, sea haze drifting, small waves lapping at the base of the stone walls, distant sails swaying softly in the wind, clouds moving slowly. No new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Yıl bin beş yüz yirmi iki. Ada şövalyelerin elinde. İstanbul'la Mısır arasındaki gemilerin yolunu kesiyorlar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, high view from the top of a thick stone rampart in Rhodes, summer 1522. Two armored knights in red surcoats with a plain white cross stand on the battlements, seen from behind, faces not visible, watching a small merchant sailing ship on the wide blue sea below. A plain red banner with a simple white cross flies on a round tower. Stone windmills on the harbor mole, hot golden light with crimson shadows.",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tahtta yirmi yedi yaşında bir padişah var: Kanuni Sultan Süleyman. Yolu açmak için ordusunun başında kendisi geliyor. Fatih'in ordusunu durduran surlar, onu da durduracak mı?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration. A young Ottoman sultan of the 1520s on a dark horse, seen from behind, face not visible, wearing a tall white turban with a slender plume and a rich crimson kaftan with gold trim. He pauses on a green hill of Rhodes, looking toward the huge walled city and the sea in the distance. Rows of white and red Ottoman tents spread below, plain solid red banners in the breeze, late afternoon amber light.",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Toplar haftalarca surları dövüyor. Taşlar kopuyor, ortalığı toz kaplıyor. Ama duvarlar çok kalın, şövalyeler gedikleri kapatıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, ground-level view from behind a row of large bronze sixteenth-century Ottoman siege cannons on wooden carriages, one firing with a burst of orange flame and thick smoke. In the distance the massive stone wall of Rhodes shows cracks and a cloud of dust, still standing tall. Small gunners in turbans and simple tunics seen from behind, faces not visible. Crimson sky, glowing sparks, stone cannonballs stacked beside the guns.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordu bu kez yerin altına iniyor. Lağımcılar surların dibine tünel kazıyor. Barutla duvarı alttan patlatacaklar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, inside a narrow low tunnel dug through earth and rock, supported by rough wooden beams. Ottoman sappers in simple tunics and small turbans dig with pickaxes, seen from behind, faces not visible. Wooden gunpowder barrels stand along the wall in the foreground, baskets of soil on the floor. One oil lamp hangs from a beam and casts warm amber light, deep reddish-brown shadows, strong perspective into darkness.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Şövalyeler bunu anlıyor. Kayaya gergin bir deri dayıyorlar; kazma vuruldukça titriyor. Karşıdan tünel açıp karanlıkta onları arıyorlar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close view in a dark stone underground gallery beneath a fortress. A round drum with a tightly stretched pale skin and tiny brass bells on its rim rests against the rock wall. A knight in a red surcoat with a plain white cross kneels beside it listening, seen from behind, face not visible, one gloved hand on the stone. A single candle on the floor gives trembling golden light, a black tunnel opening beyond, deep crimson shadows.",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.7
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Eylül sonunda büyük hücum başlıyor. Askerler gediklere koşuyor, göğüs göğüse dövüşülüyor. Kayıp ağır; ordu geri çekiliyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide epic view of a great assault on the stone walls of Rhodes at dawn, 1522. Hundreds of small Ottoman janissaries in tall white felt caps and red coats climb a slope of rubble toward a breach, seen from behind and far away, faces not visible. Wooden ladders, round shields, plain solid red banners, smoke columns, a blazing crimson and orange sky, the dark battlements towering above.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Ardından yağmurlar başlıyor, siperler suyla doluyor. Kış kapıda. Kuşatma her gün biraz daha zorlaşıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a flooded siege trench under heavy autumn rain. Brown water fills the trench between wooden planks and wicker baskets of earth, a round shield and a coil of rope half sunk in mud. A few weary Ottoman soldiers wrapped in dark cloaks sit on the bank, seen from behind, faces not visible. Sagging wet tents behind them, the grey silhouette of the fortress walls far away, muted red and slate tones, one faint campfire glow.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "rain",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Ama Kanuni dönmüyor. Bunca emekten sonra kuşatma yarım bırakılamaz. Divan toplanıyor ve karar çıkıyor: Ordu kışı Rodos'ta geçirecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, an Ottoman army camp on a hillside of Rhodes in late autumn 1522 under heavy clouds, preparing for winter. Workers in simple Ottoman tunics carry timber beams and firewood between sturdy tents, seen from behind, faces not visible. In the foreground stacked firewood, sacks and a loaded mule. Warm golden light shines from the entrance of a large crimson tent against the cold dusk, the walled city and dark sea visible far below, crimson and brown tones.",
+   "motion": "pull_out",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Padişah yağmurun altında surlara bakıyor. Önce kim pes edecek? Kış gelirken sen kalır mıydın, döner miydin? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a lone young Ottoman sultan standing on a rocky ridge in the rain at dusk, seen from behind, face not visible, wearing a tall white turban and a long dark crimson fur-lined cloak moved by the wind. Before him across a wide muddy plain stand the immense battered walls of Rhodes with a few torch lights glowing on the towers. Heavy storm clouds with a thin blood-red strip of sunset on the horizon, solemn and majestic mood.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Kış geliyor, siperler suyla doluyor ama Kanuni geri dönmüyor.\n\n1480'de Fatih'in gönderdiği, Mesih Paşa komutasındaki ordu Rodos'u alamamıştı. 1522 yazında genç Kanuni Sultan Süleyman adaya bizzat geldi. Toplar, lağım tünelleri ve eylül sonundaki büyük hücum surları aşmaya yetmedi; kuşatma kışa girdi.\n\n💬 Kış gelirken sen kalır mıydın, döner miydin? Yorumlara yaz.\n\nSeri: Kanuni ve Rodos Şövalyeleri — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#kanunisultansüleyman #rodos #osmanlı #osmanlıtarihi #islamtarihi #tarih #asırlarınsesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Rodos\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Süleyman I\" maddesi",
+  "Eric Brockman, The Two Sieges of Rhodes, 1480–1522 (lağım savaşları ve gergin deriyle tünel dinleme)",
+  "Erhan Afyoncu, \"Yavuz Sultan Selim'in Rodos'un Fethi öngörüsü\", Sabah, 25 Aralık 2022 (yağmurlar ve divanda Rodos'ta kışlama kararı)",
+  "Historia Magazine, Gabriele Tadino yazısı (historiamag.com/engineer-stopped-suleiman; çıngıraklı davul derisiyle tünel dinleme)"
+ ],
+ "summary": "Ana soru: Fatih'in ordusunu durduran Rodos surları Kanuni'yi de durduracak mı? 1522'de yirmi yedi yaşındaki Kanuni, İstanbul-Mısır deniz yolunu kesen şövalyelerin elindeki Rodos'u bizzat kuşatır. Toplar, lağım tünelleri ve eylül sonundaki büyük hücum surları aşmaya yetmez. Yağmurlar başlar, siperler suyla dolar; ama Kanuni dönmez. Bunca emekten sonra kuşatma yarım bırakılmaz, divanda ordunun kışı Rodos'ta geçirmesine karar verilir. Bölüm, padişah yağmur altında surlara bakarken önce kimin pes edeceği sorusuyla kapanır.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 9: 'Adada kendine kışlık yer hazırlatıyor' ayrıntısı açılabilen kaynaklarda doğrulanamadı; yerine doğrulanan bilgi kondu: divanda kışın Rodos'ta geçirilmesine karar verildi.",
+   "Sahne 9: 'Çünkü giderse surlar onarılacak, deniz yolu yine kesilecek' padişahın kesin gerekçesi gibi sunulmuştu ve kaynakta bulunamadı; yerine kaynaktaki gerekçe (bunca emekten sonra dönülemezdi) yazıldı.",
+   "Sahne 8: 'Herkes dönüş emrini bekliyor' doğrulanamayan bir iç düşünceydi; yerine yağmurun kuşatmayı güçleştirdiği bilgisi kondu.",
+   "Sahne 9 image_prompt: ev onarımı çıkarıldı, kışa hazırlanan ordugâh tarif edildi.",
+   "summary yeni anlatıma göre düzeltildi.",
+   "sources: kışlama kararı, yağmur ve gergin deriyle tünel dinleme için bakılan kaynaklar eklendi."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+   "https://www.sabah.com.tr/yazarlar/erhan-afyoncu/2022/12/25/yavuz-sultan-selimin-rodosun-fethi-ongorusu",
+   "https://historiamag.com/engineer-stopped-suleiman/",
+   "https://www.osmanlitarihi.net/yukselme-donemi/onemli-olaylar/rodosun-fethi"
+  ]
+ },
+ "_plan_key": "kanuni-rodos-1",
+ "_kural": "2026-12-09-tempo",
+ "_kod_butce": true
+}
