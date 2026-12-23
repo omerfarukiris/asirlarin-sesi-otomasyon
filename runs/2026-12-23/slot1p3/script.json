@@ -90,8 +90,8 @@
   },
   {
    "narration": "Sıra Kâbe'ye geliyor. Etrafında üç yüz altmış put var. Putlar tek tek yere iniyor. Avluda bir ayet yankılanıyor: “Hak geldi, batıl yok oldu.”",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Close view of broken pieces of rough grey carved stone and splintered wood lying scattered on golden sand, a cloud of dust rising in a wide beam of sunlight, a plain rough stone wall behind, warm honey gold and ochre light",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.55
@@ -102,18 +102,18 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 4,
-   "image": "s4.png",
+   "image": "s5.png",
    "vurgu": [
     "üç yüz altmış"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "insansiz": true
   },
   {
    "narration": "Kâbe yeniden yalnızca Allah'a ibadetin yeri oluyor. Şimdi sıra fetih ezanına geliyor.",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "The holy Kaaba, a majestic perfect cube fully covered by a smooth black cloth with a gold band, standing on a wide clean plain of golden sand, bare rocky mountains behind, soft golden morning light, white doves in the sky, reverent serene atmosphere",
+   "motion": "drift",
    "focus": [
     0.62,
     0.7
@@ -124,16 +124,16 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 5,
-   "image": "s4.png",
+   "image": "s6.png",
    "vurgu": [],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "insansiz": true
   },
   {
    "narration": "Peygamber Efendimiz, Bilal'den Kâbe'nin damına çıkmasını istiyor. Bilal yukarı tırmanıyor. Bütün Mekke başını kaldırıp ona bakıyor.",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Meccan men in long plain robes and white turbans standing together, all seen from behind, looking up toward an immense radiant golden sky with luminous clouds and white doves, awe and reverence",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.3
@@ -144,18 +144,18 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 6,
-   "image": "s4.png",
+   "image": "s7.png",
    "vurgu": [
     "damına"
    ],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "insansiz": false
   },
   {
    "narration": "[pause] Bir zamanlar bu şehirde “Ehad, Ehad” diye inliyordu. Şimdi aynı ses en yüksekten yükseliyor: “Allahu ekber.”",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "A lone tall man in a long white robe and white turban standing on the edge of a flat stone rooftop, seen from behind, both hands raised beside his head, immense golden sunrise sky with radiant clouds in front of him, bare desert hills far below, low angle, majestic and calm",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.25
@@ -166,18 +166,18 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 7,
-   "image": "s4.png",
+   "image": "s8.png",
    "vurgu": [
     "Ehad, Ehad"
    ],
    "headline": "AYNI SES | EN YÜKSEKTEN",
-   "accent": "gold"
+   "accent": "gold",
+   "insansiz": false
   },
   {
    "narration": "Kumlarda ezilen köle, şimdi Mekke'nin en yüksek yerinde. Allah'ın birliği bütün şehre duyuluyor. Sen o gün orada olsan ne hissederdin? Yorumlara yaz.",
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "High view over a desert valley at golden sunset, a small ancient town of flat-roofed mud-brick cube houses between bare rocky mountains, white doves flying across a radiant sky, soft rays of light over the valley, peaceful wide landscape",
+   "motion": "drift",
    "focus": [
     0.5,
     0.2
@@ -186,11 +186,11 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 8,
-   "image": "s4.png",
+   "image": "s9.png",
    "vurgu": [],
    "headline": "",
-   "accent": "gold"
+   "accent": "gold",
+   "insansiz": true
   }
  ],
  "caption": "İşkence gördüğü şehre döndüğünde Bilal ne yaptı?\nHicretin sekizinci yılında Müslümanlar Mekke'ye neredeyse kan dökülmeden girdi ve genel af ilan edildi. Kâbe'deki putlar temizlendi. Peygamber Efendimiz'in (s.a.v.) isteğiyle Hz. Bilal (r.a.) Kâbe'nin damına çıktı ve fetih ezanını okudu.\n💬 Sen o gün orada olsan ne hissederdin? Yorumlara yaz.\nSeri: Hz. Bilal Kâbe'nin Üstünde — Bölüm 3/3\nYapay zekâ ile görselleştirilmiştir.\n#HzBilal #MekkeninFethi #Kabe #Ezan #Sahabe #İslamTarihi #AsrıSaadet",
