@@ -6605,7 +6605,14 @@
   "images_asset": "2026-12-24-1_gorseller.tar",
   "reset_at": "2026-12-23T19:24:18.051068+03:00",
   "tg_message_id": 350,
-  "oto_onay": "2026-12-23T19:24:47.881650+03:00"
+  "oto_onay": "2026-12-23T19:24:47.881650+03:00",
+  "ig_prova": {
+   "at": "2026-12-23T21:13:26.412498+03:00",
+   "sure": 89.2,
+   "sonuc": "hata",
+   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
+   "uyarildi": true
+  }
  },
  {
   "id": "2026-12-24-1p2",
@@ -7155,7 +7162,12 @@
   },
   "media_id": "18448789240181905",
   "permalink": "https://www.instagram.com/reel/DhTA2BIt19g/",
-  "published_at": "2026-12-23T19:04:42.306041+03:00"
+  "published_at": "2026-12-23T19:04:42.306041+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-23T21:16:50.635497+03:00"
+  }
  },
  {
   "id": "2026-12-23-1",
@@ -7320,7 +7332,12 @@
   },
   "media_id": "18102908270426908",
   "permalink": "https://www.instagram.com/reel/DhS8wqoNsIN/",
-  "published_at": "2026-12-23T19:02:08.209129+03:00"
+  "published_at": "2026-12-23T19:02:08.209129+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-23T21:16:51.048150+03:00"
+  }
  },
  {
   "id": "2026-12-23-1p2",
@@ -7462,6 +7479,11 @@
   },
   "media_id": "18508447618099107",
   "permalink": "https://www.instagram.com/reel/DhS85thNMUJ/",
-  "published_at": "2026-12-23T19:02:38.890531+03:00"
+  "published_at": "2026-12-23T19:02:38.890531+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-23T21:16:51.385641+03:00"
+  }
  }
 ]
