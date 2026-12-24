@@ -7983,7 +7983,12 @@
   "video_asset": "2026-12-26-1.mp4",
   "images_asset": "2026-12-26-1_gorseller.tar",
   "tg_message_id": 359,
-  "oto_onay": "2026-12-24T15:55:20.804819+03:00"
+  "oto_onay": "2026-12-24T15:55:20.804819+03:00",
+  "ig_prova": {
+   "at": "2026-12-24T17:18:06.092959+03:00",
+   "sure": 88.1,
+   "sonuc": "ok"
+  }
  },
  {
   "id": "2026-12-26-1p2",
@@ -8326,6 +8331,13 @@
   "video_asset": "2026-12-26-1p2.mp4",
   "images_asset": "2026-12-26-1p2_gorseller.tar",
   "tg_message_id": 360,
-  "oto_onay": "2026-12-24T16:23:17.992389+03:00"
+  "oto_onay": "2026-12-24T16:23:17.992389+03:00",
+  "ig_prova": {
+   "at": "2026-12-24T17:18:06.092959+03:00",
+   "sure": 94.7,
+   "sonuc": "hata",
+   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
+   "uyarildi": true
+  }
  }
 ]

@@ -1828,3 +1828,12 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 16:03:46 laptop çekimi olmadı: laptop kurulmamış
 2026-12-24 16:23:18 otomatik onay: 2026-12-26-1p2
 2026-12-24 16:23:20 sent for approval: 2026-12-26-1p2
+2026-12-24 17:18:35 ig: container 18091898930557701: uploading 6 MB (720p tier 0)
+2026-12-24 17:19:08 ig: upload complete, Instagram is processing
+2026-12-24 17:19:08 ig prova: 2026-12-26-1 (88 sn) Instagram kabul etti
+2026-12-24 17:19:38 ig: container 18091898990557701: uploading 6 MB (720p tier 0)
+2026-12-24 17:20:15 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-24 17:20:41 ig: container 18091899125557701: uploading 4 MB (720p tier 1)
+2026-12-24 17:21:18 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-24 17:21:42 ig: container 18091899170557701: uploading 3 MB (720p tier 2)
+2026-12-24 17:22:19 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
