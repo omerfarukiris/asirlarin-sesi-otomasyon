@@ -1936,3 +1936,27 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-25 00:00:38 ig: container 18091962254557701: uploading 6 MB (720p tier 0)
 2026-12-25 00:01:15 ig: upload complete, Instagram is processing
 2026-12-25 00:01:15 ig prova: 2026-12-26-1p2 (95 sn) Instagram kabul etti
+2026-12-25 00:01:27 produce 2026-12-27 slot1: Halid bin Velid ve Yermük 1/2
+2026-12-25 00:01:28 reusing existing script
+2026-12-25 00:01:42 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
+2026-12-25 00:01:42 yeni resim 13 -> 11 (bütçe sınırı 11)
+2026-12-25 00:02:24 image 3 QA fail: ["Sağ alt köşede filigran var: logo benzeri bir işaret ve altında web adresi gibi görünen yazı ('WWW....'). Görselde yazı, logo ve filigran olmamalı."]
+2026-12-25 00:02:44 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-25 00:02:47 image 3: tarif sadeleştirildi
+2026-12-25 00:03:08 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-25 00:03:28 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-25 00:03:49 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-25 00:04:10 image 3 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2026-12-25 00:04:16 yarım kalan resimler saklandı: 2026-12-27-1_gorseller.tar (2 dosya)
+2026-12-25 00:04:16 produce slot1 FAILED: image 3: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1257, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 992, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 550, in make_images
+    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
+ResimYok: image 3: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
+
+2026-12-25 00:04:16 üretim beklemede 2026-12-27-1: resim kotası boş, 25.12 03:10 sonrası yeniden denenecek

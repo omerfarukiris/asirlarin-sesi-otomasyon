@@ -20,7 +20,8 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in. The column of riders seen from behind moves steadily away from the city gate, cloaks and the plain black banner sway in the wind, dust drifts low over the ground. No faces turn to the camera, no new people appear, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in. The column of riders seen from behind moves steadily away from the city gate, cloaks and the plain black banner sway in the wind, dust drifts low over the ground. No faces turn to the camera, no new people appear, no text, no dialogue, no music.",
+   "image": "s1.png"
   },
   {
    "narration": "Bu, altı yüz otuz altı yılında Suriye'deki Müslümanların ordusu. Büyük şehirler almış, şehir şehir dağılmışlar.",
@@ -35,11 +36,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png"
   },
   {
    "narration": "Bizans İmparatoru Herakleios ise bu toprakları geri istiyor. Çok büyük bir ordu topluyor.",
-   "image_prompt": "A vast 7th century Byzantine army marching in deep columns through a dry valley, infantry with large oval shields, long spears and iron helmets, cavalry in scale armor, all seen from behind and from a distance, face not visible, plain deep red banners, bright sun glinting on metal, dust haze, ochre and crimson colors, high camera angle",
+   "image_prompt": "Long columns of 7th century Byzantine foot soldiers walking away through a wide dry valley, seen from far behind and high above as small figures, round iron helmets, large oval shields, tall spears, a few plain deep red cloth banners, golden dust haze, low warm sun, foreground of bare smooth ochre sand and soft shadow filling the lower corners, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -50,7 +52,8 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false
   },
   {
    "narration": "Haber, başkomutan Ebu Ubeyde'ye ulaşıyor. Tehlike açık: Dağınık kalırlarsa, tek tek ezilecekler.",
@@ -69,8 +72,8 @@
   },
   {
    "narration": "Komutanlar toplanıyor. Şehirler mi, ordu mu? Karar ağır: Şehirler bırakılacak, herkes tek yerde birleşecek.",
-   "image_prompt": "Inside a large simple goat-hair tent, a circle of 7th century Arab commanders in plain cloaks and turbans sitting on woven rugs, seen from behind, face not visible, in the center several small stones laid out on the sand floor, a beam of bright sunlight falling through the tent opening, sheathed straight swords resting beside them, warm brown and gold colors",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.6
@@ -78,11 +81,12 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4
   },
   {
    "narration": "Ama Humus şehrinin halkından, onları korumak için vergi almışlar. Artık koruyamayacaklar.",
-   "image_prompt": "A stone street in 7th century Homs, Syria, townspeople in long modest late Roman style robes gathered quietly under a stone arch, women fully covered with long veils, all seen from behind at a distance, face not visible, they look toward horsemen preparing to depart at the far end of the street, warm sunlight and deep shade, ochre stone, muted blue and cream clothes",
+   "image_prompt": "A stone street in 7th century Homs, Syria, a quiet group of townsmen in long modest late Roman style robes and cloaks standing under a stone arch, all with their backs to the viewer, seen from a distance, looking toward Arab horsemen in simple cloaks and turbans preparing to depart at the far sunlit end of the street, warm sunlight and deep shade, ochre stone walls, muted blue and cream clothes",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -175,8 +179,8 @@
   },
   {
    "narration": "Bizans ordusu saldırıyor. Müslümanların safları zorlanıyor, geriye kayıyor.",
-   "image_prompt": "Dramatic side view of two 7th century battle lines meeting on a dusty plain, on the right a dense wall of Byzantine infantry with large oval shields, long spears and plain deep red banners, on the left Arab infantry with round leather shields bracing and leaning back under pressure, figures half hidden by dust and seen from behind, face not visible, bloodless scene, burning orange sun, ochre and red colors",
-   "motion": "handheld",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.5
@@ -186,7 +190,8 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10
   },
   {
    "narration": "Yine de dağılmıyorlar. Toparlanıp yerlerine dönüyorlar.",
@@ -205,9 +210,8 @@
   },
   {
    "narration": "Saldırılar günlerce sürüyor. Saflar yoruluyor.",
-   "reuse": 12,
-   "image_prompt": "",
-   "motion": "close_left",
+   "image_prompt": "Close low view of the dry ground behind a 7th century Arab battle line in late afternoon: a worn round leather shield with scratches leaning on a spear planted in the sand, a leather water skin beside it, tired foot soldiers in dusty cloaks and turbans resting on one knee in the middle distance, seen from behind, long shadows stretching over trampled earth, drifting dust, low amber sun, ochre, brown and gold colors",
+   "motion": "push_in",
    "focus": [
     0.4,
     0.55
@@ -221,9 +225,8 @@
   },
   {
    "narration": "[tense] Halid ise o anı hâlâ bekliyor. Ne zaman vuracak? [calm] Sen olsan o şehirleri bırakır mıydın? Yorumlara yaz. Devamı profilde.",
-   "reuse": 10,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Close-up from behind and slightly below of a dignified 7th century Arab commander on a dark brown horse, sand colored cloak and dark turban, back to the viewer, head turned toward the distant plain, one hand holding the leather reins firmly, the other resting on the hilt of a sheathed straight sword, far ahead two battle lines blurred in golden dust, rows of waiting horsemen as silhouettes at the side, hot low sun, tense still mood, gold, ochre and brown colors",
+   "motion": "drift",
    "focus": [
     0.5,
     0.35
