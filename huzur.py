@@ -2984,7 +2984,11 @@ def tick():
         tries = st.get(key, 0)
         have = [i for i in load_json(QUEUE, []) if i["date"] == d.isoformat() and not i.get("test")]
         planned = [s for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == d.isoformat()]
-        if planned and len(have) < len(planned) and tries < 3:
+        # 24 Dec 2026: runs that only met a waiting video (empty picture quota) used up the 3 tries and the day was
+        # never made. They no longer count; the real limit is per video (uretim_engeli: MAX_DENEME, KOTA_HAKKI)
+        yapilir = [s for s in planned if not any(i["slot"] == str(s["slot"]) for i in have)
+                   and not uretim_engeli(item_id_for(d, str(s["slot"])))]
+        if yapilir and tries < 12:
             st[key] = tries + 1
             save_json(STATE, st)
             due.append(d.isoformat())
