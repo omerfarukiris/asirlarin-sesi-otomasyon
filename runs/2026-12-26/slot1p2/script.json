@@ -69,7 +69,7 @@
   },
   {
    "narration": "Atlar kazıklara takılıyor. Şövalyeler attan iniyor. Ağır zırhlarıyla yokuşu yaya tırmanmaya başlıyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, close view of armored knights dismounting among sharpened wooden stakes on a steep slope, riderless warhorses rearing, knights in heavy plate armor beginning to climb on foot, faces hidden by helmets, seen from behind, crimson and steel palette, dust in the air",
+   "image_prompt": "Hand-painted 2D storybook illustration, close side view of a steep grassy slope lined with sharpened wooden stakes, French knights in late 14th century plate armor and blue surcoats with golden fleurs-de-lis climbing down from their saddles, faces hidden by closed pointed visor helmets, riderless warhorses rearing beside the stakes, a few knights already starting uphill on foot seen from behind, dust in the air, deep crimson, burnt orange and steel colors, warm morning light",
    "motion": "pan_left",
    "focus": [
     0.5,
@@ -84,7 +84,7 @@
   },
   {
    "narration": "Zırhlar ağırlaşıyor, nefesler daralıyor. Her adım bir öncekinden zor. Tepeye vardıklarında güçleri tükenmiş.",
-   "image_prompt": "Hand-painted 2D storybook illustration, exhausted knights in heavy plate armor struggling up a steep grassy slope on foot, leaning on swords, seen from behind, helmets lowered, long shadows, hot hazy air, crimson and burnt orange palette, low angle looking up the hill",
+   "image_prompt": "Hand-painted 2D storybook illustration, low angle looking up a steep grassy hill, exhausted French knights in heavy late 14th century plate armor and dusty blue surcoats with golden fleurs-de-lis struggling upward on foot, seen from behind, leaning on their long straight swords, heads bowed in closed pointed visor helmets, long shadows on the grass, hot hazy air, the empty bright ridge high above them, crimson and burnt orange colors",
    "motion": "drift",
    "focus": [
     0.5,
