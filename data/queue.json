@@ -7984,5 +7984,348 @@
   "images_asset": "2026-12-26-1_gorseller.tar",
   "tg_message_id": 359,
   "oto_onay": "2026-12-24T15:55:20.804819+03:00"
+ },
+ {
+  "id": "2026-12-26-1p2",
+  "date": "2026-12-26",
+  "slot": "1p2",
+  "publish_at": "2026-12-26 20:00",
+  "slot_label": "26.12 20:00",
+  "title": "Yıldırım Bayezid ve Niğbolu 2/2",
+  "series_id": "yildirim-nigbolu",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-26/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nİlk hücumu kazanan şövalyeler, savaşı aynı gün nasıl kaybetti?\n\n25 Eylül 1396'da Niğbolu önünde Fransız şövalyeleri, Macar Kralı Sigismund'un planına uymadan hücuma geçti. Öndeki hafif Osmanlı birliklerini dağıttılar, ama kazıkları aşıp tepeye yorgun vardılar. Yıldırım Bayezid'in dinç süvarileri ve müttefiki Sırp süvarileri savaşın sonucunu belirledi. Kayıp ve esir sayıları kaynaklarda farklı verilir.\n\n💬 Sen o yokuşta bekler miydin? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #Osmanlı #OsmanlıTarihi #Haçlılar #İslamTarihi #Tarih",
+  "music": {
+   "audio_id": "718752731950127",
+   "title": "Warrior – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "bendir",
+     "kudüm"
+    ],
+    "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+   },
+   "start": 88.1,
+   "embedded": true,
+   "sus": [
+    [
+     60.54,
+     64.66
+    ]
+   ]
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 88.62
+    }
+   ],
+   "amb": "ates.mp3",
+   "sahne": [
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 0.0,
+     "d": 7.66,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 7.66,
+     "d": 8.55,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 7.66,
+     "d": 8.55,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 16.21,
+     "d": 8.92,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 25.13,
+     "d": 7.33,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 32.46,
+     "d": 4.33,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 32.46,
+     "d": 4.33,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 50.94,
+     "d": 5.75,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "yay.mp3",
+     "t": 51.19,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 51.28,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 51.4,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 51.52,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 51.74,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 51.89,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 52.05,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 52.21,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 52.54,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 52.67,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 52.85,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 53.09,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 53.24,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 53.39,
+     "v": 0.22
+    },
+    {
+     "f": "yay.mp3",
+     "t": 53.48,
+     "v": 0.19
+    },
+    {
+     "f": "yay.mp3",
+     "t": 53.6,
+     "v": 0.16
+    },
+    {
+     "f": "yay.mp3",
+     "t": 53.72,
+     "v": 0.13
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 53.94,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 54.09,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 54.25,
+     "v": 0.2
+    },
+    {
+     "f": "ok_vizilti.mp3",
+     "t": 54.41,
+     "v": 0.2
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 54.74,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 54.87,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 55.05,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 55.29,
+     "v": 0.16
+    },
+    {
+     "f": "ok_saplanma.mp3",
+     "t": 55.44,
+     "v": 0.16
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 56.69,
+     "d": 7.91,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 56.69,
+     "d": 7.91,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 64.6,
+     "d": 8.74,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 64.6,
+     "d": 8.74,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 73.34,
+     "d": 6.32,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 79.66,
+     "d": 6.57,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 86.23,
+     "d": 8.44,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 94.7,
+   "lufs": -14.2,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-26",
+   "slot": "1p2",
+   "series_id": "yildirim-nigbolu",
+   "series_title": "Yıldırım Bayezid ve Niğbolu",
+   "part": 2,
+   "parts": 2,
+   "topic": "25 Eylül 1396, Niğbolu: sabırsız şövalyeler yokuşa hücum eder, dinç Osmanlı süvarisi onları yener ve Haçlı ordusu bir günde dağılır.",
+   "ana_soru": "Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı?",
+   "baglam": "Eylül 1396'da Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıyadır. Sigismund önce hafif piyadeyi göndermek ister. Şeref peşindeki Fransız şövalyeleri ise ilk hücumu kendileri yapmak ister.",
+   "beats": "1) Şövalyeler Sigismund'u dinlemez ve hücum eder; öndeki hafif Osmanlı birliklerini dağıtırlar. 2) Kazıklara takılınca attan inerler ve ağır zırhla yokuşu yaya tırmanırlar. 3) Tepeye yorgun varırlar; orada Bayezid'in dinç süvarileri onları yener. 4) Arkadan gelen Macar ordusunu Sırp süvarileri yandan vurur, ordu çözülür; Sigismund Tuna'dan gemiyle kaçar, Niğbolu ayakta kalır.",
+   "kesin_rivayet": "Kesin: savaşın 25 Eylül 1396'da yapılması, Fransız şövalyelerinin emre uymadan hücum etmesi, yokuş ve kazıklar, Sırp süvarisinin müdahalesi, Sigismund'un gemiyle kaçışı. Tartışmalı: kayıp ve esir sayıları, kazıkların tam yeri; bunlar verilmez.",
+   "quote": "",
+   "question": "Sabırsızlık bir orduyu nasıl yener?",
+   "baslangic_ani": "Savaş sabahı, şövalyelerin hücum için atlarına binmesi.",
+   "bitis_ani": "Sigismund'un gemisi Tuna'da uzaklaşır, Niğbolu'nun kapısı açılır; seri biter.",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "ŞÖVALYELERİN HATASI",
+   "summary": "Ana soru: İlk hücumu kazanan şövalyeler savaşı neden aynı gün kaybetti? Yıldırım Bayezid, Sırp müttefikleriyle Doğan Bey'i kurtarmaya gelmiştir. Sigismund ağır süvarisini sona saklamak ister; Fransız şövalyeleri onu dinlemeden hücum eder, öndeki hafif birlikleri dağıtır, kazıklarda attan inip yokuşu yaya tırmanır. Tepeye yorgun varınca Bayezid'in sona sakladığı dinç süvarilere yenilirler. Sırp süvarileri yetişip arkadan gelen Sigismund'un ordusunu durdurur ve Haçlı ordusu çözülür; kral tekneyle Tuna'dan kaçar, Niğbolu'nun kapısı sultana açılır ve seri biter."
+  },
+  "video_asset": "2026-12-26-1p2.mp4",
+  "images_asset": "2026-12-26-1p2_gorseller.tar",
+  "tg_message_id": 360,
+  "oto_onay": "2026-12-24T16:23:17.992389+03:00"
  }
 ]

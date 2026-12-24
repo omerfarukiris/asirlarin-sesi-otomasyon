@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Avrupa'nın ünlü şövalyeleri ilk hücumu kazanıyor. Ama savaşı aynı gün kaybediyorlar. Neden?",
-   "image_prompt": "Year 1396, a powerful line of French armored knights on armored horses galloping up a grassy hillside, lances lowered, seen from behind and slightly to the side, closed steel helmets, faces not visible, plain blue banner, deep crimson sunrise sky, dust and golden light, dramatic low camera angle",
+   "image_prompt": "Close-up of a single polished medieval steel bascinet helmet lying on its side in trampled green grass, a torn plain deep blue cloth resting beside it, small dents and dust on the shining metal, gentle grassy hillside behind, drifting golden dust in the air, deep crimson sunrise sky with warm golden light glinting on the steel, low camera angle, quiet dramatic mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,11 +20,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s1.png",
+   "vurgu": [
+    "kaybediyorlar"
+   ],
+   "headline": "NİĞBOLU | İLK HÜCUM TUZAĞI",
+   "accent": "gold"
   },
   {
    "narration": "Tuna kıyısında, Niğbolu'da sabah oluyor. Yıldırım Bayezid, kuşatılan Doğan Bey'i kurtarmaya gelmiş. Sırp müttefikleri de yanında.",
-   "image_prompt": "Ottoman sultan of 1396 in a large white turban and deep red kaftan on a dark horse, standing on a green hilltop, seen from behind, face not visible, plain solid red banner beside him, far below a stone fortress on a cliff above the wide Danube river, crimson and gold sunrise, morning mist, wide epic view",
+   "image_prompt": "Ottoman sultan of 1396 in a large white turban and long deep red kaftan on a dark horse, standing on a green hilltop, seen from behind, looking away toward the valley, beside him a tall wooden pole with a long swallow-tailed silk banner in one even dark crimson color from edge to edge and a golden spear tip, far below a stone fortress on a cliff above the wide Danube river, crimson and gold sunrise, morning mist, wide epic view",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -35,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Niğbolu'da"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Karşısındaki Haçlıların başında Macar Kralı Sigismund var. Önce hafif birlikleri gönderip ağır süvarisini sona saklamak istiyor.",
@@ -55,12 +68,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Haçlıların"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Fransız şövalyeleri kızıyor. Onlara göre şeref, en önde gidenindir. Kralı dinlemeden hücum ediyorlar.",
-   "image_prompt": "Close view of a steel gauntlet gripping a long wooden lance beside the neck of an armored war horse, behind it a row of 14th century knights with closed helmets already riding forward, faces not visible, red morning light shining on polished steel, dust rising from the ground",
-   "motion": "handheld",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.45,
     0.5
@@ -70,11 +89,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "reuse": 3,
+   "image": "s3.png",
+   "vurgu": [
+    "şeref"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[excited] Öndeki hafif Osmanlı birliklerini dağıtıyorlar. Zafer yakın görünüyor.",
-   "image_prompt": "High wide view of a hillside battlefield in 1396, a wedge of heavy armored knights on horseback breaking through a thin line of light Ottoman horsemen in white turbans who scatter to both sides, all figures small and distant, faces not visible, long clouds of dust, crimson sky, golden dry grass",
+   "image_prompt": "A single European crusader knight in full steel plate armor and closed great helm, seen from behind, charging on a heavy armored warhorse with a long lowered lance down a dry golden grass hillside, far ahead tiny distant riders in white turbans gallop away to the left and right, leaving a wide empty gap, big clouds of dust, crimson sky, low warm sunlight, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.5,
@@ -85,11 +112,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Derken önlerine sivri kazıklar çıkıyor. Atlar geçemiyor, şövalyeler yere iniyor.",
-   "image_prompt": "Rows of sharpened wooden stakes planted in a grassy slope pointing toward the viewer, in the background armored knights stepping down from their halted horses, closed helmets, faces not visible, low camera angle close to the stakes, red dusty light, long shadows",
+   "image_prompt": "Close view of a dense row of sharpened wooden stakes planted in a grassy hillside, sharp tips rising diagonally across the frame, behind them one single medieval knight in plain steel armor and closed helmet standing on foot on the grass, facing the stakes, stopped in front of them, sword lowered in his hand, empty hillside behind him, red dusty evening light, long shadows, low camera angle, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -100,12 +132,20 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s6.png",
+   "vurgu": [
+    "sivri",
+    "kazıklar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Beklemeli mi, tırmanmalı mı? Yaşlı komutanlar beklemek istiyor. Çünkü Sigismund'un ordusu hâlâ geride.",
-   "image_prompt": "An old armored knight of 1396 with long grey hair standing on a hillside, seen from behind, face not visible, his helmet held under one arm, looking back down the slope toward a large distant army still far away near a wide river, hazy red and gold light, quiet tense mood",
-   "motion": "pull_out",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.45,
     0.45
@@ -115,7 +155,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 6,
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Gençler yine dinlemiyor. Ağır zırhlarıyla, ok yağmuru altında yokuşu yaya çıkıyorlar.",
@@ -130,11 +175,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "ok",
+    "yağmuru"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Tepeye yorgun varıyorlar. Kaçan bir ordu görmeyi bekliyorlar. [pause] Karşılarında Bayezid'in dinç süvarileri duruyor.",
-   "image_prompt": "View over the shoulders of a few exhausted armored knights reaching a hilltop, faces not visible, facing a vast silent line of Ottoman heavy cavalry of 1396 as dark silhouettes across the whole horizon, pointed helmets, tall spears, plain solid red banners, huge blood red sun behind them, epic scale",
+   "image_prompt": "Low close view of two tall plain dark crimson cloth banners on wooden poles, planted firmly upright in the grass on a hilltop crest, beside a neat row of upright wooden spears with polished steel tips catching the light, trampled grass and scattered hoof prints in the foreground, wide blood red evening sky, low drifting dust, single warm backlight, tense silent mood, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -145,11 +197,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s9.png",
+   "vurgu": [
+    "dinç",
+    "süvarileri"
+   ],
+   "headline": "TEPEDE | BAYEZID BEKLİYOR",
+   "accent": "red"
   },
   {
    "narration": "Sigismund'un istediğini Bayezid yapmış: En güçlü atlılarını sona saklamış. Yorgun şövalyeler kuşatılıyor, teslim oluyor.",
-   "image_prompt": "Close view of a knight's sword and dented steel helmet lying on trampled grass, behind them the legs of many horses forming a circle, an armored knight kneeling in the distance seen from behind, face not visible, drifting dust, deep red evening light",
+   "image_prompt": "A single long wooden lance with a plain torn crimson cloth pennant lying across trampled dry grass, a simple round wooden shield resting flat beside it, wide empty plain and low hills in the background, soft drifting dust, deep red evening sky with a low glowing sun, quiet mood of surrender after battle, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.45,
@@ -161,11 +221,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s10.png",
+   "vurgu": [
+    "kuşatılıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Arkadan Sigismund geliyor. Sırp süvarileri yetişip onu durduruyor. Haçlı ordusu çözülüyor.",
-   "image_prompt": "Elevated wide view of a river plain in 1396, a column of Serbian armored cavalry charging into a large crusader army, the crowded formation breaking apart, one plain red and white striped banner leaning, all figures distant, faces not visible, wide river behind, dark red clouds and dust",
+   "image_prompt": "Side view of a wide open grassy river plain in autumn 1396, a tight wedge of distant armored horsemen with long lances and small dark crimson pennons galloping fast from the left, on the right small scattered foot soldiers in plain steel helmets and pale grey tunics running away in disorder, fallen shields and broken spears on the trampled grass between them, thick dust, broad empty river and low bare hills behind, dark red evening clouds, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.6,
@@ -176,7 +243,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s11.png",
+   "vurgu": [
+    "çözülüyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kral, tekneyle Tuna'dan kaçıyor. Doğan Bey'in günlerdir kapalı tuttuğu kapı, sultanına açılıyor.",
@@ -191,13 +265,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "kapı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "En önde olmak isteyen şövalyeler, ilk yenilenler oluyor. [calm] Sen o yokuşta bekler miydin? Yorumlara yaz.",
-   "reuse": 10,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "The quiet grassy hillside of Nicopolis in 1396 after the battle, seen from the foot of the slope looking up, a single long wooden lance standing upright in the ground in the foreground with a steel French knight's helmet resting beside it, a winding trail of hoofprints and footprints climbing toward the empty ridge, a few sharpened wooden stakes in the distance, soft crimson and gold evening light, thin drifting dust, calm thoughtful mood",
+   "motion": "push_in",
    "focus": [
     0.45,
     0.65
@@ -207,7 +286,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [],
+   "headline": "EN ÖNDEKİLER | İLK YENİLENLER",
+   "accent": "gold"
   }
  ],
  "caption": "İlk hücumu kazanan şövalyeler, savaşı aynı gün nasıl kaybetti?\n\n25 Eylül 1396'da Niğbolu önünde Fransız şövalyeleri, Macar Kralı Sigismund'un planına uymadan hücuma geçti. Öndeki hafif Osmanlı birliklerini dağıttılar, ama kazıkları aşıp tepeye yorgun vardılar. Yıldırım Bayezid'in dinç süvarileri ve müttefiki Sırp süvarileri savaşın sonucunu belirledi. Kayıp ve esir sayıları kaynaklarda farklı verilir.\n\n💬 Sen o yokuşta bekler miydin? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #Osmanlı #OsmanlıTarihi #Haçlılar #İslamTarihi #Tarih",
