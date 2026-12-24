@@ -1749,3 +1749,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 00:16:28 bekçi devretti: 2026-12-24 19:00
 2026-12-24 00:18:44 bekçi başladı: 2026-12-24 19:00
 2026-12-24 05:28:53 bekçi devretti: 2026-12-24 19:00
+2026-12-24 10:09:55 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
