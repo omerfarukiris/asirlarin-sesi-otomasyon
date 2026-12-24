@@ -729,5 +729,21 @@
   "music_id": "u-saad-bagdade",
   "music_start": 18.0,
   "media_id": "18359652265281839"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "1p2",
+  "series_id": "dorduncu-murad-bagdat",
+  "part": 2,
+  "title": "MÜHÜR YERE DÜŞMEDİ",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "duygusal_an",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-feat-sufism-home",
+  "music_start": 0.0,
+  "media_id": "17961423294029901"
  }
 ]
