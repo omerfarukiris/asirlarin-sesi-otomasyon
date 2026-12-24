@@ -713,5 +713,21 @@
   "music_id": "540038253374475",
   "music_start": 0.0,
   "media_id": "18448789240181905"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "1",
+  "series_id": "dorduncu-murad-bagdat",
+  "part": 1,
+  "title": "SULTAN KENDİSİ GELDİ",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "sasirtici_rakam",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "destan",
+  "music_id": "u-saad-bagdade",
+  "music_start": 18.0,
+  "media_id": "18359652265281839"
  }
 ]
