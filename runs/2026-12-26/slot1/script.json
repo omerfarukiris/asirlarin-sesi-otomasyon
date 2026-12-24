@@ -1,33 +1,35 @@
 {
- "title": "NİĞBOLU TESLİM OLMADI",
+ "title": "KALEDEKİ DOĞAN BEY",
  "badge": "BÖLÜM 1/2",
  "hook_type": "tarih_yer",
  "structure": "kronolojik",
  "palette": "teal_gece",
  "mood": "destan",
+ "donus": "Gelen, sultanın ta kendisi.",
  "scenes": [
   {
-   "narration": "[calm] Binlerce zırhlı şövalye Tuna'yı geçiyor. Bin üç yüz doksan altı yazında Macar kralı Sigismund, Fransız şövalyelerle birlikte Osmanlı topraklarına giriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late medieval year 1396, wide low-angle view of the broad Danube river at dawn, many wooden boats and rafts carrying armored knights and horses across the water, closed steel helmets covering every face, lances catching pale golden light, simple Hungarian banners of horizontal red and white stripes, misty dark green hills on the far shore, deep teal water and blue-green sky",
+   "narration": "[calm] Koca bir ordu, tek bir kaleyi kuşatıyor. Yardım çok uzakta. Ama komutan Doğan Bey teslim olmuyor. Neden?",
+   "image_prompt": "Wide shot at blue dusk, year 1396: a strong medieval stone fortress on a high cliff above the wide Danube river, one warm torch glowing on its tallest tower, hundreds of small campfires and pale tents of a huge besieging army spread over the plain below. Deep teal night sky, amber fire light, low mist over the river, dramatic low camera angle",
    "motion": "push_in",
    "focus": [
     0.5,
-    0.5
+    0.35
    ],
    "fx": [
-    "mist"
+    "mist",
+    "embers"
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push forward over the wide river, boats drift slowly across the water, soft ripples, mist moving over the surface, banners waving lightly in the wind, no faces turning, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle camera push toward the fortress on the cliff, mist drifting over the river, campfires flickering in the plain, torch flame moving in the wind"
   },
   {
-   "narration": "Nehir boyundaki kaleler birer birer düşüyor. Sıra, sarp bir yamacın üstündeki Niğbolu'da. Kaleyi Doğan Bey ve askerleri koruyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century stone fortress with high walls and square towers on a steep rocky cliff above the wide Danube river, one small solid plain red cloth banner on the tallest tower, a few tiny guards in white turbans on the battlements seen from far away, teal evening sky, warm amber torchlight in the narrow windows, view from below the cliff",
-   "motion": "rise",
+   "narration": "Bu, Haçlı ordusu. Bin üç yüz doksan altı yazında Tuna'yı geçiyor. Başında Macar Kralı Sigismund var.",
+   "image_prompt": "Late 14th century crusader army crossing the wide Danube river on wooden boats and rafts at misty dawn, armored knights and horses seen from behind, faces not visible, one plain red and white striped Hungarian banner and one plain blue banner, teal water, pale golden light on steel helmets, elevated wide view",
+   "motion": "pan_right",
    "focus": [
-    0.5,
-    0.35
+    0.55,
+    0.5
    ],
    "fx": [
     "mist"
@@ -37,14 +39,15 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Yardım ise çok uzakta. Sultan Yıldırım Bayezid, ordusuyla İstanbul'u kuşatıyor. Doğan Bey o gelene kadar dayanabilecek mi?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, year 1396, Ottoman army camp of cream and dark red round tents on a grassy plain before the massive triple stone land walls of a medieval Byzantine city, a sultan in a long dark green kaftan and large white turban standing on a small hill, seen from behind, looking toward the walls, low Byzantine church domes and terracotta roofs in the hazy distance, teal dusk sky with soft golden horizon",
-   "motion": "pan_right",
+   "narration": "Osmanlı'yı Avrupa'dan atmak istiyorlar. Yoldaki kaleler birer birer düşüyor.",
+   "image_prompt": "A captured medieval stone castle on a river bank at dusk, its wooden gate standing open, thin smoke rising behind the towers, a long column of armored 14th century knights riding past on the road, seen from behind, faces not visible, teal shadows and orange glow on the horizon",
+   "motion": "pull_out",
    "focus": [
-    0.45,
-    0.5
+    0.5,
+    0.45
    ],
    "fx": [
+    "embers",
     "dust"
    ],
    "lights": [],
@@ -52,27 +55,47 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[tense] Haçlılar kaleyi dört yandan sarıyor. Ama Doğan Bey kapıları açmıyor. Çünkü bu kale düşerse ordunun önü açılacak.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, Ottoman commander in chainmail, long dark blue kaftan and white turban standing on the battlements of a stone fortress, seen from behind, one hand resting on the stone wall, below him a vast ring of striped blue and white crusader tents and campfires around the cliff, boats on the river, deep teal night, small amber fires, high angle over-the-shoulder view",
-   "motion": "push_in",
+   "narration": "Sıra Niğbolu'ya geliyor. Tuna'ya bakan bu kalede Doğan Bey ve askerleri var.",
+   "image_prompt": "View from behind an Ottoman commander of 1396 in a white turban and dark teal kaftan over chain mail, standing on a stone battlement, face not visible, a few soldiers with spears and round shields beside him, looking down at the wide Danube river and a vast enemy camp of pale tents, cool evening light with a warm torch on the wall",
+   "motion": "rise",
    "focus": [
-    0.5,
-    0.6
+    0.45,
+    0.45
    ],
    "fx": [
-    "embers"
+    "mist"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Şövalyeler merdivenlerle surlara tırmanıyor. Fakat duvarlar yüksek, yamaç dik. Surları yıkacak büyük silahları yok. Her hücum geri dönüyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century siege, European knights in steel plate armor and closed helmets seen from behind, climbing long wooden ladders against a very high stone fortress wall on a steep rocky slope, shields raised, small distant Ottoman defenders in white turbans with round shields on the battlements above, dust and smoke in the air, dramatic low angle looking up the wall, teal shadows and warm orange torchlight",
+   "narration": "Teslim olmasını istiyorlar. Doğan Bey kapıyı açmıyor. Çünkü Niğbolu düşerse, ordunun önü açılacak.",
+   "image_prompt": "Close view of a massive closed iron-studded wooden fortress gate from the inside, two Ottoman soldiers of the 14th century pushing a heavy wooden beam across it, seen from behind, faces not visible, torchlight on iron and stone, deep teal shadows",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Şövalyeler surlara yükleniyor. Ama surları yıkacak ağır silahları yok.",
+   "image_prompt": "Armored 14th century knights raising long wooden ladders against a tall thick stone fortress wall, seen from behind and below, faces not visible, defenders as small silhouettes on the battlements high above, stormy teal sky, orange torch light, strong upward camera angle",
    "motion": "handheld",
    "focus": [
     0.5,
-    0.4
+    0.35
    ],
    "fx": [
     "dust",
@@ -83,45 +106,45 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Bu yüzden kaleyi aç bırakmayı seçiyorlar. Günler geçiyor, ordugâhta sofralar kuruluyor. Sultanın yetişeceğine pek ihtimal vermiyorlar.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century crusader camp at night, long wooden table with bread, fruit and metal plates between striped blue and white tents, knights in long surcoats sitting around it, all seen from behind, helmets and swords left leaning against a tent, one solid plain blue French banner, dark fortress silhouette on the cliff in the background, teal night sky with stars, warm amber lantern light",
-   "motion": "pan_left",
+   "narration": "Bu yüzden kaleyi sarıp bekliyorlar. Doğan Bey de bekliyor: Sultanı gelecek.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
-    0.5,
-    0.6
+    0.45,
+    0.4
    ],
    "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.5,
-     0.55
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Oysa haber Bayezid'e çoktan ulaştı. Sultan, Niğbolu'yu yalnız bırakmıyor. İstanbul kuşatmasını bırakıp kuzeye dönüyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, year 1396, Ottoman sultan in a long dark green kaftan and large white turban riding a white horse at the head of a long column of cavalry, all seen from behind, solid plain red and solid plain white cloth banners, dust rising behind the horses, distant Byzantine stone city walls fading away at the side, wide green plain under a teal dawn sky with a golden horizon",
-   "motion": "drift",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "dust"
+    "mist"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Yol uzun ama ordu hızlı ilerliyor. Kale hâlâ teslim olmadı.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "O sultan, Yıldırım Bayezid. İstanbul'u kuşatıyor. Haber ona orada ulaşıyor.",
+   "image_prompt": "A dusty Ottoman messenger of 1396 kneeling and holding up a rolled letter before a sultan in a large white turban and deep red kaftan, both seen from behind, faces not visible, inside the open front of a grand tent, in the distance the long Byzantine land walls of Constantinople and a plain broad church dome, dusk light, teal and amber colors",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İstanbul mu, Niğbolu mu? Bayezid kuşatmayı bırakıyor. Ordusunu kuzeye çeviriyor.",
+   "image_prompt": "Ottoman sultan of 1396 on a dark horse leading a long column of cavalry away from the distant Byzantine walls of Constantinople, seen from behind, faces not visible, white turbans, plain solid red banners in the wind, dust rising from the road, cold teal dawn with a thin golden horizon, wide cinematic view",
+   "motion": "pan_left",
    "focus": [
     0.5,
     0.45
@@ -131,10 +154,26 @@
    ],
    "lights": [],
    "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Dağları aşıp Tuna'ya koşuyor. Haçlılar onu bu kadar çabuk beklemiyor.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
    "veo_prompt": "",
    "kod": {
     "tur": "harita",
-    "baslik": "BAYEZİD'İN YÜRÜYÜŞÜ",
+    "baslik": "NİĞBOLU'YA YÜRÜYÜŞ",
     "alt": "1396",
     "noktalar": [
      {
@@ -150,6 +189,12 @@
       "lat": 41.68
      },
      {
+      "ad": "Tırnova",
+      "yil": "",
+      "lon": 25.63,
+      "lat": 43.08
+     },
+     {
       "ad": "Niğbolu",
       "yil": "1396",
       "lon": 24.89,
@@ -159,12 +204,12 @@
    }
   },
   {
-   "narration": "Ve sonunda, karşı tepelerde sancaklar beliriyor. [pause] Osmanlı sancakları. Doğan Bey dayandı, sultan yetişti.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, long line of Ottoman cavalry appearing on the ridge of rolling green hills, distant dark silhouettes of riders in turbans against a glowing low golden sun, many solid plain red and solid plain white cloth banners waving in the wind, teal mist filling the valley below, stone fortress wall edge in the near foreground, epic wide view",
-   "motion": "pull_out",
+   "narration": "Bir gece, surların dibine tek bir atlı yaklaşıyor. Karanlığa sesleniyor: [firm] “Bre Doğan!”",
+   "image_prompt": "A lone rider in a dark cloak and white turban on a black horse at the foot of a towering stone fortress wall at night, seen from behind, face not visible, looking up toward one small torch burning on the battlement, moonlight, deep teal darkness, light mist on the ground, low camera angle",
+   "motion": "rise",
    "focus": [
     0.5,
-    0.4
+    0.6
    ],
    "fx": [
     "mist"
@@ -174,46 +219,61 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Haçlı ordugâhında tartışma çıkıyor. Kral temkinli davranmak istiyor, Fransız şövalyeler en önde saldırmak. [calm] Sence ilk hamleyi kim yapacak? Yorumlara yaz. Devamı profilde.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, late 14th century, inside a large open crusader command tent, a king in a long red cloak with a simple gold crown and several knights in steel plate armor standing around a wooden table, all seen from behind, one knight pointing with a gauntlet toward distant hills lined with tiny solid red banners, swords and helmets on the table, teal morning light outside, warm lantern glow inside",
+   "narration": "Doğan Bey bu sesi tanıyor. [pause] Gelen, sultanın ta kendisi.",
+   "image_prompt": "Close view from behind an Ottoman commander leaning over a stone battlement at night, face not visible, one hand gripping the stone edge and the other holding a burning torch, far below in the moonlight a small lone rider on a black horse, steep downward camera angle, teal night and warm amber torch glow",
    "motion": "push_in",
    "focus": [
     0.55,
-    0.4
+    0.65
    ],
    "fx": [
-    "dust"
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ve bir sabah, tepelerde Osmanlı sancakları beliriyor. Haçlı ordugâhı şaşkın. Doğan Bey boşuna beklememiş. Şimdi kim önce saldıracak? Sen olsan dayanır mıydın? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "Early morning, a long line of Ottoman cavalry silhouettes with plain solid red banners along the crest of green hills, in the foreground a crusader camp of pale tents with armored 14th century knights standing and looking up at the hills, seen from behind, faces not visible, teal morning mist, first golden sunlight behind the hills, epic wide view",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   }
  ],
- "caption": "Kuşatılmış bir kale, uzaktaki bir sultan ve kapıları açmayan bir komutan.\n\n1396'da Macar kralı Sigismund'un önderliğindeki Haçlı ordusu Tuna boyunca ilerleyip Niğbolu'yu kuşattı. Kaleyi Doğan Bey savundu. İstanbul'u kuşatmakta olan Yıldırım Bayezid, kuşatmayı bırakıp ordusuyla Niğbolu'ya yetişti.\n\n💬 Sence ilk hamleyi kim yapacak? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #OsmanlıTarihi #DoğanBey #İslamTarihi #Tarih #AsırlarınSesi",
+ "caption": "Koca bir Haçlı ordusu, Niğbolu'da neden tek bir kaleyi alamadı?\n\n1396'da Macar Kralı Sigismund'un topladığı Haçlı ordusu Tuna'yı geçip Niğbolu Kalesi'ni kuşattı. Doğan Bey kaleyi teslim etmedi. Erken Osmanlı kaynaklarına göre Yıldırım Bayezid, İstanbul kuşatmasını bırakıp yardıma yetişti. Sultanın gece surların dibine gelip “Bre Doğan!” diye seslenmesi rivayetlerde geçer.\n\n💬 Sen olsan dayanır mıydın? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #DoğanBey #Osmanlı #OsmanlıTarihi #İslamTarihi #Tarih",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\", \"Niğbolu\" ve \"Bayezid I\" maddeleri",
-  "Neşrî, Kitâb-ı Cihannümâ",
-  "Johannes Schiltberger, Seyahatname (Niğbolu Savaşı'na katılan tanık)",
-  "David Nicolle, Nicopolis 1396"
+  "TDV İslâm Ansiklopedisi, \"Niğbolu Savaşı\" ve \"Bayezid I\" maddeleri (arama özetinden kontrol edildi, tam metin açılamadı): kuşatma 10 Eylül, Bayezid'in gelişi 24 Eylül, savaş 25 Eylül 1396; İstanbul kuşatmasını bırakıp gelmesi erken Osmanlı kaynaklarına dayanır",
+  "Wikipedia, \"Battle of Nicopolis\": Haçlıların kuşatma makinesi getirmemesi, merdivenler, Doğan Bey'in yardımı beklemesi, Edirne–Şıpka–Tırnova yolu, Haçlıların hazırlıksızlığı",
+  "“Bre Doğan” rivayeti: Osman Nuri Topbaş, Faziletler Medeniyeti 1 (islamveihsan.com); birincil kronik kaynağı doğrulanamadı, caption'da rivayet olarak belirtildi"
  ],
- "summary": "Ana soru: Kuşatılan kalede Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar kralı Sigismund ve Fransız şövalyeler Tuna'yı geçip Niğbolu'yu kuşatır; Doğan Bey ordunun önü açılmasın diye kapıları açmaz, hücumlar geri döner ve Haçlılar kaleyi aç bırakmayı seçer. Haberi alan Bayezid İstanbul kuşatmasını bırakıp yetişir, sancakları tepelerde görünür. Haçlı ordugâhında kral temkinli davranmak, Fransız şövalyeler ise en önde saldırmak ister; ilk hamleyi kimin yapacağı açık kalır.",
+ "summary": "Ana soru: Kuşatılan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar Kralı Sigismund'un Haçlı ordusu Tuna'yı geçip Niğbolu'yu kuşatır. Doğan Bey ve askerleri, kale düşerse ordunun önü açılacağı için kapıyı açmaz ve sultanı bekler. Ağır silahı olmayan Haçlılar kaleyi sarıp bekler. Bayezid İstanbul kuşatmasını bırakıp yetişir, gece surların dibinden Doğan Bey'e “Bre Doğan!” diye seslenir. Bir sabah Osmanlı sancakları tepelerde görünür, Haçlı ordugâhı şaşırır; kimin önce saldıracağı açık kalır.",
  "_factcheck": {
   "changes": [
-   "Sahne 1: Kopuk duran 'Bin üç yüz doksan altı yazı.' cümlesi sonraki cümleye bağlandı (geçiş kuralı 1b).",
-   "Sahne 2: 'küçük bir birlik' ifadesi 'askerleri' yapıldı; birliğin sayısı için kaynak bulunamadı.",
-   "Sahne 4: Haçlıların resmen teslim istediği bilgisi kaynaklarda bulunamadı, çıkarıldı; kuşatma ve Doğan Bey'in kapıları açmaması kaldı.",
-   "Sahne 9: 'bir sabah' ifadesi 'sonunda' yapıldı; Bayezid 24 Eylül'de Niğbolu yakınında ordugâh kurdu, varış saati kaynaklarda belirtilmiyor. Resim tarifindeki 'early morning' ve 'sunrise' ifadeleri de buna göre düzeltildi.",
-   "Kaynaklar: TDV'nin 'Niğbolu Savaşı' maddesi eklendi.",
-   "Not: TDV ve World History sayfaları doğrudan açılamadı (403); bu iki kaynak arama sonucundaki alıntılardan kontrol edildi. Merdiven ayrıntısı yalnız Wikipedia'daki Boucicaut anlatımına dayanıyor."
+   "Sahne 1: 'küçük bir kaleyi' → 'tek bir kaleyi' (kaynaklar Niğbolu'yu sağlam, iyi savunulan ve erzakı bol bir kale olarak anlatıyor); image_prompt'taki 'small' da 'strong' yapıldı.",
+   "Sahne 4: 'bir avuç asker' → 'askerleri' (garnizonun sayısı için kaynak bulunamadı).",
+   "Caption: 'küçük bir garnizonu aşamadı' → 'tek bir kaleyi alamadı'; Bayezid'in İstanbul kuşatmasını bırakıp gelmesinin erken Osmanlı kaynaklarına dayandığı eklendi. TDV bu anlatımın zamanlamasını tartışmalı buluyor.",
+   "Summary: 'bir avuç asker' → 'askerleri'.",
+   "Sources: kontrol edilen kaynaklar ve 'Bre Doğan' sözünün kaynak durumu yazıldı. Sözün birincil kroniği doğrulanamadı; yaygın rivayet olduğu için hikâyede kaldı, rivayet notu caption'da duruyor.",
+   "Harita: dört noktanın koordinatları ve sırası uygun bulundu, değişiklik yapılmadı (Edirne ve Tırnova güzergâhı Vikipedi'de geçiyor)."
   ],
   "sources": [
    "https://islamansiklopedisi.org.tr/nigbolu-savasi",
-   "https://kureansiklopedi.com/tr/detay/nigbolu-savasi",
+   "https://islamansiklopedisi.org.tr/bayezid-i",
    "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
-   "https://www.worldhistory.org/trans/tr/1-17534/nigbolu-muharebesi"
+   "https://www.osmanlitarihi.net/kurulus-donemi/onemli-olaylar/nigbolu-savasi",
+   "https://www.islamveihsan.com/nigboluya-dusen-yildirim.md"
   ]
  },
  "_plan_key": "yildirim-nigbolu-1",
- "_kural": "2026-12-09-tempo",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }

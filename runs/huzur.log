@@ -1750,3 +1750,13 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 00:18:44 bekçi başladı: 2026-12-24 19:00
 2026-12-24 05:28:53 bekçi devretti: 2026-12-24 19:00
 2026-12-24 10:09:55 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-24 10:10:11 facebook 2026-12-20-1 -> 1064610853323215
+2026-12-24 10:12:12 flow edit: Uzunluk: anlatım yaklaşık 190 kelimeydi, sınır 170. Yan ayrıntılar (Fransız şövalyeleri, 'günler geçiyor') kısaltıldı, beats halkalarının hepsi duruyor.; Çelişki: 1. sahnede Doğan Bey 'yapayalnız', 4. sahnede yanında garnizon vardı. Açılış 'Yardım çok uzakta', 4. sahne 'bir avuç asker' oldu.; Tanıtı
+2026-12-24 10:13:55 bank: voiced 2026-12-26 slot1 (Yıldırım Bayezid ve Niğbolu 1/2)
+2026-12-24 10:15:51 flow edit: Uzunluk: anlatım yaklaşık 174 kelimeydi, tek bölüm sınırını aşıyordu; hiçbir halka atılmadan yaklaşık 160 kelimeye indirildi.; Tanıtım eksik: Sırp süvarileri ancak savaşın sonunda, birdenbire ortaya çıkıyordu; 2. sahnede Bayezid'in müttefiki olarak önceden tanıtıldı.; Zincir: önceki bölümün kahraman
+2026-12-24 10:17:49 bank: voiced 2026-12-26 slot1p2 (Yıldırım Bayezid ve Niğbolu 2/2)
+2026-12-24 10:17:50 eski uzun senaryo yeniden yazılıyor: halid-yermuk-1
+2026-12-24 10:19:37 flow edit: Kopuk giriş: 'Altı yüz otuz altı yılı, Suriye.' tek başına duruyordu ve bırakan ordunun kim olduğu söylenmiyordu; 'Bu, Müslümanların ordusu.' cümlesiyle ilk soruya bağlandı.; Fazla yer adı: Suriye, Şam, Humus ve Yermük birlikte geçiyordu. Şam çıkarıldı; Humus ilk kez gerektiği yerde 'Humus şehrinin 
+2026-12-24 10:21:09 bank: voiced 2026-12-27 slot1 (Halid bin Velid ve Yermük 1/2)
+2026-12-24 10:22:54 flow edit: Açılışta yolu kimin açtığı belli değildi; çelişkinin asıl unsuru olan 'sayıca az ordu' ilk cümleye alındı.; 2. sahnede 'iki ordu' deniyor ama kimler olduğu söylenmiyordu; Müslümanlar ve Bizans adlandırıldı, kuru tarih cümlesi yer bilgisine bağlandı.; 4. sahnede atlıların neden beklediği söylenmiyord
+2026-12-24 10:24:32 bank: voiced 2026-12-27 slot1p2 (Halid bin Velid ve Yermük 2/2)
