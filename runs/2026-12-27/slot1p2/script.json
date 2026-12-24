@@ -12,7 +12,7 @@
  "scenes": [
   {
    "narration": "[tense] Sayıca az bir ordu, düşman atlılarına yol açıyor. Ve savaşı böyle kazanıyor. Nasıl?",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. High angle view of a 7th century battlefield on a dry Syrian plateau: two dense lines of Arab foot soldiers with round leather shields and spears, seen from behind, faces not visible, parting to leave a wide open corridor between them. Through the corridor, distant armored horsemen gallop away toward the horizon in a cloud of dust. Deep crimson and burnt orange sky, long shadows, golden dust, strong single focal point on the open corridor. No banners, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. High angle view of a 7th century battlefield on a dry Syrian plateau: two dense lines of Arab foot soldiers in white turbans and long earth-brown robes, round leather shields and spears, seen from behind, parting to leave a wide open corridor between them. Through the corridor, distant Byzantine horsemen in iron helmets and scale armor gallop away toward the horizon in a cloud of dust. Deep crimson and burnt orange sky, long shadows, strong single focal point on the open corridor.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -28,7 +28,7 @@
   },
   {
    "narration": "[calm] Suriye'de, Yermük vadisinin kenarındayız. Altı yüz otuz altının ağustosunda, Müslümanlarla Bizans karşı karşıya.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Very wide view of a dry high plateau in southern Syria at dawn in August, cut by a deep steep-sided rocky ravine with a thin river far below. Two distant armies face each other as tiny long lines on the flat yellow grassland above the ravine, rows of simple tents behind them. Warm red and amber dawn light, haze over the valley, dark basalt rocks in the foreground. No modern objects, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Very wide view of a dry high plateau in southern Syria at dawn in August, cut by a deep steep-sided rocky ravine with a thin river far below. Two distant 7th century armies face each other as tiny long lines on the flat yellow grassland above the ravine, rows of simple plain cloth tents behind them. Warm red and amber dawn light, haze over the valley, dark basalt rocks in the foreground, untouched ancient landscape.",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -43,7 +43,7 @@
   },
   {
    "narration": "Savaş günlerdir sürüyor. Bizans ordusu çok daha kalabalık. Ama iki taraf da yorgun.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A vast 7th century Byzantine army standing in deep ranks on a dusty plain, seen from behind and from a distance, faces not visible: iron helmets, large oval shields painted plain dark red, a forest of tall spears fading into the haze. In the foreground a dented shield and a broken spear rest on dry yellow grass. Crimson morning sky, orange dust, heavy tired atmosphere. No symbols on the shields, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A vast 7th century Byzantine army standing in deep ranks on a dusty plain, seen from behind and from a distance: iron helmets, scale armor, large oval shields painted in one plain solid dark red color, a forest of tall spears fading into the haze. In the foreground a dented plain dark red oval shield and a broken spear rest on dry yellow grass. Crimson morning sky, orange dust, heavy tired atmosphere.",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -58,7 +58,7 @@
   },
   {
    "narration": "Müslümanların arkasında seçme atlılar bekliyor. Başlarında usta komutan Halid bin Velid var. Doğru anı kolluyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A dignified 7th century Arab commander on a dark brown horse, seen fully from behind, face not visible, wearing a plain white turban, a long earth-brown cloak and a sheathed straight sword. In front of him rows of waiting horsemen with lances, also seen from behind, faces not visible. One plain solid black banner without any writing or symbol. Low red sun, amber rim light on the cloak, quiet tension before action.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A dignified 7th century Arab commander on a dark brown horse, seen fully from behind, head turned away toward the horizon, wearing a plain white turban, a long earth-brown cloak and a sheathed straight sword. In front of him rows of waiting horsemen with lances, white turbans and brown cloaks, also seen from behind. One plain solid black cloth banner on a tall spear. Low red sun, amber rim light on the cloak, quiet tension before action.",
    "motion": "rise",
    "focus": [
     0.5,
@@ -73,8 +73,8 @@
   },
   {
    "narration": "Bizans'ın gücü, bir arada durmasında. Atlılar yaya askeri, yani piyadeyi koruyor. Piyade de onlara dayanak oluyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Side view of a 7th century Byzantine battle formation: armored horsemen in scale armor with long lances standing right next to a tight wall of foot soldiers with overlapping large oval plain dark red shields. All figures turned away or in shadow under their helmets, faces not visible. Dusty orange light, deep red shadows, strong feeling of a solid united wall. No symbols, no text.",
-   "motion": "pan_left",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.55,
     0.5
@@ -84,7 +84,8 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4
   },
   {
    "narration": "Halid bu ikisini ayırmak istiyor. Son gün, beklettiği atlıları ileri sürüyor.",
@@ -104,7 +105,7 @@
   },
   {
    "narration": "Süvari, Bizans atlılarıyla piyadesinin tam arasına giriyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Bird's-eye view of a battlefield: a narrow wedge of fast light horsemen in earth-brown and white cloaks cutting between two large masses, armored cavalry on the left and a dense block of infantry with plain dark red shields on the right. A widening gap of empty dusty ground opens behind the wedge. Tiny figures, faces not visible. Crimson and ochre colors, long shadows, clear readable shapes. No text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Bird's-eye view of a 7th century battlefield: a narrow wedge of fast light Arab horsemen in white turbans and earth-brown cloaks cutting between two large Byzantine masses, armored cavalry in iron helmets on the left and a dense block of infantry with plain solid dark red oval shields on the right. A widening gap of empty dusty ground opens behind the wedge. Tiny figures seen from high above, crimson and ochre colors, long shadows, clear readable shapes.",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -119,7 +120,7 @@
   },
   {
    "narration": "Bizans atlıları piyadeden kopuyor. Sıkışıyor, bir çıkış arıyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A crowded group of 7th century Byzantine armored horsemen seen from behind, faces not visible, their horses turning in different directions in thick orange dust, lances tilted at different angles, no open space around them. Dark red shadows, a pale strip of light far away between the riders. Tense confined mood, no blood, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A crowded group of 7th century Byzantine horsemen in iron helmets and scale armor, seen from behind, their horses turning in different directions in thick orange dust, lances tilted at different angles, riders packed tightly shoulder to shoulder across the whole frame. Dark red shadows, a pale strip of light far away between the riders. Tense, confined, breathless mood.",
    "motion": "drift",
    "focus": [
     0.5,
@@ -134,9 +135,8 @@
   },
   {
    "narration": "Yollarını kesmek mi, onları bırakmak mı?",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Close view from behind the shoulder of a 7th century Arab foot soldier in a white turban and earth-brown robe, his hand gripping a spear shaft, a round leather shield on his arm, his face turned away. Beyond the shield edge, blurred silhouettes of Byzantine armored horsemen in iron helmets wait restlessly in orange dust. Deep red sky, amber rim light on the hand and the shield, frozen moment of decision.",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.35
@@ -150,7 +150,7 @@
   },
   {
    "narration": "Müslümanlar saflarını açıyor. Atlılar o boşluktan çıkıp uzaklaşıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Ground level view from behind a row of Arab foot soldiers, faces not visible, standing aside with lowered spears and round leather shields. Past them, armored horsemen ride away across the open plain, already small and fading into golden dust. Wide empty land ahead, low sun, warm amber light against deep red clouds. No text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Ground level view from behind a row of 7th century Arab foot soldiers in white turbans and earth-brown robes, standing aside with lowered spears and round leather shields. Past them, Byzantine horsemen in iron helmets and scale armor ride away across the open plain, already small and fading into golden dust. Wide empty land ahead, low sun, warm amber light against deep red clouds.",
    "motion": "pull_out",
    "focus": [
     0.55,
@@ -165,8 +165,8 @@
   },
   {
    "narration": "[pause] Piyade artık yalnız.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A block of 7th century Byzantine foot soldiers seen from behind at a distance, faces not visible, standing close together with large oval plain dark red shields, wide empty dusty ground on both sides where their cavalry used to be. Huge heavy crimson sky above them, a few hoof prints in the foreground dust. Lonely, silent mood, no text.",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.55
@@ -176,11 +176,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10
   },
   {
    "narration": "[tense] Halid şimdi piyadeye yöneliyor. Önden ve yandan sıkıştırıyor. Bizanslılar adım adım geriliyor. Arkalarında ise vadinin dik kenarı var.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Dramatic view along the edge of a deep steep rocky ravine: on the flat ground above, a long line of foot soldiers with plain dark red oval shields steps backward toward the cliff edge, seen from behind, faces not visible. Beyond them a wall of dust with faint silhouettes of approaching horsemen. The deep shadowed valley with a thin river fills the lower half. Red and orange light, dark basalt cliffs, nobody falling, no blood, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Dramatic view along the edge of a deep steep rocky ravine: on the flat ground above, a long line of 7th century Byzantine foot soldiers in iron helmets with plain solid dark red oval shields steps backward toward the cliff edge, seen from behind, all standing firmly on the plateau. Beyond them a wall of dust with faint silhouettes of approaching horsemen in turbans and cloaks. The deep shadowed valley with a thin river fills the lower half. Red and orange light, dark basalt cliffs.",
    "motion": "rise",
    "focus": [
     0.5,
@@ -196,9 +197,8 @@
   },
   {
    "narration": "Gidecek yer kalmıyor. Koca ordu dağılıyor. Suriye'nin kaderi, bu vadinin kenarında değişiyor.",
-   "reuse": 12,
-   "image_prompt": "",
-   "motion": "close_right",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Bird's-eye view of a high Syrian plateau beside a deep winding rocky ravine: a large 7th century Byzantine army breaks apart into small scattered groups of tiny figures moving away in many directions across the dusty yellow ground, long shadows behind them. A few plain dark red oval shields and spears lie on the dry grass near the cliff edge. Crimson and ochre evening light, drifting dust, thin river shining far below, solemn epic mood.",
+   "motion": "push_in",
    "focus": [
     0.6,
     0.7
@@ -212,7 +212,7 @@
   },
   {
    "narration": "[calm] Toz yatışıyor. Az olan ordu, yolu atlılara açtı, piyadeye kapattı. Savaşı böyle kazandı. Sence sayı mı kazanır, zamanlama mı? Yorumlara yaz.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Quiet evening on a wide plateau above a deep river valley after a battle: a few calm horsemen in earth-brown cloaks and white turbans stand on a low ridge, seen from far behind as small silhouettes, faces not visible, one plain solid black banner without writing or symbol. Settling golden dust, soft red and gold sunset, a single plain shield lying on the grass in the foreground. Peaceful, epic, spacious sky, no bodies, no text.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Quiet evening on a wide plateau above a deep river valley: a few calm 7th century Arab horsemen in earth-brown cloaks and white turbans stand on a low ridge, seen from far behind as small silhouettes, one of them holding a plain solid black cloth banner on a tall spear. Settling golden dust, soft red and gold sunset, a single plain dark red oval shield lying on the clean grass in the foreground. Peaceful, epic, spacious sky.",
    "motion": "pull_out",
    "focus": [
     0.5,
