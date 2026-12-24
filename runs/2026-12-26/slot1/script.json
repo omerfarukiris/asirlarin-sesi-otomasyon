@@ -21,7 +21,13 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push toward the fortress on the cliff, mist drifting over the river, campfires flickering in the plain, torch flame moving in the wind"
+   "veo_prompt": "Slow gentle camera push toward the fortress on the cliff, mist drifting over the river, campfires flickering in the plain, torch flame moving in the wind",
+   "image": "s1.png",
+   "vurgu": [
+    "teslim olmuyor"
+   ],
+   "headline": "1396 | TESLİM OLMUYOR",
+   "accent": "gold"
   },
   {
    "narration": "Bu, Haçlı ordusu. Bin üç yüz doksan altı yazında Tuna'yı geçiyor. Başında Macar Kralı Sigismund var.",
@@ -36,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Haçlı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Osmanlı'yı Avrupa'dan atmak istiyorlar. Yoldaki kaleler birer birer düşüyor.",
@@ -52,7 +64,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "düşüyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sıra Niğbolu'ya geliyor. Tuna'ya bakan bu kalede Doğan Bey ve askerleri var.",
@@ -67,7 +85,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Niğbolu'ya"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Teslim olmasını istiyorlar. Doğan Bey kapıyı açmıyor. Çünkü Niğbolu düşerse, ordunun önü açılacak.",
@@ -87,7 +111,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [
+    "açmıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Şövalyeler surlara yükleniyor. Ama surları yıkacak ağır silahları yok.",
@@ -103,13 +133,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "surlara"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu yüzden kaleyi sarıp bekliyorlar. Doğan Bey de bekliyor: Sultanı gelecek.",
-   "reuse": 4,
    "image_prompt": "",
-   "motion": "close_in",
+   "motion": "close_right",
    "focus": [
     0.45,
     0.4
@@ -119,11 +154,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 6,
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O sultan, Yıldırım Bayezid. İstanbul'u kuşatıyor. Haber ona orada ulaşıyor.",
-   "image_prompt": "A dusty Ottoman messenger of 1396 kneeling and holding up a rolled letter before a sultan in a large white turban and deep red kaftan, both seen from behind, faces not visible, inside the open front of a grand tent, in the distance the long Byzantine land walls of Constantinople and a plain broad church dome, dusk light, teal and amber colors",
+   "image_prompt": "Close view over the shoulder of one standing sultan seen from behind, wearing a large round white turban and a deep red kaftan, upright and dignified, beside him a tall tent pole and a parted heavy crimson tent curtain, beyond it a wide dusty plain at dusk with one tiny distant rider galloping toward the tent, trailing a long plume of golden dust, teal sky, amber light, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.5,
@@ -139,7 +179,14 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s8.png",
+   "vurgu": [
+    "Yıldırım Bayezid"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "İstanbul mu, Niğbolu mu? Bayezid kuşatmayı bırakıyor. Ordusunu kuzeye çeviriyor.",
@@ -154,7 +201,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "bırakıyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Dağları aşıp Tuna'ya koşuyor. Haçlılar onu bu kadar çabuk beklemiyor.",
@@ -201,7 +254,11 @@
       "lat": 43.7
      }
     ]
-   }
+   },
+   "image": "s9.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bir gece, surların dibine tek bir atlı yaklaşıyor. Karanlığa sesleniyor: [firm] “Bre Doğan!”",
@@ -216,12 +273,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s11.png",
+   "vurgu": [
+    "Bre Doğan"
+   ],
+   "headline": "BİR GECE | “BRE DOĞAN!”",
+   "accent": "gold"
   },
   {
    "narration": "Doğan Bey bu sesi tanıyor. [pause] Gelen, sultanın ta kendisi.",
-   "image_prompt": "Close view from behind an Ottoman commander leaning over a stone battlement at night, face not visible, one hand gripping the stone edge and the other holding a burning torch, far below in the moonlight a small lone rider on a black horse, steep downward camera angle, teal night and warm amber torch glow",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.55,
     0.65
@@ -231,11 +294,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "reuse": 11,
+   "image": "s11.png",
+   "vurgu": [
+    "sultanın"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ve bir sabah, tepelerde Osmanlı sancakları beliriyor. Haçlı ordugâhı şaşkın. Doğan Bey boşuna beklememiş. Şimdi kim önce saldıracak? Sen olsan dayanır mıydın? Yorumlara yaz. Devamı profilde.",
-   "image_prompt": "Early morning, a long line of Ottoman cavalry silhouettes with plain solid red banners along the crest of green hills, in the foreground a crusader camp of pale tents with armored 14th century knights standing and looking up at the hills, seen from behind, faces not visible, teal morning mist, first golden sunlight behind the hills, epic wide view",
+   "image_prompt": "Early morning wide view of green rolling hills, along the distant crest a long row of tiny dark horsemen silhouettes carrying plain solid red banners, in the quiet valley below a cluster of pale cream canvas tents with thin smoke rising from a small campfire, teal mist drifting between the tents, soft golden glow spreading across the sky behind the hills, tense calm mood, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -246,7 +317,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s13.png",
+   "vurgu": [
+    "sancakları"
+   ],
+   "headline": "OSMANLI | SANCAKLARI",
+   "accent": "gold"
   }
  ],
  "caption": "Koca bir Haçlı ordusu, Niğbolu'da neden tek bir kaleyi alamadı?\n\n1396'da Macar Kralı Sigismund'un topladığı Haçlı ordusu Tuna'yı geçip Niğbolu Kalesi'ni kuşattı. Doğan Bey kaleyi teslim etmedi. Erken Osmanlı kaynaklarına göre Yıldırım Bayezid, İstanbul kuşatmasını bırakıp yardıma yetişti. Sultanın gece surların dibine gelip “Bre Doğan!” diye seslenmesi rivayetlerde geçer.\n\n💬 Sen olsan dayanır mıydın? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #DoğanBey #Osmanlı #OsmanlıTarihi #İslamTarihi #Tarih",

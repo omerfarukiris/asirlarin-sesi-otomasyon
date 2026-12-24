@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-26-1",
+ "date": "2026-12-26",
+ "slot": "1",
+ "publish_at": "2026-12-26 19:00",
+ "slot_label": "26.12 19:00",
+ "title": "Yıldırım Bayezid ve Niğbolu 1/2",
+ "series_id": "yildirim-nigbolu",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2026-12-26/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nKoca bir Haçlı ordusu, Niğbolu'da neden tek bir kaleyi alamadı?\n\n1396'da Macar Kralı Sigismund'un topladığı Haçlı ordusu Tuna'yı geçip Niğbolu Kalesi'ni kuşattı. Doğan Bey kaleyi teslim etmedi. Erken Osmanlı kaynaklarına göre Yıldırım Bayezid, İstanbul kuşatmasını bırakıp yardıma yetişti. Sultanın gece surların dibine gelip “Bre Doğan!” diye seslenmesi rivayetlerde geçer.\n\n💬 Sen olsan dayanır mıydın? Yorumlara yaz.\n\nSeri: Yıldırım Bayezid ve Niğbolu — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#YıldırımBayezid #Niğbolu #DoğanBey #Osmanlı #OsmanlıTarihi #İslamTarihi #Tarih",
+ "music": {
+  "audio_id": "718752731950127",
+  "title": "Warrior – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "kudüm"
+   ],
+   "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+  },
+  "start": 0.0,
+  "sus": [
+   [
+    68.94,
+    71.77
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 74.7
+   }
+  ],
+  "amb": null,
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 9.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 0.0,
+    "d": 9.41,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 9.41,
+    "d": 7.06,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 22.12,
+    "d": 4.9,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 27.02,
+    "d": 7.9,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 34.92,
+    "d": 4.48,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 34.92,
+    "d": 4.48,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 44.71,
+    "d": 6.09,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 50.8,
+    "d": 5.72,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 50.8,
+    "d": 5.72,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 50.8,
+    "d": 5.72,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 56.52,
+    "d": 4.31,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 60.83,
+    "d": 6.92,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 60.83,
+    "d": 6.92,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 71.71,
+    "d": 12.0,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 71.71,
+    "d": 12.0,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 71.71,
+    "d": 12.0,
+    "v": 0.1,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 88.1,
+  "lufs": -14.5,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-26",
+  "slot": "1",
+  "series_id": "yildirim-nigbolu",
+  "series_title": "Yıldırım Bayezid ve Niğbolu",
+  "part": 1,
+  "parts": 2,
+  "topic": "1396 yazı, Tuna kıyısı: Sigismund'un Haçlı ordusu Niğbolu'yu kuşatır, İstanbul önündeki Bayezid kuşatmayı bırakıp yetişir.",
+  "ana_soru": "Kalede tek başına kalan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti?",
+  "baglam": "1396'da Yıldırım Bayezid İstanbul'u kuşatmaktadır. Batıda Macar kralı Sigismund, Fransız şövalyeleriyle birlikte büyük bir Haçlı ordusu toplamıştır. Ordu Tuna'yı geçip Osmanlı topraklarına girer. Tuna kıyısındaki Niğbolu Kalesi'nde Doğan Bey ve küçük bir garnizon vardır.",
+  "beats": "1) Haçlı ordusu Tuna'yı geçer, yol üstündeki kaleleri alır ve Niğbolu önüne gelir. 2) Kuşatma başlar; Doğan Bey teslim çağrısını reddeder, kale günlerce dayanır. 3) Haber İstanbul önündeki Bayezid'e ulaşır; sultan kuşatmayı bırakır ve ordusuyla hızla kuzeye yürür. 4) Bir sabah Osmanlı sancakları Niğbolu'ya bakan tepelerde belirir; Haçlı ordugâhı şaşkındır.",
+  "kesin_rivayet": "Kesin: 1396'da Niğbolu kuşatması, Doğan Bey'in savunması, Bayezid'in İstanbul kuşatmasını bırakıp yetişmesi. Tartışmalı: ordu sayıları ve yürüyüşün kaç gün sürdüğü, bu yüzden verilmez. 'Gök düşse mızraklarımızla tutarız' sözü kullanılmaz.",
+  "quote": "",
+  "question": "Şövalyeler tepelerdeki sancakları görünce ne yapacak?",
+  "baslangic_ani": "Haçlı ordusunun Tuna'yı geçişi.",
+  "bitis_ani": "Osmanlı sancakları tepelerde görünür; Haçlı ordugâhında ne yapılacağı tartışılır. Açık soru: kim önce saldıracak?",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "kronolojik",
+  "palette": "teal_gece",
+  "mood": "destan",
+  "title": "KALEDEKİ DOĞAN BEY",
+  "summary": "Ana soru: Kuşatılan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar Kralı Sigismund'un Haçlı ordusu Tuna'yı geçip Niğbolu'yu kuşatır. Doğan Bey ve askerleri, kale düşerse ordunun önü açılacağı için kapıyı açmaz ve sultanı bekler. Ağır silahı olmayan Haçlılar kaleyi sarıp bekler. Bayezid İstanbul kuşatmasını bırakıp yetişir, gece surların dibinden Doğan Bey'e “Bre Doğan!” diye seslenir. Bir sabah Osmanlı sancakları tepelerde görünür, Haçlı ordugâhı şaşırır; kimin önce saldıracağı açık kalır."
+ },
+ "video_asset": "2026-12-26-1.mp4",
+ "images_asset": "2026-12-26-1_gorseller.tar",
+ "tg_message_id": 359,
+ "oto_onay": "2026-12-24T15:55:20.804819+03:00"
+}
