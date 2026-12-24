@@ -55,6 +55,17 @@
   "hata": null,
   "at": "2026-12-19T20:57:49.042955+03:00"
  },
+ "2026-12-12-2": {
+  "deneme": 1,
+  "yukleniyor_at": "2026-12-24T17:22:20.652718+03:00",
+  "guncel": "2026-12-24T17:22:20.652750+03:00"
+ },
+ "2026-12-11-1": {
+  "deneme": 3,
+  "yukleniyor_at": null,
+  "guncel": "2026-12-24T10:09:53.955948+03:00",
+  "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned n"
+ },
  "2026-12-21-1": {
   "deneme": 1,
   "yukleniyor_at": null,
