@@ -1933,3 +1933,6 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 21:21:55 facebook 2026-12-24-1p2 -> 1724205285726488
 2026-12-24 22:32:44 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
 2026-12-24 22:32:54 analytics: 44 videos
+2026-12-25 00:00:38 ig: container 18091962254557701: uploading 6 MB (720p tier 0)
+2026-12-25 00:01:15 ig: upload complete, Instagram is processing
+2026-12-25 00:01:15 ig prova: 2026-12-26-1p2 (95 sn) Instagram kabul etti
