@@ -149,39 +149,6 @@
   "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
   "muzik": "yt-pixabay-532238"
  },
- "2026-12-07-2": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "eski": true,
-  "guncel": "2026-12-09T22:06:30.552017+03:00",
-  "video_id": "aCZ0drC1V84",
-  "url": "https://youtube.com/shorts/aCZ0drC1V84",
-  "hata": null,
-  "yuklendi_at": "2026-12-10T02:52:47.032705+03:00"
- },
- "m:18122514764046980": {
-  "video_id": "qn91wdJf5lw",
-  "url": "https://youtube.com/shorts/qn91wdJf5lw",
-  "seri": "ukbe-okyanus",
-  "kuyruk_id": "2026-12-11-2",
-  "yuklendi_at": "2026-12-14T23:59:00+03:00",
-  "muzik": "yt-pixabay-397424",
-  "not_": "telifsiz yeniden yükleme",
-  "guncel": "2026-12-15T19:45:12.875257+03:00",
-  "deneme": 0
- },
- "m:18160031215478129": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "seri": "kanuni-zigetvar",
-  "kuyruk_id": "2026-12-10-2",
-  "guncel": "2026-12-19T18:57:39.899959+03:00",
-  "video_id": "jJZ7Z3MfW6c",
-  "url": "https://youtube.com/shorts/jJZ7Z3MfW6c",
-  "hata": null,
-  "yuklendi_at": "2026-12-19T18:57:39.899821+03:00",
-  "muzik": "yt-pixabay-532238"
- },
  "m:17919237120595542": {
   "deneme": 1,
   "yukleniyor_at": null,
