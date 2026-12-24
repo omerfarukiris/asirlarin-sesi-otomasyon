@@ -6844,7 +6844,12 @@
   },
   "media_id": "17961423294029901",
   "permalink": "https://www.instagram.com/reel/DhVhg8jJTOq/",
-  "published_at": "2026-12-24T20:00:11.010995+03:00"
+  "published_at": "2026-12-24T20:00:11.010995+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2026-12-24T21:03:18.347917+03:00"
+  }
  },
  {
   "id": "2026-12-25-1",
