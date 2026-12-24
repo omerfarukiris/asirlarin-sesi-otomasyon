@@ -6607,11 +6607,9 @@
   "tg_message_id": 350,
   "oto_onay": "2026-12-23T19:24:47.881650+03:00",
   "ig_prova": {
-   "at": "2026-12-23T21:13:26.412498+03:00",
+   "at": "2026-12-24T03:21:38.113711+03:00",
    "sure": 89.2,
-   "sonuc": "hata",
-   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
-   "uyarildi": true
+   "sonuc": "ok"
   }
  },
  {
