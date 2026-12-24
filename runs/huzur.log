@@ -1926,3 +1926,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 20:00:11 published 2026-12-24-1p2 -> https://www.instagram.com/reel/DhVhg8jJTOq/
 2026-12-24 20:00:14 bekçi bitti: 2026-12-24 19:00 (yayınlandı)
 2026-12-24 21:03:17 publish slot2: nothing approved
+2026-12-24 21:03:23 hikaye olmadı 2026-12-11-2: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-2.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot2', '--clobber']' returned non-zero exit status 1.
