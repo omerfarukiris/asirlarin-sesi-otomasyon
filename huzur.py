@@ -144,13 +144,26 @@ def pick_music(mood, exclude=(), era=""):
 
 
 # ------------------------------------------------------------------ production
+def anlatim_olcusu():
+    """The narration standard (first section of senarist.md) for the roles that edit the script."""
+    m = re.search(r"## ÖLÇÜ:.*?(?=\n## )", (ROOT / "prompts" / "senarist.md").read_text(), re.S)
+    return m.group(0) if m else ""
+
+
+def ses_hazir(run: Path, sp):
+    """A recorded voice counts only if it tells this plan slot's story under the current narration rules."""
+    s = load_json(run / "script.json", {})
+    return ((run / "voice.mp3").exists() and s.get("_kural") == SCRIPT_RULES
+            and s.get("_plan_key") == f"{sp['series_id']}-{sp['part']}")
+
+
 def edit_flow(script, sp, prev_summary):
     """Story editor pass: make the narration flow for a listener who knows nothing (no new facts)."""
     from agents.llm import run_role
     try:
         out = run_role("akis_editoru", json.dumps({"bolum_plani": sp, "onceki_bolum_ozeti": prev_summary,
                                                    "onceki_bolum_son_cumleler": prev_part_tail(sp),
-                                                   "senaryo": script}, ensure_ascii=False), timeout=900)
+                                                   "olcu": anlatim_olcusu(), "senaryo": script}, ensure_ascii=False), timeout=900)
         new = out.get("script") or {}
         same = len(new.get("scenes", [])) == len(script["scenes"]) and all(
             a.get("image_prompt") == b.get("image_prompt") and a.get("reuse") == b.get("reuse")
@@ -191,7 +204,7 @@ def series_music(sp):
                  and int(i.get("part", 0)) == int(sp["part"]) - 1 and (i.get("music") or {}).get("embedded")), None)
     if not prev:
         return None
-    m = dict(prev["music"])
+    m = {k: v for k, v in prev["music"].items() if k != "sus"}   # the silences belong to that part's narration
     lib = {x["audio_id"]: x for x in mix.library()}
     length = lib.get(m["audio_id"], {}).get("length") or 0
     nxt = float(m.get("start", 0)) + float((prev.get("checks") or {}).get("duration", 60))
@@ -518,7 +531,7 @@ def make_images(script, run: Path):
                 son_hata = str(e)
                 prompt += "\nSafe, respectful, no people's faces."
                 continue
-            cizildi = True
+            cizildi, son_hata = True, ""
             qa = run_role("gorsel_kontrol", json.dumps({"image_path": str(out), "scene": sc}, ensure_ascii=False),
                           tools=("Read",), timeout=300)
             if qa.get("ok"):
@@ -533,7 +546,7 @@ def make_images(script, run: Path):
             onceki = [k for k in range(i) if scenes[k].get("image") and (run / scenes[k]["image"]).exists()]
             # 23 Dec 2026: an empty quota burned both attempts of a whole series in minutes and it never aired.
             # Wait for the quota; only a video of today/tomorrow goes on with close-ups of what it already has.
-            if not cizildi and (not onceki or run.parent.name > (now().date() + dt.timedelta(days=1)).isoformat()):
+            if son_hata and (not onceki or run.parent.name > (now().date() + dt.timedelta(days=1)).isoformat()):
                 raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
             if not onceki:
                 raise RuntimeError(f"image {i + 1}: QA bütün denemeleri reddetti")
@@ -694,6 +707,98 @@ def fx_ekle(sc):
     return fx[:3]
 
 
+HAREKET_SINIR = {"dalga": 9, "ates": 8}   # biggest bend in pixels of a 768-wide picture
+KUTSAL_RESIM = re.compile(r"kaaba|ka'ba|mosque|masjid|quran|qur'an|column of (soft )?light|sacred|companion", re.I)
+
+
+def hareket_temizle(bolgeler):
+    """Only safe, small regions reach the renderer (24 Dec 2026): a wrong region would tear the picture."""
+    def nokta(p):
+        return (isinstance(p, (list, tuple)) and len(p) == 2 and all(isinstance(v, (int, float)) for v in p)
+                and all(-0.05 <= v <= 1.05 for v in p))
+    out = []
+    for b in bolgeler if isinstance(bolgeler, list) else []:
+        if not isinstance(b, dict):
+            continue
+        tip, yer = b.get("tip"), b.get("yer")
+        if tip == "parla":
+            out.append({"tip": "parla", "guc": 0.35})
+            continue
+        if not (isinstance(yer, list) and 3 <= len(yer) <= 12 and all(nokta(p) for p in yer)):
+            continue
+        en = max(p[0] for p in yer) - min(p[0] for p in yer)
+        boy = max(p[1] for p in yer) - min(p[1] for p in yer)
+        if tip == "dalga" and nokta(b.get("bag")) and en * boy <= 0.30:
+            out.append({"tip": tip, "yer": yer, "bag": b["bag"], "genlik": HAREKET_SINIR[tip], "sure": 2.0,
+                        "yol": [4, 3], "yon": [0.6, 0.6]})
+        elif tip == "ates" and en * boy <= 0.12:
+            out.append({"tip": tip, "yer": yer, "genlik": HAREKET_SINIR[tip], "hale": 50, "yumusak": 5})
+        elif tip == "akis" and en * boy <= 0.55:
+            h = b.get("hiz") if isinstance(b.get("hiz"), list) and len(b["hiz"]) == 2 else [6, 0]
+            try:
+                h = [max(-8.0, min(8.0, float(v))) for v in h]
+            except (TypeError, ValueError):
+                h = [6, 0]
+            out.append({"tip": tip, "yer": yer, "hiz": h, "sure": 6, "yumusak": 14})
+    return out[:3]
+
+
+def ic_hareket(script, run: Path):
+    """What moves inside each painting (cloth, flame, clouds), chosen by looking at it; kept in ic_hareket.json.
+    The style of the İbrahim Yınal video (owner, 24 Dec 2026). A failure leaves that picture still."""
+    from concurrent.futures import ThreadPoolExecutor
+    from agents.llm import run_role
+    yol = run / "ic_hareket.json"
+    kayit = load_json(yol, {})
+    tarif = {}
+    for sc in script["scenes"]:
+        if sc.get("image") and (sc["image"] not in tarif or sc.get("image_prompt")):
+            tarif[sc["image"]] = sc
+
+    def bak(ad):
+        sc, img = tarif[ad], run / ad
+        if not img.exists() or KUTSAL_RESIM.search(sc.get("image_prompt", "")):
+            return ad, None, []
+        im = f"{img.stat().st_size}"
+        if (kayit.get(ad) or {}).get("resim") == im:
+            return ad, im, kayit[ad]["bolgeler"]
+        try:
+            c = run_role("hareket", json.dumps({"image_path": str(img), "narration": sc.get("narration", "")},
+                                               ensure_ascii=False), tools=("Read",), timeout=240)
+            return ad, im, hareket_temizle(c.get("bolgeler"))
+        except Exception as e:  # noqa: BLE001
+            log(f"sahne içi hareket seçilemedi {ad}: {redact(str(e))[:150]}")
+            return ad, None, []
+    with ThreadPoolExecutor(3) as ex:
+        sonuc = list(ex.map(bak, tarif))
+    save_json(yol, {ad: {"resim": im, "bolgeler": b} for ad, im, b in sonuc if im})
+    log(f"sahne içi hareket: {sum(1 for _, _, b in sonuc if b)}/{len(sonuc)} resim")
+    return {ad: b for ad, _, b in sonuc if b}
+
+
+def cumle_bul(cumle, words):
+    """(start, end) of a sentence in the spoken words (voice time), or None."""
+    duz = lambda s: re.sub(r"\W", "", s.replace("I", "ı").replace("İ", "i").lower())  # noqa: E731
+    ara = [duz(w) for w in re.sub(r"\[[^\]]*\]", " ", cumle or "").split() if duz(w)]
+    hep = [duz(w["w"]) for w in words]
+    for i in range(len(hep) - len(ara) + 1 if ara else 0):
+        if hep[i:i + len(ara)] == ara:
+            return words[i]["s"], words[i + len(ara) - 1]["e"]
+    return None
+
+
+def donus_sus(script, sb, music):
+    """The music holds its breath around the turning sentence (script "donus"), as in the İbrahim Yınal video."""
+    if not music:
+        return music
+    music = {k: v for k, v in music.items() if k != "sus"}
+    yer = cumle_bul(script.get("donus"), sb["words"])
+    if yer and yer[1] - yer[0] <= 6:
+        off = sb.get("offset", 0.4)
+        music["sus"] = [[round(max(0, yer[0] + off - 0.7), 2), round(yer[1] + off, 2)]]
+    return music
+
+
 def build_storyboard(script, run: Path):
     from media import voice
     add_headlines(script, run)
@@ -719,7 +824,16 @@ def build_storyboard(script, run: Path):
     elif m and int(m.group(2)) > 1:
         end_note = "serinin tamamı profilde"
     sb = {"title": script["title"][:24], "badge": script.get("badge", ""), "audio": "voice.mp3", "end_note": end_note,
-          "offset": off, "tail": 1.6, "words": words, "scenes": scenes}
+          "offset": off, "tail": 1.6, "words": words, "scenes": scenes, "giris_hizli": True}
+    if script.get("_kural") == SCRIPT_RULES:   # İbrahim Yınal style (owner, 24 Dec 2026)
+        hareket = ic_hareket(script, run)
+        donus = cumle_bul(script.get("donus"), words)
+        for i, s in enumerate(scenes):
+            if s["image"] in hareket and not s.get("veo"):
+                s["canlandir"] = hareket[s["image"]]
+            # hard cut into action and into the turning sentence; soft change elsewhere
+            s["kes"] = i > 0 and (bool({"dust", "arrows"} & set(s["fx"]))
+                                  or bool(donus and s["start"] <= donus[0] + off < s["end"]))
     save_json(run / "storyboard.json", sb)
     return sb
 
@@ -743,7 +857,7 @@ def auto_checks(video: Path):
     return {"duration": round(dur, 1), "lufs": lufs, "problems": problems}
 
 
-SCRIPT_RULES = "2026-12-09-tempo"   # narration rules version: scripts written under older rules are rewritten
+SCRIPT_RULES = "2026-12-24-yinal"   # narration rules version: scripts written under older rules are rewritten
 
 
 UZUN_KELIME = 185   # episodes are 120–165 words (18 Dec 2026)
@@ -756,7 +870,8 @@ def get_script(sp, run: Path, force=False, uzun_kalsin=False):
     uzun = old and not uzun_kalsin and len(" ".join(sc.get("narration") or "" for sc in old.get("scenes", [])).split()) > UZUN_KELIME
     if uzun:   # written for the old single-video trial: Instagram would cut it in two, and part 1 told the whole story
         log(f"eski uzun senaryo yeniden yazılıyor: {key}")
-    if old and not force and not uzun and old.get("_plan_key") == key and old.get("_kural") == SCRIPT_RULES:
+    # uzun_kalsin = a finished video is only rendered again: its own script stays, whatever the rules are now
+    if old and not force and not uzun and old.get("_plan_key") == key and (uzun_kalsin or old.get("_kural") == SCRIPT_RULES):
         log("reusing existing script")
         return old
     series = load_json(SERIES, {})
@@ -787,6 +902,28 @@ def item_id_for(date: dt.date, slot: str) -> str:
     while any(i["id"] == iid and (i["date"], i["slot"]) != (date.isoformat(), slot) for i in q):
         iid += "b"
     return iid
+
+
+def gorsel_paketle(item_id, run: Path):
+    """Store the scene pictures and the script as one release asset; returns its name."""
+    import tarfile
+    tar = run / f"{item_id}_gorseller.tar"
+    with tarfile.open(tar, "w") as tf:
+        for f in (sorted(run.glob("s*.png")) + sorted(run.glob("s*_veo.mp4")) + sorted(run.glob("s*_kod.*"))
+                  + [run / "script.json"]):
+            tf.add(f, arcname=f.name)
+    asset_put(tar, tar.name)
+    return tar.name
+
+
+def gorsel_sakla(item_id, run: Path):
+    """A production stopped by an empty picture quota: its finished pictures survive the cloud runner."""
+    if not CLOUD or not list(run.glob("s*.png")):
+        return
+    try:
+        log(f"yarım kalan resimler saklandı: {gorsel_paketle(item_id, run)} ({len(list(run.glob('s*.png')))} dosya)")
+    except Exception as e:  # noqa: BLE001
+        log(f"yarım resimler saklanamadı {item_id}: {redact(str(e))[:200]}")
 
 
 def restore_images(item_id, run: Path):
@@ -851,7 +988,12 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
         tekrarlari_ac(script)   # free pictures: every scene gets its own (20 Dec 2026)
         cap_new_images(script, limit)
         save_json(run / "script.json", script)
-        make_images(script, run)
+        try:
+            make_images(script, run)
+        except ResimYok:   # keep what was drawn: the next try goes on from there (24 Dec 2026)
+            save_json(run / "script.json", script)
+            gorsel_sakla(item_id or item_id_for(date, slot), run)
+            raise
     if koru is True and tekrar_sayisi(script) >= eski_tekrar:
         raise RuntimeError("yeni resim çizilemedi, eski video duruyor")
     make_veo(script, run, part=sp["part"], slot=slot)
@@ -899,6 +1041,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
             sc.get("image_prompt", "") + " " + sc.get("narration", "") for sc in script["scenes"]))
     except Exception as e:  # noqa: BLE001  effects must never stop a video
         log(f"sfx failed: {e}")
+    music = donus_sus(script, sb, music)
     if music:
         mix.mix(voice_only, music, video, sfx=sfx_ev)
         music = dict(music, embedded=True)
@@ -933,14 +1076,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
         asset_put(instagram._ig_copy(video, 0), item["video_asset"])
         asset_put(instagram._ig_copy(voice_only, 0), f"{item['id']}_voice.mp4")
         try:  # keep the scene pictures too: a later narration fix can re-render without new images
-            import tarfile
-            tar = run / f"{item['id']}_gorseller.tar"
-            with tarfile.open(tar, "w") as tf:
-                for f in (sorted(run.glob("s*.png")) + sorted(run.glob("s*_veo.mp4")) + sorted(run.glob("s*_kod.*"))
-                          + [run / "script.json"]):
-                    tf.add(f, arcname=f.name)
-            asset_put(tar, tar.name)
-            item["images_asset"] = tar.name
+            item["images_asset"] = gorsel_paketle(item["id"], run)
         except Exception as e:  # noqa: BLE001
             log(f"görseller saklanamadı: {e}")
     q = [i for i in load_json(QUEUE, []) if i["id"] != item["id"]]
@@ -956,7 +1092,7 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
 # from its stored record, never re-made; a second preview only when the owner asked (redo / music).
 URETIM = DATA / "uretim.json"
 MAX_DENEME = 2
-KOTA_HAKKI = 3
+KOTA_HAKKI = 8   # each wait is 2 h or more and the finished pictures are kept, so this is not a loop
 KILIT_SAAT = 3
 
 
@@ -2553,6 +2689,7 @@ def apply_music(item, music):
     from media import mix
     from publish import instagram
     voice = voice_video(item)
+    music = _sus_tasi(item, music)
     run = voice.parent
     out = run / ("reel.mp4" if voice.name == "reel_voice.mp4" else "reel_ig0.mp4")
     mix.mix(voice, music, out, sfx=item.get("sfx"))
@@ -2721,7 +2858,10 @@ def voice_bank(limit=BANK_PER_DAY):
 
         def unvoiced(day):  # unplanned days: one series a day, ≈ 2 videos
             sl = planned_slots(day.isoformat())
-            return sum(1 for x in sl if not (RUNS / day.isoformat() / f"slot{x}" / "voice.mp3").exists()) if sl else 2
+            pl = {str(s["slot"]): s for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] == day.isoformat()}
+            hazir = {i["slot"] for i in load_json(QUEUE, []) if i["date"] == day.isoformat()}   # already a video
+            return sum(1 for x in sl if x not in hazir
+                       and not ses_hazir(RUNS / day.isoformat() / f"slot{x}", pl[x])) if sl else 2
         while done < limit and d <= today + dt.timedelta(days=75):
             plan = load_json(PLAN, {"slots": []})
             if not any(s["date"] == d.isoformat() for s in plan["slots"]):
@@ -2736,7 +2876,8 @@ def voice_bank(limit=BANK_PER_DAY):
                 if done >= limit:
                     break
                 run = RUNS / d.isoformat() / f"slot{slot}"
-                if (run / "voice.mp3").exists():
+                sp = slot_plan(d, slot)
+                if ses_hazir(run, sp) or any(i["date"] == d.isoformat() and i["slot"] == slot for i in load_json(QUEUE, [])):
                     continue
                 left, reset = voice.subscription()
                 if not reset:
@@ -2748,8 +2889,6 @@ def voice_bank(limit=BANK_PER_DAY):
                     log(f"bank: stop at {d} (left {left}, spare {spare})")
                     stop = True
                     break
-                sp = next(s for s in load_json(PLAN, {"slots": []})["slots"]
-                          if s["date"] == d.isoformat() and str(s["slot"]) == slot)
                 run.mkdir(parents=True, exist_ok=True)
                 script = get_script(sp, run)
                 record_voice(script, run)

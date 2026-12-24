@@ -340,6 +340,15 @@ def end_card(note=""):
     return np.asarray(im, np.float32)
 
 
+def alt_satir(ilk, ikisi):
+    """The two-line headline without its first line."""
+    dolu = np.where(ilk[..., 3].max(1) > 0)[0]
+    out = ikisi.copy()
+    if len(dolu):
+        out[:int(dolu.max()) + 1] = 0
+    return out
+
+
 def over(base, rgba, y, alpha=1.0):
     h = rgba.shape[0]
     a = rgba[..., 3:4] / 255 * alpha
@@ -579,6 +588,9 @@ def render(sb_path, out_path):
                 img = img2 if t >= t2 else img1
                 a = min(1, (t - hs) / 0.12) * min(1, (he - t) / 0.12)
                 pop = t2 if t >= t2 else hs
+                if img is img2 and t2 > hs and t - pop < 0.28:   # only the new line pops; the first stays (24 Dec 2026)
+                    fr = over(fr, img1, 200, a)
+                    img = alt_satir(img1, img2)
                 if sb.get("canli_baslik", True) and t - pop < 0.28:  # punchier pop: grows in from 135% with a small bounce
                     k = (t - pop) / 0.28
                     s = 1 + 0.35 * (1 - k) ** 2 - 0.06 * np.sin(np.pi * k)
@@ -595,7 +607,7 @@ def render(sb_path, out_path):
                     y = 200
                 fr = over(fr, img, y, a)
         if t > total - 2.0:
-            fr = over(fr, endc, 520, min(1, (t - (total - 2.0)) / 0.4))
+            fr = over(fr, endc, sb.get("kapanis_y", 520), min(1, (t - (total - 2.0)) / 0.4))
         for j, (s, e, starts, imgs) in enumerate(subs):
             son = e + 0.2
             if j + 1 < len(subs):   # gone before the next phrase starts to appear: two phrases never overlap

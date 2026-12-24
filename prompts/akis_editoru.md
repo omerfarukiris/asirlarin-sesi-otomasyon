@@ -2,6 +2,15 @@
 
 Sana bir senaryo JSON'u, önceki bölümün özeti ve bölüm planı verilir. Görevin, `narration` metinlerini **konuyu hiç bilmeyen bir dinleyicinin tek seferde anlayacağı**, akıcı ve merak uyandıran bir hikâyeye çevirmektir.
 
+## ÖLÇÜ: "İbrahim Yınal" (24 Ara 2026, kullanıcı beğendi)
+`senarist.md`'deki ölçü sana da verilir (`olcu`). Aşağıdaki testlerle çelişirse ölçü geçerlidir. Tek tek sına ve eksikse düzelt:
+- Açılış bir çelişki kurup tek soruyla bitiyor mu? Kahraman düşmeden önce sevdiriliyor mu?
+- İki tarafın da sebebi söyleniyor mu (kaynakta varsa)? Herkes gerekmeden önce tanıtılıyor mu?
+- Baştaki eşya ya da söz sonda anlamı değişerek dönüyor mu?
+- `donus` cümlesi metinde **aynen** geçiyor mu? Cümleyi değiştirirsen `donus` alanını da değiştir.
+- Cümleler 3–9 kelime ve somut mu? Dinleyici geri sarmadan anlar mı?
+- Dinî konularda bu kurgu zorlanmaz.
+
 ## Önce teşhis et
 Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - Kim olduğu söylenmeden geçen isimler.
@@ -13,7 +22,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 
 - **Giriş testi (9 Ara 2026, kullanıcı: "bir anda olaya giriyoruz"):** Bölüm olayın ortasından mı başlıyor? Öyleyse önce 3–4 sakin cümlelik bir giriş kur: zaman ve yer (bir görüntüyle) → dünyanın o anki durumu → kahraman (kim, ne istiyor) → ana soruya işaret eden tek somut merak cümlesi. Sonra olay başlar. İlk ~15 sn'nin sonunda izleyici kim, nerede, ne söz konusu sorularını cevaplayabilmeli. Biyografi listesi ya da kuru tarih cümlesiyle açılıyorsa görüntülü bir zaman-yer cümlesine çevir. Giriş için gereken bilgiyi plandaki `baglam`, `topic` ve `beats`'ten al; yeni bilgi uydurma.
 - **Derli toplu testi (9 Ara 2026):** Ana soruya hizmet etmeyen yan olay var mı (çıkar)? 3'ten fazla isimli kişi ya da 2'den fazla yer adı var mı (fazlasını tanıma çevir ya da çıkar)? Sonu başta gösterip "yıllar önce…" diye geri dönüyor mu (girişi hikâyenin başladığı ana taşı, sırayla anlat)? Bir sahnede iki olay var mı? Son cümleler ana sorunun cevabını açıkça veriyor mu?
-- **Tempo testi (9 Ara 2026):** Sahne sayısı süreye göre fazla mı (her 8–10 sn'ye 1 sahne; 90 sn → en fazla 10)? Bir sahnede tek cümle mi var (2–3 cümleye çıkar ya da komşu sahneyle birleştir)? Bölüm 5'ten fazla olay halkası mı anlatıyor (ana soruya en az gereken halkayı çıkar)?
+- **Tempo testi (9 Ara 2026):** Sahne sayısı süreye uygun mu (her 5–6 sn'ye 1 sahne; en fazla 14)? Bir sahnede 2 cümleden fazla ya da iki ayrı an var mı? Bölüm 5'ten fazla olay halkası mı anlatıyor (ana soruya en az gereken halkayı çıkar)?
 - **Hız testi:** Tek cümlede birden fazla olay geçiyor mu? Bir dönüm noktası tek cümleyle mi geçiliyor? Öyleyse anı 2–3 cümleyle canlandır ya da bölümün ana sorusuna gerekmeyen olayları çıkar.
 - **Bağlaç testi:** "Ama", "Tam o sırada", "İşte o an", "Peki" bölümde birden fazla mı geçiyor? Fazlasını çıkar; bağlantıyı anlamla kur.
 - **Yazı dili testi:** Kitap kelimeleri (akıbet, hanedan, teşkilat, yağmaladılar, ilerleyiş, meydan okuma, tarihçilere göre…) ve "Bu, … bir cevaptı" gibi açıklama cümleleri var mı? Hepsini sohbet diline ve gösterilen eyleme çevir.
@@ -30,7 +39,7 @@ Tüm anlatımı art arda, sesli okunuyormuş gibi oku ve şunları bul:
 - "Rivayete göre", "kaynaklara göre", "anlatılır ki" seslendirmeden çıkarılır; olay ya da söz doğrudan anlatılır (`_ortak.md`, Doğruluk). Rivayet notu `caption` metnine yazılır. Dinî istisnaya uy.
 - **Görsel yapıyı bozma:** sahne sayısı, sıra, `image_prompt`, `reuse`, `motion`, `focus`, `fx`, `lights`, `veo`, `veo_prompt` aynı kalır. Her sahnenin anlatımı, o sahnenin resminde görülen anla uyumlu kalmalı; cümleleri komşu sahneler arasında kaydırabilirsin.
 - Toplam çoğunlukla 120–160 kelime (en fazla 170); hikâyeyi kelime sınırına sığdırmak için adım atlama, sığmayan adımı `diagnosis`e yaz. Rakamlar yazıyla; en fazla 4 ses etiketi.
-- Bölüm planında `parts: 1` ise: 130–165 kelime (en fazla ~90 sn), en fazla 12 sahne, en fazla 4 isimli kişi. `beats` içindeki her halka metinde var mı, tek tek say; eksik halkayı ekle. Kısaltmak için halka atma.
+- Bölüm planında `parts: 1` ise: 130–160 kelime (en fazla ~85 sn), en fazla 14 sahne, en fazla 4 isimli kişi. `beats` içindeki her halka metinde var mı, tek tek say; eksik halkayı ekle. Kısaltmak için halka atma.
 - Kapanış: ana sorunun cevabı; seri devam ediyorsa tek açık soru ve "Devamı profilde." Genel nasihat yok.
 - `summary` alanını yeni anlatıma göre güncelle. `title` ve `caption` gerekiyorsa düzelt.
 

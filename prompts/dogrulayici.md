@@ -15,7 +15,7 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
    - Örtüsüz kadın.
 4. **Teknik kontrolleri yap.** Uymayanı düzelt:
    - Anlatım çoğunlukla 120–160 kelime (en fazla 170); en fazla 3 isimli kişi; sonu başta gösterip geri dönmüyor; bölümün ana sorusu cevaplanıyor; nerede/kim/ne oldu ve neden net.
-   - Tek bölümlük olayda (`badge` boş ya da "BÖLÜM 1/1") sınır 165 kelime, 12 sahne ve 4 isimli kişidir; bu yüzden reddetme ve kısaltma.
+   - Tek bölümlük olayda (`badge` boş ya da "BÖLÜM 1/1") sınır 165 kelime, 14 sahne ve 4 isimli kişidir; bu yüzden reddetme ve kısaltma.
    - İlk cümle en fazla 14 kelime, zamanı/yeri bir görüntüyle verir; bölüm olayın ortasından değil, 3–4 cümlelik sakin bir girişle (zaman-yer, durum, kahraman, merak) başlar; biyografi listesiyle açılmaz. Girişi bozma, kısaltma.
    - 2+ bölüm "Geçen bölümde" ile başlamıyor; bölüm sonraki bölümün olayını duyurmuyor; sonda genel nasihat cümlesi yok (varsa çıkar).
    - Tırnak içindeki her söz kaynaklarda (kronik, hadis, menâkıb) geçiyor; uydurma konuşma ya da iç düşünce varsa çıkar ya da eyleme çevir. Sözün kaynağını `sources` alanına yaz.
@@ -41,3 +41,9 @@ Sana bir senaryo JSON'u verilir. Görevlerin:
 ```
 
 Senaryo kurtarılamayacak durumdaysa (uydurma olay, yanlış konu) `"ok": false` ve `"reason"` döndür.
+
+## Ölçü: "İbrahim Yınal" (24 Ara 2026, kullanıcı beğendi)
+- Açılış çelişkili bir gerçek ve tek kelimelik soruyla ("Neden?") kurulabilir; sakin giriş şartı bu durumda aranmaz.
+- **İsteğin yönü:** bir şehir, taht ya da esir isteniyorsa kimin istediğini ve kimin elinde olduğunu kaynaktan doğrula. Ters yazılmışsa düzelt.
+- İki tarafa yazılan sebep kaynakta var mı? Yoksa çıkar.
+- `donus` alanını koru; o cümleyi değiştirirsen alanı da aynen değiştir.
