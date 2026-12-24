@@ -2065,6 +2065,17 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 19577,
     "ig_reels_video_view_total_time": 2780053
+   },
+   "72": {
+    "views": 193,
+    "reach": 141,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 19828,
+    "ig_reels_video_view_total_time": 2914813
    }
   },
   "18218332678365942": {
@@ -2110,6 +2121,17 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 16224,
     "ig_reels_video_view_total_time": 2320168
+   },
+   "72": {
+    "views": 159,
+    "reach": 133,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 16815,
+    "ig_reels_video_view_total_time": 2488725
    }
   },
   "18107366246537513": {
@@ -2234,6 +2256,17 @@
     "mood": "umut",
     "title": "KÂBE'NİN ÜSTÜNDEKİ SES",
     "summary": "Ana soru: Bir zamanlar işkence gördüğü şehre dönen Bilal o gün ne yaptı? Hicretin sekizinci yılında, bir Ramazan günü, on bin kişilik ordu Mekke'ye kılıçları kınında giriyor. Şehir neredeyse kan dökülmeden alınıyor ve rivayete göre 'Gidiniz, hepiniz serbestsiniz' denerek genel af ilan ediliyor. Kâbe'deki 360 put yıkılıyor. Peygamber Efendimiz'in isteğiyle Bilal Kâbe'nin damına çıkıp fetih ezanını okuyor. Seri, bir zamanlar 'Ehad' diye inlediği yerde Allah'ın birliğini ilan etmesiyle bitiyor. Bu bölüme sığmayanlar tek iplik kuralı yüzünden anlatılmadı: affın dışında tutulan birkaç kişi ve ezan sırasında Kureyşlilerin söyledikleri."
+   },
+   "24": {
+    "views": 1309,
+    "reach": 1105,
+    "likes": 42,
+    "comments": 2,
+    "shares": 3,
+    "saved": 4,
+    "total_interactions": 54,
+    "ig_reels_avg_watch_time": 23847,
+    "ig_reels_video_view_total_time": 27638821
    }
   },
   "18102908270426908": {
@@ -2268,6 +2301,17 @@
     "mood": "huzun",
     "title": "TAŞIN ALTINDAKİ SES",
     "summary": "Ana soru: Hiçbir gücü olmayan bir köle, ağır işkenceye nasıl dayandı ve nasıl özgür oldu? Ümeyye bin Halef, Müslüman olduğunu öğrendiği kölesi Bilal'i kızgın kuma yatırtıp göğsüne taş koyduruyor; Bilal imanıyla dayanıyor ve yalnızca “Ehad” diyor. Hz. Ebubekir, Ümeyye'yle konuşup bedelini vererek onu alıyor ve azat ediyor. Bölüm, özgür kalan Bilal'in sesinin Mekke'de yeniden yükselip yükselmeyeceği sorusuyla kapanıyor."
+   },
+   "24": {
+    "views": 30,
+    "reach": 18,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 20438,
+    "ig_reels_video_view_total_time": 490521
    }
   },
   "18508447618099107": {
@@ -2302,37 +2346,89 @@
     "mood": "huzur",
     "title": "İLK EZANIN SESİ",
     "summary": "Ana soru: Mekke'de işkence gören köle nasıl İslam'ın ilk müezzini oldu? Medine'de mescit hazırdır ama namaza çağıran bir işaret yoktur; herkes tahminle toplanır. Bilal de artık özgür olarak oradadır. Sahabe çan, boru ve ateş önerilerini konuşur, karar çıkmaz. Abdullah bin Zeyd rüyasında çan tutan bir adamdan ezanın sözlerini duyar. Peygamber Efendimiz (s.a.v.) 'Bu, inşallah hak bir rüyadır' der ve sesi daha gür olduğu için Bilal'e öğretilmesini ister. Bilal en yüksek damlardan birinde ilk ezanı okur ve İslam'ın ilk müezzini olur. Açık soru: bu ses Mekke'de de yükselecek mi? Hz. Ömer'in de aynı rüyayı görmesi tek iplik kuralı yüzünden anlatılmadı."
+   },
+   "24": {
+    "views": 67,
+    "reach": 51,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 9921,
+    "ig_reels_video_view_total_time": 575475
+   }
+  },
+  "18359652265281839": {
+   "title": "IV. Murad ve Bağdat 1/2",
+   "plan": {
+    "date": "2026-12-24",
+    "slot": "1",
+    "series_id": "dorduncu-murad-bagdat",
+    "series_title": "IV. Murad ve Bağdat",
+    "part": 1,
+    "parts": 2,
+    "topic": "Kasım 1638: IV. Murad, iki kuşatmanın alamadığı Bağdat'ın önüne orduyu bizzat getiriyor; haftalarca süren top atışıyla surlarda gedikler açılıyor",
+    "ana_soru": "İki ordunun alamadığı şehri almak için Sultan neden kendisi geldi ve ne yaptı?",
+    "beats": "1) Bağdat on dört yıldır Safevi elinde; Osmanlı'nın iki kuşatması sonuçsuz kalmış. 2) IV. Murad orduyu kendisi yönetmeye karar veriyor ve Kasım 1638'de şehrin önüne geliyor (neden → karar). 3) Toplar haftalarca surları dövüyor, gedikler açılıyor; sultan siperleri dolaşıyor (karşılık). 4) Genel hücum günü geliyor; ordunun en önünde Sadrazam Tayyar Mehmed Paşa var (sonuç, açık soru).",
+    "baglam": "1638. Bağdat, 1624'ten beri Safevilerin elinde. Genç yaşta tahta çıkan IV. Murad, Revan seferinden sonra şimdi de bu şehri geri almak için İstanbul'dan yola çıkmıştır.",
+    "quote": "",
+    "kesin_rivayet": "Kesin: Bağdat 1624'te Safevilere geçti; 1626 ve 1630 kuşatmaları başarısız oldu; IV. Murad ordunun başında Kasım 1638'de kuşatmaya başladı. Rivayet: sultanın siperde bizzat top/ok kullandığına dair anlatılar 'rivayete göre' verilir. Asker sayıları verilmez.",
+    "question": "Genel hücumda sultanın en güvendiği adama ne olacaktı?",
+    "baslangic_ani": "Ordunun Bağdat surlarının önüne varışı",
+    "bitis_ani": "Gedikler açıldı, genel hücum başlıyor, Tayyar Mehmed Paşa en önde. Açık soru: bu hücum şehri alacak mı?",
+    "category": "padisah",
+    "era": "Osmanlı",
+    "hook_type": "sasirtici_rakam",
+    "structure": "karar_ani",
+    "palette": "altin_safak",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "sasirtici_rakam",
+    "structure": "karar_ani",
+    "palette": "altin_safak",
+    "mood": "destan",
+    "title": "SULTAN KENDİSİ GELDİ",
+    "summary": "Ana soru: İki ordunun alamadığı şehri almak için Sultan neden kendisi geldi ve ne yaptı? Vezirlerin yönettiği iki kuşatma sonuçsuz kalınca IV. Murad ordunun başına geçip Kasım 1638'de Bağdat'ı kuşatıyor ve haftalarca süren top ateşiyle surlarda gedikler açılıyor. Bölüm, genel hücum başlarken Sadrazam Tayyar Mehmed Paşa askerinin başında gediğe yürürken bitiyor; açık soru hücumun şehri almaya yetip yetmeyeceği."
+   }
+  },
+  "17961423294029901": {
+   "title": "IV. Murad ve Bağdat 2/2",
+   "plan": {
+    "date": "2026-12-24",
+    "slot": "1p2",
+    "series_id": "dorduncu-murad-bagdat",
+    "series_title": "IV. Murad ve Bağdat",
+    "part": 2,
+    "parts": 2,
+    "topic": "24–25 Aralık 1638: genel hücumda Sadrazam Tayyar Mehmed Paşa şehit düşüyor; sultan mührü hemen Kemankeş Kara Mustafa Paşa'ya veriyor, saldırı sürüyor ve şehir ertesi gün teslim oluyor",
+    "ana_soru": "Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı?",
+    "beats": "1) Genel hücumda en önde savaşan Tayyar Mehmed Paşa şehit düşüyor; ordu sarsılıyor. 2) IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor (karar). 3) Saldırı sürüyor, gediklerden ilerleniyor; şehrin komutanı ertesi gün teslim oluyor (karşılık → sonuç). 4) Kapanış: zaferin hatırası olarak Topkapı'da yapılan Bağdat Köşkü bugün hâlâ ayakta.",
+    "baglam": "Aralık 1638, Bağdat surlarının önü. Haftalarca süren top atışı gedikler açmış, sultan genel hücum emrini vermiştir.",
+    "quote": "",
+    "kesin_rivayet": "Kesin: Tayyar Mehmed Paşa'nın hücumda şehit olması (24 Aralık), mührün Kemankeş Kara Mustafa Paşa'ya verilmesi, şehrin 25 Aralık 1638'de teslim olması, Bağdat Köşkü'nün bu zafer için yapılması. Teslim sonrası olaylar ve kayıp sayıları anlatılmaz.",
+    "question": "",
+    "baslangic_ani": "Genel hücumun başladığı an",
+    "bitis_ani": "Bağdat'ın teslimi ve Bağdat Köşkü; seri biter.",
+    "category": "padisah",
+    "era": "Osmanlı",
+    "hook_type": "duygusal_an",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "duygusal_an",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "MÜHÜR YERE DÜŞMEDİ",
+    "summary": "Ana soru: Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı? Aralık 1638'de, toplar Bağdat surlarında gedikler açtıktan sonra genel hücum başlıyor. En önde savaşan Sadrazam Tayyar Mehmed Paşa gedikte bir kurşunla şehit düşüyor ve ordu sarsılıyor. IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor ve hücum sürüyor. Ertesi gün şehrin Safevi komutanı teslim oluyor. Seri, zaferin hatırası olarak Topkapı'da yapılan ve bugün hâlâ ayakta olan Bağdat Köşkü ile bitiyor."
    }
   }
  },
  "summary": [
-  {
-   "title": "Mus'ab bin Umeyr: İpekten Kefene 2/2",
-   "category": "sahabe",
-   "hook": "duygusal_an",
-   "views": 2134,
-   "avg_watch_s": 28.2,
-   "shares_per_reach": 0.0036,
-   "saves_per_reach": 0.0006
-  },
-  {
-   "title": "Yavuz Sultan Selim'in İki Anı 1/2",
-   "category": "padisah",
-   "hook": "tarih_yer",
-   "views": 1392,
-   "avg_watch_s": 36.1,
-   "shares_per_reach": 0.0009,
-   "saves_per_reach": 0.0017
-  },
-  {
-   "title": "Yavuz Sultan Selim'in İki Anı 2/2",
-   "category": "padisah",
-   "hook": "karar_ani",
-   "views": 1768,
-   "avg_watch_s": 24.7,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0007
-  },
   {
    "title": "Abdullah bin Huzâfe ve Bizans Kralı 1/2",
    "category": "sahabe",
@@ -2544,8 +2640,8 @@
    "title": "Mohaç'ta İki Saat 1/2",
    "category": "fetih",
    "hook": "celiski",
-   "views": 184,
-   "avg_watch_s": 19.6,
+   "views": 193,
+   "avg_watch_s": 19.8,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2553,8 +2649,8 @@
    "title": "Mohaç'ta İki Saat 2/2",
    "category": "fetih",
    "hook": "celiski",
-   "views": 151,
-   "avg_watch_s": 16.2,
+   "views": 159,
+   "avg_watch_s": 16.8,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2573,6 +2669,33 @@
    "hook": "alinti",
    "views": 1361,
    "avg_watch_s": 31.4,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 3/3",
+   "category": "sahabe",
+   "hook": "tarih_yer",
+   "views": 1309,
+   "avg_watch_s": 23.8,
+   "shares_per_reach": 0.0027,
+   "saves_per_reach": 0.0036
+  },
+  {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 1/3",
+   "category": "sahabe",
+   "hook": "duygusal_an",
+   "views": 30,
+   "avg_watch_s": 20.4,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "Hz. Bilal Kâbe'nin Üstünde 2/3",
+   "category": "sahabe",
+   "hook": "soru",
+   "views": 67,
+   "avg_watch_s": 9.9,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   }
