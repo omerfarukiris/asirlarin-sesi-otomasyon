@@ -189,10 +189,15 @@
  },
  "m:17960124183313755": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-24T18:36:10.685180+03:00",
+  "yukleniyor_at": null,
   "seri": "yildirim-ankara",
   "kuyruk_id": "2026-12-18-1",
-  "guncel": "2026-12-24T18:36:10.685359+03:00"
+  "guncel": "2026-12-24T18:36:20.495075+03:00",
+  "video_id": "4AYLqfaRzAc",
+  "url": "https://youtube.com/shorts/4AYLqfaRzAc",
+  "hata": null,
+  "yuklendi_at": "2026-12-24T18:36:20.494888+03:00",
+  "muzik": "yt-pixabay-312765"
  },
  "2026-12-11-1p2": {
   "deneme": 3,
