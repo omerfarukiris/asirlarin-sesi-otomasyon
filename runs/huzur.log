@@ -1760,3 +1760,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 03:22:00 ig: container 18091802963557701: uploading 6 MB (720p tier 0)
 2026-12-24 03:22:34 ig: upload complete, Instagram is processing
 2026-12-24 03:22:34 ig prova: 2026-12-24-1 (89 sn) Instagram kabul etti
+2026-12-24 03:22:39 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
