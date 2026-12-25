@@ -2011,3 +2011,17 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-26 00:12:14 canlı resim: 7 sahne, 0 kervan/gemi
 2026-12-26 00:28:48 otomatik onay: 2026-12-28-1
 2026-12-26 00:28:49 sent for approval: 2026-12-28-1
+2026-12-26 02:28:55 ig: container 18092178509557701: uploading 6 MB (720p tier 0)
+2026-12-26 02:29:35 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-26 02:30:07 ig: container 18092178665557701: uploading 4 MB (720p tier 1)
+2026-12-26 02:30:38 ig: upload complete, Instagram is processing
+2026-12-26 02:30:38 ig prova: 2026-12-28-1 (91 sn) Instagram kabul etti
+2026-12-26 02:30:48 eski uzun senaryo yeniden yazılıyor: gazi-osman-plevne-1
+2026-12-26 02:32:50 flow edit: Son sahne çok yüklüydü: kılıcın geri verilmesi, kapanış ve yorum sorusu aynı sahnedeydi. Geri verme anı, resmi zaten kılıç ve eller olan 13. sahneye alındı.; 13. sahnede teslim ve kılıcı uzatma birlikteydi. Teslim, çemberin kapandığı 12. sahneye taşındı; sebep-sonuç bağı güçlendi.; Kuşatmanın sebebi
+2026-12-26 02:35:24 bank: voiced 2027-01-01 slot1 (Gazi Osman Paşa ve Plevne 1/1)
+2026-12-26 02:37:14 flow edit: Geçiş kopuk: 3. sahne 'Yıl bin iki yüz yirmi bir.' diye tek başına açılıyordu; tarih kalenin adına bağlandı.; Geçiş kopuk: 4. sahnede Keykubad'a sıçranıyordu; 'O günlerde' ile bağlandı.; Bağlaç fazlası: 'Ama' dört kez geçiyordu; bire indirildi.; Neden eksikti: Keykubad'ın bu kaleyi neden istediği aç
+2026-12-26 02:39:21 bank: voiced 2027-01-02 slot1 (Alaeddin Keykubad ve Alanya 1/1)
+2026-12-26 02:41:02 flow edit: Uzunluk: anlatım yaklaşık 187 kelimeydi, sınır 170. Ana halkalar korunarak yaklaşık 165 kelimeye indirildi.; Kopuk geçiş: 2. sahne 'Bin beş yüz elli bir baharı.' diye bağlantısız açılıyordu. İlk sahnedeki göle bağlandı.; Bağlaç: 'Ama' üç kez geçiyordu, bire indirildi.; Geçiş: bakım ihtiyacı kahraman
+2026-12-26 02:42:56 bank: voiced 2027-01-03 slot1 (Turgut Reis ve Cerbe Tuzağı 1/2)
+2026-12-26 02:44:44 flow edit: Uzunluk: metin yaklaşık 185 kelimeydi, sınır 170. Hiçbir halka atılmadan yaklaşık 167 kelimeye indirildi.; Kopuk geçiş: 'Yıl bin beş yüz elli bir.' tek başına duruyordu. Tarih, gemilerin mahsur kaldığı cümleye bağlandı.; Tanıtım eksik: Turgut Reis'in kim olduğu söylenmiyordu. İlk sahnede 'ünlü deniz
+2026-12-26 02:46:37 bank: voiced 2027-01-03 slot1p2 (Turgut Reis ve Cerbe Tuzağı 2/2)

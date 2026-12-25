@@ -1,18 +1,19 @@
 {
- "title": "KARADAN YÜRÜYEN FİLO",
+ "title": "KARADAN KAÇAN DONANMA",
  "badge": "BÖLÜM 2/2",
  "hook_type": "karar_ani",
  "structure": "karar_ani",
  "palette": "teal_gece",
  "mood": "destan",
+ "donus": "Sabah, göl bomboş.",
  "scenes": [
   {
-   "narration": "[tense] Cerbe adası, bin beş yüz elli bir. Gece. Turgut Reis'in donanması dar bir gölün içinde kıstırılmış. Gölün tek ağzında Doria'nın gemileri sabahı bekliyor.",
-   "image_prompt": "Night over a shallow lagoon on the island of Djerba, 1551. In the far distance at the narrow mouth of the lagoon, a dark line of large Genoese and Spanish war galleys with plain dark flags blocks the exit, their lanterns glowing faintly. In the foreground, Ottoman galleys rest quietly in the still water, oars raised. Teal and deep blue moonlit palette, soft mist on the water, warm small lantern dots. Warm hand-painted 2D storybook illustration, wide establishing shot, vertical 9:16, no text, no letters.",
+   "narration": "[tense] Deniz kapalı. Ünlü denizci Turgut Reis, karayı gösteriyor. Gemiler oradan geçecek. Peki nasıl?",
+   "image_prompt": "A 16th century Ottoman sea captain in a white turban and deep red kaftan standing on a sandy shore at night, seen from behind, face not visible, one arm stretched out pointing at a low dark strip of sand, moonlit lagoon with resting wooden galleys beside him, deep teal night sky, pale moonlight, warm lantern glow at his feet, strong clear silhouette, low angle",
    "motion": "push_in",
    "focus": [
     0.5,
-    0.35
+    0.42
    ],
    "fx": [
     "mist"
@@ -22,46 +23,79 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Ağızdan çıkmak, donanmayı topların önüne sürmek demek. Turgut Reis sırtını denize dönüyor. Gözü adanın öbür yakasında.",
-   "image_prompt": "A 16th-century Ottoman corsair admiral in a dark kaftan and white turban, seen from behind, face not visible, standing on the deck of a galley at night. He turns away from the blockaded sea mouth and looks across the dark sandy land of the island. Behind him, distant enemy galley lanterns at the lagoon mouth. Teal night palette, moonlight on his shoulders, a coiled rope and a wooden rail in the foreground. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
-   "motion": "pan_left",
-   "focus": [
-    0.45,
-    0.4
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Orada göl ile açık deniz arasında dar bir kum şeridi var. Turgut kararını veriyor. Gemiler o şeritten geçecek.",
-   "image_prompt": "High view at night of a narrow strip of pale sand dunes on Djerba island separating a calm lagoon on one side from the open Mediterranean sea on the other. Moonlight reflects on both waters. A few small figures with torches stand at the edge of the strip, seen from far away, faces not visible. Teal and silver palette, warm torch dots. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
-   "motion": "rise",
+   "narration": "[calm] Bin beş yüz elli bir baharında, gemileri Cerbe adasının arkasındaki gölde mahsur.",
+   "image_prompt": "High aerial view at dusk of a flat sandy Mediterranean island with scattered palm trees, behind it a wide calm shallow lagoon where a small group of 16th century wooden galleys lies at anchor with sails taken down, deep teal water, last soft amber light on the horizon, no modern buildings",
+   "motion": "drift",
    "focus": [
     0.5,
     0.55
    ],
    "fx": [],
-   "lights": [
-    [
-     0.4,
-     0.6
-    ],
-    [
-     0.55,
-     0.62
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Denizciler küreği bırakıp kazma alıyor. Ada halkı da yardıma koşuyor. Kumun içinde yavaş yavaş bir yol açılıyor.",
-   "image_prompt": "Night scene on a sandy strip of land: Ottoman sailors and local island villagers in simple robes and head wraps dig a wide channel in the sand with shovels and baskets, seen from behind and at a distance, faces not visible. Torches stuck in the sand light the work. Teal night sky, warm orange torchlight on the sand. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
+   "narration": "Gölün tek kapısını Amiral Andrea Doria tutuyor. Çünkü Turgut onun kıyılarını vurdu. Şimdi çıkmasını bekliyor.",
+   "image_prompt": "A tight line of large 16th century war galleys anchored side by side across a narrow sea channel at night, small orange lanterns glowing on their sterns, white banners with a red ragged Burgundy cross hanging from the masts, reflections on dark teal water, low sandy spits on both sides, wide view from water level",
    "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çıkıp savaşmak mı, kalıp beklemek mi? İkisi de sonu olabilir.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.42
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Turgut üçüncü bir yol buluyor. Gölle açık deniz arasında, dar bir kumluk var.",
+   "image_prompt": "View from above of a narrow flat strip of pale sand separating a calm shallow lagoon on one side from the dark open sea with gentle waves on the other side, a few low shrubs and palm trees, clear moonlight, deep teal and silver colors, empty and quiet, clean simple composition",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Önce Doria'yı oyalıyor. Gölün ağzında toplar patlıyor. Amiral, Turgut orada direnecek sanıyor.",
+   "image_prompt": "Two bronze 16th century cannons firing from behind a low earthwork of sand and woven baskets on a beach at dusk, bright orange muzzle flash and rolling smoke, a few turbaned gunners crouching, seen from behind, faces not visible, distant galleys across a narrow channel, deep teal sky, orange light on the sand",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O sırada öte yanda kazmalar çalışıyor. Denizcilerle ada halkı, kumda bir yol açıyor.",
+   "image_prompt": "Many men in simple 16th century tunics and turbans digging a long shallow trench through pale sand with picks, shovels and woven baskets, seen from behind and from a distance, faces not visible, a few lanterns on the ground, moonlit teal night, the trench leading toward the dark sea, wide diagonal composition",
+   "motion": "rise",
    "focus": [
     0.5,
     0.6
@@ -69,80 +103,57 @@
    "fx": [
     "dust"
    ],
-   "lights": [
-    [
-     0.3,
-     0.45
-    ],
-    [
-     0.7,
-     0.5
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Açılan yola kalaslar diziliyor. Kalaslar yağlanıyor. Çünkü ağır bir gemi kumda ancak böyle kayar.",
-   "image_prompt": "Close view at night of long wooden planks laid side by side across a dug sandy path, glistening with grease in torchlight. Hands of workers, faces not visible, pour oil from clay jars onto the planks. Thick ropes lie coiled nearby. Teal shadows, warm amber torchlight. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
+   "narration": "Yola kalaslar dizip yağlıyorlar. Çünkü ağır gemi, kuru tahtada kaymaz.",
+   "image_prompt": "Close view of two weathered hands spreading thick pale grease with a cloth over a heavy wooden plank, a row of parallel planks laid across the sand leading into the distance, a clay pot of grease and a small lantern beside them, warm amber light against a deep teal night, detailed wood grain",
    "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karanlıkta halatlar geriliyor. Bütün eller aynı anda asılıyor.",
+   "image_prompt": "A long line of men in 16th century tunics and turbans leaning back and pulling a thick rope together across moonlit sand, seen from behind, faces not visible, bare feet digging into the sand, the taut rope running toward the dark bow of a wooden galley, deep teal night, faint lantern glow, dramatic low angle",
+   "motion": "handheld",
    "focus": [
     0.5,
     0.55
    ],
-   "fx": [],
-   "lights": [
-    [
-     0.75,
-     0.3
-    ]
+   "fx": [
+    "dust"
    ],
+   "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "[pause] İlk gemi halatlara bağlanıyor. Yüzlerce kol aynı anda çekiyor. Gövde gıcırdayarak kalasların üstüne çıkıyor.",
-   "image_prompt": "At night, a large Ottoman galley is pulled out of the lagoon onto greased wooden planks on the sand. Dozens of men in a long line haul thick ropes over their shoulders, seen from behind, faces not visible, leaning forward with effort. The wet hull rises from the water. Torches along the path, teal night sky, warm orange light on the hull. Warm hand-painted 2D storybook illustration, dynamic low angle, vertical 9:16, no text.",
-   "motion": "handheld",
+   "narration": "[excited] İlk gemi sudan çıkıyor. Kumun üstünden açık denize kayıyor. Ardından ötekiler.",
+   "image_prompt": "A slender 16th century Ottoman wooden galley gliding over a track of wooden planks on dry sand at night, its bow raised high above small distant figures pulling ropes, faces not visible, masts bare, a second galley following behind, the open sea shining under the moon ahead, deep teal and silver colors with warm lantern light, majestic wide low angle",
+   "motion": "pan_right",
    "focus": [
     0.5,
-    0.45
+    0.42
    ],
    "fx": [
     "dust"
    ],
-   "lights": [
-    [
-     0.2,
-     0.5
-    ],
-    [
-     0.8,
-     0.55
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Gemiler birer birer karadan yürüyor. Rivayete göre hepsi tek gecede geçiyor. Ağızdaki nöbetçiler hiçbir şey görmüyor.",
-   "image_prompt": "Wide night view: a row of Ottoman galleys being hauled one after another across a sandy strip of land toward the open sea, like a procession of ships walking on land, tiny torchlights along the path. In the far background, enemy galleys at the lagoon mouth remain still and dark, unaware. Teal and deep blue palette, moonlight, light mist. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
-   "motion": "drift",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "fx": [
-    "mist"
-   ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Şafak sökünce Doria'nın gemileri geçide giriyor. Toplar hazır. Göle bakıyorlar. Göl bomboş.",
-   "image_prompt": "Dawn over an empty shallow lagoon on Djerba. Large Genoese galleys with plain red and white flags, no symbols or text, slowly enter through the narrow mouth, cannons ready. The calm water ahead is completely empty, only ripples and a few abandoned ropes on the shore. Cold teal water with first pale gold light on the horizon. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
-   "motion": "pull_out",
+   "narration": "Doria'nın nöbetçileri hâlâ gölün ağzına bakıyor. Öte yandan haberleri yok.",
+   "image_prompt": "A lone 16th century sentry in a steel helmet and dark cloak standing on the wooden bow of a war galley at night, seen from behind, face not visible, looking toward a quiet misty channel, a single lantern hanging beside him, still dark teal water, calm and tense mood",
+   "motion": "drift",
    "focus": [
     0.5,
     0.45
@@ -155,12 +166,27 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Turgut'un yelkenleri çoktan ufukta. Üstelik dönüş yolunda bir düşman gemisini de ele geçiriyor.",
-   "image_prompt": "Open Mediterranean sea at sunrise: a fleet of Ottoman galleys with full lateen sails and plain red flags, no text, sails away toward the bright horizon. Seen from behind the last ship's stern, an admiral in a white turban stands at the rail, face not visible. Teal sea turning gold in the morning light. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
+   "narration": "[pause] Sabah, göl bomboş. Doria'nın koca donanması, boş bir gölün kapısını tutuyor.",
+   "image_prompt": "A wide completely empty calm lagoon at dawn, smooth water without any ship inside, pale mist over the surface, low sandy shores with palm trees, far away at the narrow mouth a small line of war galleys in silhouette, cold teal light with a first thin golden glow on the horizon, silent spacious composition",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Turgut'un yelkenleri ufukta. Yolda, Doria'ya yardıma gelen bir gemiyi de ele geçiriyor.",
+   "image_prompt": "Several slender 16th century Ottoman galleys with full triangular lateen sails and plain solid red pennants racing across the open sea at sunrise, foam at the bows, long rows of oars, golden light on the sails, teal waves, the low island coast fading far behind, dynamic side view from water level",
    "motion": "pan_left",
    "focus": [
-    0.55,
-    0.4
+    0.45,
+    0.45
    ],
    "fx": [],
    "lights": [],
@@ -168,12 +194,13 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Kapıyı kapatan Doria'ydı. Ama yolu açan Turgut oldu. [calm] Sen Turgut'un yerinde olsan bu planı göze alır mıydın? Yorumlara yaz.",
-   "image_prompt": "Morning on the sandy strip of Djerba: the empty dug channel with greased planks and deep keel marks leading from the calm lagoon to the open sea, abandoned ropes lying in the sand. Far on the horizon, tiny Ottoman sails disappear. Soft teal and gold dawn palette, quiet and triumphant mood. Warm hand-painted 2D storybook illustration, vertical 9:16, no text.",
-   "motion": "rise",
+   "narration": "Doria, gölün tek kapısını kapatmıştı. Turgut, kendine yeni bir kapı açtı. [calm] Sen olsan, gemileri karadan geçirir miydin? Yorumlara yaz.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
-    0.5,
-    0.5
+    0.45,
+    0.4
    ],
    "fx": [],
    "lights": [],
@@ -181,30 +208,32 @@
    "veo_prompt": ""
   }
  ],
- "caption": "Kapı kapalıydı, Turgut Reis de kapıyı kullanmadı.\nCerbe'de, 1551'de Andrea Doria gölün tek ağzını kapatınca Turgut Reis adanın karşı yakasındaki dar kum şeridini kazdırdı, yağlı kalaslar döşetti ve gemilerini karadan açık denize çektirdi. Sabah Doria boş bir göl buldu. Turgut dönüş yolunda bir düşman gemisini de ele geçirdi.\n💬 Sen Turgut'un yerinde olsan bu planı göze alır mıydın? Yorumlara yaz.\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n#TurgutReis #Cerbe #OsmanlıDonanması #DenizTarihi #Osmanlı #Akdeniz #İslamTarihi #AsırlarınSesi",
+ "caption": "Denizin tek kapısı kapalıydı. Turgut Reis gemilerini karadan geçirdi.\n\n1551'de Andrea Doria'nın donanması, Cerbe adasının arkasındaki gölün ağzını kapattı. Turgut Reis adanın öbür yanındaki kumlukta bir geçit açtırdı, yağlı kalaslar döşetti ve gemilerini halatlarla açık denize çektirdi. Ayrıntılar ve yolda ele geçirilen gemi rivayetlerde geçer; işin ne kadar sürdüğü ve gemi sayısı kaynaklara göre değişir, bazı kaynaklar olayı 1550 sonbaharına koyar.\n\n💬 Sen olsan, gemileri karadan geçirir miydin? Yorumlara yaz.\n\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TurgutReis #Osmanlı #İslamTarihi #Cerbe #Akdeniz #DenizTarihi #AsırlarınSesi",
  "sources": [
-  "Katib Çelebi, Tuhfetü'l-Kibar fi Esfari'l-Bihar (Cerbe kaçışı, 1551)",
-  "TDV İslâm Ansiklopedisi, 'Turgut Reis' maddesi",
-  "Ernle Bradford, The Sultan's Admiral / Mediterranean savaşları üzerine anlatımlar",
-  "Encyclopaedia Britannica, 'Dragut'",
-  "Aramco World, 'Commander of the Sultan's Galleys' (gemilerin yağlı merdanelerle kıstaktan açık denize çekilmesi)"
+  "E. Hamilton Currey, Sea-Wolves of the Mediterranean (top siperi, ada halkının çalışması, yağlı kalaslar, gece çekilen gemiler, ele geçirilen Patrona kadırgası) — https://gutenberg.org/cache/epub/13689/pg13689-images.html",
+  "Stanley Lane-Poole, The Story of the Barbary Corsairs (Doria'nın takip sebebi, topla oyalama, gemilerin karadan geçirilmesi) — https://www.gutenberg.org/files/22169/22169-0.txt",
+  "Wikipedia, “Dragut” maddesi (yağlı yol, Doria'ya yardıma giden gemilerin ele geçirilmesi; 1550 tarihi) — https://en.wikipedia.org/wiki/Dragut",
+  "Wikipedia, “Djerba-Zarzis Roman Causeway Bridge” maddesi (20 Nisan 1551 tarihi) — https://en.wikipedia.org/wiki/Djerba-Zarzis_Roman_Causeway_Bridge",
+  "corsaridelmediterraneo.it, “Dragut” maddesi (gece açılan kanal, 2000 köylü; 1550 sonu tarihi) — https://corsaridelmediterraneo.it/dragut/",
+  "Küre Ansiklopedi, “Turgut Reis” maddesi (Cerbe'de kuşatılması ve kurtulması) — https://kureansiklopedi.com/tr/detay/turgut-reis-2"
  ],
- "summary": "Ana soru: Turgut Reis, kapatılmış bir gölden gemilerini nasıl çıkardı? Cerbe, 1551, gece: Doria gölün tek ağzını tutup saldırı için sabahı bekliyor. Ağızdan çıkmak donanmayı topların önüne sürmek olacağı için Turgut Reis gözünü adanın öbür yakasındaki dar kum şeridine çeviriyor. Denizciler ve ada halkı kumda yol açıyor, yağlı kalaslar diziliyor; gemiler halatlarla karadan açık denize çekiliyor (tek gecede olması rivayet). Şafakta Doria'nın gemileri göle giriyor ve göl bomboş. Turgut'un yelkenleri ufukta; dönüşte bir düşman gemisini de ele geçiriyor. Kapanış: kapıyı kapatan Doria, yolu açan Turgut.",
+ "summary": "Ana soru: Turgut Reis, kapatılmış bir gölden gemilerini nasıl çıkardı? Kıyılarını vurduğu Andrea Doria gölün tek kapısını tutarken Turgut onu top ateşiyle oyalar. Denizcileri ve ada halkıyla kumlukta yol açtırır, yağlı kalaslar döşetir ve gemileri karanlıkta halatlarla açık denize çektirir. Sabah Doria boş bir gölün kapısını tutmaktadır; Turgut açık denizdedir ve yolda Doria'ya yardıma gelen bir gemiyi de ele geçirir.",
  "_factcheck": {
   "changes": [
-   "1. sahne: ilk cümle sonu baştan gösteriyordu ('kumların üstünden kaçmak üzere'); açılış zaman-yer + durum girişine çevrildi: 'Cerbe adası, bin beş yüz elli bir. Gece. Turgut Reis'in donanması dar bir gölün içinde kıstırılmış.'",
-   "1. sahne: rakam kuralı gereği '1551' anlatımda yazıyla yazıldı",
-   "9. sahne: bölümde ikinci rivayet kalıbı olan 'Anlatılır ki' çıkarıldı. Dönüşte bir düşman kadırgasının ele geçirildiği kaynaklarda geçiyor, cümle düz anlatıldı. Açıklamadaki 'Rivayete göre' de buna göre düzeltildi.",
-   "Kutsal kişi kuralına aykırı bir şey yok. Bölüm 2/2 olduğu için veo sahnesi yok. Başlık 19 karakter, isimli kişi sayısı 2 (Turgut, Doria). Kelime sayısı sınırın içinde."
+   "Caption: bazı kaynakların olayı 1550 sonbaharına koyduğu eklendi (1. bölümle uyumlu; anlatımdaki 1551 baharı korundu).",
+   "Kaynaklar: 'web araması yapılamadı' notu çıkarıldı, kontrol edilen eserler yazıldı. TDV sayfası açılamadı (403); 'Turgut Reis' maddesi Küre Ansiklopedi'deki metinden kontrol edildi, orada karadan geçiş ayrıntısı bulunamadı.",
+   "Anlatım değişmedi: top siperiyle oyalama, denizciler ve ada halkının çalışması, yağlı kalaslar, gemilerin gece çekilmesi ve yardımla ilgili geminin ele geçirilmesi kaynaklarda geçiyor."
   ],
   "sources": [
-   "https://archive.aramcoworld.com/issue/196308/commander.of.the.sultan.s.galleys.htm",
-   "https://www.Wikipedia.com/wiki/Dragut",
-   "https://military-history.fandom.com/wiki/Turgut_Reis",
-   "https://gutenberg.org/cache/epub/13689/pg13689-images.html"
+   "https://gutenberg.org/cache/epub/13689/pg13689-images.html",
+   "https://www.gutenberg.org/files/22169/22169-0.txt",
+   "https://en.wikipedia.org/wiki/Dragut",
+   "https://en.wikipedia.org/wiki/Djerba-Zarzis_Roman_Causeway_Bridge",
+   "https://corsaridelmediterraneo.it/dragut/",
+   "https://kureansiklopedi.com/en/detay/turgut-reis-2/llms.txt"
   ]
  },
  "_plan_key": "turgut-cerbe-kacis-2",
- "_kural": "2026-12-09-tempo",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }

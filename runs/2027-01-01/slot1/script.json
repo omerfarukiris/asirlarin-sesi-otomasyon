@@ -1,18 +1,34 @@
 {
- "title": "KILICI GERİ VERDİLER",
+ "title": "KILICI GERİ VERİLDİ",
  "badge": "",
  "hook_type": "soru",
  "structure": "kronolojik",
  "palette": "karli_mavi",
  "mood": "huzun",
+ "donus": "Osman Paşa bacağından vuruluyor.",
  "scenes": [
   {
-   "narration": "[tense] Küçük bir kasaba, koca bir orduyu durduruyor. Yıl bin sekiz yüz yetmiş yedi. Rus ordusu Tuna'yı geçmiş, güneye iniyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration, 1877 Balkans: a huge column of Russian imperial infantry in dark green coats and white caps crossing a wide river on a pontoon bridge at cold blue dawn, endless bayonets glinting, mist over the water, distant rolling hills to the south, a tiny village with a single minaret far on the horizon, palette of icy blues, slate grey and pale gold, wide high-angle shot, soldiers seen from behind and far away, faces not visible, no text, no flags with writing",
+   "narration": "[calm] Yaralı bir paşa, düşmanına kılıcını teslim ediyor. Düşmanı o kılıcı geri veriyor. Neden?",
+   "image_prompt": "Close view of two pairs of hands and one curved Ottoman officer's sword in an ornate sheath, held horizontally between them, December 1877. On the left the dark navy sleeve of an Ottoman general, on the right the white-gloved hands of a Russian officer in a grey greatcoat. Faces outside the frame. Falling snow, blurred snowy field behind, cold blue light with one warm golden glint on the hilt, hand-painted storybook illustration",
    "motion": "push_in",
    "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow push-in on the sheathed sword held between two pairs of hands, snowflakes drifting gently, sleeves moving slightly in the cold wind, soft glint of light sliding along the hilt. No faces, no new people, no text."
+  },
+  {
+   "narration": "Bin sekiz yüz yetmiş yedi yazı. Rus ordusu Tuna'yı geçmiş, Balkanlar'a iniyor.",
+   "image_prompt": "Wide high-angle view of the broad Danube river in summer 1877, a long pontoon bridge of wooden boats, an endless column of tiny Russian infantry in white summer tunics and horse-drawn wagons crossing toward green hills, distant blue Balkan mountains on the horizon, pale blue morning haze, hand-painted storybook illustration",
+   "motion": "pan_right",
+   "focus": [
     0.55,
-    0.4
+    0.5
    ],
    "fx": [
     "mist"
@@ -22,12 +38,12 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Yollar, Plevne adında bir kasabada kesişiyor. Osman Paşa ordusuyla oraya yetişiyor. Kasabanın ne suru var, ne kalesi.",
-   "image_prompt": "Hand-painted 2D storybook illustration: an Ottoman general on a dark horse, wearing a red fez and dark blue 1870s Ottoman military greatcoat, seen from behind on a hilltop, looking down at a small Bulgarian town of red tiled roofs and two slim minarets where several dirt roads cross in a valley, no walls around the town, Ottoman infantry in fezzes marching behind him, cool blue morning light with soft gold on the rooftops, karli mavi palette, wide shot, face not visible, no text",
-   "motion": "pan_right",
+   "narration": "Yolların kesiştiği küçük bir kasaba var: Plevne. Osman Paşa, ordusuyla oraya yetişiyor.",
+   "image_prompt": "An Ottoman general on a dark horse seen from behind, face not visible, dark navy 1870s uniform and red fez, pausing on a hilltop road. Below him a small Balkan town in a valley with tiled roofs and one slender minaret, several dirt roads meeting there, a column of Ottoman soldiers in dark blue uniforms and red fezzes marching down, summer dust, soft blue and gold light, hand-painted storybook illustration",
+   "motion": "rise",
    "focus": [
-    0.45,
-    0.55
+    0.5,
+    0.4
    ],
    "fx": [
     "dust"
@@ -37,11 +53,93 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Paşa askerlerine kürek veriyor. Tepelerde gece gündüz toprak tabyalar kazılıyor. Peki toprak bir duvar, bir orduyu durdurabilir mi?",
-   "image_prompt": "Hand-painted 2D storybook illustration: Ottoman soldiers in fezzes and rolled-up sleeves digging deep earthen trenches and redoubts on a grassy hilltop at dusk, shovels and pickaxes, piled earth walls, wooden gabions, lanterns hanging on poles, the small town with minarets below in the valley, deep blue evening sky with first stars, seen from behind and side, faces not visible, karli mavi palette with warm lantern glow, medium-wide shot, no text",
-   "motion": "rise",
+   "narration": "Kasabayı tepeler çeviriyor. Askerler toprağı kazıyor, o tepelere tabyalar kuruyor.",
+   "image_prompt": "Close low-angle view of a shovel biting into brown earth, the hands and rolled sleeves of an Ottoman soldier holding it. Behind him a fresh earthwork redoubt rising on a hilltop, woven wicker baskets filled with soil, small figures in red fezzes digging a long trench, seen from behind, dusk light, blue shadows, hand-painted storybook illustration",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ruslar temmuzda iki kez saldırıyor. İki kez geri dönüyorlar.",
+   "image_prompt": "View from inside an Ottoman trench in summer 1877, soldiers in dark blue uniforms and red fezzes seen from behind, faces not visible, rifles resting on the earth parapet. Far across an open grassy slope, distant lines of soldiers in white tunics withdrawing through drifting gun smoke, hazy blue sky, hand-painted storybook illustration",
+   "motion": "handheld",
    "focus": [
     0.5,
+    0.35
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Eylülde Romenlerle birlikte en büyük hücuma kalkıyorlar. Plevne yine düşmüyor.",
+   "image_prompt": "Very wide panorama of a hilltop earthwork redoubt under grey rainy September sky, 1877, flashes of cannon fire glowing orange through thick smoke, masses of tiny distant infantry on the muddy slopes below, the dark redoubt standing firm at the top, cold blue and slate tones, hand-painted storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "rain",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Padişah, Osman Paşa'ya Gazi unvanını veriyor.",
+   "image_prompt": "Close view of a rolled parchment decree tied with a red silk ribbon and a gold tassel, resting on a wooden campaign table beside a red fez and a sheathed curved sword, inside a dim military tent lit by one oil lamp, blue evening light through the tent opening, hand-painted storybook illustration",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Rus ordusunun başında çarın kardeşi Grandük Nikolay var. Alamadığı kasabayı dört yandan kuşatıyor.",
+   "image_prompt": "A tall Russian commander in a long grey greatcoat and flat military cap seen from behind, face not visible, standing on a bare autumn hill. Before him a small distant town in a valley, encircled by a wide ring of trenches, cannons and hundreds of tiny campfires, blue twilight, first frost on the grass, hand-painted storybook illustration",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kış bastırıyor. Ekmek de cephane de tükeniyor.",
+   "image_prompt": "Interior of a cold wooden storehouse in winter 1877, empty flour sacks lying flat on the floor, one last loaf of dark bread on a shelf, an open ammunition crate almost empty. An Ottoman general in a dark navy coat and red fez stands in the open doorway seen from behind, face not visible, looking out at falling snow, a single lantern glowing amber, deep blue shadows, hand-painted storybook illustration",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
     0.6
    ],
    "fx": [
@@ -49,11 +147,7 @@
    ],
    "lights": [
     [
-     0.3,
-     0.35
-    ],
-    [
-     0.72,
+     0.25,
      0.3
     ]
    ],
@@ -61,63 +155,13 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Temmuzda Ruslar iki kez saldırıyor. İkisinde de hendeklerden gelen ateşle geri çekiliyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration: view from inside an Ottoman earthen trench, rows of soldiers in fezzes seen from behind aiming long rifles over the parapet, puffs of white gunsmoke drifting, far below on a sunlit summer slope a distant line of Russian infantry falling back, hazy blue-gold summer light, cool karli mavi palette, over-the-shoulder shot, faces not visible, no text",
-   "motion": "pull_out",
+   "narration": "Aç kalıp teslim mi olmalı, çemberi mi yarmalı? Osman Paşa yarmayı seçiyor.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
-    0.5,
-    0.45
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Eylülde Ruslar ve Romenler en büyük saldırıyı başlatıyor. Toplar günlerce susmuyor. Ana hat yine de dayanıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: a massive artillery bombardment on earthen hilltop redoubts under a heavy grey September sky, cannon shells bursting into fountains of earth and smoke, rain-soaked mud, Ottoman defenders in fezzes crouching behind the earthworks seen from behind, distant waves of attacking infantry in long coats on the slope, orange explosions against slate blue, dramatic wide shot, faces not visible, no text",
-   "motion": "handheld",
-   "focus": [
-    0.5,
+    0.6,
     0.4
-   ],
-   "fx": [
-    "embers",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bu zaferden sonra padişah, paşaya Gazi unvanını veriyor. Artık herkes onu Gazi Osman Paşa diye anıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: inside a simple army tent lit by an oil lamp, an Ottoman general in fez and dark blue greatcoat seen from behind, holding an opened sealed imperial letter with a red wax seal, a curved sword resting on a wooden field table with maps, through the tent opening the snowy-blue night and the earthworks, warm amber lamp light against cool blue shadows, medium close shot over the shoulder, face not visible, no readable text on the letter",
-   "motion": "push_in",
-   "focus": [
-    0.55,
-    0.5
-   ],
-   "fx": [
-    "candle"
-   ],
-   "lights": [
-    [
-     0.62,
-     0.38
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[sad] Ruslar bu kez saldırmıyor, kasabayı dört yandan çeviriyor. Kış bastırıyor. Ekmek azalıyor, cephane tükeniyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: the small town with minarets in a snow-covered valley at twilight, completely encircled by distant rings of enemy campfires and trench lines on every surrounding hill, inside the town thin smoke from chimneys, an empty bread sack and a few last cartridges on a frozen wooden crate in the foreground, falling snow, icy blue and grey palette with tiny orange fire dots, high wide shot, no people's faces, no text",
-   "motion": "pan_left",
-   "focus": [
-    0.5,
-    0.55
    ],
    "fx": [
     "snow"
@@ -127,44 +171,45 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Paşanın önünde iki yol var. Aç bekleyip teslim olmak ya da çemberi yarmak. Yarmayı seçiyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: an Ottoman general in fez and snow-dusted greatcoat standing alone on the edge of a frozen trench at night, seen from behind, gripping the hilt of his sword, looking out across a dark river valley toward a line of enemy campfires, his breath visible in the cold air, wind-blown snow, deep blue night with faint moonlight, low-angle medium shot, face not visible, no text",
-   "motion": "push_in",
-   "focus": [
-    0.45,
-    0.4
-   ],
-   "fx": [
-    "snow",
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[tense] Bir aralık sabahı ordu nehri geçip Rus hatlarına yükleniyor. Bir kurşun, paşanın bacağına saplanıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: a snowy dawn breakout, Ottoman soldiers in fezzes and greatcoats charging across a wooden bridge over an icy river toward enemy trenches, smoke and gunfire flashes, in the foreground a general's dark horse rearing and the general clutching his leg, seen from behind, faces not visible, cold blue and white palette with orange muzzle flashes, dynamic wide shot, no text",
+   "narration": "[tense] Bir aralık sabahı ordu nehri geçiyor, Rus siperlerine atılıyor. İlk hat yarılıyor.",
+   "image_prompt": "Ottoman infantry in dark blue coats and red fezzes rushing forward across a snowy riverbank at dawn, December 1877, all seen from behind, faces not visible, a stone bridge over a narrow icy river behind them, enemy earth trenches ahead wrapped in smoke and orange flashes, dynamic low angle, cold blue light, hand-painted storybook illustration",
    "motion": "handheld",
    "focus": [
-    0.4,
-    0.5
+    0.5,
+    0.45
    ],
    "fx": [
     "snow",
     "embers"
    ],
    "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle camera push forward, falling snow drifting, gunsmoke slowly rolling over the icy river, mist moving across the bridge; no faces turning, no new people, no text, no dialogue, no music"
+   "veo": false,
+   "veo_prompt": ""
   },
   {
-   "narration": "Komutan düşünce saflar dağılıyor. Yaralı paşa teslim olmak zorunda kalıyor. Plevne düşüyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration: a quiet snowy field after battle, exhausted Ottoman soldiers in fezzes lowering their rifles into the snow, seen from behind, a wounded general sitting in a simple horse-drawn cart wrapped in a grey blanket, his back to the viewer, a small stone house nearby, pale grey winter sky, muted icy blue palette, melancholic wide shot, faces not visible, no text",
-   "motion": "drift",
+   "narration": "[pause] Osman Paşa bacağından vuruluyor. Takviye alan Ruslar çemberi kapatıyor, ordu teslim oluyor.",
+   "image_prompt": "A riderless dark horse with an ornate Ottoman saddle standing still in the snow, reins hanging down, a red fez lying on the white ground beside it. In the misty distance long dark lines of soldiers in greatcoats closing in from both sides, pale winter sky, quiet and sorrowful mood, icy blue tones, hand-painted storybook illustration",
+   "motion": "push_in",
    "focus": [
     0.5,
-    0.55
+    0.5
+   ],
+   "fx": [
+    "snow",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Paşa, kılıcını uzatıyor. Nikolay bu uzun direnişi övüyor. Kılıç ona geri veriliyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.35,
+    0.5
    ],
    "fx": [
     "snow"
@@ -174,45 +219,49 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[calm] Rus başkomutanı Grandük Nikolay onun elini sıkıp direnişini övüyor. Kaynaklara göre Çar İkinci Aleksandr da saygısından kılıcını ona geri veriyor. Şehir düşüyor, ama paşanın onuru ayakta kalıyor. Sen olsan çemberi yarmayı dener miydin? Yorumlara yaz.",
-   "image_prompt": "Hand-painted 2D storybook illustration: inside a modest snowy-blue room lit by a window, a tall bearded Russian emperor in a dark green general's coat with gold epaulettes, seen from behind, holding out a curved Ottoman sword in its scabbard with both hands toward a wounded Ottoman general in fez seated on a wooden chair with a bandaged leg, the general also seen from behind and side with his face in shadow, soft winter light through the window, cool blue palette with warm gold on the sword, respectful solemn medium shot, faces not visible, no text",
-   "motion": "push_in",
+   "narration": "Plevne düşüyor. Ama paşanın kılıcı, yine kendi elinde. [calm] Sen olsan teslim mi olurdun, çemberi mi yarardın? Yorumlara yaz.",
+   "image_prompt": "An Ottoman general in a dark navy coat and red fez seated in an open horse carriage, seen from behind, face not visible, a curved sheathed sword resting across his knees under his hand. Along the snowy road Russian soldiers in grey greatcoats stand in respectful rows, seen from a distance, a small town with one minaret far behind in the mist, a break of pale golden light in the blue winter sky, hand-painted storybook illustration",
+   "motion": "pull_out",
    "focus": [
     0.5,
     0.5
    ],
    "fx": [
-    "mist"
+    "snow"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   }
  ],
- "caption": "Esir düşen bir paşaya düşmanı neden kılıcını geri verdi?\n\n1877'de Osman Paşa, suru bile olmayan Plevne'de kazdırdığı toprak tabyalarla Rus ve Romen saldırılarını aylarca durdurdu ve padişahtan \"Gazi\" unvanını aldı. Kuşatmada erzak bitince teslim olmak yerine çemberi yarmayı denedi, yaralanıp esir düştü. Grandük Nikolay direnişini övdü; kaynaklara göre Çar II. Aleksandr da kılıcını ona geri verdi.\n\n💬 Sen olsan çemberi yarmayı dener miydin? Yorumlara yaz.\n\nSeri: Gazi Osman Paşa ve Plevne — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#GaziOsmanPaşa #Plevne #OsmanlıTarihi #93Harbi #OsmanlıRusSavaşı #Tarih #İslamTarihi",
+ "caption": "Esir düşen bir paşaya düşmanı neden kılıcını geri verdi?\n\n1877–78 Osmanlı-Rus Savaşı'nda Osman Paşa, Plevne'de temmuzda iki Rus saldırısını, eylülde de Rus ve Romen ordularının büyük hücumunu durdurdu ve \"Gazi\" unvanını aldı. Kuşatmada erzak ve cephane tükenince 10 Aralık 1877'de çemberi yarmayı denedi, bacağından yaralandı ve esir düştü. Kılıcının geri verilmesi rivayetlerde geçer; geri veren bazı kaynaklarda Çar II. Aleksandr, bazılarında Grandük Nikolay'dır.\n\n💬 Sen olsan teslim mi olurdun, çemberi mi yarardın? Yorumlara yaz.\n\nSeri: Gazi Osman Paşa ve Plevne — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#GaziOsmanPaşa #Plevne #Osmanlı #OsmanlıTarihi #93Harbi #Tarih #AsırlarınSesi",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Osman Paşa, Gazi\" maddesi (Plevne savunması, 11 Eylül 1877 zaferinden sonra 'Gazi' unvanı, 10 Aralık 1877 yarma harekâtı, yaralanma ve teslim)",
-  "TDV İslâm Ansiklopedisi, \"Plevne\" maddesi",
-  "Grandük Nikolay'ın Osman Paşa'nın elini sıkıp savunmasını övmesi: dönemin basın haberleri ve hatıratlar (Archibald Forbes, Czar and Sultan)",
-  "Çar II. Aleksandr'ın saygı göstergesi olarak kılıcı iade etmesi: en.wikipedia.org/wiki/Osman_Nuri_Pasha ve dönemin basını (ayrıntılar kaynaktan kaynağa değişir; 'kaynaklara göre' diye verildi)"
+  "TDV İslam Ansiklopedisi, \"Gazi Osman Paşa\" maddesi",
+  "TDV İslam Ansiklopedisi, \"Plevne Muharebeleri\" maddesi",
+  "TDV İslam Ansiklopedisi, \"Doksanüç Harbi\" maddesi"
  ],
- "summary": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? Osman Paşa, suru olmayan Plevne'yi toprak tabyalarla savunuyor. Temmuz ve Eylül saldırılarını durdurup Gazi unvanını alıyor. Kuşatmada kış bastırıp erzak bitince aç kalıp teslim olmak yerine çemberi yarmayı seçiyor. Yarmada yaralanıyor, ordu teslim oluyor. Grandük Nikolay direnişini övüyor. Kaynaklara göre Çar II. Aleksandr saygısından kılıcını ona geri veriyor: şehir düşüyor, onuru ayakta kalıyor.",
+ "summary": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? Osman Paşa Plevne'ye yetişip tabyalar kurdurur, üç büyük saldırıyı durdurur ve Gazi unvanını alır. Grandük Nikolay kasabayı kuşatır; ekmek ve cephane tükenince paşa çemberi yarmayı dener, bacağından vurulur ve ordu teslim olur. Nikolay direnişini över, kılıcı geri verilir: Plevne düşer ama kılıç yine paşanın elindedir. Doğrulama notu: kılıcı geri verenin kim olduğu kaynaklarda çelişkilidir (Çar II. Aleksandr ya da Grandük Nikolay), bu yüzden seslendirmede kişi adı verilmez.",
  "_factcheck": {
   "changes": [
-   "11. sahne: Kılıcı geri veren, kaynakların çoğuna göre Grandük Nikolay değil Çar İkinci Aleksandr. Grandük karşılayıp direnişi övüyor ve elini sıkıyor. Anlatım ve image_prompt buna göre düzeltildi.",
-   "5. sahne: Eylül saldırısında Romenler Grivitsa tabyasını aldı. 'Hat yine de dayanıyor' cümlesi 'Ana hat yine de dayanıyor' oldu.",
-   "8. ve 11. sahne: Yeni resimli sahnede close_in kullanılamaz, hareket push_in yapıldı.",
-   "Caption ve summary kılıç bilgisine göre güncellendi. Kaynaklara Çar'ın kılıcı iade etmesiyle ilgili bilgi eklendi."
+   "13. sahne: Kılıcı kimin geri verdiği kaynaklarda çelişkili (çoğunda Çar II. Aleksandr, bazılarında Grandük Nikolay). 'Nikolay … kılıcı ona geri veriyor' yerine 'Kılıç ona geri veriliyor' yazıldı. Nikolay'ın paşayı savunması için kutladığı kaynaklarda geçiyor, bu kısım kaldı.",
+   "4. sahne: 'Kasabanın kalesi yok' doğrulanamadı, çıkarıldı. Yerine kaynakta geçen tepeler yazıldı: 'Kasabayı tepeler çeviriyor.'",
+   "Açıklama: Temmuzdaki iki saldırı Rus, eylüldeki saldırı Rus-Romen ordusuna aittir; cümle buna göre düzeltildi.",
+   "Açıklama: Kılıcı geri verenin bazı kaynaklarda Çar II. Aleksandr, bazılarında Grandük Nikolay olduğu ve bunun rivayetlerde geçtiği yazıldı.",
+   "Kaynak listesi: TDV madde adı 'Gazi Osman Paşa' olarak düzeltildi, Plevne Muharebeleri maddesi eklendi, 'Plevne' maddesi çıkarıldı.",
+   "Özet: Kılıç bilgisi ve doğrulama notu güncellendi.",
+   "Not: TDV sayfaları doğrudan açılamadı (403); TDV bilgileri yalnızca arama sonuçlarındaki alıntılardan kontrol edildi. Gazi unvanının zaferin ardından verildiği bir Türkçe kaynakta geçiyor, kesin günü doğrulanamadı; İngilizce Vikipedi ise unvanı esaret dönüşüne koyuyor."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Osman_Nuri_Pasha",
    "https://en.wikipedia.org/wiki/Siege_of_Plevna",
-   "https://en.wikipedia.org/wiki/Mihail_Cerchez",
-   "https://www.trtworld.com/article/12790447",
-   "https://archive.org/download/czarsultanadvent00forbuoft/czarsultanadvent00forbuoft.pdf"
+   "https://en.wikipedia.org/wiki/Osman_Nuri_Pasha",
+   "https://ru.wikipedia.org/wiki/Осада_Плевны",
+   "https://islamansiklopedisi.org.tr/plevne-muharebeleri (yalnızca arama alıntısı)",
+   "https://islamansiklopedisi.org.tr/doksanuc-harbi (yalnızca arama alıntısı)",
+   "https://www.hurriyet.com.tr/gundem/gazi-osman-pasa-nin-bilinmeyen-fotografi-83115 (yalnızca arama alıntısı)",
+   "https://dergipark.org.tr/tr/download/article-file/3412757 (yalnızca arama alıntısı)"
   ]
  },
  "_plan_key": "gazi-osman-plevne-1",
- "_kural": "2026-12-09-tempo",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }
