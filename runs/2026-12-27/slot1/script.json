@@ -53,11 +53,12 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "insansiz": false
+   "insansiz": false,
+   "image": "s3.png"
   },
   {
    "narration": "Haber, başkomutan Ebu Ubeyde'ye ulaşıyor. Tehlike açık: Dağınık kalırlarsa, tek tek ezilecekler.",
-   "image_prompt": "A dusty messenger beside his tired horse stands before a dignified 7th century Arab commander in a simple cream cloak and white turban, both seen from behind, face not visible, open tent entrance on the right, a wide bright desert plain ahead with a faint dust cloud on the far horizon, hot noon light, sand and gold colors",
+   "image_prompt": "View from inside a simple dark goat-hair tent, its open entrance framing a vast bright desert plain, a rolled parchment letter and a sheathed straight sword resting on a woven rug in the foreground, one tall column of golden dust rising on the far horizon under a wide hot noon sky, sand and gold colors, tense quiet mood, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.55,
@@ -68,7 +69,8 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true
   },
   {
    "narration": "Komutanlar toplanıyor. Şehirler mi, ordu mu? Karar ağır: Şehirler bırakılacak, herkes tek yerde birleşecek.",
