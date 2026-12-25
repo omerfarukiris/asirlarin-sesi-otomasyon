@@ -34,10 +34,10 @@
  "2026-12-19-1": {
   "deneme": 1,
   "yukleniyor_at": null,
-  "guncel": "2026-12-20T19:55:22.220095+03:00",
-  "media_id": "18143558932632600",
+  "guncel": "2026-12-24T13:18:41.631459+03:00",
+  "media_id": "18193109845413481",
   "hata": null,
-  "at": "2026-12-19T20:57:49.042955+03:00"
+  "at": "2026-12-24T14:34:28.292428+03:00"
  },
  "2026-12-17-1": {
   "deneme": 1,
@@ -100,13 +100,5 @@
   "yukleniyor_at": null,
   "guncel": "2026-12-24T10:09:53.955948+03:00",
   "hata": "Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned n"
- },
- "2026-12-19-1": {
-  "deneme": 1,
-  "yukleniyor_at": null,
-  "guncel": "2026-12-24T13:18:41.631459+03:00",
-  "media_id": "18193109845413481",
-  "hata": null,
-  "at": "2026-12-24T14:34:28.292428+03:00"
  }
 }
