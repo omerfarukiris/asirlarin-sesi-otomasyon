@@ -1925,49 +1925,5 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-24 19:50:25 bekçi kuruldu: 2026-12-25 18:30
 2026-12-24 19:52:04 bekçi başladı: 2026-12-25 18:30
 2026-12-25 01:02:08 bekçi devretti: 2026-12-25 18:30
-2026-12-25 03:16:49 ig: story 18091986491557701: uploading 5 MB (tier 0)
-2026-12-25 03:17:42 hikaye 2026-12-24-1 -> 18138271846810332
-2026-12-25 03:17:49 produce 2026-12-27 slot1: Halid bin Velid ve Yermük 1/2
-2026-12-25 03:17:50 görseller yedekten alındı: 2026-12-27-1_gorseller.tar
-2026-12-25 03:17:50 reusing existing script
-2026-12-25 03:18:03 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
-2026-12-25 03:18:03 yeni resim 13 -> 11 (bütçe sınırı 11)
-2026-12-25 03:18:30 image 4 QA fail: ['Komutanın bedeni atın arka gövdesiyle birleşmiş: pelerinin önünde atın sağrısı ve kuyruğu duruyor, figür yarı insan yarı at gibi görünüyor; atın toynaklarının yanında bir de insan ayağı var.', 'Habercinin bedeni de atla iç içe geçmiş: atın sağrısı ve kuyruğu adamın sırtından çıkıyor, altta at bacağı yerine sandaletli insan ayakları var.', 'Sahabe (Ebu Ubeyde) bu bozuklukla gülünç ve saygısız bir hâlde görünüyor; kutsal kişi kuralına aykırı.']
-2026-12-25 03:18:44 image 4 QA fail: ['Sağdaki beyaz sarıklı figürün yüzü yandan açıkça seçiliyor (göz, burun, sakal); sahnede sahabe olan Ebu Ubeyde anlatıldığı için yüz görünmemeli', 'Öndeki figürün sırtında, beline yapışık, anlamsız ve bozuk bir eyer/torba kütlesi var; içinden beyaz yuvarlak bir nesne ve püsküller çıkıyor', 'Soldaki figür atın gövdesi ve kuyruğuyla birleşmiş; pelerinin altından at kuyruğu çıkıyor, at bedeni bozuk', 'Sağdaki figürün elindeki değnek/kılıç kırık ve anlamsız, el duruşu da bozuk', 'Tarifteki haberci–komutan karşılaşması ve ufuktaki toz bulutu net okunmuyor']
-2026-12-25 03:18:48 image 4: tarif sadeleştirildi
-2026-12-25 03:19:09 image 4 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:19:30 image 4 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:19:51 image 4 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:20:12 image 4 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:20:15 yarım kalan resimler saklandı: 2026-12-27-1_gorseller.tar (3 dosya)
-2026-12-25 03:20:15 produce slot1 FAILED: image 4: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1257, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 992, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 550, in make_images
-    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
-ResimYok: image 4: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-
-2026-12-25 03:20:15 üretim beklemede 2026-12-27-1: resim kotası boş, 26.12 03:10 sonrası yeniden denenecek
-2026-12-25 03:20:17 produce 2026-12-27 slot1p2: Halid bin Velid ve Yermük 2/2
-2026-12-25 03:20:17 reusing existing script
-2026-12-25 03:20:26 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
-2026-12-25 03:20:26 yeni resim 14 -> 12 (bütçe sınırı 12)
-2026-12-25 03:20:47 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:21:08 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:21:29 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
-2026-12-25 03:21:29 produce slot1p2 FAILED: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-Traceback (most recent call last):
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1257, in produce
-    item = produce_one(date, slot, test=test)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 992, in produce_one
-    make_images(script, run)
-  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 550, in make_images
-    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
-ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
-
-2026-12-25 03:21:29 üretim beklemede 2026-12-27-1p2: resim kotası boş, 26.12 03:10 sonrası yeniden denenecek
+2026-12-25 01:03:43 bekçi başladı: 2026-12-25 18:30
+2026-12-25 06:13:45 bekçi devretti: 2026-12-25 18:30
