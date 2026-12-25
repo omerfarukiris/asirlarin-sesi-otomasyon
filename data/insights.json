@@ -2177,6 +2177,17 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 21838,
     "ig_reels_video_view_total_time": 2860853
+   },
+   "72": {
+    "views": 190,
+    "reach": 130,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 21569,
+    "ig_reels_video_view_total_time": 2955038
    }
   },
   "18451121926181455": {
@@ -2222,6 +2233,17 @@
     "total_interactions": 25,
     "ig_reels_avg_watch_time": 31412,
     "ig_reels_video_view_total_time": 37097603
+   },
+   "72": {
+    "views": 1368,
+    "reach": 1155,
+    "likes": 25,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 25,
+    "ig_reels_avg_watch_time": 31311,
+    "ig_reels_video_view_total_time": 37197669
    }
   },
   "18448789240181905": {
@@ -2391,6 +2413,17 @@
     "mood": "destan",
     "title": "SULTAN KENDİSİ GELDİ",
     "summary": "Ana soru: İki ordunun alamadığı şehri almak için Sultan neden kendisi geldi ve ne yaptı? Vezirlerin yönettiği iki kuşatma sonuçsuz kalınca IV. Murad ordunun başına geçip Kasım 1638'de Bağdat'ı kuşatıyor ve haftalarca süren top ateşiyle surlarda gedikler açılıyor. Bölüm, genel hücum başlarken Sadrazam Tayyar Mehmed Paşa askerinin başında gediğe yürürken bitiyor; açık soru hücumun şehri almaya yetip yetmeyeceği."
+   },
+   "24": {
+    "views": 152,
+    "reach": 131,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 16489,
+    "ig_reels_video_view_total_time": 2292041
    }
   },
   "17961423294029901": {
@@ -2425,28 +2458,51 @@
     "mood": "destan",
     "title": "MÜHÜR YERE DÜŞMEDİ",
     "summary": "Ana soru: Sadrazamını kaybeden sultan geri çekilmek yerine ne yaptı ve Bağdat nasıl alındı? Aralık 1638'de, toplar Bağdat surlarında gedikler açtıktan sonra genel hücum başlıyor. En önde savaşan Sadrazam Tayyar Mehmed Paşa gedikte bir kurşunla şehit düşüyor ve ordu sarsılıyor. IV. Murad geri çekilmiyor; mührü aynı gün Kemankeş Kara Mustafa Paşa'ya veriyor ve hücum sürüyor. Ertesi gün şehrin Safevi komutanı teslim oluyor. Seri, zaferin hatırası olarak Topkapı'da yapılan ve bugün hâlâ ayakta olan Bağdat Köşkü ile bitiyor."
+   },
+   "24": {
+    "views": 181,
+    "reach": 149,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 19526,
+    "ig_reels_video_view_total_time": 3065724
+   }
+  },
+  "18421662523095099": {
+   "title": "İbrahim Yınal 1/1",
+   "plan": {
+    "date": "2026-12-25",
+    "slot": "1",
+    "series_id": "ibrahim-yinal",
+    "series_title": "İbrahim Yınal",
+    "part": 1,
+    "parts": 1,
+    "topic": "Pasinler 1048 – Rey 1059: Bizans'ı yenen İbrahim Yınal, kardeşi Tuğrul Bey'e iki kez isyan eder; ikincisinde affedilmez.",
+    "ana_soru": "Bizans'ı yenen İbrahim Yınal'ı kendi kardeşi neden öldürttü?",
+    "kesin_rivayet": "Kesin: 1048 Pasinler zaferi, Hemedan anlaşmazlığı, iki isyan, Alparslan’ın yardımı, yay kirişiyle öldürülmesi (1059). Rivayet: ok demeti sahnesi.",
+    "quote": "Bir arada durursak kimse bizi kıramaz.",
+    "question": "Sen olsan affeder miydin?",
+    "category": "padisah",
+    "era": "Selçuklu",
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "BİR OK DEMETİ",
+    "summary": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
    }
   }
  },
  "summary": [
-  {
-   "title": "Abdullah bin Huzâfe ve Bizans Kralı 1/2",
-   "category": "sahabe",
-   "hook": "celiski",
-   "views": 1435,
-   "avg_watch_s": 29.9,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0026
-  },
-  {
-   "title": "Abdullah bin Huzâfe ve Bizans Kralı 2/2",
-   "category": "sahabe",
-   "hook": "duygusal_an",
-   "views": 104,
-   "avg_watch_s": 39.8,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "Fatih ve Karadan Yürüyen Gemiler 1/2",
    "category": "fetih",
@@ -2658,8 +2714,8 @@
    "title": "II. Kılıçarslan ve Miryokefalon 1/2",
    "category": "fetih",
    "hook": "alinti",
-   "views": 183,
-   "avg_watch_s": 21.8,
+   "views": 190,
+   "avg_watch_s": 21.6,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2667,8 +2723,8 @@
    "title": "II. Kılıçarslan ve Miryokefalon 2/2",
    "category": "fetih",
    "hook": "alinti",
-   "views": 1361,
-   "avg_watch_s": 31.4,
+   "views": 1368,
+   "avg_watch_s": 31.3,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2698,6 +2754,24 @@
    "avg_watch_s": 9.9,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
+  },
+  {
+   "title": "IV. Murad ve Bağdat 1/2",
+   "category": "padisah",
+   "hook": "sasirtici_rakam",
+   "views": 152,
+   "avg_watch_s": 16.5,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
+  },
+  {
+   "title": "IV. Murad ve Bağdat 2/2",
+   "category": "padisah",
+   "hook": "duygusal_an",
+   "views": 181,
+   "avg_watch_s": 19.5,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0067
   }
  ]
 }
