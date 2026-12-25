@@ -1935,5 +1935,24 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-25 16:28:06 ig: story 18092094533557701: uploading 6 MB (tier 0)
 2026-12-25 16:28:59 hikaye 2026-12-15-1 -> 18466451236193939
 2026-12-25 16:29:08 produce 2026-12-27: 2026-12-27-1p2 atlandı: ücretsiz resim kotası bekleniyor (2026-12-26T03:10)
-2026-12-25 16:36:54 bekle devretti (2026-12-25-1)
-2026-12-25 16:38:25 bekçi başladı: 2026-12-25 18:30
+2026-12-25 16:29:09 produce 2026-12-27 slot1: Halid bin Velid ve Yermük 1/2
+2026-12-25 16:29:10 görseller yedekten alındı: 2026-12-27-1_gorseller.tar
+2026-12-25 16:29:10 reusing existing script
+2026-12-25 16:29:22 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
+2026-12-25 16:29:22 yeni resim 13 -> 11 (bütçe sınırı 11)
+2026-12-25 16:29:29 image 4 QA fail: ["Ufukta piramit var; hikâye Suriye'de (Ebu Ubeyde) geçiyor, piramit izleyiciyi Mısır'a götürür ve tarifte yok.", 'Kılıç ile parşömen rulosu birbirine kaynaşmış: kabza doğrudan kâğıt rulodan çıkıyor, anlamsız bir nesne oluşmuş.', 'Toz sütunu toz gibi değil, gökten inen düz bir direk ya da dikilitaş gibi görünüyor; yaklaşan ordu tehlikesi anlaşılmıyor.']
+2026-12-25 16:29:37 image 4 QA fail: ['Ön plandaki kılıç bozuk: tek kılıç yerine iki kabza var; ikinci kabza namlusuz, parşömenin yanında boşta duruyor.', 'İkinci kabzanın halkalı, süslü siperi 7. yüzyıla uymuyor; üstünde harfe benzeyen bir işaret var.', 'Kılıç tarifteki gibi kınında değil, çıplak ve kısa bir hançer gibi görünüyor.', 'Orta plandaki hayvan biçimsiz: deve mi sığır mı belli değil, bacakları karışık.']
+2026-12-25 16:29:40 image 4: tarif sadeleştirildi
+2026-12-25 16:29:47 image 4 QA fail: ['Her çadırın tepesinde tarifte olmayan kırmızı flamalar var; dönemin İslam ordusunun sancağına uymayan, rastgele bayraklar.', 'Çadırlar keçi kılından dönem çadırı değil; dik duvarlı, gergi ipli modern askerî/kamp çadırı gibi görünüyor.', 'Sol alttaki çadırın ve sağdaki büyük çadırın alınlığında logo ya da harf gibi küçük işaretler var.']
+2026-12-25 16:30:14 image 6 QA fail: ['Uzaktaki atlılar (İslam ordusu, aralarında sahabe olabilir) şehirden ayrılmıyor, yüzleri izleyene dönük olarak yaklaşıyor. Yüzleri küçük, ama önden göründükleri için yüzün görünmemesi kuralına uymuyor. Yakınlaştırarak inceleyemedim, bu yüzden şüpheli saydım.', "Atlıların yönü anlatımla çelişiyor: ordu Humus'tan çekiliyor olmalı, resimde ise şehre giriyor gibi görünüyor.", 'Sol duvardan fenerlere uzanan ince tel elektrik kablosu gibi duruyor; 7. yüzyıla uymuyor.']
+2026-12-25 16:30:25 image 6 QA fail: ['Öndeki at bozuk: gövdesi arkadan (sağrı ve kuyruk) görünürken başı izleyiciye dönük, binici de ters yönde oturuyor.', "Öndeki atlının yüzü izleyiciye dönük ve seçiliyor. Humus'taki Müslüman ordusunda sahabe bulunduğu için yüz görünmemeli.", 'Arkadaki atlıların ve yayanın kıyafeti modern asker üniformasını, omuzlarındaki çubuklar tüfeği andırıyor; 7. yüzyıla uymuyor.', 'Soldaki şehirlinin başında metal miğfer var; tarif sivil halk istiyor.']
+2026-12-25 16:30:28 image 6: tarif sadeleştirildi
+2026-12-25 16:31:04 image 10 QA fail: ['Ön plandaki atın anatomisi bozuk: yalnızca bir arka ve bir ön bacak seçiliyor, diğer arka bacak yok; atın boynu ve başı da hiç görünmüyor.', 'Üzengi ve ayak bölgesi erimiş; çizmenin altında tabancaya benzeyen anlamsız bir metal parça var.', 'Sahnenin ana öğesi eksik: komutanın önünde arkadan görünen, sık saflı seçme atlılar yok. Yalnızca bir atlı var, o da izleyiciye dönük; kalan herkes yaya.', 'Sağdaki askerler ve ortadaki atlı izleyiciye dönük; öndekilerin yüz hatları kısmen seçiliyor. İsimsiz kalabalıkta yüz görünmemeli.']
+2026-12-25 16:31:46 image 14 QA fail: ['Atın anatomisi bozuk: boyun aşırı uzun ve dik, omuz ve gövdeyle bağlantısı yok; sağrının arkasından ayrı bir atın boynu gibi çıkıyor.', 'Binici atın sırtına oturmuyor; sağrının sol yanında, eyer ekseninin dışında duruyor.', 'Kuyruk sağrının ortasından kopuk bir tutam gibi çıkıyor, yeri ve biçimi yanlış.', 'Tarifteki ana öğeler eksik: dizginleri tutan el ve kılıç kabzasındaki el yok, uzaktaki iki savaş hattı seçilmiyor.']
+2026-12-25 16:31:58 image 14 QA fail: ['Atın başı gövdesine bağlı değil: boynun olması gereken yerde, kolun altında gökyüzü ve ova görünüyor; baş havada duruyor.', 'Dizginler deri kayış gibi değil, kolun altından inen iki sert sopa gibi çizilmiş ve hiçbir yere bağlanmıyor.', 'Komutanın eli dizgini tutmuyor, atın başının üstüne yapışmış gibi duruyor; kol ve at oranı bozuk.', 'Soldaki atlının çapraz kayışlı, ceket benzeri kıyafeti 7. yüzyıla değil, yakın dönem üniformasına benziyor.']
+2026-12-25 16:32:01 image 14: tarif sadeleştirildi
+2026-12-25 16:32:58 sahne içi hareket: 4/11 resim
+2026-12-25 16:33:47 kod sahnesi 8: harita 6.74 sn
+2026-12-25 16:34:03 canlı resim: 13 sahne, 0 kervan/gemi
+2026-12-25 16:55:11 otomatik onay: 2026-12-27-1
+2026-12-25 16:55:12 sent for approval: 2026-12-27-1

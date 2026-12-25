@@ -8362,5 +8362,204 @@
    "sure": 94.7,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-27-1",
+  "date": "2026-12-27",
+  "slot": "1",
+  "publish_at": "2026-12-27 19:00",
+  "slot_label": "27.12 19:00",
+  "title": "Halid bin Velid ve Yermük 1/2",
+  "series_id": "halid-yermuk",
+  "part": 1,
+  "parts": 2,
+  "video": "runs/2026-12-27/slot1/reel.mp4",
+  "caption": "▶ 2. bölüm profilde 👆\n\nFethettikleri şehirleri neden kendi elleriyle bıraktılar?\n\n636 yılında Bizans İmparatoru Herakleios, Suriye'yi geri almak için büyük bir ordu topladı. Ebu Ubeyde bin Cerrah (r.a.) komutasındaki Müslümanlar şehirlerden çekilip Yermük'te birleşti; Halid bin Velid (r.a.) süvarileri hareketli bir birlik olarak düzenledi. Humus halkından alınan cizyenin geri verilmesi rivayetlerde geçer.\n\n💬 Sen olsan o şehirleri bırakır mıydın? Yorumlara yaz.\n\nSeri: Halid bin Velid ve Yermük — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#halidbinvelid #yermük #islamtarihi #sahabe #ebuubeyde #tarih #asırlarınsesi",
+  "music": {
+   "audio_id": "718752731950127",
+   "title": "Warrior – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "bendir",
+     "kudüm"
+    ],
+    "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+   },
+   "start": 0.0,
+   "sus": [
+    [
+     55.18,
+     58.01
+    ]
+   ],
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 69.47
+    }
+   ],
+   "amb": "ates.mp3",
+   "sahne": [
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 0.0,
+     "d": 9.76,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 0.0,
+     "d": 9.76,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 0.0,
+     "d": 9.76,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 9.76,
+     "d": 8.27,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 18.03,
+     "d": 6.0,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 24.03,
+     "d": 7.64,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 55.73,
+     "d": 5.6,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 55.73,
+     "d": 5.6,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 55.73,
+     "d": 5.6,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 61.33,
+     "d": 6.58,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 73.63,
+     "d": 3.83,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 73.63,
+     "d": 3.83,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 81.16,
+     "d": 10.76,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 91.9,
+   "lufs": -14.0,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-27",
+   "slot": "1",
+   "series_id": "halid-yermuk",
+   "series_title": "Halid bin Velid ve Yermük",
+   "part": 1,
+   "parts": 2,
+   "topic": "636 yazı, Suriye: Bizans'ın büyük ordusu karşısında Müslümanlar şehirlerden çekilir, Yermük'te birleşir; Halid bin Velid süvariyi tek elde toplar.",
+   "ana_soru": "Aldıkları şehirleri bırakmak Müslümanlar için neden bir yenilgi değil de bir hamleydi?",
+   "baglam": "636 yılında Suriye'dedir. Müslümanlar Şam ve Humus'u almıştır. İmparator Herakleios ise bölgeyi geri almak için çok büyük bir ordu toplamıştır. Dağınık Müslüman birlikleri tek tek yakalanırsa yok olacaktır.",
+   "beats": "1) Bizans'ın büyük ordusunun yaklaştığı haberi gelir; komutanlar dağınık hâlde ezileceklerini görür. 2) Karar: şehirlerden çekilip Yermük vadisinde birleşmek; rivayete göre Humus halkından alınan cizye geri verilir. 3) Yermük'te ordu düzenlenir; Halid bin Velid süvariyi tek bir hareketli birlik hâlinde geride tutar. 4) Bizans saldırıları başlar; zorlanan saflar geri çekilip yeniden toparlanır ve dayanır.",
+   "kesin_rivayet": "Kesin: 636'da Suriye şehirlerinden çekilme, Yermük'te birleşme, Halid'in süvari düzeni. Rivayet: Humus'ta cizyenin geri verilmesi ('rivayete göre' diye verilir). Tartışmalı: ordu sayıları, günlerin sırası ve Jerge rivayeti; bunlar verilmez. Halid'in yüzü hiç görünmez.",
+   "quote": "",
+   "question": "Geride tutulan süvari ne zaman vuracak?",
+   "baslangic_ani": "Şam'da Bizans ordusunun yaklaştığı haberinin geldiği an.",
+   "bitis_ani": "Saflar günlerce dayanmış, yorgun düşmüştür; Halid'in süvarisi hâlâ beklemektedir. Açık soru: doğru an ne zaman gelecek?",
+   "category": "fetih",
+   "era": "Hulefa-i Raşidin",
+   "hook_type": "soru",
+   "structure": "kronolojik",
+   "palette": "col_oglesi",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "soru",
+   "structure": "kronolojik",
+   "palette": "col_oglesi",
+   "mood": "destan",
+   "title": "BIRAKILAN ŞEHİRLER",
+   "summary": "Ana soru: Aldıkları şehirleri bırakmak Müslümanlar için neden bir yenilgi değil de bir hamleydi? 636'da Bizans İmparatoru Herakleios'un büyük ordusu yaklaşınca başkomutan Ebu Ubeyde ve komutanlar, şehir şehir dağılmış birliklerin tek tek ezileceğini görür. Şehirler bırakılır, Humus halkına vergisi geri verilir ve bütün birlikler Yermük'te tek ordu olur. Bizans saldırıları günlerce sürer; saflar geri kayar, toparlanır, dayanır ama yorulur. Halid bin Velid ise ordunun arkasında tuttuğu seçme atlılarla vuracağı doğru anı hâlâ beklemektedir."
+  },
+  "video_asset": "2026-12-27-1.mp4",
+  "images_asset": "2026-12-27-1_gorseller.tar",
+  "tg_message_id": 369,
+  "oto_onay": "2026-12-25T16:55:11.153027+03:00"
  }
 ]
