@@ -745,5 +745,21 @@
   "music_id": "u-feat-sufism-home",
   "music_start": 0.0,
   "media_id": "17961423294029901"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "1",
+  "series_id": "ibrahim-yinal",
+  "part": 1,
+  "title": "BİR OK DEMETİ",
+  "category": "padisah",
+  "era": "Selçuklu",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "music_start": 20.0,
+  "media_id": "18421662523095099"
  }
 ]

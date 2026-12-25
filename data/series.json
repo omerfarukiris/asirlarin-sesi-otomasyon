@@ -599,8 +599,10 @@
   "id": "ibrahim-yinal",
   "title": "İbrahim Yınal",
   "parts": 1,
-  "done": 0,
-  "summaries": {},
+  "done": 1,
+  "summaries": {
+   "1": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
+  },
   "drafts": {
    "1": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
   }
