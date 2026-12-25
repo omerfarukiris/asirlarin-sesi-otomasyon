@@ -1,6 +1,6 @@
 {
  "title": "BİR MERMER İÇİN",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "duygusal_an",
  "structure": "az_bilinen_detay",
  "palette": "altin_safak",
@@ -20,11 +20,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "mermer"
+   ],
+   "headline": "1453 | TEK BİR MERMER",
+   "accent": "gold"
   },
   {
    "narration": "Yıl bin dört yüz elli üç, yirmi dokuz mayıs. Elli üç gündür kuşatılan surlar aşılır.",
-   "image_prompt": "Wide view of the massive triple land walls of Constantinople at dawn in 1453, one tower broken and collapsed into rubble, thin smoke rising, tiny distant Ottoman soldiers climbing over the breach seen from behind, plain solid red banners, a large bronze cannon in the foreground, golden sunrise sky with soft clouds, hand-painted 2D storybook style",
+   "image_prompt": "A huge ragged gap in a tall ancient stone fortress wall, pale limestone with bands of red brick, the wall split open from top to ground, a large slope of fallen stone blocks and broken bricks filling the gap, one plain solid red cloth banner on a wooden pole planted on top of the rubble, waving in the wind, golden sunrise light streaming through the gap, thin smoke and dust drifting, low close view from the foot of the rubble, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -36,11 +42,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s2.png",
+   "vurgu": [
+    "surlar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Halk korkuyla şehrin en büyük kilisesine, Ayasofya'ya sığınır.",
-   "image_prompt": "A crowd of townspeople in long hooded medieval cloaks hurrying up a stone street toward the huge Hagia Sophia with a plain dome and bare surroundings, year 1453, all seen from behind, faces not visible, tall wooden doors open ahead, pale golden morning haze, hand-painted 2D storybook style",
+   "image_prompt": "Inside a vast ancient Byzantine stone hall, a small distant group of townspeople in long plain brown and grey hooded cloaks walking away from the viewer toward the glowing depth of the hall, seen from behind as tiny silhouettes, tall marble columns and round arches rising on both sides, soft pale golden morning light falling in broad beams through high arched windows, faint haze, worn marble floor, anxious quiet mood, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -51,11 +64,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s3.png",
+   "vurgu": [
+    "Ayasofya'ya"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Fatih, yani İkinci Mehmed, hâlâ dışarıdadır. Daha yirmi bir yaşındadır.",
-   "image_prompt": "A slender young Ottoman sultan in a large white turban and deep red kaftan sitting on a white horse on a grassy hill, seen from behind, face not visible, looking toward distant stone city walls and a faint plain dome on the horizon, an Ottoman army tent with golden trim at the side, warm morning light, hand-painted 2D storybook style",
+   "image_prompt": "A young Ottoman sultan standing alone on a grassy hilltop, small in the frame, seen from directly behind, long deep red kaftan falling straight to the ground, large round white wrapped turban, wide open green valley before him, a long line of ancient stone city walls with square towers far on the horizon, soft golden morning light, calm sky, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.45,
@@ -66,11 +86,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s4.png",
+   "vurgu": [
+    "yirmi",
+    "bir"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Öğleden sonra, vezirleri ve âlimleriyle şehre girer. Doğruca Ayasofya'ya gider.",
-   "image_prompt": "An Ottoman procession on horseback passing through a tall ancient stone city gate, the young sultan in a white turban and red kaftan on a white horse in front, viziers and scholars in long robes and turbans riding behind him, all seen from behind, faces not visible, plain solid red banners, bright golden afternoon light pouring through the arch, hand-painted 2D storybook style",
+   "image_prompt": "Close view of a massive ancient stone city gate standing wide open, tall weathered limestone blocks and a simple rounded arch, bright golden afternoon light pouring through the opening onto an empty road of worn paving stones, scattered red rose petals and fresh hoofprints in the pale dust, long soft shadows, clear warm sky beyond, calm solemn mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -81,12 +109,17 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push forward behind the riders as the horses walk calmly through the stone gate, plain red banners moving softly in the wind, golden dust drifting in the sunlight, all riders keep facing away from the camera"
+   "veo_prompt": "Slow gentle camera push forward behind the riders as the horses walk calmly through the stone gate, plain red banners moving softly in the wind, golden dust drifting in the sunlight, all riders keep facing away from the camera",
+   "insansiz": true,
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kapıda yerden bir avuç toprak alır, sarığına serper. Zafer gününde, Allah'ın önünde eğilir.",
-   "image_prompt": "Extreme close-up of a young man's hand with a red kaftan sleeve and gold embroidery lifting a handful of brown earth from the ground, fine soil slipping between the fingers and glowing in golden backlight, blurred tall bronze doors and stone threshold behind, hand-painted 2D storybook style",
-   "motion": "rise",
+   "image_prompt": "",
+   "motion": "close_left",
    "focus": [
     0.5,
     0.5
@@ -96,7 +129,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 5,
+   "image": "s5.png",
+   "vurgu": [
+    "toprak"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "İçeri girer. Başını kaldırır, dev kubbeye bakar.",
@@ -111,11 +151,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Ama gözü yere takılır. Bir asker, mermeri kırmaktadır.",
-   "image_prompt": "An Ottoman soldier in a simple blue tunic and white felt cap kneeling on a polished marble floor, seen from behind, face not visible, raising an iron hammer above a cracked marble slab, white stone chips scattered around, tall columns in warm shadow, a shaft of amber light on the broken stone, hand-painted 2D storybook style",
+   "image_prompt": "Close-up of a pale white marble floor seen from above, one large slab shattered in the center, deep dark cracks spreading outward like a star, broken marble chips and fine white dust scattered around the hole, one shaft of warm amber light falling across the broken stone, deep quiet shadow at the edges, simple calm composition, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -126,13 +170,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s8.png",
+   "vurgu": [
+    "kırmaktadır"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sultan, neden kırdığını sorar. Asker, “Din için,” der. Oysa orduya yalnız ganimet sözü verilmiştir.",
-   "reuse": 8,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Low close-up near a polished marble floor inside a vast ancient hall in 1453, a soldier's hand in a simple blue sleeve resting an iron hammer on a cracked white marble slab, white stone chips around it, just beyond the slab the hem of a long deep red kaftan with gold embroidery and soft leather boots standing still, long shadow across the floor, tall marble columns blurred behind, warm amber sunbeam with floating dust, tense quiet mood, hand-painted 2D storybook style",
+   "motion": "push_in",
    "focus": [
     0.5,
     0.7
@@ -142,11 +192,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "ganimet"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sultan onu durdurur. [firm] “Ganimet size yeter. Binalar benimdir.”",
-   "image_prompt": "The young sultan in a white turban and deep red kaftan standing tall with one arm stretched out in a commanding stop gesture, seen from behind, face not visible, before him a soldier in a blue tunic lowering his hammer with his head bowed, face not visible, broken marble between them, grand marble columns, strong golden side light, hand-painted 2D storybook style",
+   "image_prompt": "Wide view of a grand quiet marble hall interior, a long row of tall polished marble columns with carved capitals standing whole and majestic, smooth gleaming marble floor reflecting the light, one broad beam of golden sunlight falling from a high arched window across the floor, deep red and gold tones, calm commanding mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -157,13 +213,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s10.png",
+   "vurgu": [
+    "benimdir"
+   ],
+   "headline": "BİNALAR | BENİMDİR",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Ardından ezan okutur. Ses, kubbeye yükselir.",
-   "reuse": 7,
    "image_prompt": "",
-   "motion": "close_rise",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.2
@@ -173,11 +235,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [
+    "ezan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Fakat dışarıda sokaklar ıssızdır. Halkı olmayan şehir yaşamaz. Bu yüzden saklananlara aman verir.",
-   "image_prompt": "A quiet medieval Constantinople street in 1453 with stone and timber houses, a wooden door half open, an old man in a long brown hooded cloak stepping out carefully into golden light, seen from behind, face not visible, an empty cobbled street ahead, a few doves on the ground, soft evening glow, hand-painted 2D storybook style",
+   "image_prompt": "Close view of a heavy old wooden plank door standing slightly open in a rough ancient stone wall, warm golden evening light spilling through the gap onto worn empty cobblestones, two white doves resting on the stone threshold, a small clay oil lamp glowing beside the door, long soft shadows, quiet hopeful mood, medieval 15th century, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -188,11 +257,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s12.png",
+   "vurgu": [
+    "aman"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Üç gün sonra, Ayasofya'da ilk cuma namazı kılınır. Zamanla, boşalan evlere yeni aileler yerleştirilir.",
-   "image_prompt": "Rows of men in white turbans and long robes standing shoulder to shoulder in prayer on simple woven carpets inside a vast domed hall with marble columns, all seen from behind, faces not visible, clean and serene, wide golden sunbeams from high windows, peaceful dignified mood, hand-painted 2D storybook style",
+   "image_prompt": "Interior of a vast ancient stone hall in the 15th century, one immense shallow dome high above with a ring of small arched windows, broad golden sunbeams falling onto a wide clean floor covered with simple woven red carpets, tall green marble columns, plain smooth stone walls, a few small glowing oil lamps hanging on long chains, empty, serene and reverent morning mood, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -203,11 +279,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s13.png",
+   "vurgu": [
+    "cuma",
+    "namazı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O, şehri yıkmaya değil, başkent yapmaya gelmiştir. Elli üç gün şehri kuşatan sultan… tek bir mermeri kırdırmaz. Sen o gün şehre girsen, ilk nereye giderdin? Yorumlara yaz.",
-   "image_prompt": "Panoramic golden sunset over Constantinople in 1453, Hagia Sophia with a plain dome rising above timber and stone rooftops, calm Bosphorus water with a few wooden sailing boats, in the foreground the young sultan in a white turban and red kaftan standing on a stone terrace, seen from behind, face not visible, one hand resting on a marble railing, warm hopeful light, hand-painted 2D storybook style",
+   "image_prompt": "A single young sultan seen from behind, small and centered, wearing a large white turban and a long red kaftan, standing alone on a wide empty stone terrace, his face turned away toward the horizon. Before him a calm wide blue strait, soft green hills on the far shore, a vast golden sunset sky with glowing clouds and a few white doves, warm hopeful light, peaceful mood, fifteenth century, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -218,7 +302,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s14.png",
+   "vurgu": [
+    "başkent"
+   ],
+   "headline": "YIKMAYA DEĞİL | BAŞKENT YAPMAYA",
+   "accent": "gold"
   }
  ],
  "caption": "İstanbul'u alan genç sultan, aynı gün neden kendi askerini durdurdu?\n\n29 Mayıs 1453'te, elli üç günlük kuşatmanın ardından 21 yaşındaki II. Mehmed şehre girdi ve doğruca Ayasofya'ya gitti. Mermeri kıran askerin “din için” dediği, sultanın ise onu cezalandırıp ganimetin ve esirlerin askere yeteceğini, binaların kendisine ait olduğunu söylediği aktarılır. Ayasofya'da ilk cuma namazı 1 Haziran'da kılındı. Sultanın sarığına toprak serpmesi rivayetlerde geçer.\n\n💬 Sen o gün şehre girsen, ilk nereye giderdin? Yorumlara yaz.\n\nSeri: Fatih'in İstanbul'a Girdiği Gün — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmed #istanbulunfethi #ayasofya #osmanlı #islamtarihi #1453 #tarih",

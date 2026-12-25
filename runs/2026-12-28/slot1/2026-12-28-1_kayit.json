@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-28-1",
+ "date": "2026-12-28",
+ "slot": "1",
+ "publish_at": "2026-12-28 18:30",
+ "slot_label": "28.12 18:30",
+ "title": "Fatih'in İstanbul'a Girdiği Gün 1/1",
+ "series_id": "fatih-istanbula-giris",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2026-12-28/slot1/reel.mp4",
+ "caption": "İstanbul'u alan genç sultan, aynı gün neden kendi askerini durdurdu?\n\n29 Mayıs 1453'te, elli üç günlük kuşatmanın ardından 21 yaşındaki II. Mehmed şehre girdi ve doğruca Ayasofya'ya gitti. Mermeri kıran askerin “din için” dediği, sultanın ise onu cezalandırıp ganimetin ve esirlerin askere yeteceğini, binaların kendisine ait olduğunu söylediği aktarılır. Ayasofya'da ilk cuma namazı 1 Haziran'da kılındı. Sultanın sarığına toprak serpmesi rivayetlerde geçer.\n\n💬 Sen o gün şehre girsen, ilk nereye giderdin? Yorumlara yaz.\n\nSeri: Fatih'in İstanbul'a Girdiği Gün — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmed #istanbulunfethi #ayasofya #osmanlı #islamtarihi #1453 #tarih",
+ "music": {
+  "audio_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
+  "title": "Zahid Bizi Ta'n Eyleme ⧸ Zikirli (Enstrümantal)",
+  "mood": "huzun",
+  "heard": "Ud, ney, kanun ve oryantal yaylılar ile kadın vokal mırıltı/ağıt içeren hüzünlü ve epik enstrümantal müzik.",
+  "starts": [
+   19,
+   33,
+   63,
+   105,
+   149
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "mırıltı/koro",
+    "not": "Dramatik kadın vokal mırıltısı ve yaylı girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 63,
+    "tur": "enstrümantal",
+    "not": "Ud ve ney baskın ana duygusal melodi ve ritim"
+   },
+   {
+    "bas": 63,
+    "bit": 105,
+    "tur": "enstrümantal",
+    "not": "Yaylılar ve perküsyon eşliğinde derinleşen tema"
+   },
+   {
+    "bas": 105,
+    "bit": 135,
+    "tur": "enstrümantal",
+    "not": "Yumuşak ve duygusal geçüş melodisi"
+   },
+   {
+    "bas": 135,
+    "bit": 149,
+    "tur": "mırıltı/koro",
+    "not": "Yükselen dramatik vokal ağıt bölümü"
+   },
+   {
+    "bas": 149,
+    "bit": 186,
+    "tur": "enstrümantal",
+    "not": "Zirve yapan coşkulu ve hüzünlü ana tema tekrarı"
+   },
+   {
+    "bas": 186,
+    "bit": 202,
+    "tur": "çıkış",
+    "not": "Vokal mırıltısı ile sönümlenen kapanış"
+   }
+  ],
+  "length": 202,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "bendir"
+   ],
+   "neden": "Geleneksel tasavvuf ve Türk makam müziği enstrümanları (ud, ney, kanun, bendir) ön plandadır."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 105.0,
+  "sus": [
+   [
+    41.14,
+    43.31
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 78.4
+   }
+  ],
+  "amb": "nehir.mp3",
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 7.92,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 7.92,
+    "d": 6.46,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 7.92,
+    "d": 6.46,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 14.38,
+    "d": 4.82,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 37.56,
+    "d": 4.13,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 53.25,
+    "d": 5.55,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 69.73,
+    "d": 6.56,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 91.0,
+  "lufs": -14.4,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-28",
+  "slot": "1",
+  "series_id": "fatih-istanbula-giris",
+  "series_title": "Fatih'in İstanbul'a Girdiği Gün",
+  "part": 1,
+  "parts": 1,
+  "topic": "29 Mayıs 1453, İstanbul: surlar aşıldıktan sonra 21 yaşındaki II. Mehmed şehre girer ve doğruca Ayasofya'ya gider.",
+  "ana_soru": "Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı?",
+  "baglam": "29 Mayıs 1453 şafağında, elli üç günlük kuşatmanın sonunda Osmanlı askeri surları aşmıştır. Şehir karışıktır, halk kiliselere sığınmıştır. 21 yaşındaki Sultan II. Mehmed henüz şehre girmemiştir.",
+  "beats": "1) Öğleden sonra sultan vezirleri ve âlimlerle Topkapı'dan şehre girer. 2) Doğruca Ayasofya'ya gider; rivayete göre kapıda sarığına toprak serper. 3) İçeride mermeri kıran bir askeri durdurur; ganimetin askerin, binaların sultanın olduğunu söyler ve ezan okutur. 4) Şehirde kalan halka aman verir ve şehrin yeniden yerleşmesini emreder; üç gün sonra ilk cuma namazı kılınır. Şehri yıkmaya değil, başkent yapmaya gelmiştir.",
+  "kesin_rivayet": "Kesin: 29 Mayıs 1453, Topkapı'dan giriş, Ayasofya'ya gidiş, mermeri kıran askerin durdurulması (Kritovulos ve Dukas), halka aman verilmesi, ilk cuma namazı (1 Haziran). Rivayet: sarığa toprak serpmesi. 'Gemiler karadan yürüdü' serisi daha önce yapıldığı için surların düşüşü kısa tutulur.",
+  "quote": "Kaynaklara göre mermeri kıran askere: ganimet ve esirler sizin, binalar benimdir (dolaylı anlatım).",
+  "question": "Bir fatih, aldığı şehre nasıl davranır?",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "duygusal_an",
+  "structure": "az_bilinen_detay",
+  "palette": "altin_safak",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "duygusal_an",
+  "structure": "az_bilinen_detay",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "title": "BİR MERMER İÇİN",
+  "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir."
+ },
+ "video_asset": "2026-12-28-1.mp4",
+ "images_asset": "2026-12-28-1_gorseller.tar",
+ "tg_message_id": 373,
+ "oto_onay": "2026-12-26T00:28:48.095508+03:00"
+}
