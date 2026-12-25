@@ -1,15 +1,46 @@
 {
- "title": "YERMÜK'TE SON GÜN",
+ "title": "AVDAN DÖNEN ASLAN",
  "badge": "BÖLÜM 1/1",
  "hook_type": "celiski",
- "structure": "karar_ani",
- "palette": "col_oglesi",
- "mood": "destan",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "donus": "Yay, Ebu Cehil'in başına iniyor.",
  "scenes": [
   {
-   "narration": "[tense] Bir ordu, aldığı şehirleri kendi eliyle bırakıyor. Altı yüz otuz altı yazı. Yermük Nehri'nin kıyısında güneş yakıyor.",
-   "image_prompt": "Wide high-angle view of a sun-scorched plateau in Syria at harsh noon, summer 636. A deep river gorge with steep rocky cliffs cuts across the right side of the frame, a thin green river far below. On the near side, a modest camp of plain desert tents and tethered horses; across the plain, on the far horizon, an immense line of armored Byzantine soldiers with tall spears and dust clouds. Palette of bleached ochre, pale sand, white-hot sky, faint blue haze. Warm hand-painted 2D storybook style. All figures small and distant, seen from behind, faces not visible. No text, no letters, no writing on banners.",
+   "narration": "[calm] Bir avcı, Ebu Cehil'e yayıyla vuruyor. Oysa ava çıkarken Müslüman bile değil. Neden?",
+   "image_prompt": "Hand-painted 2D storybook illustration, close low angle from behind: the strong arm of a 7th century Arabian hunter raising a large curved wooden bow high against a glowing golden sunset sky, wide sleeve of a plain sand-colored robe, leather quiver with arrows on his back, dark turban, seen from behind, face not visible, warm dust in the air, blurred stone houses of old Mecca below, palette of warm gold, amber and deep brown",
    "motion": "push_in",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in toward the raised wooden bow, sleeve and turban cloth moving softly in the wind, golden dust drifting through the sunset light, the figure stays seen from behind, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Mekke'de Müslümanlar daha bir avuç insan. Ebu Cehil gibi Kureyş büyükleri onlara eziyet ediyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide high angle view of 7th century Mecca: a small town of simple flat-roofed mud-brick and stone houses in a dry valley between bare rocky mountains, narrow dusty lanes, a few tiny distant robed figures walking close together in a lane, long shadows, early golden light, palette of warm gold, ochre and soft brown",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O avcı, Hz. Hamza. Peygamber Efendimiz'in amcası, Mekke'nin en yiğidi. Ama yeğeninin çağrısına henüz katılmamış.",
+   "image_prompt": "Hand-painted 2D storybook illustration, medium wide shot: a broad-shouldered 7th century Arabian hunter standing on a rocky desert ridge, seen from behind, face not visible, dark turban, plain sand-colored robe, large wooden bow over his shoulder, leather quiver of arrows, his saddled brown horse beside him, vast golden desert valley ahead, morning light, palette of warm gold, amber and brown",
+   "motion": "rise",
    "focus": [
     0.5,
     0.45
@@ -22,25 +53,9 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Müslümanlar Suriye şehirlerinden çekilip burada birleşiyor. Çünkü Bizans imparatoru dev bir ordu toplamış. Karşıdaki saflar ufka kadar uzanıyor. Müslümanlar sayıca çok daha az.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.55,
-    0.22
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Süvarinin başında Halid bin Velid var. Ona “Allah'ın Kılıcı” diyorlar. Peki bu kalabalığa karşı nasıl duracaklar?",
-   "image_prompt": "A dignified Arab commander on a dark horse, seen from behind, face not visible, simple turban and long cloak flowing in hot wind, a sword at his side. Behind and around him a tight mass of mounted horsemen with lances, all seen from behind, faces not visible, waiting at the rear of the lines on a rise. Beyond them, the dusty battlefield and the far Byzantine ranks. Bleached ochre and sand tones, white-hot noon sky. Warm hand-painted 2D storybook style. No text, no letters.",
-   "motion": "rise",
+   "narration": "Bir gün o avdayken, Ebu Cehil Safa Tepesi'nin yanında Peygamber Efendimiz'e ağır sözler söylüyor.",
+   "image_prompt": "Hand-painted 2D storybook landscape, empty scene without people: a small rocky hill at the edge of old 7th century Mecca, a stony footpath winding past it, rough boulders in the foreground, one long dark cloud shadow falling across the path, simple mud-brick houses in the distance, tense amber light, palette of deep gold, ochre and dark brown",
+   "motion": "pan_left",
    "focus": [
     0.45,
     0.5
@@ -53,47 +68,27 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Halid atlıları cepheye dağıtmıyor. Hepsini tek bir birlik olarak geride tutuyor. Hat nerede çökerse, oraya koşacaklar.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Peygamber Efendimiz karşılık vermiyor. Ama yakındaki evden bir kadın her şeyi duyuyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, exterior of a simple 7th century Arabian mud-brick house: a small open wooden window with a woven curtain, behind it the dim silhouette of a fully covered woman in a long dark veil, seen from behind, face not visible, clay jar on the window ledge, warm sunlight on the rough wall, palette of gold, terracotta and brown",
+   "motion": "push_in",
    "focus": [
-    0.62,
-    0.55
+    0.55,
+    0.4
    ],
-   "fx": [
-    "dust"
-   ],
+   "fx": [],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Çarpışmalar günlerce sürüyor. Bizans saldırıları dalga dalga geliyor. Hatlar zorlanıyor, bazı birlikler geri çekiliyor.",
-   "image_prompt": "Ground-level view of a fierce clash on a dusty plain: a wall of Byzantine shields and spears pressing forward, a thinner line of desert warriors bending back under the push, raised dust and flying sand everywhere. All figures seen from behind or from a distance, faces not visible. Harsh noon light, ochre, sand and pale sky colors with red-brown dust. Warm hand-painted 2D storybook style. No text, no letters.",
-   "motion": "handheld",
+   "narration": "Hz. Hamza avdan dönerken, o kadın yolunu kesiyor:",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide shot of a narrow lane in 7th century Mecca at golden late afternoon: a broad-shouldered hunter with a dark turban, sand-colored robe, wooden bow and quiver on his shoulder, seen from behind, face not visible, stopped in the lane; ahead of him in the distance a small fully covered woman in a long dark veil stands by a doorway in deep shadow, clay jars, mud-brick walls, long shadows, palette of gold, amber and brown",
+   "motion": "pull_out",
    "focus": [
     0.5,
     0.5
    ],
    "fx": [
-    "dust",
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Ama geri çekilenler kaçmıyor. Toparlanıp yeniden saflara dönüyorlar. Hat eğiliyor, fakat kopmuyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.3,
-    0.6
-   ],
-   "fx": [
     "dust"
    ],
    "lights": [],
@@ -101,61 +96,124 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[pause] Son gün geliyor. Halid'in beklediği an bu. Süvari Bizans atlılarına yükleniyor. Onları piyadeden ayırıyor. Sonra meydandan sürüp atıyor.",
-   "image_prompt": "Dramatic wide shot of a massive cavalry charge sweeping across a dusty plain at noon, horsemen with lances seen from behind, faces not visible, driving a body of armored Byzantine riders away to the left, while the Byzantine foot soldiers are left alone and exposed on the right. Huge dust clouds lit by white-hot sunlight, ochre and sand palette. Warm hand-painted 2D storybook style. No text, no letters.",
-   "motion": "pan_left",
-   "focus": [
-    0.4,
-    0.5
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle camera drift to the left following the charge; dust clouds rolling and drifting, cloaks and horse manes moving in the hot wind, heat shimmer over the plain. No faces turning to camera, no new people, no text, no dialogue, no music."
-  },
-  {
-   "narration": "Bizans piyadesi şimdi atlısız kalıyor. Yanını koruyan kimse yok. Geriye çekilmek zorunda.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.75,
-    0.55
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[tense] Ama arkalarında vadinin dik kenarı var. Yamaçtan aşağısı uçurum. Askerler oraya doğru sıkışıyor. Kaçış yolu kapanıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.8,
-    0.6
-   ],
-   "fx": [
-    "dust",
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Büyük ordu dağılıyor. Suriye'nin kaderi bu vadide belirleniyor. Kazandıran sayı değildi. Doğru anda vuran süvariydi. [calm] Sen Halid'in yerinde olsan süvariyi nerede tutardın? Yorumlara yaz.",
-   "reuse": 3,
+   "narration": "[alarmed] “Yeğeninin başına geleni bir görseydin! Ebu Cehil ona ağır sözler söyledi. O ise sustu.”",
+   "reuse": 6,
    "image_prompt": "",
    "motion": "close_in",
    "focus": [
-    0.45,
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Hamza öfkeleniyor. Yolda kimseye uğramadan, doğruca Kâbe'nin yanına yürüyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, low ground-level close-up: leather sandals and the hem of a sand-colored robe of a man striding fast along a dusty stone lane, dust rising around his steps, one strong hand gripping a large curved wooden bow at his side, seen from behind, face not visible, golden light at the end of the lane, palette of gold, amber and dark brown",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Ebu Cehil orada, Kureyş'in büyükleriyle oturuyor. Hz. Hamza gelip başında duruyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide shot from behind a tall broad-shouldered standing man in a dark turban and sand-colored robe holding a large wooden bow lowered in his hand, seen from behind, face not visible; before him a circle of 7th century Arabian tribal elders in rich striped robes sitting on woven rugs on sandy ground, their faces hidden in shadow, plain stone walls and mountains behind, golden evening light, palette of gold, rust red and brown",
+   "motion": "push_in",
+   "focus": [
+    0.5,
     0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Yay, Ebu Cehil'in başına iniyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, dramatic shadow scene: on a sunlit rough stone wall, the large dark shadow of a standing man with a turban holding a curved bow raised high above his head, dust swirling in the golden light, an overturned clay cup and a crumpled woven rug on the sandy ground below, palette of bright gold, burnt orange and dark brown",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[firm] “Ben de onun dinindeyim! Gücün yetiyorsa bana karşılık ver.”",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Akrabaları ayağa fırlıyor. Ama Ebu Cehil onları durduruyor: “Bırakın onu. Yeğenine gerçekten ağır konuştum.”",
+   "image_prompt": "Hand-painted 2D storybook illustration, close shot at hand height: an older man's open hand with a wide striped sleeve held out to the side in a stopping gesture, behind it several robed 7th century Arabian tribesmen half risen from woven rugs, seen from behind, faces not visible, dust in golden evening light, stone wall in the background, palette of gold, rust red and brown",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O gece Hz. Hamza'nın içi rahat etmiyor, dua ediyor. Sabah Peygamber Efendimiz'in yanında kalbi huzur buluyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, quiet scene just before dawn: a lone broad-shouldered man in a dark turban and sand-colored robe sitting on a flat rooftop of a mud-brick house, seen from behind, face not visible, a wooden bow resting on the floor beside him, a small oil lamp glowing, last stars above and a soft golden dawn rising behind the mountains, palette of deep blue turning to warm gold",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.68,
+     0.72
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kureyş artık eskisi kadar rahat davranamıyor. Ebu Cehil'in ağır sözleri, Müslümanlara Mekke'nin en yiğidini kazandırıyor. Hz. Hamza'yı tek kelimeyle nasıl anlatırsın? Yorumlara yaz.",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide hopeful shot at sunrise: a broad-shouldered man in a dark turban and sand-colored robe with a wooden bow on his shoulder walking at the front of a small group of simply dressed robed men along a stony path, all seen from behind, faces not visible, bright golden sunrise over the bare mountains around old Mecca, long soft shadows, palette of bright gold, warm peach and brown",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
    ],
    "fx": [
     "dust"
@@ -165,31 +223,26 @@
    "veo_prompt": ""
   }
  ],
- "caption": "Sayıca az olan bir ordu, hatlarını zor tutarken savaşı tek bir hamleyle nasıl çevirdi?\n\nYermük Savaşı 636 yazında Suriye'de, Yermük Nehri kıyısında oldu. Halid bin Velid süvariyi tek bir hareketli birlik olarak geride tuttu; son gün Bizans atlılarını piyadeden ayırıp meydandan sürdü. Atlısız kalan Bizans ordusu vadinin dik kenarına sıkışıp dağıldı ve Suriye'nin kaderi belirlendi.\n\n💬 Sen Halid'in yerinde olsan süvariyi nerede tutardın? Yorumlara yaz.\n\nSeri: Halid bin Velid ve Yermük — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#Yermük #HalidbinVelid #İslamTarihi #Sahabe #HulefaiRaşidin #Tarih #AsırlarınSesi",
+ "caption": "Ava çıkarken Müslüman değildi; o gün Kureyş'in ortasında Müslüman olduğunu ilan etti.\n\nHz. Hamza (r.a.), Peygamber Efendimiz'in (s.a.v.) amcası ve Mekke'nin tanınmış avcılarındandı. Ebu Cehil'in yeğenine ettiği ağır sözleri avdan dönerken öğrendi ve doğruca Kâbe'nin yanına gitti. İbn İshak'ın aktardığına göre Kureyş, onun Müslüman olmasından sonra bazı eziyetlerinden geri durdu. Olayın ayrıntıları, o geceki huzursuzluğu ve duası siyer kitaplarındaki rivayetlerde geçer.\n\n💬 Hz. Hamza'yı tek kelimeyle nasıl anlatırsın? Yorumlara yaz.\n\nSeri: Hz. Hamza'nın Müslüman Oluşu — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzhamza #islamtarihi #sahabe #siyer #mekke #asrısaadet #asırlarınsesi",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Yermük Savaşı\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Hâlid b. Velîd\" maddesi",
-  "Belâzürî, Fütûhu'l-büldân (Suriye fethi bölümü)",
-  "Encyclopaedia Britannica, \"Battle of the Yarmūk\"",
-  "Buhârî, Sahîh, Megâzî (\"Seyfullah\" / Allah'ın Kılıcı unvanı)"
+  "İbn Hişam, es-Sîretü'n-Nebeviyye (İbn İshak rivayeti), Hz. Hamza'nın Müslüman oluşu bahsi: Safa yakınındaki olay, kadının haber vermesi, yayla vurma, “Ben de onun dinindeyim” sözü, Ebu Cehil'in kabilesini durdurması",
+  "İbn İshak, es-Sîre (Yûnus b. Bükeyr rivayeti): Hz. Hamza'nın huzursuz gecesi, duası ve sabah Peygamber Efendimiz'e gidişi",
+  "İbn Kesir, el-Bidâye ve'n-Nihâye, 3. cilt, Hz. Hamza'nın Müslüman oluşu bahsi: iç huzursuzluğu, duası, Peygamber Efendimiz'e gidişi ve Kureyş'in geri durması"
  ],
- "summary": "Ana soru: Sayıca az olan Müslüman ordusu, Yermük'te Bizans'ın büyük ordusunu nasıl yendi? Suriye şehirlerinden çekilip Yermük'te birleşen, sayıca çok daha az olan Müslümanlar günlerce süren Bizans saldırılarına dayanıyor; geri çekilen birlikler toparlanıp saflara dönüyor. Halid bin Velid'in tek birlik olarak geride tuttuğu süvari son gün Bizans atlılarını piyadeden ayırıp meydandan sürüyor; atlısız kalan piyade vadinin dik kenarına sıkışıp dağılıyor ve Suriye'nin kaderi belirleniyor. Cevap: sayı değil, doğru anda vuran süvari. Tartışmalı ordu sayıları, günlerin sırası ve Jerge rivayeti bilerek verilmedi.",
+ "summary": "Ana soru: Mekke'nin en yiğit avcısı, yeğenine edilen hakaretin haberi üzerine nasıl Müslüman oldu? Hz. Hamza avdayken Ebu Cehil, Peygamber Efendimiz'e ağır sözler söyler; olanı duyan bir kadın, avdan dönen Hz. Hamza'ya haber verir. Hz. Hamza yolda kimseye uğramadan Kâbe'nin yanına yürür, Kureyş büyüklerinin arasında Ebu Cehil'e yayıyla vurur ve Müslüman olduğunu ilan eder. Ebu Cehil akrabalarını durdurur ve ağır konuştuğunu kabul eder. Hz. Hamza huzursuz bir gecenin ve duanın ardından Peygamber Efendimiz'in yanında huzur bulur; Kureyş artık eskisi kadar rahat davranamaz.",
  "_factcheck": {
   "changes": [
-   "Değişiklik gerekmedi: tarih (636 yazı; Süryanice kaynağa göre 20 Ağustos 636), Müslümanların Suriye şehirlerinden çekilip Yermük'te birleşmesi, Herakleios'un büyük ordu toplaması, Halid'in süvariyi tek hareketli birlik olarak geride tutması, son gün Bizans süvarisinin piyadeden koparılması ve piyadenin Vâdirrukkâd'ın dik kenarına sıkışması kaynaklarla uyumlu.",
-   "Kontrol: tek bölümlük olay (BÖLÜM 1/1), yaklaşık 180 kelime (sınır 220), 10 sahne, tek isimli kişi (Halid); 4 yeni resim (1, 3, 5, 7); veo yalnızca yeni resimli 7. sahnede; reuse hep önceki sahneye bağlı ve close_* hareketli; başlık 17 karakter; rakamlar yazıyla; kutsal kişi kuralına aykırı tarif yok (yüzler görünmüyor).",
-   "“Allah'ın Kılıcı” (Seyfullah) unvanı hadis kaynaklarında geçiyor (Buhârî, Megâzî); kaynak listesine eklendi.",
-   "Halid'in genel başkumandan olmadığı (başkumandan Ebû Ubeyde) bilgisi metinle çelişmiyor: metin yalnızca 'süvarinin başında Halid' diyor; bu yüzden dokunulmadı."
+   "Sahne 8: 'Evine uğramadan' yerine 'Yolda kimseye uğramadan' yazıldı; kaynakta Hz. Hamza'nın yolda her zamanki gibi durmadan doğruca Kâbe'nin yanına gittiği geçiyor.",
+   "Caption: Yalnız gece ve dua değil, olayın ayrıntılarının da siyer rivayetlerinde geçtiği belirtildi (İbn İshak'ın senedinde adı verilmeyen bir ravi var).",
+   "Sources: Gece, dua ve sabah görüşmesi için İbn Kesir, el-Bidâye ve'n-Nihâye eklendi.",
+   "Summary: Sahne 8'deki düzeltmeye uyduruldu."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/yermuk-savasi",
-   "https://www.worldhistory.org/article/1563/battle-of-yarmouk/",
-   "https://www.ebsco.com/research-starters/military-history-and-science/battle-yarmuk",
-   "https://en.wikipedia.org/wiki/Ruqqad",
-   "https://dergipark.org.tr/tr/download/article-file/3113317"
+   "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9_%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%A7%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB/%D8%A5%D8%B3%D9%84%D8%A7%D9%85_%D8%AD%D9%85%D8%B2%D8%A9_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D8%B7%D9%84%D8%A8_%D8%B9%D9%85_%D8%A7%D9%84%D9%86%D8%A8%D9%8A_%D8%B5%D9%84%D9%89_%D8%A7%D9%84%D9%84%D9%87_%D8%B9%D9%84%D9%8A%D9%87_%D9%88%D8%B3%D9%84%D9%85",
+   "https://en.tohed.com/incident-of-sayyiduna-hamzah-ibn-abdul-muttalib-ra-accepting-islam/"
   ]
  },
- "_plan_key": "halid-yermuk-1",
- "_kural": "2026-12-09-tempo",
+ "_plan_key": "hamza-musluman-olusu-1",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }

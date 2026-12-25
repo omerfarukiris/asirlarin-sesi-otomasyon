@@ -1,35 +1,34 @@
 {
- "title": "KILICI GERİ VERİLDİ",
- "badge": "",
- "hook_type": "duygusal_an",
- "structure": "kronolojik",
- "palette": "karli_mavi",
- "mood": "umut",
+ "title": "SULTANIN TUTTUĞU YULAR",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "az_bilinen",
+ "structure": "az_bilinen_detay",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "donus": "Sultan, yuları kendi eline alır.",
  "scenes": [
   {
-   "narration": "[calm] Küçük bir kasaba, koca bir orduyu durduruyor. Bin sekiz yüz yetmiş yedi yazı. Rus ordusu Tuna'yı geçmiş, Balkanlara iniyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, wide aerial view of a small 19th-century Bulgarian town with red-tiled roofs and a thin minaret among low rolling hills, summer dawn with cool blue mist and pale gold light. On the surrounding hills Ottoman soldiers in dark blue uniforms and red fezzes, small and seen from behind, dig long earthen trenches and redoubts with shovels; wooden carts loaded with earth and planks, a few cannons being dragged uphill by oxen, roads converging into the town from several directions. Muted icy-blue and steel-grey palette with soft gold highlights, gentle haze, no text, no letters, no writing on flags.",
+   "narration": "[calm] Doğunun en güçlü sultanı yaya yürür. Elinde bir yular vardır. Bineğin üstünde, ondan güçsüz bir adam oturur. Neden?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, 11th century Baghdad at dusk. A powerful Seljuk sultan in a deep teal kaftan and fur-trimmed cap walks on foot along a wide street, seen from behind, face not visible, holding the leather bridle of a grey mule. On the mule sits a dignified robed man in black Abbasid robes and a turban, seen from behind, face not visible. Mudbrick houses, palm trees, glowing oil lanterns, deep teal evening sky with amber light. Low wide angle, strong clear silhouettes, no banners",
    "motion": "push_in",
    "focus": [
     0.5,
-    0.45
+    0.55
    ],
    "fx": [
-    "mist",
-    "dust"
+    "mist"
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in over the hills, morning mist drifting across the valley, dust rising softly from the trenches, distant figures move slightly while digging, no faces turning toward camera, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in from behind as the walking man leads the mule forward along the lantern-lit street, robes moving softly in the breeze, light evening mist drifting, lantern flames flickering. Faces stay turned away, no new people, no text, no dialogue, no music."
   },
   {
-   "narration": "Yolun üstünde Plevne adında küçük bir kasaba var. Bütün yollar buradan geçiyor. Osmanlı komutanı Osman Paşa, askerleriyle buraya yetişiyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "O sultan, Selçuklu hükümdarı Tuğrul Bey'dir. Bağdat'taki halifeyi korumayı üstlenmiştir.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, 11th century round-walled Baghdad beside the Tigris river at blue hour. In the foreground a Seljuk sultan on a dark horse, seen from behind, face not visible, looks over the city from a low rise, a curved bow case at his saddle. Mudbrick walls, palm groves, low domes, a palace with warm lit windows, reflections in the calm river. Teal and amber colours, high wide angle, no banners",
+   "motion": "pan_right",
    "focus": [
-    0.5,
-    0.55
+    0.55,
+    0.4
    ],
    "fx": [
     "mist"
@@ -39,12 +38,130 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Vakit kaybetmiyor. Askerler gece gündüz toprak kazıyor. Kısa sürede tepeler tabyalarla doluyor.",
-   "reuse": 1,
+   "narration": "O adam, Halife Kaim'dir. Gücünü Tuğrul'un askerlerinden alır.",
    "image_prompt": "",
-   "motion": "close_left",
+   "reuse": 2,
+   "motion": "close_in",
    "focus": [
-    0.25,
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama kardeşi İbrahim Yınal doğuda isyan eder. Tuğrul, ordusuyla gitmek zorunda kalır.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a long column of 11th century Seljuk horsemen in lamellar armour and pointed helmets riding away from the viewer toward dark eastern mountains at night, all seen from behind, faces not visible. Dust rising under the hooves, a cold teal sky with a thin amber line on the horizon. Wide angle, no banners",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Bağdat korumasız kalır. Komutan Besasiri geri döner. Çünkü Tuğrul yüzünden gücünü kaybetmiştir.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, an 11th century military commander in dark chainmail and a wrapped turban on a black horse, seen from behind, face not visible, facing the closed wooden gate of a mudbrick city wall at night. A few riders with torches wait beside him as distant silhouettes. Teal darkness, orange torchlight on the wall. Medium low angle, no banners",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.45
+    ],
+    [
+     0.78,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bin elli sekizde şehri alır. Artık hutbede, Mısır'daki rakip halifenin adı okunur.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of a clean, well-kept 11th century Abbasid mosque in Baghdad, tall brick columns and pointed arches. A carved wooden minbar stands at the side with a single robed preacher on it, tiny in the distance, face not visible. Rows of seated men in plain robes seen from behind, faces not visible. Quiet teal shadows, soft amber light from hanging oil lamps. Wide symmetrical angle, plain walls",
+   "motion": "rise",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.25
+    ],
+    [
+     0.65,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Kaim, uzak bir kaleye sürülür. Oradan Tuğrul'a haber gönderir, yardım ister.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a lonely mudbrick fortress on a small rocky island in the wide Euphrates river at night, one single window glowing amber. A lone rider on the near bank gallops away with a message, tiny silhouette seen from behind. Moonlit teal water, reeds, thin mist, large empty sky. High wide angle",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tuğrul iki ateş arasındadır. Kendi tahtı mı, halifenin tahtı mı?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up inside an 11th century Seljuk command tent at night: the strong hand of a sultan in a teal embroidered sleeve holds a small rolled parchment tied with cord, a sheathed curved sword and a composite bow lie on the low wooden table, one oil lamp burning beside them. Only the hand and sleeve are visible. Deep teal shadows, warm amber lamplight",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Önce isyanı bastırır. Çünkü o yenilirse, halifeye yardım edecek kimse kalmaz.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a wide plain below mountains at cold dawn after a battle between two 11th century Seljuk horse armies. Riders in lamellar armour stand still in a long line, seen from behind, faces not visible. In the foreground an abandoned round shield and a broken bow lie on dusty ground. Teal shadows, pale amber sunrise, no blood, no banners",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
     0.6
    ],
    "fx": [
@@ -55,12 +172,12 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Temmuzda Ruslar saldırıya geçiyor. Tabyaların önünde duruyorlar. Yeniden geliyorlar, yine geri çekiliyorlar.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, view from inside an Ottoman earthen redoubt on a hill: Ottoman soldiers in dark blue uniforms and red fezzes seen from behind, kneeling along the parapet with rifles, a cannon smoking on the right, sandbags and wooden stakes in the foreground. Below on the open slope distant lines of attacking infantry are halted in grey gunpowder smoke, tiny and indistinct. Late afternoon, cool steel-blue and slate palette with orange muzzle flashes, drifting smoke, faces not visible, no text, no letters, no writing on flags.",
-   "motion": "pan_right",
+   "narration": "İsyan bitince Irak'a yürür. Besasiri savaşmadan çekilir.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a small group of 11th century riders with torches leaving a mudbrick city through an open gate at night, hurrying into the dark palm groves, seen from far behind, faces not visible. On the far horizon a long line of tiny amber lights shows a great army approaching. Deep teal night, high angle wide view, no banners",
+   "motion": "drift",
    "focus": [
-    0.55,
-    0.5
+    0.5,
+    0.3
    ],
    "fx": [
     "dust",
@@ -71,171 +188,108 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[tense] Eylülde Ruslar, Romenlerle birlikte en büyük saldırıyı başlatıyor. Toplar günlerce susmuyor. Plevne yine düşmüyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.75,
-    0.45
-   ],
-   "fx": [
-    "embers",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bu direnişin haberi başkente ulaşıyor. Padişah, Osman Paşa'ya Gazi unvanını veriyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.3,
-    0.55
-   ],
-   "fx": [
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Ruslar artık saldırmıyor. Kasabayı dört yandan sarıyorlar. Kış geliyor. Ekmek azalıyor, cephane tükeniyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, the same small town and hills now deep in winter snow, early December dusk. Ottoman soldiers in worn dark blue coats and red fezzes, seen from behind, huddle around a small campfire inside a snow-covered earthen redoubt; empty ammunition crates, a nearly empty bread sack, a lone cannon covered with frost. On the distant horizon a ring of enemy campfires encircles the whole valley. Icy blue, white and grey palette with small warm orange firelight, falling snow, faces not visible, no text, no letters.",
-   "motion": "pan_left",
-   "focus": [
-    0.45,
-    0.6
-   ],
-   "fx": [
-    "snow",
-    "candle"
-   ],
-   "lights": [
-    [
-     0.42,
-     0.68
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Paşanın önünde iki yol var. Ya aç kalıp teslim olacak, ya çemberi yarmayı deneyecek. Yarmayı seçiyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.42,
-    0.65
-   ],
-   "fx": [
-    "snow",
-    "candle"
-   ],
-   "lights": [
-    [
-     0.42,
-     0.68
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Aralıkta bir sabah ordu sisin içinde yola çıkıyor. Askerler düşman hattına atılıyor. Paşa da en önde.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.8,
-    0.35
-   ],
-   "fx": [
-    "snow",
-    "mist"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Bir kurşun bacağına isabet ediyor. Paşa yaralanıyor. Ordu çemberi kıramıyor ve teslim olmak zorunda kalıyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.6,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Yaralı paşayı Rus başkomutanı Grandük Nikolay karşılıyor. Kaynaklara göre direnişini övüyor. [pause] Ve kılıcını ona geri veriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a snowy winter scene outside a small stone house by a frozen river: an Ottoman pasha in a dark military greatcoat and red fez, seen from behind, sits wounded in a simple horse-drawn carriage with a bandaged leg. A tall Russian general in a grey greatcoat, standing in profile at a distance with his face in shadow, holds out a curved sword in its scabbard toward the pasha with both hands, a respectful gesture. Officers stand quietly in the background, small and indistinct. Cold blue and white palette with soft pale gold winter light, gentle snowfall, no text, no letters, no writing on flags.",
+   "narration": "Yaklaşık bir yıl sonra halife döner. Tuğrul onu kapıda bekler.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a monumental brick gate of 11th century Baghdad with a pointed arch at early evening. A Seljuk sultan in a deep teal kaftan stands on foot and waits before the gate, seen from behind, face not visible. Far down the road a small calm procession approaches with one robed rider on a grey mule in front, tiny and distant. Glowing lanterns by the gate, palm trees, teal sky with soft golden light. Wide angle",
    "motion": "push_in",
    "focus": [
     0.5,
     0.5
    ],
    "fx": [
-    "snow"
+    "mist"
    ],
+   "lights": [
+    [
+     0.2,
+     0.45
+    ],
+    [
+     0.8,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Sultan, yuları kendi eline alır. Saraya kadar, önde yaya yürür.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of a sultan's strong hand in a teal embroidered sleeve firmly holding the plain leather bridle of a grey mule, the mule's calm head and soft eye beside the hand. Only the hand and sleeve of the man are visible. Blurred warm lanterns and a brick palace arch in the background, teal evening shadows, golden rim light",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Çünkü karşısındaki, aylarca yenilmeyen bir komutan. Plevne düşüyor ama onu savunan paşanın onuru düşmüyor. [calm] Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.",
-   "reuse": 11,
-   "image_prompt": "",
-   "motion": "close_in",
+   "narration": "Besasiri, kısa süre sonra savaşta öldürülür. Kaim ise sarayındadır.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a peaceful courtyard of an 11th century Abbasid palace in Baghdad at night, brick arches with carved stucco, a still rectangular pool reflecting lanterns, palm trees. A single dignified man in black robes and a turban walks slowly toward a lit doorway, seen from behind, face not visible. Calm teal moonlight and warm amber lamps, wide angle",
+   "motion": "pan_right",
    "focus": [
-    0.52,
-    0.48
+    0.5,
+    0.45
    ],
    "fx": [
-    "snow"
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.45
+    ],
+    [
+     0.7,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tuğrul, halifenin tahtını ordusuyla geri alır. Saygısını ise, elindeki yularla gösterir. [calm] Sen olsan, o yuları tutar mıydın? Yorumlara yaz.",
+   "image_prompt": "",
+   "reuse": 1,
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
    ],
    "lights": [],
    "veo": false,
    "veo_prompt": ""
   }
  ],
- "caption": "Esir düşen bir paşaya düşmanı neden kılıcını geri verdi?\n\n1877 Osmanlı-Rus Savaşı'nda Osman Paşa, küçük Plevne kasabasını kısa sürede kazdırdığı tabyalarla aylarca savundu. Büyük saldırıları durdurdu, padişahtan \"Gazi\" unvanını aldı. Kuşatmanın sonunda çemberi yarmaya çalışırken yaralandı ve teslim olmak zorunda kaldı. Kaynaklara göre Rus başkomutanı, direnişine saygı göstererek kılıcını ona geri verdi.\n\n💬 Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz.\n\nYapay zekâ ile görselleştirilmiştir.\n\n#GaziOsmanPaşa #Plevne #OsmanlıTarihi #93Harbi #Osmanlı #TürkTarihi #Tarih #AsırlarınSesi",
+ "caption": "Doğunun en güçlü sultanı, neden bir bineğin yularını tutup yaya yürüdü?\n\n1058'in sonunda Besasiri Bağdat'ı ele geçirdi ve hutbeyi Fâtımîler adına okuttu. Abbâsî Halifesi Kaim-Biemrillah sürgüne gönderildi. Kardeşi İbrahim Yınal'ın isyanını bastıran Tuğrul Bey Irak'a yürüdü ve halife 1060'ın başında Bağdat'a döndü. Tuğrul Bey'in halifenin bineğinin yularını tutarak yürümesi rivayetlerde geçer.\n\n💬 Sen olsan, o yuları tutar mıydın? Yorumlara yaz.\n\nSeri: Tuğrul Bey Halifenin Atını Çekti — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#tuğrulbey #selçuklu #bağdat #islamtarihi #türktarihi #abbasiler #tarih",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Gazi Osman Paşa\" maddesi (https://islamansiklopedisi.org.tr/gazi-osman-pasa)",
-  "TDV İslâm Ansiklopedisi, \"Plevne Muharebeleri\" maddesi (https://islamansiklopedisi.org.tr/plevne-muharebeleri)",
-  "Encyclopaedia Britannica, \"Siege of Pleven (1877)\"",
-  "F. V. Greene, The Russian Army and Its Campaigns in Turkey in 1877–1878 (1879)"
+  "İbnü'l-Esîr, el-Kâmil fi't-Târîh, hicrî 450 ve 451 yılı olayları",
+  "TDV İslâm Ansiklopedisi, \"Kāim-Biemrillâh\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Besâsîrî\" maddesi",
+  "TDV İslâm Ansiklopedisi, \"Tuğrul Bey\" maddesi",
+  "İSTEM dergisi, sayı 19 (2012), s. 237-252, Selçukluların hilafetle ilk ilişkileri üzerine makale (yuların tutulması): https://dergipark.org.tr/tr/download/article-file/260892",
+  "Wikipedia, \"Al-Basasiri\" maddesi (1058-1060 tarihleri): https://en.wikipedia.org/wiki/Al-Basasiri"
  ],
- "summary": "Ana soru: Esir düşen bir paşaya düşmanı neden kılıcını geri verdi? 1877'de Osman Paşa, yolların kesiştiği Plevne'ye yetişiyor ve kısa sürede tabyalar kazdırıyor. Temmuz saldırılarını ve Ruslarla Romenlerin Eylül'deki en büyük saldırısını durduruyor. Bu zaferden sonra padişahtan \"Gazi\" unvanını alıyor (TDV: III. Plevne zaferinden, 11 Eylül 1877'den sonra). Ruslar kasabayı kuşatıyor, kışın erzak ve cephane tükeniyor. Paşa aç kalıp teslim olmak yerine çemberi yarmayı seçiyor, 10 Aralık'ta bacağından yaralanıyor ve ordu teslim oluyor. Kaynaklara göre Grandük Nikolay direnişini övüp kılıcını geri veriyor. Plevne düşüyor ama paşanın onuru düşmüyor.",
+ "summary": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Halife Kaim'i korumayı üstlenen Tuğrul, kardeşi İbrahim Yınal'ın isyanı yüzünden doğuya gider; Besasiri 1058'de Bağdat'ı alır ve Kaim uzak bir kaleye sürülür. Tuğrul önce isyanı bastırır, sonra Irak'a yürür; Besasiri savaşmadan çekilir. Halife yaklaşık bir yıl sonra döner; Tuğrul onu kapıda karşılar ve bineğinin yularını tutarak saraya kadar yaya yürür. Cevap: tahtı ordusuyla geri alır, saygısını yularla gösterir.",
  "_factcheck": {
   "changes": [
-   "3. sahne: 'Birkaç günde tepeler tabyalarla doluyor' → 'Kısa sürede tepeler tabyalarla doluyor'. Osman Paşa 19 Temmuz'da Plevne'ye girdi, ilk Rus saldırısı ertesi gün geldi. Tabyalar haftalar içinde genişledi.",
-   "Açıklama (caption): 'birkaç günde kazdırdığı' → 'kısa sürede kazdırdığı' (aynı sebep).",
-   "Özet: 'Gazi' unvanıyla ilgili not güncellendi. TDV'ye göre II. Abdülhamid gazilik unvanını 11 Eylül 1877'deki III. Plevne zaferinden sonra verdi. Senaryodaki sıra (Eylül saldırısından sonra) doğru, değiştirilmedi.",
-   "Kontrol edildi, değişiklik gerekmedi: Rusların Tuna'yı geçmesi (Haziran 1877), Temmuz'daki iki saldırının geri püskürtülmesi, Eylül'de Romenlerle birlikte yapılan en büyük saldırı ve öncesindeki günlerce süren top atışı, saldırıdan kuşatmaya geçiş (Todleben), kışın erzak ve cephanenin tükenmesi, 10 Aralık 1877 sabahı çemberi yarma denemesi, bacaktan yaralanma ve teslim. Grandük Nikolay'ın direnişi övüp kılıcı geri vermesi kaynaklarda farklı anlatıldığı için 'Kaynaklara göre' ifadesi korundu.",
-   "Teknik kontrol uygun: tek bölüm, yaklaşık 185 kelime (sınır 220), 12 sahne, 2 isimli kişi, 4 yeni resim, yalnız 1. sahnede veo, reuse sahneleri önceki sahnelere bağlı ve close_* hareketli, rakamlar yazıyla, başlık 19 karakter."
+   "11. sahne: 'Tuğrul onu şehrin kapısında bekler' → 'Tuğrul onu kapıda bekler'. Hangi kapı olduğu web'de açık metinden teyit edilemedi; saray kapısı (Bâbü'n-Nûbî) da olabilir.",
+   "sources: yular olayını aktaran akademik makale ve Besasiri maddesi eklendi.",
+   "Not (değişiklik yok): Bağdat'ın Aralık 1058'de alınması, hutbenin Fâtımî halifesi adına okunması, İbrahim Yınal'ın 1059'da yenilmesi, Besasiri'nin Aralık 1059'da şehirden ayrılması ve Ocak 1060'ta savaşta öldürülmesi kaynakla uyumlu.",
+   "Not (değişiklik yok): Tuğrul'un yuları tutarak halifeyi sarayına götürmesi akademik makalenin arama özetinde, saraya kadar yaya yürümesi D. Mehmet Doğan'ın yazısının özetinde geçiyor.",
+   "Not (teyit sınırı): TDV İslâm Ansiklopedisi sayfaları erişim engeli (403) verdiği için açılamadı. Halifenin yardım istemesi yalnızca arama özetindeki 'imdat çağrısı' ifadesiyle destekleniyor; çağrıyı sürgün yerinden göndermesi ve Tuğrul'un kapıda beklemesi açık metinden okunamadı."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/gazi-osman-pasa",
-   "https://islamansiklopedisi.org.tr/plevne-muharebeleri",
-   "https://en.wikipedia.org/wiki/Siege_of_Plevna",
-   "https://en.wikipedia.org/wiki/Osman_Nuri_Pasha",
-   "https://warfarehistorynetwork.com/article/plevna-under-seige/"
+   "https://en.wikipedia.org/wiki/Al-Basasiri",
+   "https://dergipark.org.tr/tr/download/article-file/260892",
+   "https://www.tyb.org.tr/turkler-araplarla-savasti-mi"
   ]
  },
- "_plan_key": "gazi-osman-plevne-1",
- "_kural": "2026-12-09-tempo",
+ "_plan_key": "tugrul-halife-bagdat-1",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }

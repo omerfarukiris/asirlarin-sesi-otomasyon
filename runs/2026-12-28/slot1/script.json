@@ -1,34 +1,19 @@
 {
- "title": "GERİ DÖNMEYEN SULTAN",
- "badge": "",
- "hook_type": "karar_ani",
- "structure": "kronolojik",
- "palette": "kizil_savas",
- "mood": "destan",
+ "title": "BİR MERMER İÇİN",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "duygusal_an",
+ "structure": "az_bilinen_detay",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "donus": "Ama gözü yere takılır.",
  "scenes": [
   {
-   "narration": "[tense] Yaz ortası, Doğu Anadolu. Çıplak dağlar güneşin altında yanıyor. Ordusu “dönelim” diyor, sultan yürüyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration. A long Ottoman army column of the early 16th century marching through bare, sun-scorched mountains of eastern Anatolia in high summer. Janissaries with tall white caps, horsemen, camels carrying loads, heavy bronze cannons pulled by oxen, dust rising from the road. In the foreground, a lone rider on a dark horse at the head of the column, seen from behind, face not visible, red cloak and large white turban. Crimson and ember-orange sky, deep red-brown rocks, heat haze over the valley. Wide high-angle shot. No text, no writing, no letters on banners.",
+   "narration": "[calm] Fatih, İstanbul'u aldığı gün kendi askerini durdurdu. Kırılan tek bir mermer için. Neden?",
+   "image_prompt": "Close low-angle view of a cracked white marble floor slab inside a vast ancient domed hall, a fallen iron hammer beside the broken pieces, in the background a young Ottoman sultan in a white turban and long deep red kaftan standing seen from behind, face not visible, warm golden sunbeams falling from high arched windows, floating dust, hand-painted 2D storybook style, gold and amber colors",
    "motion": "push_in",
    "focus": [
-    0.42,
-    0.62
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": true,
-   "veo_prompt": "Slow gentle camera push forward over the marching column; dust drifting in the hot wind, heat haze shimmering over the mountains, cloaks and banners moving softly in the breeze. No faces turning, no new people, no text, no dialogue, no music."
-  },
-  {
-   "narration": "Osmanlı ordusu aylardır doğuya yürüyor. En önde yeni sultan Yavuz Selim var. Hedefi, gücü giderek artan Safevi hükümdarı Şah İsmail. Anadolu'daki karışıklıklar devleti sarsıyor.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.42,
-    0.66
+    0.5,
+    0.6
    ],
    "fx": [
     "dust"
@@ -38,12 +23,12 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Ama Şah savaşa girmiyor. Geri çekilirken arkasında yanmış otlaklar bırakıyor. Atlara ot, askere ekmek bulunmuyor.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration. A wide valley in eastern Anatolia after a scorched-earth retreat: blackened burned grass fields still smoking, an abandoned empty village of mud-brick houses, a dry well, empty grain sacks on the ground. On the edge of the frame tired Ottoman soldiers and thin horses stand looking at the burned land, seen from behind, faces not visible. A tired horse lowering its head to black ash. Deep crimson dusk sky, ember-orange glow in the smoke, dark brown earth. Medium-wide shot, eye level. No text, no writing.",
-   "motion": "pan_left",
+   "narration": "Yıl bin dört yüz elli üç, yirmi dokuz mayıs. Elli üç gündür kuşatılan surlar aşılır.",
+   "image_prompt": "Wide view of the massive triple land walls of Constantinople at dawn in 1453, one tower broken and collapsed into rubble, thin smoke rising, tiny distant Ottoman soldiers climbing over the breach seen from behind, plain solid red banners, a large bronze cannon in the foreground, golden sunrise sky with soft clouds, hand-painted 2D storybook style",
+   "motion": "pan_right",
    "focus": [
     0.55,
-    0.5
+    0.45
    ],
    "fx": [
     "embers",
@@ -54,122 +39,11 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Yorgun yeniçeriler söyleniyor. Çadırların arasında aynı söz dolaşıyor: “Geri dönelim.” Bu ses sultanın çadırına kadar ulaşıyor.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_right",
-   "focus": [
-    0.2,
-    0.62
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[pause] Yavuz atını ordunun önüne sürüyor. Rivayete göre sözü kısa: dönmek isteyen dönebilir, kendisi yoluna devam edecek.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration. Evening Ottoman army camp in the mountains of eastern Anatolia: rows of tents, campfires, janissaries in tall white caps gathered in a large crowd, all seen from behind or from far away, faces not visible. In the center a sultan on a black horse with a red cloak and a large white turban faces the crowd, seen from behind, face not visible, one arm raised toward the road ahead. Behind him a large ornate sultan's tent with a golden finial, a plain red banner without any writing. Crimson sky, ember-orange firelight, dark mountain silhouettes. Low-angle shot from behind the sultan. No text, no letters.",
-   "motion": "rise",
+   "narration": "Halk korkuyla şehrin en büyük kilisesine, Ayasofya'ya sığınır.",
+   "image_prompt": "A crowd of townspeople in long hooded medieval cloaks hurrying up a stone street toward the huge Hagia Sophia with a plain dome and bare surroundings, year 1453, all seen from behind, faces not visible, tall wooden doors open ahead, pale golden morning haze, hand-painted 2D storybook style",
+   "motion": "handheld",
    "focus": [
     0.5,
-    0.45
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [
-    [
-     0.2,
-     0.75
-    ],
-    [
-     0.8,
-     0.72
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Çünkü dönerse, doğudaki tehlike olduğu gibi kalacak. Ordu sultanı yalnız bırakmıyor. Söylenenler susuyor, yürüyüş sürüyor.",
-   "reuse": 5,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.5,
-    0.4
-   ],
-   "fx": [
-    "embers"
-   ],
-   "lights": [
-    [
-     0.2,
-     0.75
-    ]
-   ],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "[calm] Bin beş yüz on dört, yirmi üç Ağustos sabahı. Çaldıran ovasında iki ordu karşı karşıya. Osmanlı merkezde toplarını diziyor, arabaları birbirine zincirliyor. Bu duvar atlıları durdurabilir.",
-   "image_prompt": "Hand-painted warm 2D storybook illustration. Dawn over the wide Chaldiran plain with distant mountains. In the foreground the Ottoman center: a long line of wooden wagons chained to each other, heavy bronze cannons placed between the wagons, janissaries with muskets kneeling behind them, seen from behind, faces not visible. Far across the plain, a large mass of cavalry with lances and plain banners, tiny in the distance, no faces. Low crimson sunrise, ember-orange light on the cannon barrels, dust and morning mist over the grass. Wide shot from behind the Ottoman line. No text, no writing on banners.",
-   "motion": "pull_out",
-   "focus": [
-    0.5,
-    0.6
-   ],
-   "fx": [
-    "mist",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Safevi süvarisi kanatlara hücum ediyor. Sol kanat zorlanıyor. Saflar sarsılıyor, toz ovayı kaplıyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_left",
-   "focus": [
-    0.75,
-    0.42
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Zincirli arabaların arkasından toplar gürlüyor. Tüfekler ard arda patlıyor. Hücum, o duvarın önünde kırılıyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_in",
-   "focus": [
-    0.38,
-    0.66
-   ],
-   "fx": [
-    "embers",
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Şah İsmail yaralanıyor ve savaş alanından çekiliyor. Ordusu da geri çekiliyor. Meydan Yavuz'da kalıyor.",
-   "reuse": 7,
-   "image_prompt": "",
-   "motion": "close_rise",
-   "focus": [
-    0.6,
     0.35
    ],
    "fx": [
@@ -180,12 +54,102 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[excited] Birkaç hafta sonra Yavuz Tebriz'e giriyor. Geri dönmeme kararı, Doğu Anadolu'nun kaderini değiştiriyor. Sen o yorgun askerin yerinde olsan, sultanın peşinden gider miydin? Yorumlara yaz.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "narration": "Fatih, yani İkinci Mehmed, hâlâ dışarıdadır. Daha yirmi bir yaşındadır.",
+   "image_prompt": "A slender young Ottoman sultan in a large white turban and deep red kaftan sitting on a white horse on a grassy hill, seen from behind, face not visible, looking toward distant stone city walls and a faint plain dome on the horizon, an Ottoman army tent with golden trim at the side, warm morning light, hand-painted 2D storybook style",
+   "motion": "pull_out",
    "focus": [
     0.45,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Öğleden sonra, vezirleri ve âlimleriyle şehre girer. Doğruca Ayasofya'ya gider.",
+   "image_prompt": "An Ottoman procession on horseback passing through a tall ancient stone city gate, the young sultan in a white turban and red kaftan on a white horse in front, viziers and scholars in long robes and turbans riding behind him, all seen from behind, faces not visible, plain solid red banners, bright golden afternoon light pouring through the arch, hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push forward behind the riders as the horses walk calmly through the stone gate, plain red banners moving softly in the wind, golden dust drifting in the sunlight, all riders keep facing away from the camera"
+  },
+  {
+   "narration": "Kapıda yerden bir avuç toprak alır, sarığına serper. Zafer gününde, Allah'ın önünde eğilir.",
+   "image_prompt": "Extreme close-up of a young man's hand with a red kaftan sleeve and gold embroidery lifting a handful of brown earth from the ground, fine soil slipping between the fingers and glowing in golden backlight, blurred tall bronze doors and stone threshold behind, hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İçeri girer. Başını kaldırır, dev kubbeye bakar.",
+   "image_prompt": "Vast interior of Hagia Sophia in 1453 seen from the floor looking up, an immense plain golden dome ringed by small glowing windows, tall marble columns and arches, broad sunbeams crossing the air, a small figure of the young sultan in a white turban and red kaftan far below seen from behind, face not visible, hand-painted 2D storybook style",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Ama gözü yere takılır. Bir asker, mermeri kırmaktadır.",
+   "image_prompt": "An Ottoman soldier in a simple blue tunic and white felt cap kneeling on a polished marble floor, seen from behind, face not visible, raising an iron hammer above a cracked marble slab, white stone chips scattered around, tall columns in warm shadow, a shaft of amber light on the broken stone, hand-painted 2D storybook style",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultan, neden kırdığını sorar. Asker, “Din için,” der. Oysa orduya yalnız ganimet sözü verilmiştir.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultan onu durdurur. [firm] “Ganimet size yeter. Binalar benimdir.”",
+   "image_prompt": "The young sultan in a white turban and deep red kaftan standing tall with one arm stretched out in a commanding stop gesture, seen from behind, face not visible, before him a soldier in a blue tunic lowering his hammer with his head bowed, face not visible, broken marble between them, grand marble columns, strong golden side light, hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
     0.4
    ],
    "fx": [
@@ -194,27 +158,102 @@
    "lights": [],
    "veo": false,
    "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] Ardından ezan okutur. Ses, kubbeye yükselir.",
+   "reuse": 7,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Fakat dışarıda sokaklar ıssızdır. Halkı olmayan şehir yaşamaz. Bu yüzden saklananlara aman verir.",
+   "image_prompt": "A quiet medieval Constantinople street in 1453 with stone and timber houses, a wooden door half open, an old man in a long brown hooded cloak stepping out carefully into golden light, seen from behind, face not visible, an empty cobbled street ahead, a few doves on the ground, soft evening glow, hand-painted 2D storybook style",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Üç gün sonra, Ayasofya'da ilk cuma namazı kılınır. Zamanla, boşalan evlere yeni aileler yerleştirilir.",
+   "image_prompt": "Rows of men in white turbans and long robes standing shoulder to shoulder in prayer on simple woven carpets inside a vast domed hall with marble columns, all seen from behind, faces not visible, clean and serene, wide golden sunbeams from high windows, peaceful dignified mood, hand-painted 2D storybook style",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O, şehri yıkmaya değil, başkent yapmaya gelmiştir. Elli üç gün şehri kuşatan sultan… tek bir mermeri kırdırmaz. Sen o gün şehre girsen, ilk nereye giderdin? Yorumlara yaz.",
+   "image_prompt": "Panoramic golden sunset over Constantinople in 1453, Hagia Sophia with a plain dome rising above timber and stone rooftops, calm Bosphorus water with a few wooden sailing boats, in the foreground the young sultan in a white turban and red kaftan standing on a stone terrace, seen from behind, face not visible, one hand resting on a marble railing, warm hopeful light, hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
   }
  ],
- "caption": "Ordusu \"geri dönelim\" diye söylenirken Yavuz Sultan Selim tek bir karar verdi.\n\n1514 yazında Osmanlı ordusu aylarca doğuya yürüdü; Şah İsmail savaşa girmeden geri çekildi, otlaklar yandı, erzak tükendi. Yavuz geri dönmedi ve 23 Ağustos'ta Çaldıran'da topları ve zincirli arabalarıyla Safevi süvarisini durdurdu. Eylül başında Tebriz'e girdi.\n\n💬 Sen o yorgun askerin yerinde olsan sultanın peşinden gider miydin? Yorumlara yaz.\n\nYavuz ve Çaldıran Ovası\n\nYapay zekâ ile görselleştirilmiştir.\n\n#yavuzsultanselim #çaldıran #osmanlı #osmanlıtarihi #tarih #islamtarihi #padişah #reels",
+ "caption": "İstanbul'u alan genç sultan, aynı gün neden kendi askerini durdurdu?\n\n29 Mayıs 1453'te, elli üç günlük kuşatmanın ardından 21 yaşındaki II. Mehmed şehre girdi ve doğruca Ayasofya'ya gitti. Mermeri kıran askerin “din için” dediği, sultanın ise onu cezalandırıp ganimetin ve esirlerin askere yeteceğini, binaların kendisine ait olduğunu söylediği aktarılır. Ayasofya'da ilk cuma namazı 1 Haziran'da kılındı. Sultanın sarığına toprak serpmesi rivayetlerde geçer.\n\n💬 Sen o gün şehre girsen, ilk nereye giderdin? Yorumlara yaz.\n\nSeri: Fatih'in İstanbul'a Girdiği Gün — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmed #istanbulunfethi #ayasofya #osmanlı #islamtarihi #1453 #tarih",
  "sources": [
-  "TDV İslâm Ansiklopedisi, \"Çaldıran Savaşı\" maddesi (23 Ağustos 1514; tabur cengi düzeni; Şah İsmail'in yaralanıp çekilmesi; yeniçerilerin hoşnutsuzluğu)",
-  "TDV İslâm Ansiklopedisi, \"Selim I\" maddesi (Safevilerin yakıp yıkarak geri çekilmesi; Eylül 1514 başında Tebriz'e giriş)",
-  "Halil İnalcık, Osmanlı İmparatorluğu: Klasik Çağ (1300-1600)",
-  "Yavuz'un 'dönmek isteyen dönsün' sözü: Osmanlı kroniklerinde aktarılan rivayet; anlatımda dolaylı ve 'rivayete göre' ile verildi"
+  "Dukas, Bizans Tarihi (Ayasofya'da mermeri kıran asker ve sultanın sözü; ezan okutulması)",
+  "Edward Gibbon, The Decline and Fall of the Roman Empire, 68. bölüm (mermeri kıran asker; ganimet askere, binalar sultana)",
+  "Erhan Afyoncu, Sabah, 28 Nisan 2024 (askerin \"Din için\" cevabı ve cezalandırılması)",
+  "Kritovulos, Tarih-i Sultan Mehmed Han-ı Sânî (sultanın şehre girişi, şehrin yeniden iskânı)",
+  "Tursun Bey, Târîh-i Ebü'l-Feth (Ayasofya ziyareti ve kubbe)",
+  "Yorgios Sfrancis, Kronik (saklananlara aman verilmesi)",
+  "Halil İnalcık, TDV İslâm Ansiklopedisi, \"Mehmed II\" ve \"İstanbul\" maddeleri"
  ],
- "summary": "Ana soru: Ordusu 'dönelim' derken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail'in gücü artıyor, Anadolu karışıyor; Yavuz doğuya yürüyor. Şah savaşa girmeden geri çekiliyor, arkasında yanmış otlaklar kalıyor, erzak bitiyor ve yeniçeriler 'geri dönelim' diye söyleniyor. Yavuz ordunun önüne çıkıyor; rivayete göre dönmek isteyenin dönebileceğini, kendisinin devam edeceğini söylüyor (dolaylı anlatım). Dönerse doğudaki tehlike olduğu gibi kalacak, ordu da peşinden gidiyor. 23 Ağustos 1514'te Çaldıran'da Safevi süvarisi kanatlara hücum ediyor, sol kanat zorlanıyor; zincirli arabaların arkasındaki top ve tüfek ateşi hücumu kırıyor. Yaralanan Şah İsmail çekiliyor, meydan Yavuz'da kalıyor; Yavuz birkaç hafta sonra Tebriz'e giriyor. Asker ve kayıp sayıları verilmedi; çadıra ok atılması gibi rivayetler eklenmedi.",
+ "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir.",
  "_factcheck": {
   "changes": [
-   "1. sahne: ilk cümle zamanı ve yeri görüntüyle verecek şekilde sıralandı ('Yaz ortası, Doğu Anadolu.' başa alındı); 'dönelim' cümlesi sahnenin sonuna kondu, kanca korundu."
+   "Sahne 9: Askerin sebebi ganimet gibi anlatılmıştı. Aktarılan cevabı \"Din için\"; sahne buna göre düzeltildi, ganimet sözü sultanın cevabına bağlandı.",
+   "Sahne 5: \"Topkapı'dan girer\" çıkarıldı. Kaynaklar kapı konusunda çelişiyor (Topkapı / Edirnekapı); \"şehre girer\" yazıldı.",
+   "Sahne 2 ve 14: Elli üç gün kuşatmanın süresidir (6 Nisan - 29 Mayıs), kesintisiz top atışının değil; ifadeler kuşatmaya çevrildi.",
+   "Sahne 13: Yeni ailelerin yerleştirilmesi üçüncü günde olmuş gibi duruyordu; \"Zamanla\" eklendi.",
+   "Caption: Askerin cevabı ve cezalandırılması eklendi; \"yazar\" yerine \"aktarılır\" dendi. Toprak serpme için rivayet notu korundu.",
+   "Summary: Kapı adı ve askerin sebebi düzeltildi.",
+   "Not: Dukas'ın metni ve TDV maddeleri açılamadı. Sultanın sözü Gibbon'daki dolaylı anlatım ve Wikipedia'daki alıntının arama özetiyle karşılaştırıldı. Toprak serpme yalnız popüler bir kaynakta bulundu. Saklananlara aman verilmesi ve yeniden iskân ayrıca doğrulanamadı."
   ],
   "sources": [
-   "https://islamansiklopedisi.org.tr/caldiran-savasi",
-   "https://islamansiklopedisi.org.tr/selim-i",
-   "https://www.britannica.com/event/Battle-of-Chaldiran"
+   "https://www.ccel.org/g/gibbon/decline/volume2/chap68.htm",
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+   "https://www.sabah.com.tr/yazarlar/erhan-afyoncu/2024/04/28/fatihin-ayasofyadaki-ilk-namazi-hiristiyanlari-perisan-etmisti",
+   "https://dergipark.org.tr/en/download/article-file/258186",
+   "https://www.islamveihsan.com/ayasofyada-ilk-cuma-namazi.html",
+   "https://www.yenisafak.com/hayat/fethin-izinden-istanbulda-gezi-rotasi-259708",
+   "https://aa.com.tr/en/turkey/turkey-marks-567th-anniversary-of-istanbul-s-conquest/1857940",
+   "https://indigodergisi.com/2014/02/ayasofyanin-gizli-bekleyisi/"
   ]
  },
- "_plan_key": "yavuz-caldiran-1",
- "_kural": "2026-12-09-tempo",
+ "_plan_key": "fatih-istanbula-giris-1",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }
