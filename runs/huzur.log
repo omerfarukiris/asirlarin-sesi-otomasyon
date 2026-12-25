@@ -1929,13 +1929,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-25 06:13:45 bekçi devretti: 2026-12-25 18:30
 2026-12-25 06:15:11 bekçi başladı: 2026-12-25 18:30
 2026-12-25 11:25:14 bekçi devretti: 2026-12-25 18:30
-2026-12-25 12:42:44 eski uzun senaryo yeniden yazılıyor: fatih-istanbula-giris-1
-2026-12-25 12:44:49 flow edit: Uzunluk: metin yaklaşık 182 kelimeydi, tek video sınırı 160. Halka atılmadan yaklaşık 160 kelimeye indirildi.; Tanıtım: açılışta 'Fatih', 4. sahnede 'Sultan İkinci Mehmed' deniyordu; aynı kişi olduğu söylenmiyordu. Bağ kuruldu.; Tanıtım: Ayasofya'nın ne olduğu söylenmeden geçiyordu. 'Şehrin en büyük
-2026-12-25 12:46:59 bank: voiced 2026-12-28 slot1 (Fatih'in İstanbul'a Girdiği Gün 1/1)
-2026-12-25 12:48:55 flow edit: Uzunluk: anlatım yaklaşık 205 kelimeydi, sınır 170. Yaklaşık 165 kelimeye indirildi, dört ana halka korundu.; Ses etiketi: 8 etiket vardı, en fazla 4 olmalı. [calm], [tense], [excited] ve dönüş cümlesinin [pause] etiketi kaldı; müziğin susacağı an tek oldu.; Tanıtılmamış ad: 'Safevi atlıları' açıkla
-2026-12-25 12:50:26 bank: voiced 2026-12-29 slot1 (Yavuz ve Çaldıran Ovası 1/1)
-2026-12-25 12:52:32 flow edit: Uzunluk: anlatım yaklaşık 200 kelimeydi, tek video sınırını (en fazla 165-170) aşıyordu. Hiçbir halka atılmadan yaklaşık 167 kelimeye indirildi.; Açılış: ilk cümle 'avdan yeni dönen bir adam' ile dolanıyordu. 6 kelimelik somut bir cümleye indirildi ve soru tek kelimeye çekildi: 'Neden?'; Tanıtım: Eb
-2026-12-25 12:54:22 bank: voiced 2026-12-30 slot1 (Hz. Hamza'nın Müslüman Oluşu 1/1)
-2026-12-25 12:54:23 eski uzun senaryo yeniden yazılıyor: tugrul-halife-bagdat-1
-2026-12-25 12:56:37 flow edit: Açılış: 'Başka biri oturuyor' çelişkiyi kurmuyordu; binekteki kişinin sultandan güçsüz olduğu söylendi, soru güçlendi.; Kim olduğu geç anlaşılıyordu: Açılıştaki iki adam artık sırayla tanıtılıyor ('O sultan…', 'O adam…').; Zaman kipi karışıktı (yürüyor / isyan eder); bütün metin geniş zamana çekildi
-2026-12-25 12:58:23 bank: voiced 2026-12-31 slot1 (Tuğrul Bey Halifenin Atını Çekti 1/1)
+2026-12-25 11:26:28 bekçi başladı: 2026-12-25 18:30
