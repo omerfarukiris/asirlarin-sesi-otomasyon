@@ -2289,6 +2289,17 @@
     "total_interactions": 54,
     "ig_reels_avg_watch_time": 23847,
     "ig_reels_video_view_total_time": 27638821
+   },
+   "72": {
+    "views": 1319,
+    "reach": 1119,
+    "likes": 42,
+    "comments": 2,
+    "shares": 3,
+    "saved": 4,
+    "total_interactions": 54,
+    "ig_reels_avg_watch_time": 23779,
+    "ig_reels_video_view_total_time": 27822483
    }
   },
   "18102908270426908": {
@@ -2334,6 +2345,17 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 20438,
     "ig_reels_video_view_total_time": 490521
+   },
+   "72": {
+    "views": 31,
+    "reach": 20,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 19663,
+    "ig_reels_video_view_total_time": 491587
    }
   },
   "18508447618099107": {
@@ -2379,6 +2401,17 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 9921,
     "ig_reels_video_view_total_time": 575475
+   },
+   "72": {
+    "views": 71,
+    "reach": 54,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 9360,
+    "ig_reels_video_view_total_time": 580373
    }
   },
   "18359652265281839": {
@@ -2499,19 +2532,89 @@
     "mood": "destan",
     "title": "BİR OK DEMETİ",
     "summary": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
+   },
+   "24": {
+    "views": 1407,
+    "reach": 1175,
+    "likes": 36,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 37,
+    "ig_reels_avg_watch_time": 28394,
+    "ig_reels_video_view_total_time": 34329280
+   }
+  },
+  "17960307573309611": {
+   "title": "Yıldırım Bayezid ve Niğbolu 1/2",
+   "plan": {
+    "date": "2026-12-26",
+    "slot": "1",
+    "series_id": "yildirim-nigbolu",
+    "series_title": "Yıldırım Bayezid ve Niğbolu",
+    "part": 1,
+    "parts": 2,
+    "topic": "1396 yazı, Tuna kıyısı: Sigismund'un Haçlı ordusu Niğbolu'yu kuşatır, İstanbul önündeki Bayezid kuşatmayı bırakıp yetişir.",
+    "ana_soru": "Kalede tek başına kalan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti?",
+    "baglam": "1396'da Yıldırım Bayezid İstanbul'u kuşatmaktadır. Batıda Macar kralı Sigismund, Fransız şövalyeleriyle birlikte büyük bir Haçlı ordusu toplamıştır. Ordu Tuna'yı geçip Osmanlı topraklarına girer. Tuna kıyısındaki Niğbolu Kalesi'nde Doğan Bey ve küçük bir garnizon vardır.",
+    "beats": "1) Haçlı ordusu Tuna'yı geçer, yol üstündeki kaleleri alır ve Niğbolu önüne gelir. 2) Kuşatma başlar; Doğan Bey teslim çağrısını reddeder, kale günlerce dayanır. 3) Haber İstanbul önündeki Bayezid'e ulaşır; sultan kuşatmayı bırakır ve ordusuyla hızla kuzeye yürür. 4) Bir sabah Osmanlı sancakları Niğbolu'ya bakan tepelerde belirir; Haçlı ordugâhı şaşkındır.",
+    "kesin_rivayet": "Kesin: 1396'da Niğbolu kuşatması, Doğan Bey'in savunması, Bayezid'in İstanbul kuşatmasını bırakıp yetişmesi. Tartışmalı: ordu sayıları ve yürüyüşün kaç gün sürdüğü, bu yüzden verilmez. 'Gök düşse mızraklarımızla tutarız' sözü kullanılmaz.",
+    "quote": "",
+    "question": "Şövalyeler tepelerdeki sancakları görünce ne yapacak?",
+    "baslangic_ani": "Haçlı ordusunun Tuna'yı geçişi.",
+    "bitis_ani": "Osmanlı sancakları tepelerde görünür; Haçlı ordugâhında ne yapılacağı tartışılır. Açık soru: kim önce saldıracak?",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "teal_gece",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "tarih_yer",
+    "structure": "kronolojik",
+    "palette": "teal_gece",
+    "mood": "destan",
+    "title": "KALEDEKİ DOĞAN BEY",
+    "summary": "Ana soru: Kuşatılan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar Kralı Sigismund'un Haçlı ordusu Tuna'yı geçip Niğbolu'yu kuşatır. Doğan Bey ve askerleri, kale düşerse ordunun önü açılacağı için kapıyı açmaz ve sultanı bekler. Ağır silahı olmayan Haçlılar kaleyi sarıp bekler. Bayezid İstanbul kuşatmasını bırakıp yetişir, gece surların dibinden Doğan Bey'e “Bre Doğan!” diye seslenir. Bir sabah Osmanlı sancakları tepelerde görünür, Haçlı ordugâhı şaşırır; kimin önce saldıracağı açık kalır."
+   }
+  },
+  "17922779502495705": {
+   "title": "Yıldırım Bayezid ve Niğbolu 2/2",
+   "plan": {
+    "date": "2026-12-26",
+    "slot": "1p2",
+    "series_id": "yildirim-nigbolu",
+    "series_title": "Yıldırım Bayezid ve Niğbolu",
+    "part": 2,
+    "parts": 2,
+    "topic": "25 Eylül 1396, Niğbolu: sabırsız şövalyeler yokuşa hücum eder, dinç Osmanlı süvarisi onları yener ve Haçlı ordusu bir günde dağılır.",
+    "ana_soru": "Daha kalabalık ve zırhlı Haçlı ordusu neden bir günde dağıldı?",
+    "baglam": "Eylül 1396'da Niğbolu önünde, Tuna kıyısında iki ordu karşı karşıyadır. Sigismund önce hafif piyadeyi göndermek ister. Şeref peşindeki Fransız şövalyeleri ise ilk hücumu kendileri yapmak ister.",
+    "beats": "1) Şövalyeler Sigismund'u dinlemez ve hücum eder; öndeki hafif Osmanlı birliklerini dağıtırlar. 2) Kazıklara takılınca attan inerler ve ağır zırhla yokuşu yaya tırmanırlar. 3) Tepeye yorgun varırlar; orada Bayezid'in dinç süvarileri onları yener. 4) Arkadan gelen Macar ordusunu Sırp süvarileri yandan vurur, ordu çözülür; Sigismund Tuna'dan gemiyle kaçar, Niğbolu ayakta kalır.",
+    "kesin_rivayet": "Kesin: savaşın 25 Eylül 1396'da yapılması, Fransız şövalyelerinin emre uymadan hücum etmesi, yokuş ve kazıklar, Sırp süvarisinin müdahalesi, Sigismund'un gemiyle kaçışı. Tartışmalı: kayıp ve esir sayıları, kazıkların tam yeri; bunlar verilmez.",
+    "quote": "",
+    "question": "Sabırsızlık bir orduyu nasıl yener?",
+    "baslangic_ani": "Savaş sabahı, şövalyelerin hücum için atlarına binmesi.",
+    "bitis_ani": "Sigismund'un gemisi Tuna'da uzaklaşır, Niğbolu'nun kapısı açılır; seri biter.",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "ŞÖVALYELERİN HATASI",
+    "summary": "Ana soru: İlk hücumu kazanan şövalyeler savaşı neden aynı gün kaybetti? Yıldırım Bayezid, Sırp müttefikleriyle Doğan Bey'i kurtarmaya gelmiştir. Sigismund ağır süvarisini sona saklamak ister; Fransız şövalyeleri onu dinlemeden hücum eder, öndeki hafif birlikleri dağıtır, kazıklarda attan inip yokuşu yaya tırmanır. Tepeye yorgun varınca Bayezid'in sona sakladığı dinç süvarilere yenilirler. Sırp süvarileri yetişip arkadan gelen Sigismund'un ordusunu durdurur ve Haçlı ordusu çözülür; kral tekneyle Tuna'dan kaçar, Niğbolu'nun kapısı sultana açılır ve seri biter."
    }
   }
  },
  "summary": [
-  {
-   "title": "Fatih ve Karadan Yürüyen Gemiler 1/2",
-   "category": "fetih",
-   "hook": "sahne_ortasi",
-   "views": 1245,
-   "avg_watch_s": 18.4,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "Fatih ve Karadan Yürüyen Gemiler 2/2",
    "category": "fetih",
@@ -2732,7 +2835,7 @@
    "title": "Hz. Bilal Kâbe'nin Üstünde 3/3",
    "category": "sahabe",
    "hook": "tarih_yer",
-   "views": 1309,
+   "views": 1319,
    "avg_watch_s": 23.8,
    "shares_per_reach": 0.0027,
    "saves_per_reach": 0.0036
@@ -2741,8 +2844,8 @@
    "title": "Hz. Bilal Kâbe'nin Üstünde 1/3",
    "category": "sahabe",
    "hook": "duygusal_an",
-   "views": 30,
-   "avg_watch_s": 20.4,
+   "views": 31,
+   "avg_watch_s": 19.7,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2750,8 +2853,8 @@
    "title": "Hz. Bilal Kâbe'nin Üstünde 2/3",
    "category": "sahabe",
    "hook": "soru",
-   "views": 67,
-   "avg_watch_s": 9.9,
+   "views": 71,
+   "avg_watch_s": 9.4,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2772,6 +2875,15 @@
    "avg_watch_s": 19.5,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0067
+  },
+  {
+   "title": "İbrahim Yınal 1/1",
+   "category": "padisah",
+   "hook": "celiski",
+   "views": 1407,
+   "avg_watch_s": 28.4,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0009
   }
  ]
 }
