@@ -1,6 +1,6 @@
 {
  "title": "DÖNMEYEN SULTAN",
- "badge": "TEK BÖLÜM",
+ "badge": "",
  "hook_type": "celiski",
  "structure": "karar_ani",
  "palette": "kizil_savas",
@@ -21,11 +21,17 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in behind the lone rider. Thin smoke drifts across the burnt plain, embers glow and float, the kaftan and the horse's mane move softly in the wind. The rider stays seen from behind and does not turn, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in behind the lone rider. Thin smoke drifts across the burnt plain, embers glow and float, the kaftan and the horse's mane move softly in the wind. The rider stays seen from behind and does not turn, no new people, no text, no dialogue, no music.",
+   "image": "s1.png",
+   "vurgu": [
+    "tek başına"
+   ],
+   "headline": "YAVUZ | TEK BAŞINA",
+   "accent": "gold"
   },
   {
    "narration": "Bin beş yüz on dört yazı, Doğu Anadolu. Yavuz'un karşısında, İran'ın genç hükümdarı Şah İsmail vardır.",
-   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century Persian ruler seen from behind, face not visible, standing on a rocky ridge in an ornate dark green robe, white turban wrapped around a tall red cap, curved sword at his belt. Below him a wide valley with many small round tents and grazing horses, warm golden late sunlight, crimson shadows, high mountains on the horizon, medium wide shot, no flags, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century Safavid Persian ruler seen from behind, head turned toward the valley, standing on a rocky ridge in a long ornate dark green robe, white turban wrapped around a tall red cap, curved sword at his belt. Below him a wide valley with many small round felt tents and grazing horses, warm golden late sunlight, crimson shadows, high mountains on the horizon, medium wide shot",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -36,11 +42,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Şah İsmail"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Şah'ın Anadolu'da da binlerce bağlısı vardır. Yavuz, sınırını korumak için sefere çıkar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century Ottoman army marching east through a wide Anatolian valley, seen from high above and behind, faces not visible. Long column of horsemen, foot soldiers in tall white felt caps, ox carts carrying bronze cannons, a few plain solid red banners without any symbol. Warm amber morning light, dusty road winding toward distant mountains, no text",
+   "image_prompt": "Three tall wooden poles with long swallow-tailed pennants of plain deep crimson silk and gold fringe, waving in the wind on a grassy hilltop in the foreground. Beyond them a wide green Anatolian valley with an empty dusty road winding east toward distant blue mountains, warm amber sunrise light, soft golden haze, calm majestic mood, simple uncluttered composition, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -51,11 +63,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s3.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ama Şah savaşmadan geri çekilir. Ardında yanmış otlaklar bırakır. Çünkü aç kalan ordu geri döner.",
-   "image_prompt": "Hand-painted 2D storybook illustration, wide highland meadow burning at dusk, a long line of low orange flames eating dry grass, thick dark smoke rising into a crimson sky, blackened earth in the foreground, tiny silhouettes of horsemen riding away over a far hill, dramatic wide shot, no flags, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide highland meadow burning at dusk, a long line of low orange flames eating dry grass, thick dark smoke rising into a crimson sky, blackened earth in the foreground, tiny dark silhouettes of early 16th century Safavid horsemen in long robes and tall caps riding away over a far hill, dramatic wide shot, glowing embers drifting in the wind",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -67,12 +84,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "yanmış otlaklar"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Plan işe yarar. Atlar otsuz kalır, erzak tükenir.",
-   "image_prompt": "Hand-painted 2D storybook illustration, close view of a thin brown war horse lowering its head to black ash where grass used to be, simple leather harness, beside it an empty grain sack lying open on the ground and a soldier's worn leather boots, muted crimson and dusty brown tones, low sun, close-up at ground level, no text",
-   "motion": "drift",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.6
@@ -82,11 +105,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "tükenir"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Aylardır yürüyen yeniçeriler söylenmeye başlar. Ortada düşman yoktur. Geri dönmek isterler.",
-   "image_prompt": "Hand-painted 2D storybook illustration, night camp of early 16th century Ottoman janissaries, a group of soldiers in tall white felt caps with hanging back flaps gathered around a small campfire, seen from behind, faces not visible, an empty copper cauldron beside the fire, rows of tents fading into darkness, orange firelight against deep red-brown night, medium shot, no text",
+   "image_prompt": "A large empty copper cauldron resting on its side on dry cracked earth beside a small dying campfire, a pair of worn dusty leather boots and a wooden spoon lying next to it, a quiet deserted night camp, a few plain round canvas tents with closed flaps as dark shapes far behind, low orange firelight, deep red-brown night sky, heavy weary mood, close low-angle view, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -103,7 +133,14 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s6.png",
+   "vurgu": [
+    "yeniçeriler"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Dönmek mi, aç ilerlemek mi? Yavuz dönerse, doğudaki tehlike olduğu gibi kalacaktır.",
@@ -123,11 +160,15 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Atını ordunun önüne sürer. İsteyenin dönebileceğini söyler. Kendisi tek başına da gidecektir.",
-   "image_prompt": "Hand-painted 2D storybook illustration, dawn on a burnt plain, an Ottoman sultan on a dark horse in the center seen from behind, large white turban and crimson kaftan, face not visible, facing long silent rows of distant janissaries in tall white felt caps whose faces are lost in morning haze, one plain solid red banner without any symbol, golden light breaking through smoke, wide shot, no text",
+   "image_prompt": "A lone rider on a dark horse seen from behind, small in the center of a vast empty burnt plain at dawn, wearing a large round white turban and a long flowing crimson kaftan, riding forward toward the glowing horizon. Hoof prints trail behind him in grey ash, soft golden light breaking through low smoke and morning haze, wide quiet composition, solemn determined mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -139,7 +180,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ordu peşinden yürür. Yirmi üç Ağustos'ta, Çaldıran Ovası'nda Şah karşılarına çıkar.",
@@ -186,11 +232,17 @@
       "lat": 39.08
      }
     ]
-   }
+   },
+   "image": "s3.png",
+   "vurgu": [
+    "Çaldıran Ovası'nda"
+   ],
+   "headline": "23 AĞUSTOS | ÇALDIRAN OVASI",
+   "accent": "red"
   },
   {
    "narration": "[excited] Şah'ın atlıları kanatlara hücum eder. Osmanlı'nın sol kanadı geriler.",
-   "image_prompt": "Hand-painted 2D storybook illustration, massive early 16th century Safavid cavalry charge across a dry plain, riders seen from behind, faces not visible, white turbans wrapped around tall red caps, curved swords and lances raised, horses galloping, huge clouds of dust, distant line of Ottoman soldiers giving way, crimson sky, dynamic low angle, no blood, no flags, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, massive early 16th century Safavid cavalry charge across a dry plain, riders in long robes seen from behind, white turbans wrapped around tall red caps, curved swords and lances raised, horses galloping, huge clouds of golden dust. In the far distance a thin line of Ottoman soldiers in white felt caps falls back, crimson sky, dynamic low angle",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -201,12 +253,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "geriler"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ortada ise zincirlenmiş arabalar durur. Arkalarında toplar ve tüfekli yeniçeriler bekler.",
-   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century battlefield, a defensive line of heavy wooden carts joined together by thick iron chains, bronze cannons placed in the gaps between them, janissaries in tall white felt caps holding long matchlock guns seen from behind, faces not visible, an approaching dust cloud on the horizon, amber and crimson light, medium wide shot with a chain clearly in the foreground, no text",
-   "motion": "pan_right",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.6
@@ -216,11 +274,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [
+    "zincirlenmiş"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] O anda toplar ateşlenir. Hücum, ateşin önünde kırılır.",
-   "image_prompt": "Hand-painted 2D storybook illustration, close side view of an early 16th century bronze cannon firing between two wooden carts, bright orange muzzle flash, rolling white and grey smoke, sparks flying, dark silhouettes of gunners behind it with faces not visible, crimson battlefield sky, powerful dramatic close-up, no blood, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, close side view of an early 16th century Ottoman bronze cannon firing between two heavy wooden carts linked by iron chains, bright orange muzzle flash, rolling white and grey smoke, sparks flying, dark silhouettes of gunners in tall felt caps and long coats standing behind it in deep shadow, crimson battlefield sky, powerful dramatic close-up",
    "motion": "handheld",
    "focus": [
     0.55,
@@ -237,11 +302,17 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "toplar"
+   ],
+   "headline": "TOPLAR | ATEŞLENİR",
+   "accent": "red"
   },
   {
    "narration": "Şah İsmail yaralanır, meydandan çekilir. Yaklaşık iki hafta sonra Tebriz'in kapıları Yavuz'a açılır.",
-   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century Persian city of Tabriz in golden morning light, tall mud-brick city walls and a great open arched gate, turquoise-tiled domes beyond, an Ottoman sultan on a dark horse with large white turban and crimson kaftan approaching the gate, seen from behind, face not visible, a few horsemen following, plain solid red banner without any symbol, calm wide shot, no text",
+   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century Persian city of Tabriz in golden morning light, tall mud-brick city walls and a great open arched gate, turquoise-tiled domes beyond. An Ottoman sultan on a dark horse, large white turban and long crimson kaftan, approaches the gate, seen from behind, a few horsemen in white turbans following, one long swallow-tailed pennant of plain deep crimson silk with gold fringe, calm wide shot",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -252,13 +323,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "Tebriz'in"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yavuz'u ateşle durdurmak isteyen Şah'ı, yine ateş durdurmuştur. Sen o orduda olsan yürür müydün, döner miydin? Yorumlara yaz.",
-   "reuse": 1,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Hand-painted 2D storybook illustration, early 16th century, a single Ottoman janissary in a tall white felt cap with hanging back flap and a long dark red coat, seen from behind, standing still on a blackened burnt plain at dusk. Before him a trail of hoofprints in the ash leads toward the tiny distant silhouette of a lone rider on the glowing horizon. Drifting embers, deep crimson and warm amber sky, low angle, quiet thoughtful mood",
+   "motion": "drift",
    "focus": [
     0.5,
     0.5
@@ -268,7 +344,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s14.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Ordusu dönmek isterken bir sultan neden yürümeye devam etti?\n\n1514 yazında Yavuz Sultan Selim, Safevi hükümdarı Şah İsmail'in üzerine yürüdü. Şah geri çekilirken geride yanmış otlaklar kaldı ve Osmanlı ordusu erzak sıkıntısı çekti. 23 Ağustos 1514'te Çaldıran'da top ve tüfek ateşi savaşın sonucunu belirledi. Yavuz'un ordusuna söylediği sözler rivayetlerde geçer.\n\n💬 Sen o orduda olsan yürür müydün, döner miydin? Yorumlara yaz.\n\nSeri: Yavuz ve Çaldıran Ovası — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Çaldıran #OsmanlıTarihi #Osmanlı #TarihHikayeleri #İslamTarihi #AsırlarınSesi",

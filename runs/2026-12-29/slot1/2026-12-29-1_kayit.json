@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-29-1",
+ "date": "2026-12-29",
+ "slot": "1",
+ "publish_at": "2026-12-29 18:30",
+ "slot_label": "29.12 18:30",
+ "title": "Yavuz ve Çaldıran Ovası 1/1",
+ "series_id": "yavuz-caldiran",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2026-12-29/slot1/reel.mp4",
+ "caption": "Ordusu dönmek isterken bir sultan neden yürümeye devam etti?\n\n1514 yazında Yavuz Sultan Selim, Safevi hükümdarı Şah İsmail'in üzerine yürüdü. Şah geri çekilirken geride yanmış otlaklar kaldı ve Osmanlı ordusu erzak sıkıntısı çekti. 23 Ağustos 1514'te Çaldıran'da top ve tüfek ateşi savaşın sonucunu belirledi. Yavuz'un ordusuna söylediği sözler rivayetlerde geçer.\n\n💬 Sen o orduda olsan yürür müydün, döner miydin? Yorumlara yaz.\n\nSeri: Yavuz ve Çaldıran Ovası — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#YavuzSultanSelim #Çaldıran #OsmanlıTarihi #Osmanlı #TarihHikayeleri #İslamTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "2536578916631704",
+  "title": "Istanbul Sunset (feat. Sinan Cem Eroğlu) – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "keman ailesi (yaylılar), ney, ud, bendir, ritim perküsyon, akustik gitar",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "turk_makam",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "keman",
+    "ud",
+    "bendir"
+   ],
+   "neden": "Baştan sona doğu/Türk makam tınılarına sahip keman melodisi, ud ve ritimde bendir eşliğinde geleneksel ve tasavvufi bir hava sunmaktadır. İslam tarihi içerikleri için oldukça uygundur."
+  },
+  "start": 0.0,
+  "sus": [
+   [
+    69.56,
+    72.66
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 71.87
+   }
+  ],
+  "amb": null,
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 7.34,
+    "d": 7.71,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 15.05,
+    "d": 6.17,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 15.05,
+    "d": 6.17,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 21.22,
+    "d": 7.83,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 21.22,
+    "d": 7.83,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 21.22,
+    "d": 7.83,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 33.21,
+    "d": 6.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 33.21,
+    "d": 6.41,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 39.62,
+    "d": 6.76,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 59.51,
+    "d": 4.41,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 70.11,
+    "d": 4.45,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 74.56,
+    "d": 7.08,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 74.56,
+    "d": 7.08,
+    "v": 0.09,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 92.4,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-29",
+  "slot": "1",
+  "series_id": "yavuz-caldiran",
+  "series_title": "Yavuz ve Çaldıran Ovası",
+  "part": 1,
+  "parts": 1,
+  "topic": "Doğu Anadolu, 1514: erzakı biten ve 'dönelim' diye söylenen ordusuna rağmen Yavuz Sultan Selim yürümeye devam eder ve Çaldıran'da Şah İsmail'le karşılaşır.",
+  "ana_soru": "Ordusu 'dönelim' derken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu?",
+  "baglam": "1514 yazı. Şah İsmail'in etkisi Anadolu'yu karıştırıyor, doğu sınırı güvende değil. Yavuz büyük bir orduyla doğuya yürüyor ama Şah savaşa girmeden çekiliyor ve arkasında yanmış otlaklar bırakıyor.",
+  "beats": "1) Şah geri çekilirken otlakları yakıyor; erzak bitiyor, yeniçeriler söyleniyor, dönmek istiyorlar. 2) Yavuz ordunun önüne çıkıyor; rivayete göre dönmek isteyenin dönebileceğini, kendisinin devam edeceğini söylüyor (dolaylı anlatım). Dönerse doğudaki tehlike olduğu gibi kalacak. Ordu peşinden gidiyor. 3) 23 Ağustos 1514, Çaldıran: Safevi süvarisi kanatlara hücum ediyor, sol kanat zorlanıyor; zincirli arabaların arkasındaki top ve tüfek ateşi hücumu kırıyor. 4) Yaralanan Şah İsmail çekiliyor, meydan Yavuz'da kalıyor; Yavuz birkaç hafta sonra Tebriz'e giriyor.",
+  "quote": "Kesin bir söz verilmez. Yavuz'un ordusuna seslenmesi rivayete göre ve dolaylı anlatılır.",
+  "kesin_rivayet": "Kesin: savaşın tarihi (23 Ağustos 1514), yeri (Çaldıran), Osmanlı'nın top ve tüfek üstünlüğü, Şah İsmail'in yaralanıp çekilmesi, Tebriz'e giriş. Kesin olmayan: ordunun söylenmesi sırasında Yavuz'un söylediği sözlerin aslı (rivayet). Asker ve kayıp sayıları tartışmalı olduğu için kullanılmaz. Çadıra ok atılması gibi rivayetler eklenmez.",
+  "question": "Erzakı bitmiş, isyan eden bir orduyla bir sultan nasıl zafere yürür?",
+  "baslangic_ani": "Yanmış otlaklar arasında aç kalan ordu, yeniçerilerin homurtusu.",
+  "bitis_ani": "Meydan Yavuz'da kalıyor, Tebriz'in kapıları açılıyor.",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "title": "DÖNMEYEN SULTAN",
+  "summary": "Ana soru: Ordusu dönmek isterken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail savaşmadan çekilir ve ardında yanmış otlaklar bırakır; aç kalan yeniçeriler dönmek ister. Yavuz, dönerse doğudaki tehlikenin süreceğini bildiği için tek başına da kalsa gideceğini söyler ve ordu peşinden yürür. 23 Ağustos 1514'te Şah'ın atlılarının hücumu, zincirli arabaların ardındaki top ve tüfek ateşiyle kırılır. Yaralanan Şah çekilir, yaklaşık iki hafta sonra Yavuz Tebriz'e girer. Yavuz'u ateşle durdurmak isteyen Şah'ı yine ateş durdurmuştur."
+ },
+ "video_asset": "2026-12-29-1.mp4",
+ "images_asset": "2026-12-29-1_gorseller.tar",
+ "tg_message_id": 380,
+ "oto_onay": "2026-12-27T01:27:27.448332+03:00"
+}

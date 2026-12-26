@@ -1992,5 +1992,34 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-26 20:00:13 published 2026-12-26-1p2 -> https://www.instagram.com/reel/DhaqtF3TiiR/
 2026-12-26 20:00:17 bekçi bitti: 2026-12-26 19:00 (yayınlandı)
 2026-12-26 20:00:20 bekçi kuruldu: 2026-12-27 19:00
-2026-12-26 20:01:26 bekçi başladı: 2026-12-27 19:00
-2026-12-27 01:11:28 bekçi devretti: 2026-12-27 19:00
+2026-12-26 20:23:23 publish slot1: nothing approved
+2026-12-26 20:23:23 publish slot2: nothing approved
+2026-12-26 20:24:09 ig: story 18092315795557701: uploading 6 MB (tier 0)
+2026-12-26 20:25:03 hikaye 2026-12-26-1 -> 18141456677494949
+2026-12-26 20:25:24 facebook 2026-12-17-1 -> 1157303990699854
+2026-12-26 20:25:41 facebook 2026-12-26-1 -> 1679528417251632
+2026-12-26 20:26:02 youtube 2026-12-20-1 -> https://youtube.com/shorts/fRyPK-wmqi4
+2026-12-26 20:41:30 facebook 2026-12-26-1p2 -> 1530352325885559
+2026-12-26 22:39:46 analytics: 47 videos
+2026-12-27 00:50:03 produce 2026-12-29 slot1: Yavuz ve Çaldıran Ovası 1/1
+2026-12-27 00:50:03 reusing existing script
+2026-12-27 00:50:21 yakın çekim 1 sahneden 1 tanesi kendi resmini aldı
+2026-12-27 00:50:21 yeni resim 13 -> 11 (bütçe sınırı 11)
+2026-12-27 00:50:37 image 2 QA fail: ["Şah İsmail'in sarığından büyük, kavisli bir boynuz çıkıyor. Tarifte yok, dönem kıyafetine uymuyor, hükümdarı gülünç ve tuhaf gösteriyor.", 'Başlık tarife uymuyor: uzun kırmızı külah üzerine sarılı beyaz sarık (Safevi tacı) yerine düz kırmızı sarık çizilmiş, beyaz kumaş omuzlara inmiş.', 'Sağ alttaki çadırlardan birinin altından at bacakları çıkıyor, at ile çadır birbirine karışmış.']
+2026-12-27 00:51:01 image 3 QA fail: ['Ön plandaki koyu pelerinli figürün altından at kuyruğu ve at bacağı çıkıyor ama ortada at yok; insan ile at birbirine karışmış, belirgin bozukluk.', 'Sağdaki atlı ve yük hayvanları ordunun yürüyüş yönünün tersine, kameraya doğru geliyor; ordu iki ayrı yöne gidiyor gibi görünüyor.', 'Yük hayvanları ve arabalar birbirine karışmış: kasalar hayvanların sırtına yapışık, tekerlek yok; tarifteki öküz arabaları ve tunç toplar görünmüyor.', "Soldaki figür sırtının arkasında süslü, Mushaf'a benzeyen bir kitap tutuyor; tarifte yok ve kutsal eşya için uygun olmayan bir duruş.", 'Tarifteki atlı birlikler ve uzun beyaz keçe börkler yok; herkes aynı kubbe biçimli beyaz başlığı takan yaya kalabalığı.']
+2026-12-27 00:51:09 image 3 QA fail: ['Sağ öndeki figür insan ile at karışımı: cübbenin üstünde at kuyruğu var, altından at bacakları ve toynaklar çıkıyor.', 'Ortadaki iki atlının atları bozuk: atların yalnızca iki bacağı görünüyor, binicinin bacakları yok, gövde ata kaynaşmış.', 'Sağ kenarda kopuk, anlamsız bir kol/el ve yarım bir boynuzlu hayvan başı var.', 'Askerlerin sırtında modern görünümlü, askılı kutu çantalar var; 16. yüzyıl Osmanlı ordusuna uymuyor.', 'Tarifteki top arabaları ve uzun beyaz keçe börklü yayalar görünmüyor; manzara Anadolu vadisi yerine çöl gibi.']
+2026-12-27 00:51:11 image 3: tarif sadeleştirildi
+2026-12-27 00:51:18 image 3 QA fail: ['Sol alt köşede haç biçiminde ahşap bir nesne var; Osmanlı/Yavuz hikâyesinde yanlış bir dinî simge olarak okunuyor.', 'Sağdaki tepede modern elektrik/telgraf direğine benzeyen bir direk var; 16. yüzyıla uymuyor.', 'Tarifte üç sancak direği var, resimde tek direk görünüyor; soldaki kumaşlar direksiz, havada asılı duruyor.']
+2026-12-27 00:51:36 image 4 QA fail: ['Tarifin ana öğesi olan yanan otlak yok: alçak alev hattı görünmüyor, otlar sağlam duruyor. Yalnızca sağ üstte duman ve sağ altta birkaç küçük kor var.', 'Uzaklaşan Safevî atlıları yerine yaya yürüyen askerler çizilmiş; tepede kadrajın kenarında kesilmiş tek bir atlı var. Geri çekilen süvari ordusu anlaşılmıyor.', 'Soldaki uzak figürlerin gövdesi at arkasıyla insan bacağı karışımı gibi, biçimleri bozuk.', 'Sağdaki askerlerin yuvarlak miğferi ve uzun paltosu 16. yüzyıl Safevî kıyafetine (uzun kaftan, yüksek başlık) uymuyor.']
+2026-12-27 00:51:54 image 6 QA fail: ['Yeniçeri börkleri yanlış: arkaya sarkan yatırtmalı uzun keçe başlık yerine, tepesi kıvrık, su kabağına ya da miğfere benzeyen sert beyaz başlıklar çizilmiş; döneme uymuyor ve gülünç duruyor.', 'Sağ kenardaki figürün elleri bozuk: biri omuz hizasında, biri dirsek yanında, kola bağlanmadan çıkıyor; parmaklar da belirsiz.', 'Arka plandaki çadırın girişinde yarı çıplak gibi görünen, biçimi bozuk iki küçük figür var.']
+2026-12-27 00:52:04 image 6 QA fail: ['Ön plandaki figürler yeniçeriye benzemiyor: uzun beyaz keçe börk yerine omza dökülen beyaz başörtüsü ve bol cübbe var. Örtülü kadın ya da çöl ahalisi gibi görünüyorlar, sahnenin ana öğesi (söylenen yeniçeriler) anlaşılmıyor.', 'Arka plandaki kalabalık izleyiciye dönük duruyor ve ateş ışığında yüzleri kısmen seçiliyor. İsimsiz kalabalıkta yüz görünmemeli.']
+2026-12-27 00:52:08 image 6: tarif sadeleştirildi
+2026-12-27 00:52:24 image 7 QA fail: ["Masada, Yavuz'un çadırında kırmızı şarap dolu gibi görünen ayaklı cam kadeh var; arkadaki masada da iki kadeh benzeri nesne duruyor. Osmanlı padişahı sahnesine yakışmaz ve döneme uymaz.", 'Tarifte olmayan, sağdaki kukuletalı adamın yüzü açıkça seçiliyor; yan figürlerde yüz görünmemeli.', 'Büyük ateş ahşap masanın üstünde yanıyor gibi duruyor; mantıksız ve tarifteki tek yağ kandiline uymuyor.', 'Arka planda ordugâh yerine kubbeli, kemerli büyük yapılar var; sefer ortasındaki ordugâh sahnesine uymuyor.']
+2026-12-27 00:52:44 image 8 QA fail: ['Ön sıradaki askerlerin yüzleri seçiliyor (soldaki beyaz başlıklı asker ve sağdaki miğferli askerler); isimsiz kalabalıkta yüz görünmemeli.', 'Kırmızı sancağın direği görünmüyor; kumaş sağ üstte havada asılı duruyor.', 'Askerler tarifteki uzun beyaz keçe börklü yeniçerilere benzemiyor; çoğunda sivri ya da kubbeli metal miğfer var.']
+2026-12-27 00:52:51 image 8 QA fail: ['Sancakta kırmızı zemin üzerinde ay-yıldız var; modern bayrağa benziyor, döneme uymuyor. Tarifte düz koyu kızıl ipek, altın saçaklı flama isteniyordu.', 'Askerler yeniçeri gibi görünmüyor: tarifteki uzun beyaz keçe börk yerine sivri metal miğfer ve modern paltoya benzeyen gri giysi var.']
+2026-12-27 00:52:53 image 8: tarif sadeleştirildi
+2026-12-27 00:54:25 sahne içi hareket: 11/11 resim
+2026-12-27 00:55:46 kod sahnesi 9: harita 7.84 sn
+2026-12-27 00:56:12 canlı resim: 11 sahne, 0 kervan/gemi
+2026-12-27 01:27:27 otomatik onay: 2026-12-29-1
+2026-12-27 01:27:29 sent for approval: 2026-12-29-1
