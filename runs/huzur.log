@@ -1984,3 +1984,6 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-26 18:18:22 ig: container 18092295935557701: uploading 3 MB (720p tier 2)
 2026-12-26 18:19:00 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2026-12-26 18:19:00 bekçi: 2026-12-26-1p2 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
+2026-12-26 18:24:05 ig: container 18092297045557701: uploading 6 MB (720p tier 0)
+2026-12-26 18:24:38 ig: upload complete, Instagram is processing
+2026-12-26 18:24:38 bekçi: 2026-12-26-1p2 önceden yüklendi (18092297045557701)
