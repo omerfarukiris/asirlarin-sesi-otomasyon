@@ -777,5 +777,21 @@
   "music_id": "718752731950127",
   "music_start": 0.0,
   "media_id": "17960307573309611"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "1p2",
+  "series_id": "yildirim-nigbolu",
+  "part": 2,
+  "title": "ŞÖVALYELERİN HATASI",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "718752731950127",
+  "music_start": 88.1,
+  "media_id": "17922779502495705"
  }
 ]
