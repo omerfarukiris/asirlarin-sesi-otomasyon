@@ -8789,5 +8789,225 @@
    "sure": 91.0,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-27-1p2",
+  "date": "2026-12-27",
+  "slot": "1p2",
+  "publish_at": "2026-12-27 20:00",
+  "slot_label": "27.12 20:00",
+  "title": "Halid bin Velid ve Yermük 2/2",
+  "series_id": "halid-yermuk",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2026-12-27/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nSayıca az olan ordu, düşman atlılarına neden yol açtı?\n\nAğustos 636'da, Yermük Savaşı'nın son gününde Halid bin Velid (r.a.) süvarisini Bizans atlıları ile piyadesinin arasına sürdü. Atlılar meydandan ayrılınca piyade, vadinin dik kenarına sıkıştı. Bu zaferle Suriye'nin yolu Müslümanlara açıldı. Bizans atlılarına yol açılması rivayetlerde geçer.\n\n💬 Sence sayı mı kazanır, zamanlama mı? Yorumlara yaz.\n\nSeri: Halid bin Velid ve Yermük — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#halidbinvelid #yermük #islamtarihi #sahabe #tarih #fetih #asırlarınsesi",
+  "music": {
+   "audio_id": "718752731950127",
+   "title": "Warrior – Loga Ramin Torkian",
+   "mood": "destan",
+   "heard": "ud, saz/bağlama, akustik gitar, darbuka/bendir, synth bas, yaylı grubu",
+   "starts": [
+    0
+   ],
+   "length": 0,
+   "source": "ig_audio katalog (8 Ara seçim)",
+   "approved": true,
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "bendir",
+     "kudüm"
+    ],
+    "neden": "Ney, ud ve geleneksel tasavvuf ritimleriyle icra edilen makamsal ilahi havasında bir parçadır."
+   },
+   "start": 91.9,
+   "embedded": true,
+   "sus": [
+    [
+     60.6,
+     63.39
+    ]
+   ]
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 76.09
+    }
+   ],
+   "amb": "nehir.mp3",
+   "sahne": [
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 0.0,
+     "d": 8.06,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 22.02,
+     "d": 8.31,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 22.02,
+     "d": 8.31,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 30.33,
+     "d": 8.52,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 38.85,
+     "d": 5.46,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 38.85,
+     "d": 5.46,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 44.31,
+     "d": 3.99,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 48.3,
+     "d": 4.76,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 53.06,
+     "d": 3.04,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 56.1,
+     "d": 5.05,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 56.1,
+     "d": 5.05,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 63.73,
+     "d": 9.26,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 72.99,
+     "d": 7.73,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 80.72,
+     "d": 12.0,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "bayrak_dongu.mp3",
+     "t": 80.72,
+     "d": 12.0,
+     "v": 0.09,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 80.72,
+     "d": 12.0,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 93.5,
+   "lufs": -14.2,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-27",
+   "slot": "1p2",
+   "series_id": "halid-yermuk",
+   "series_title": "Halid bin Velid ve Yermük",
+   "part": 2,
+   "parts": 2,
+   "topic": "Yermük'ün son günü: Halid'in süvarisi Bizans atlılarını piyadeden ayırır, atlısız kalan piyade vadinin dik kenarına sıkışır.",
+   "ana_soru": "Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı?",
+   "baglam": "Ağustos 636'da, Yermük'te günlerdir savaşılmaktadır. İki ordu da yorgundur. Halid bin Velid'in elinde tek bir koz vardır: hep geride tuttuğu süvari.",
+   "beats": "1) Son gün Halid süvariyi Bizans atlıları ile piyadesinin arasına sürer. 2) Bizans atlıları piyadeden koparılıp meydandan çıkarılır. 3) Atlısız kalan piyade yandan ve önden sıkıştırılır, vadinin dik kenarına doğru geriler. 4) Bizans ordusu dağılır; Suriye'nin kaderi bu vadide belirlenir.",
+   "kesin_rivayet": "Kesin: son gün süvarinin Bizans atlılarını piyadeden ayırması, piyadenin vadi kenarına sıkışması, Suriye'nin Müslümanlara geçmesi. Tartışmalı: sayılar, kayıplar ve Herakleios'un vedası; bunlar verilmez. Halid'in yüzü hiç görünmez.",
+   "quote": "",
+   "question": "Sayı mı kazanır, zamanlama mı?",
+   "baslangic_ani": "Son günün sabahı, Halid'in süvarisinin harekete geçtiği an.",
+   "bitis_ani": "Yermük vadisinde toz yatışır, meydan Müslümanlarda kalır; seri biter.",
+   "category": "fetih",
+   "era": "Hulefa-i Raşidin",
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "celiski",
+   "structure": "karar_ani",
+   "palette": "kizil_savas",
+   "mood": "destan",
+   "title": "DÜŞMANA AÇILAN YOL",
+   "summary": "Ana soru: Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı? Doğru anı kollayan Halid bin Velid, beklettiği süvariyi Bizans atlıları ile piyadesinin arasına sürer. Kopan atlılara yol açılır ve meydandan çıkarlar. Yalnız kalan piyade önden ve yandan sıkıştırılıp vadinin dik kenarına geriler; ordu dağılır ve Suriye'nin kaderi değişir. Seri burada biter."
+  },
+  "video_asset": "2026-12-27-1p2.mp4",
+  "images_asset": "2026-12-27-1p2_gorseller.tar",
+  "tg_message_id": 375,
+  "oto_onay": "2026-12-26T08:35:38.511784+03:00"
  }
 ]

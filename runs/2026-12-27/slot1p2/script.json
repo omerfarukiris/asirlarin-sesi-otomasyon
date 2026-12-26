@@ -24,7 +24,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s1.png",
+   "vurgu": [
+    "yol"
+   ],
+   "headline": "YERMÜK | DÜŞMANA YOL AÇTILAR",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Suriye'de, Yermük vadisinin kenarındayız. Altı yüz otuz altının ağustosunda, Müslümanlarla Bizans karşı karşıya.",
@@ -39,7 +45,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Yermük"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Savaş günlerdir sürüyor. Bizans ordusu çok daha kalabalık. Ama iki taraf da yorgun.",
@@ -54,7 +66,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "kalabalık"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Müslümanların arkasında seçme atlılar bekliyor. Başlarında usta komutan Halid bin Velid var. Doğru anı kolluyor.",
@@ -69,7 +87,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [
+    "Halid"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bizans'ın gücü, bir arada durmasında. Atlılar yaya askeri, yani piyadeyi koruyor. Piyade de onlara dayanak oluyor.",
@@ -85,7 +109,14 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 4
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "bir",
+    "arada"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Halid bu ikisini ayırmak istiyor. Son gün, beklettiği atlıları ileri sürüyor.",
@@ -101,11 +132,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "ayırmak"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Süvari, Bizans atlılarıyla piyadesinin tam arasına giriyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Bird's-eye view of a 7th century battlefield: a narrow wedge of fast light Arab horsemen in white turbans and earth-brown cloaks cutting between two large Byzantine masses, armored cavalry in iron helmets on the left and a dense block of infantry with plain solid dark red oval shields on the right. A widening gap of empty dusty ground opens behind the wedge. Tiny figures seen from high above, crimson and ochre colors, long shadows, clear readable shapes.",
+   "image_prompt": "A tight group of Arab horsemen seen from behind, galloping away from the viewer side by side across an empty dusty plain, all wearing white turbans and long earth-brown cloaks, brown horses, a tall plume of golden dust rising behind them. Far ahead on the horizon, two separate dark hazy lines of a distant army with a bright open gap between them, the riders heading straight into the gap. Low warm ochre sunlight, long shadows, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -116,7 +153,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s7.png",
+   "vurgu": [
+    "arasına"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bizans atlıları piyadeden kopuyor. Sıkışıyor, bir çıkış arıyorlar.",
@@ -131,7 +175,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "kopuyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yollarını kesmek mi, onları bırakmak mı?",
@@ -146,11 +196,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Müslümanlar saflarını açıyor. Atlılar o boşluktan çıkıp uzaklaşıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Ground level view from behind a row of 7th century Arab foot soldiers in white turbans and earth-brown robes, standing aside with lowered spears and round leather shields. Past them, Byzantine horsemen in iron helmets and scale armor ride away across the open plain, already small and fading into golden dust. Wide empty land ahead, low sun, warm amber light against deep red clouds.",
+   "image_prompt": "Wide open desert plain at sunset seen from a high distant viewpoint. A long loose column of many small horsemen gallops away toward the far horizon, all seen from behind, tiny dark silhouettes fading into a trail of golden dust. Fresh hoofprints cross the empty sand in the foreground. Low amber sun, deep red clouds, calm spacious mood, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.55,
@@ -161,7 +215,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s10.png",
+   "vurgu": [
+    "boşluktan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Piyade artık yalnız.",
@@ -177,11 +238,17 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 10
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [
+    "yalnız"
+   ],
+   "headline": "PİYADE | ARTIK YALNIZ",
+   "accent": "red"
   },
   {
    "narration": "[tense] Halid şimdi piyadeye yöneliyor. Önden ve yandan sıkıştırıyor. Bizanslılar adım adım geriliyor. Arkalarında ise vadinin dik kenarı var.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Dramatic view along the edge of a deep steep rocky ravine: on the flat ground above, a long line of 7th century Byzantine foot soldiers in iron helmets with plain solid dark red oval shields steps backward toward the cliff edge, seen from behind, all standing firmly on the plateau. Beyond them a wall of dust with faint silhouettes of approaching horsemen in turbans and cloaks. The deep shadowed valley with a thin river fills the lower half. Red and orange light, dark basalt cliffs.",
+   "image_prompt": "A small group of 7th century Byzantine foot soldiers seen from behind, close together, iron helmets and plain dark red oval shields, stepping backward on flat dusty ground. Right at their heels in the foreground, the rocky ground ends in a sheer dark basalt cliff edge, small stones falling into deep shadow. Ahead of them a tall wall of golden dust fills the horizon. Tense red and orange sunset light, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -193,7 +260,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s12.png",
+   "vurgu": [
+    "dik",
+    "kenarı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Gidecek yer kalmıyor. Koca ordu dağılıyor. Suriye'nin kaderi, bu vadinin kenarında değişiyor.",
@@ -208,7 +283,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "dağılıyor"
+   ],
+   "headline": "KOCA ORDU | DAĞILIYOR",
+   "accent": "red"
   },
   {
    "narration": "[calm] Toz yatışıyor. Az olan ordu, yolu atlılara açtı, piyadeye kapattı. Savaşı böyle kazandı. Sence sayı mı kazanır, zamanlama mı? Yorumlara yaz.",
@@ -223,7 +304,11 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s14.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Sayıca az olan ordu, düşman atlılarına neden yol açtı?\n\nAğustos 636'da, Yermük Savaşı'nın son gününde Halid bin Velid (r.a.) süvarisini Bizans atlıları ile piyadesinin arasına sürdü. Atlılar meydandan ayrılınca piyade, vadinin dik kenarına sıkıştı. Bu zaferle Suriye'nin yolu Müslümanlara açıldı. Bizans atlılarına yol açılması rivayetlerde geçer.\n\n💬 Sence sayı mı kazanır, zamanlama mı? Yorumlara yaz.\n\nSeri: Halid bin Velid ve Yermük — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#halidbinvelid #yermük #islamtarihi #sahabe #tarih #fetih #asırlarınsesi",
