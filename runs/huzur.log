@@ -1966,29 +1966,5 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-25 23:41:56 bekçi devretti: 2026-12-26 19:00
 2026-12-25 23:43:07 bekçi başladı: 2026-12-26 19:00
 2026-12-26 04:53:09 bekçi devretti: 2026-12-26 19:00
-2026-12-26 08:06:01 produce 2026-12-27 slot1p2: Halid bin Velid ve Yermük 2/2
-2026-12-26 08:06:02 reusing existing script
-2026-12-26 08:06:10 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
-2026-12-26 08:06:10 yeni resim 14 -> 12 (bütçe sınırı 12)
-2026-12-26 08:06:23 image 2 QA fail: ['Soldaki figürün yanındaki asa kendi başına havada dik duruyor; el asayı tutmuyor.', 'Sağ kenarda yarısı kesilmiş, yalnızca kolu ve bacağı görünen bir figür var; kamera sağa kayınca bu bozukluk belirginleşir.', 'Tarifte ön planda insan yok, yalnızca bazalt kayalar var; resme iki büyük figür eklenmiş.', 'Orduların arkasında olması gereken sade çadırlar görünmüyor.']
-2026-12-26 08:06:48 image 4 QA fail: ['Atın sağrısı ve kuyruğu resmin alt yarısını kaplıyor. Halid bin Velid (sahabe) için vakur olmayan, gülünç kaçabilecek bir kadraj.', 'Atın başı ve boynu hiç görünmüyor. Gövde pelerinle birleşip biçimsiz bir kütleye dönüşmüş, at zor seçiliyor.', 'Alçak güneş, üzerinde kraterler olan dev bir dolunay gibi çizilmiş; tarifteki güneşe uymuyor.', 'Tarifteki kılıç ve uzun mızraktaki tek düz siyah sancak belirgin değil; arkada yalnızca küçük flamalar var.']
-2026-12-26 08:07:07 image 6 QA fail: ['Gökyüzünde dev güneşin yanında üç küçük parlak disk daha var; birden fazla güneş/ay gibi duruyor, gerçek dışı ve tarihî sahneye uymuyor', 'Güneş aşırı büyük ve sağ kenarı köşeli/kırık çizilmiş, doğal bir gün doğumu gibi görünmüyor']
-2026-12-26 08:07:24 image 7 QA fail: ['Taraflar karışmış: ortadaki süvariler beyaz sarıklı ve toprak rengi pelerinli Müslüman süvarisi olmalıydı; kırmızı pelerinli, miğferli ya da kırmızı başlıklı çizilmişler ve Bizanslı gibi görünüyorlar.', 'Kırmızı oval kalkanlı Bizans saflarında, özellikle solda ve sağ altta, beyaz sarıklı ve kahverengi cübbeli askerler var; bir tarafın kıyafeti öbür tarafta.', 'Soldaki kütle zırhlı Bizans süvarisi olmalıydı, ama çoğu kalkanlı piyade. Süvarinin atlılarla piyadenin arasına girdiği anlaşılmıyor.', 'Ortadaki atlılar dağınık ve az sayıda; hızla araya giren sıkı bir kama görünmüyor.']
-2026-12-26 08:07:34 image 7 QA fail: ["Taraflar karışmış: beyaz sarıklı Müslüman askerler iki yanda, Bizans'ın kırmızı kalkanlı saflarının içinde ve onların kalkanlarıyla duruyor; ortadaki atlılar ise sarıklı Arap süvarisi değil, miğferli ve zırhlı.", 'Ana öğe yok: hızlı bir süvari kaması iki Bizans kitlesini yarmıyor; atlılar iki saf arasında sakin bir geçit töreni gibi ilerliyor, solda zırhlı Bizans süvarisi yok.', 'Bozukluk var: sağdaki iki sarıklı figürde insan bacaklarıyla at kuyruğu ve sağrısı birbirine karışmış, yarı insan yarı at gibi görünüyor.', 'Sağ üstteki kırmızı bayraklardan birinde hilale benzeyen açık renkli bir leke var, modern bayrağı andırıyor; mavi bayrak da iki tarafın sancağına uymuyor.']
-2026-12-26 08:07:38 image 7: tarif sadeleştirildi
-2026-12-26 08:08:02 image 9 QA fail: ['Ön plandaki Müslüman askerin (sahabe) yüzü tam dönük değil: göz, burun ve yanak yandan seçiliyor.', 'Yüzün görünen kısmı bozuk: göz ve burun yanlış yerde, yanakla sakal birbirinden kopuk duruyor.', 'Kalkanı tutan el bozuk: parmaklar erimiş ve fazla boğumlu, bilek kumaşla karışıyor.', 'Mızrağı kavrayan el yok; mızrak omzun üstünde boşta duruyor.', 'Bizans askerleri tarifteki gibi atlı değil, yaya; ön sıradakilerin yüzleri de kısmen seçiliyor.']
-2026-12-26 08:08:21 image 10 QA fail: ['Sağ öndeki yaya asker Müslüman safında duruyor ama Bizans atlılarıyla aynı demir miğferi ve aynı kırmızı boyun örtüsünü taşıyor. Tarifte beyaz sarık ve toprak rengi elbise isteniyordu; bu hâliyle iki taraf birbirine karışıyor.']
-2026-12-26 08:08:30 image 10 QA fail: ['Ana öğe eksik: uzaklaşan Bizans atlı birliği yok. Yalnızca tek bir atlı var; o da yan dönmüş ve duruyor, açılan boşluktan çıkıp gitmiyor.', 'Sağdaki miğferli askerler atlı değil, yaya olarak sıraya dizilmiş. Müslüman safıyla yan yana bekliyor gibi göründükleri için sahne anlatımla uyuşmuyor ve taraflar karışıyor.']
-2026-12-26 08:08:33 image 10: tarif sadeleştirildi
-2026-12-26 08:08:52 image 12 QA fail: ['Tozun içindeki atlılar düzlükte değil, vadinin üstünde havada asılı gibi duruyor; ayaklarının altında belirgin bir zemin yok.', 'Atlıların başlıkları sarık değil; yana doğru gaga ya da çubuk gibi uzanan anlamsız biçimler var.', 'Atlılar askerlerin karşısında değil, uçurumun öbür yanında. Bu yüzden Bizans piyadesinin sıkıştırılıp uçuruma doğru gerilediği anlaşılmıyor; askerler sakin bir sırada yürüyor gibi görünüyor.']
-2026-12-26 08:09:02 image 12 QA fail: ['Atlılar düzlükte Bizans hattına yaklaşmıyor; uçurumun içinde, toz bulutunun ortasında havada asılı gibi duruyor. Ayaklarının altında belirgin bir zemin yok.', "Anlatımla çelişiyor: Halid'in süvarisi piyadeyi düzlükten vadinin kenarına sıkıştırmalı. Resimde ise süvari vadinin içinde, Bizans askerleri de geri çekilmeden kenarda sıra hâlinde bekliyor."]
-2026-12-26 08:09:05 image 12: tarif sadeleştirildi
-2026-12-26 08:10:29 sahne içi hareket: 6/12 resim
-2026-12-26 08:10:46 canlı resim: 14 sahne, 0 kervan/gemi
-2026-12-26 08:35:38 otomatik onay: 2026-12-27-1p2
-2026-12-26 08:35:41 sent for approval: 2026-12-27-1p2
-2026-12-26 09:21:13 ig: container 18092227820557701: uploading 6 MB (720p tier 0)
-2026-12-26 09:21:50 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2026-12-26 09:22:23 ig: container 18092228033557701: uploading 4 MB (720p tier 1)
-2026-12-26 09:22:49 ig: upload complete, Instagram is processing
-2026-12-26 09:22:49 ig prova: 2026-12-27-1p2 (94 sn) Instagram kabul etti
+2026-12-26 04:54:34 bekçi başladı: 2026-12-26 19:00
+2026-12-26 10:04:36 bekçi devretti: 2026-12-26 19:00
