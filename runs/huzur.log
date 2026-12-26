@@ -1987,3 +1987,8 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-26 08:10:46 canlı resim: 14 sahne, 0 kervan/gemi
 2026-12-26 08:35:38 otomatik onay: 2026-12-27-1p2
 2026-12-26 08:35:41 sent for approval: 2026-12-27-1p2
+2026-12-26 09:21:13 ig: container 18092227820557701: uploading 6 MB (720p tier 0)
+2026-12-26 09:21:50 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-26 09:22:23 ig: container 18092228033557701: uploading 4 MB (720p tier 1)
+2026-12-26 09:22:49 ig: upload complete, Instagram is processing
+2026-12-26 09:22:49 ig prova: 2026-12-27-1p2 (94 sn) Instagram kabul etti
