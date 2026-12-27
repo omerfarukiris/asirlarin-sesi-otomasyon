@@ -809,5 +809,21 @@
   "music_id": "718752731950127",
   "music_start": 0.0,
   "media_id": "17976167505196138"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "1p2",
+  "series_id": "halid-yermuk",
+  "part": 2,
+  "title": "DÜŞMANA AÇILAN YOL",
+  "category": "fetih",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "718752731950127",
+  "music_start": 91.9,
+  "media_id": "18011696366824502"
  }
 ]
