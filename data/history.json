@@ -793,5 +793,21 @@
   "music_id": "718752731950127",
   "music_start": 88.1,
   "media_id": "17922779502495705"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "1",
+  "series_id": "halid-yermuk",
+  "part": 1,
+  "title": "BIRAKILAN ŞEHİRLER",
+  "category": "fetih",
+  "era": "Hulefa-i Raşidin",
+  "hook_type": "soru",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "music_id": "718752731950127",
+  "music_start": 0.0,
+  "media_id": "17976167505196138"
  }
 ]
