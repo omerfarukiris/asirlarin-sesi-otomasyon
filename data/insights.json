@@ -2457,6 +2457,17 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 16489,
     "ig_reels_video_view_total_time": 2292041
+   },
+   "72": {
+    "views": 166,
+    "reach": 142,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 17798,
+    "ig_reels_video_view_total_time": 2669775
    }
   },
   "17961423294029901": {
@@ -2502,6 +2513,17 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 19526,
     "ig_reels_video_view_total_time": 3065724
+   },
+   "72": {
+    "views": 198,
+    "reach": 161,
+    "likes": 8,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 20612,
+    "ig_reels_video_view_total_time": 3524662
    }
   },
   "18421662523095099": {
@@ -2577,6 +2599,17 @@
     "mood": "destan",
     "title": "KALEDEKİ DOĞAN BEY",
     "summary": "Ana soru: Kuşatılan Doğan Bey neden teslim olmadı ve Bayezid ona nasıl yetişti? 1396'da Macar Kralı Sigismund'un Haçlı ordusu Tuna'yı geçip Niğbolu'yu kuşatır. Doğan Bey ve askerleri, kale düşerse ordunun önü açılacağı için kapıyı açmaz ve sultanı bekler. Ağır silahı olmayan Haçlılar kaleyi sarıp bekler. Bayezid İstanbul kuşatmasını bırakıp yetişir, gece surların dibinden Doğan Bey'e “Bre Doğan!” diye seslenir. Bir sabah Osmanlı sancakları tepelerde görünür, Haçlı ordugâhı şaşırır; kimin önce saldıracağı açık kalır."
+   },
+   "24": {
+    "views": 1337,
+    "reach": 1138,
+    "likes": 29,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 30,
+    "ig_reels_avg_watch_time": 35145,
+    "ig_reels_video_view_total_time": 39573782
    }
   },
   "17922779502495705": {
@@ -2611,28 +2644,89 @@
     "mood": "destan",
     "title": "ŞÖVALYELERİN HATASI",
     "summary": "Ana soru: İlk hücumu kazanan şövalyeler savaşı neden aynı gün kaybetti? Yıldırım Bayezid, Sırp müttefikleriyle Doğan Bey'i kurtarmaya gelmiştir. Sigismund ağır süvarisini sona saklamak ister; Fransız şövalyeleri onu dinlemeden hücum eder, öndeki hafif birlikleri dağıtır, kazıklarda attan inip yokuşu yaya tırmanır. Tepeye yorgun varınca Bayezid'in sona sakladığı dinç süvarilere yenilirler. Sırp süvarileri yetişip arkadan gelen Sigismund'un ordusunu durdurur ve Haçlı ordusu çözülür; kral tekneyle Tuna'dan kaçar, Niğbolu'nun kapısı sultana açılır ve seri biter."
+   },
+   "24": {
+    "views": 1246,
+    "reach": 1104,
+    "likes": 23,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 29347,
+    "ig_reels_video_view_total_time": 32898035
+   }
+  },
+  "17976167505196138": {
+   "title": "Halid bin Velid ve Yermük 1/2",
+   "plan": {
+    "date": "2026-12-27",
+    "slot": "1",
+    "series_id": "halid-yermuk",
+    "series_title": "Halid bin Velid ve Yermük",
+    "part": 1,
+    "parts": 2,
+    "topic": "636 yazı, Suriye: Bizans'ın büyük ordusu karşısında Müslümanlar şehirlerden çekilir, Yermük'te birleşir; Halid bin Velid süvariyi tek elde toplar.",
+    "ana_soru": "Aldıkları şehirleri bırakmak Müslümanlar için neden bir yenilgi değil de bir hamleydi?",
+    "baglam": "636 yılında Suriye'dedir. Müslümanlar Şam ve Humus'u almıştır. İmparator Herakleios ise bölgeyi geri almak için çok büyük bir ordu toplamıştır. Dağınık Müslüman birlikleri tek tek yakalanırsa yok olacaktır.",
+    "beats": "1) Bizans'ın büyük ordusunun yaklaştığı haberi gelir; komutanlar dağınık hâlde ezileceklerini görür. 2) Karar: şehirlerden çekilip Yermük vadisinde birleşmek; rivayete göre Humus halkından alınan cizye geri verilir. 3) Yermük'te ordu düzenlenir; Halid bin Velid süvariyi tek bir hareketli birlik hâlinde geride tutar. 4) Bizans saldırıları başlar; zorlanan saflar geri çekilip yeniden toparlanır ve dayanır.",
+    "kesin_rivayet": "Kesin: 636'da Suriye şehirlerinden çekilme, Yermük'te birleşme, Halid'in süvari düzeni. Rivayet: Humus'ta cizyenin geri verilmesi ('rivayete göre' diye verilir). Tartışmalı: ordu sayıları, günlerin sırası ve Jerge rivayeti; bunlar verilmez. Halid'in yüzü hiç görünmez.",
+    "quote": "",
+    "question": "Geride tutulan süvari ne zaman vuracak?",
+    "baslangic_ani": "Şam'da Bizans ordusunun yaklaştığı haberinin geldiği an.",
+    "bitis_ani": "Saflar günlerce dayanmış, yorgun düşmüştür; Halid'in süvarisi hâlâ beklemektedir. Açık soru: doğru an ne zaman gelecek?",
+    "category": "fetih",
+    "era": "Hulefa-i Raşidin",
+    "hook_type": "soru",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "soru",
+    "structure": "kronolojik",
+    "palette": "col_oglesi",
+    "mood": "destan",
+    "title": "BIRAKILAN ŞEHİRLER",
+    "summary": "Ana soru: Aldıkları şehirleri bırakmak Müslümanlar için neden bir yenilgi değil de bir hamleydi? 636'da Bizans İmparatoru Herakleios'un büyük ordusu yaklaşınca başkomutan Ebu Ubeyde ve komutanlar, şehir şehir dağılmış birliklerin tek tek ezileceğini görür. Şehirler bırakılır, Humus halkına vergisi geri verilir ve bütün birlikler Yermük'te tek ordu olur. Bizans saldırıları günlerce sürer; saflar geri kayar, toparlanır, dayanır ama yorulur. Halid bin Velid ise ordunun arkasında tuttuğu seçme atlılarla vuracağı doğru anı hâlâ beklemektedir."
+   }
+  },
+  "18011696366824502": {
+   "title": "Halid bin Velid ve Yermük 2/2",
+   "plan": {
+    "date": "2026-12-27",
+    "slot": "1p2",
+    "series_id": "halid-yermuk",
+    "series_title": "Halid bin Velid ve Yermük",
+    "part": 2,
+    "parts": 2,
+    "topic": "Yermük'ün son günü: Halid'in süvarisi Bizans atlılarını piyadeden ayırır, atlısız kalan piyade vadinin dik kenarına sıkışır.",
+    "ana_soru": "Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı?",
+    "baglam": "Ağustos 636'da, Yermük'te günlerdir savaşılmaktadır. İki ordu da yorgundur. Halid bin Velid'in elinde tek bir koz vardır: hep geride tuttuğu süvari.",
+    "beats": "1) Son gün Halid süvariyi Bizans atlıları ile piyadesinin arasına sürer. 2) Bizans atlıları piyadeden koparılıp meydandan çıkarılır. 3) Atlısız kalan piyade yandan ve önden sıkıştırılır, vadinin dik kenarına doğru geriler. 4) Bizans ordusu dağılır; Suriye'nin kaderi bu vadide belirlenir.",
+    "kesin_rivayet": "Kesin: son gün süvarinin Bizans atlılarını piyadeden ayırması, piyadenin vadi kenarına sıkışması, Suriye'nin Müslümanlara geçmesi. Tartışmalı: sayılar, kayıplar ve Herakleios'un vedası; bunlar verilmez. Halid'in yüzü hiç görünmez.",
+    "quote": "",
+    "question": "Sayı mı kazanır, zamanlama mı?",
+    "baslangic_ani": "Son günün sabahı, Halid'in süvarisinin harekete geçtiği an.",
+    "bitis_ani": "Yermük vadisinde toz yatışır, meydan Müslümanlarda kalır; seri biter.",
+    "category": "fetih",
+    "era": "Hulefa-i Raşidin",
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "DÜŞMANA AÇILAN YOL",
+    "summary": "Ana soru: Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı? Doğru anı kollayan Halid bin Velid, beklettiği süvariyi Bizans atlıları ile piyadesinin arasına sürer. Kopan atlılara yol açılır ve meydandan çıkarlar. Yalnız kalan piyade önden ve yandan sıkıştırılıp vadinin dik kenarına geriler; ordu dağılır ve Suriye'nin kaderi değişir. Seri burada biter."
    }
   }
  },
  "summary": [
-  {
-   "title": "Fatih ve Karadan Yürüyen Gemiler 2/2",
-   "category": "fetih",
-   "hook": "tarih_yer",
-   "views": 168,
-   "avg_watch_s": 16.4,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
-  {
-   "title": "İmam Ebu Hanife'nin Hayır'ı 1/2",
-   "category": "alim",
-   "hook": "soru",
-   "views": 45,
-   "avg_watch_s": 29.4,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "İmam Ebu Hanife'nin Hayır'ı 2/2",
    "category": "alim",
@@ -2862,8 +2956,8 @@
    "title": "IV. Murad ve Bağdat 1/2",
    "category": "padisah",
    "hook": "sasirtici_rakam",
-   "views": 152,
-   "avg_watch_s": 16.5,
+   "views": 166,
+   "avg_watch_s": 17.8,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
   },
@@ -2871,10 +2965,10 @@
    "title": "IV. Murad ve Bağdat 2/2",
    "category": "padisah",
    "hook": "duygusal_an",
-   "views": 181,
-   "avg_watch_s": 19.5,
+   "views": 198,
+   "avg_watch_s": 20.6,
    "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0067
+   "saves_per_reach": 0.0062
   },
   {
    "title": "İbrahim Yınal 1/1",
@@ -2884,6 +2978,24 @@
    "avg_watch_s": 28.4,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0009
+  },
+  {
+   "title": "Yıldırım Bayezid ve Niğbolu 1/2",
+   "category": "fetih",
+   "hook": "tarih_yer",
+   "views": 1337,
+   "avg_watch_s": 35.1,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0009
+  },
+  {
+   "title": "Yıldırım Bayezid ve Niğbolu 2/2",
+   "category": "fetih",
+   "hook": "celiski",
+   "views": 1246,
+   "avg_watch_s": 29.3,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
   }
  ]
 }
