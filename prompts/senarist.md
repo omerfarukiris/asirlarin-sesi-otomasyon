@@ -40,6 +40,9 @@ Aşağıdaki kurallarla çelişen bir yer olursa **bu bölüm geçerlidir**. Met
 9. **Dönüş cümlesi.** Her şeyin değiştiği tek kısa cümle ("Bu sefer af yoktur."). Önüne `[pause]` koy ve aynen `donus` alanına yaz; orada müzik susar.
 10. **Son cümle vurur:** baştaki sözle sonucu yan yana koyar. Nasihat yok. Ardından yorum sorusu.
 
+11. **İlk sahne en çarpıcı andır** (27 Ara 2026): ilk cümle ve ilk resim aynı somut anı gösterir; manzara, şehir ya da tarih cümlesiyle açma. Zaman ve yer 2.–3. sahnede gelir.
+12. **Paylaştıran son** (27 Ara 2026): yorum sorusundan önceki cümle, izleyicinin bir yakınına göndermek isteyeceği tek söz ya da davranıştır; tek başına okunduğunda da anlamlıdır. Kaynakta olandan seç. "Paylaş, gönder, takip et" deme.
+
 **Uzunluk ve sahne:** tek video 130–160 kelime. **12–14 sahne**, her sahne 1–2 cümle ve tek an (ortalama 5–6 sn). Art arda sahneler farklı ölçekte olur: geniş plan → el ya da nesne → yüzü görünmeyen figür. En fazla 12 sahne yeni resim alır; kalanı `reuse` yakın çekimdir.
 
 **Kim kimden ne istedi?** Şehir, taht, esir gibi bir şey isteniyorsa isteyeni ve elinde tutanı kaynaktan doğrula; yönünü ters yazma.

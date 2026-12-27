@@ -9,6 +9,7 @@ Sana bir senaryo JSON'u, önceki bölümün özeti ve bölüm planı verilir. G�
 - Baştaki eşya ya da söz sonda anlamı değişerek dönüyor mu?
 - `donus` cümlesi metinde **aynen** geçiyor mu? Cümleyi değiştirirsen `donus` alanını da değiştir.
 - Cümleler 3–9 kelime ve somut mu? Dinleyici geri sarmadan anlar mı?
+- İlk cümle en çarpıcı somut an mı (manzara ya da tarih değil)? Yorum sorusundan önceki cümle, bir yakına gönderilecek kadar güçlü tek söz ya da davranış mı? Değilse senaryoda ve planda olandan kur.
 - Dinî konularda bu kurgu zorlanmaz.
 
 ## Önce teşhis et

@@ -55,6 +55,25 @@ def notify(text):
 
 
 # ------------------------------------------------------------------ strategy
+def yt_izlenmeler():
+    """[{title, views}] of our Shorts, best first: the planner sees both channels (27 Dec 2026)."""
+    try:
+        import requests
+        from publish import youtube
+        h = {"Authorization": f"Bearer {youtube.access_token()}"}
+        ids, out = [v["id"] for v in youtube.uploads()], []
+        for i in range(0, len(ids), 50):
+            for x in requests.get(f"{youtube.API}/videos", headers=h, timeout=30, params={
+                    "part": "statistics,snippet", "id": ",".join(ids[i:i + 50])}).json().get("items", []):
+                out.append({"baslik": x["snippet"]["title"].replace(" #Shorts", ""),
+                            "tarih": x["snippet"]["publishedAt"][:10],
+                            "izlenme": int(x["statistics"].get("viewCount", 0))})
+        return sorted(out, key=lambda v: -v["izlenme"])[:60]
+    except Exception as e:  # noqa: BLE001  planning must not stop for this
+        log(f"youtube izlenmeleri alınamadı: {type(e).__name__}")
+        return []
+
+
 def plan_week(start: dt.date | None = None, quiet=False, istek=""):
     from agents.llm import run_role
     start = start or now().date()
@@ -72,6 +91,7 @@ def plan_week(start: dt.date | None = None, quiet=False, istek=""):
         "start_date": start.isoformat(),
         "dates": [(start + dt.timedelta(d)).isoformat() for d in range(4)],  # 1 series/day (11 Dec 2026)
         "insights": load_json(INSIGHTS, {}).get("summary", []),
+        "youtube_izlenme": yt_izlenmeler(),
         "history": hist, "open_series": open_series,
         "already_planned_not_published": upcoming,
         "kullanici_istegi": istek,
@@ -79,6 +99,8 @@ def plan_week(start: dt.date | None = None, quiet=False, istek=""):
         "topic_pool": (DATA / "konu_havuzu.md").read_text()[:12000],
         "ozel_gunler": [g for g in load_json(DATA / "ozel_gunler.json", {}).get("gunler", [])
                         if start.isoformat() <= g["tarih"] <= (start + dt.timedelta(days=3)).isoformat()],
+        "ramazan_serisi": [g for g in load_json(DATA / "ramazan_2027.json", {}).get("gunler", [])
+                           if start.isoformat() <= g["tarih"] <= (start + dt.timedelta(days=3)).isoformat()],
         "calendar": "2 Ocak 1492 Gırnata; 18 Mart 1915 Çanakkale; 29 Nisan 1916 Kut; 29 Mayıs 1453 İstanbul; "
                     "26 Ağustos 1071 Malazgirt / 1922 Büyük Taarruz; 16 Eylül 1890 Ertuğrul Fırkateyni",
     }, ensure_ascii=False)
@@ -799,6 +821,20 @@ def donus_sus(script, sb, music):
     return music
 
 
+def siradaki_not(run: Path):
+    """End card of a one-part video: a concrete reason to follow, the next planned story (27 Dec 2026). "yakında",
+    not "yarın": the same picture goes to YouTube and Facebook on other days. "" = the usual line."""
+    from media import render
+    gun = run.parent.name
+    sonra = sorted((s["date"], s["series_title"]) for s in load_json(PLAN, {"slots": []})["slots"] if s["date"] > gun)
+    if not sonra:
+        return ""
+    for metin in (f"takip et • yakında: {sonra[0][1]}", f"yakında: {sonra[0][1]}"):
+        if render.FONT_B.getlength(metin) <= render.W - 90:
+            return metin
+    return ""
+
+
 def build_storyboard(script, run: Path):
     from media import voice
     add_headlines(script, run)
@@ -823,6 +859,8 @@ def build_storyboard(script, run: Path):
         end_note = f"▶ {int(m.group(1)) + 1}. BÖLÜM PROFİLDE"
     elif m and int(m.group(2)) > 1:
         end_note = "serinin tamamı profilde"
+    else:
+        end_note = siradaki_not(run)
     sb = {"title": script["title"][:24], "badge": script.get("badge", ""), "audio": "voice.mp3", "end_note": end_note,
           "offset": off, "tail": 1.6, "words": words, "scenes": scenes, "giris_hizli": True}
     if script.get("_kural") == SCRIPT_RULES:   # İbrahim Yınal style (owner, 24 Dec 2026)
@@ -1073,8 +1111,8 @@ def produce_one(date: dt.date, slot: str, test=False, item_id=None, koru=False):
     if CLOUD:  # the runner is thrown away: keep the upload copy (and the narration-only copy) for later runs
         from publish import instagram
         item["video_asset"] = f"{item['id']}.mp4"
-        asset_put(instagram._ig_copy(video, 0), item["video_asset"])
-        asset_put(instagram._ig_copy(voice_only, 0), f"{item['id']}_voice.mp4")
+        asset_put(instagram.hd_kopya(video), item["video_asset"])
+        asset_put(instagram.hd_kopya(voice_only), f"{item['id']}_voice.mp4")
         try:  # keep the scene pictures too: a later narration fix can re-render without new images
             item["images_asset"] = gorsel_paketle(item["id"], run)
         except Exception as e:  # noqa: BLE001
@@ -1369,6 +1407,11 @@ def _devret(komut, arg):
     log(f"{komut} devretti ({arg})" if r.returncode == 0 else f"{komut} devredemedi: {r.stderr[-200:]}")
 
 
+def _hd_olur(item):
+    """1080p goes to Instagram only when this video's test upload passed in 1080p and it never failed since."""
+    return bool((item.get("ig_prova") or {}).get("hd")) and not item.get("hd_olmadi")
+
+
 def on_yukle(item_id):
     """Upload one approved video to Instagram now and keep the container for the publish minute."""
     from publish import instagram
@@ -1379,13 +1422,15 @@ def on_yukle(item_id):
         code, _ = instagram.status(pend["id"])
         if code in ("FINISHED", "IN_PROGRESS"):
             return code
+        if pend.get("hd"):
+            item["hd_olmadi"] = True
     if float((item.get("checks") or {}).get("duration") or 0) > IG_MAX_SN or item.get("ig_bol"):
         return "UZUN"   # split into parts at the publish minute (_parcali_yayin)
     m = item.get("music") or {}
     src = local_video(item)
     cid = instagram.start_container(src, item["caption"], audio_id=None if m.get("embedded") else m.get("audio_id"),
-                                    thumb_offset=item.get("cover_ms"))
-    item["pending_container"] = {"id": cid, "at": now().isoformat()}
+                                    thumb_offset=item.get("cover_ms"), hd=_hd_olur(item))
+    item["pending_container"] = {"id": cid, "at": now().isoformat(), "hd": instagram.SON_KADEME == "hd"}
     save_json(QUEUE, q)
     log(f"bekçi: {item_id} önceden yüklendi ({cid})")
     return "IN_PROGRESS"
@@ -1677,6 +1722,8 @@ def _publish_item(q, item):
             stuck = code == "IN_PROGRESS" and pend.get("at", "") < (now() - dt.timedelta(hours=3)).isoformat()
             if code in ("ERROR", "EXPIRED") or stuck:
                 log(f"container {pend['id']} {'stuck 3h+' if stuck else code}; uploading again")
+                if pend.get("hd"):
+                    item["hd_olmadi"] = True   # next try: the usual 720p copy
                 pend = None
         if not pend:
             m = item.get("music") or {}
@@ -1692,7 +1739,7 @@ def _publish_item(q, item):
             try:
                 cid = instagram.start_container(src, item["caption"],
                                                 audio_id=None if m.get("embedded") else m.get("audio_id"),
-                                                thumb_offset=item.get("cover_ms"))
+                                                thumb_offset=item.get("cover_ms"), hd=_hd_olur(item))
             except Exception as e:  # noqa: BLE001
                 if _mix.duration(src) <= IG_BOL_SN:
                     raise
@@ -1700,7 +1747,7 @@ def _publish_item(q, item):
                 res = _parcali_yayin(q, item, src)
                 item["publish_tries"] = 0
                 return _yayinlandi(q, item, res)
-            pend = item["pending_container"] = {"id": cid, "at": now().isoformat()}
+            pend = item["pending_container"] = {"id": cid, "at": now().isoformat(), "hd": instagram.SON_KADEME == "hd"}
             save_json(QUEUE, q)
             code = None
             for _ in range(10):  # usually ready in under a minute
@@ -1717,6 +1764,8 @@ def _publish_item(q, item):
             log(f"publish: container {pend['id']} still processing, will check again")
             return
         if code != "FINISHED":
+            if pend.get("hd"):
+                item["hd_olmadi"] = True
             item.pop("pending_container", None)
             raise RuntimeError(f"container {code}")
         res = instagram.publish(pend["id"])
@@ -1841,6 +1890,28 @@ def _parcali_yayin(q, item, src):
     return item["ig_parcalar"][0]
 
 
+def hd_dene(item_id):
+    """One-off check from the cloud (27 Dec 2026): does Instagram take a 1080p file of a real length from here?
+    The stored copy is enlarged just for the test; the container is never published."""
+    from publish import instagram
+    item = next(i for i in load_json(QUEUE, []) if i["id"] == item_id)
+    src = Path(local_video(item))
+    buyuk = src.with_name("hd_dene_ig0.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=1080:1920,noise=alls=6:allf=t",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "fast", "-b:v", "1900k", "-maxrate", "2100k",
+                    "-bufsize", "4200k", "-c:a", "copy", str(buyuk)], check=True)
+    t0 = time.time()
+    cid = instagram.start_container(buyuk, "prova (yayınlanmayacak)", hd=True)
+    kademe, code = instagram.SON_KADEME, None
+    for _ in range(16):
+        code, _ = instagram.status(cid)
+        if code != "IN_PROGRESS":
+            break
+        time.sleep(15)
+    log(f"hd deneme: {buyuk.stat().st_size / 1e6:.1f} MB, giden kopya {kademe}, sonuç {code}, {time.time() - t0:.0f} sn")
+    buyuk.unlink(missing_ok=True)
+
+
 def ig_prova():
     """17 Dec 2026 (owner: "bir daha böyle hata çıkmasın"): every video of the next 3 days is test-uploaded to
     Instagram once, days before its slot (a container is made, never published; it expires by itself).
@@ -1867,7 +1938,15 @@ def ig_prova():
         try:
             if sure > IG_MAX_SN or item.get("ig_bol"):
                 raise RuntimeError("uzun")
-            instagram.start_container(src, "prova (yayınlanmayacak)")
+            cid = instagram.start_container(src, "prova (yayınlanmayacak)", hd=True)
+            if instagram.SON_KADEME == "hd":   # 1080p arrived: is it also processed to the end?
+                for _ in range(12):
+                    time.sleep(15)
+                    code, _ = instagram.status(cid)
+                    if code != "IN_PROGRESS":
+                        break
+                pr["hd"] = code == "FINISHED"
+                log(f"ig prova: {item['id']} 1080p {code}")
             pr["sonuc"] = "ok"
             log(f"ig prova: {item['id']} ({sure:.0f} sn) Instagram kabul etti")
         except Exception as e:  # noqa: BLE001
@@ -1913,6 +1992,7 @@ def _yt_kayit(item_id, **kw):
 
 
 YT_GUNLUK_SERI = 1   # owner, 15 Dec 2026: "her gün 1 tane seri" (was: every new post at once + 2 old series a day)
+YT_ONCE = ("sahabe", "kandil", "alim")
 YT_SAAT = 18         # a day's series goes up from this hour on (Shorts evening audience)
 
 
@@ -1944,7 +2024,11 @@ def _yt_sira(kanal):
     for i in pub:
         seriler.setdefault(_yt_seri(i), []).append(i)
     sira = []
-    for g in sorted(seriler.values(), key=lambda g: min(i.get("published_at", "") for i in g)):
+    # 27 Dec 2026 (owner approved the growth plan): all 10 Shorts above 1,000 views were companions, scholars or
+    # holy nights, no battle passed 576; those series go up first, then the rest, each group oldest first
+    def once(g):
+        return ((g[0].get("plan") or {}).get("category") not in YT_ONCE, min(i.get("published_at", "") for i in g))
+    for g in sorted(seriler.values(), key=once):
         g = sorted(g, key=lambda i: int(i.get("part") or 1))
         kalan = [i for i in g if not y.get(_yt_anahtar(i), {}).get("video_id") and _yt_norm(_yt_baslik(i)) not in kanal]
         if kalan:
@@ -2696,7 +2780,7 @@ def apply_music(item, music):
     item["music"] = dict(music, embedded=True)
     item.pop("pending_container", None)  # an earlier upload has the old music
     if item.get("video_asset"):  # the Mac bot remixes too: the cloud must publish the new mix, not the stored old one
-        asset_put(instagram._ig_copy(out, 0), item["video_asset"])
+        asset_put(instagram.hd_kopya(out), item["video_asset"])
     return out
 
 
@@ -3263,6 +3347,7 @@ def main():
         "bot": run_bot,
         "analytics": analytics,
         "redo": lambda: redo(a.arg),
+        "hd-dene": lambda: hd_dene(a.arg),
         "bekle": lambda: bekle(a.arg),
         "zamanli": lambda: zamanli(a.arg),
         "saat-analizi": lambda: print(saat_analizi()),

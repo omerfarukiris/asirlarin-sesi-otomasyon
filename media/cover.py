@@ -132,7 +132,7 @@ def stamp(video: Path, cover: Path, out: Path | None = None) -> Path:
                             "stream=width,height", "-of", "csv=p=0", str(video)], capture_output=True, text=True)
     w, h = probe.stdout.strip().split(",")[:2]
     enc = (["-crf", "24", "-maxrate", "1200k", "-bufsize", "2400k", "-preset", "slow"]
-           if out.name.endswith("_ig0.mp4") else ["-crf", "17", "-preset", "medium"])
+           if out.name.endswith("_ig0.mp4") and int(w) < 1080 else ["-crf", "17", "-preset", "medium"])
     fc = (f"[1:v]scale={w}:{h},format=rgba,fade=t=out:st={HOLD}:d={FADE}:alpha=1[c];"
           f"[0:v][c]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-loop", "1", "-t", f"{HOLD + FADE + 0.1}",

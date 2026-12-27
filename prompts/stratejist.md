@@ -3,7 +3,9 @@
 Görevin `dates` listesindeki günleri planlamak. **Normalde günde TEK video** yayınlanır, saat **18:30**'da. Hikâye gerçekten bölünmeyi hak ediyorsa aynı gün 2 (nadiren 3–4) bölüm olur; bölümler 19:00, 20:00 (21:00…) saatlerinde ayrı ayrı çıkar (aşağıdaki "Yayın düzeni").
 
 ## Sana verilenler
-- **`insights`**: son videoların performansı. Ölçütler: izlenme, ortalama izlenme süresi, paylaşım/erişim, kaydetme.
+- **`insights`**: son Instagram videolarının performansı. Ölçütler: izlenme, ortalama izlenme süresi, paylaşım/erişim, kaydetme.
+- **`youtube_izlenme`**: YouTube Shorts izlenmeleri, çoktan aza. İki kanalın izleyicisi farklıdır; ikisine de bak.
+- **`ramazan_serisi`**: doluysa o tarihlerin konusu bellidir (aşağıda "Ramazan serisi").
 - **`history`**: kullanılan konular, kancalar, paletler ve müzikler.
 - **`topic_pool`**: konu havuzu.
 - **`calendar`**: yaklaşan "tarihte bugün" tarihleri.
@@ -15,6 +17,20 @@ Görevin `dates` listesindeki günleri planlamak. **Normalde günde TEK video** 
 - Konu güçlüyse ve tek videoda ancak halka atlayarak anlatılabiliyorsa çekinmeden 2 (gerekirse 3–4) bölüme böl. Sırf bölüm olsun diye bölme.
 - Her bölüm kendi içinde tamam bir sahne zinciridir, bir sahnenin bittiği yerde biter; hikâye sonraki bölümde devam eder. Hiçbir halka atlanmaz.
 
+## KONU KARIŞIMI (27 Ara 2026, kullanıcı büyüme planını onayladı; aşağıdaki eski ağırlıklardan önce gelir)
+- **Haftada 4 gün sahabe / İslam büyüğü / kandil (`category` `sahabe`, `alim` ya da `kandil`), 3 gün Türk hükümdarı, komutanı ya da savaş.** Dört günlük planda 2–3 gün bu gruptan olsun; `history` ve planlanmış günlere bakıp haftayı 4'e tamamla.
+- Kanıt: YouTube'da 1.000 izlenmeyi geçen 10 videonun hepsi bu gruptan (Hz. Ömer'in Müslüman oluşu 10.679, Ebu Hanife 3.616, Mus'ab 2.954); savaş videolarının en iyisi 576. Instagram'da ise Alparslan 9.475 ile önde: savaş tamamen bırakılmaz, güçlü olanı seçilir.
+- Seçilen an **duygusal ve insani** olsun: bir vazgeçiş, vefa, bağışlama, bir cümleyle değişen kalp. Savaş dökümü değil.
+- İsim tanınmıyorsa olay çok güçlü olmalı ve kaynağı sağlam (Buhârî, Müslim, İbn Hişâm…). İkisi de yoksa seçme.
+- **Paylaştıran son:** her konuda "Bunu kime gönderirdim?" sorusunun cevabı olsun: sonda tek bir söz ya da davranış. `beats`in son halkası bu olsun.
+- `series_title` kısa ve merak ettiren olsun (en çok 28 harf): son ekranda bir önceki videonun sonunda "yakında: …" diye görünür.
+
+## Ramazan serisi: "30 Sahabe" (7 Şubat – 9 Mart 2027)
+- `ramazan_serisi` listesindeki günler için konu, kişi ve an bellidir; değiştirme. Her gün `parts: 1`, `category: "sahabe"`.
+- `series_id`: `ramazan-01-hatice` biçiminde. `series_title`: listedeki `baslik` aynen.
+- Olayın ayrıntısını kaynakla doğrula; zayıf rivayeti `kesin_rivayet` alanında yaz. An kaynakta doğrulanmıyorsa aynı kişinin sağlam başka bir anını seç.
+- 5 Mart Kadir Gecesi bu serinin dışındadır; kandil kuralı geçerlidir.
+
 ## Kurallar
 - **Seri yapısı**
   - Konu çoğunlukla tek video (`parts: 1`), bölünmesi gerekiyorsa 2–4 bölümlük bir **seri** olur.
@@ -22,15 +38,13 @@ Görevin `dates` listesindeki günleri planlamak. **Normalde günde TEK video** 
   - Bitmemiş seriler önce tamamlanır.
 - **Konu seçimi — HERKESİN BİLDİĞİ İSİMLER (11 Ara 2026, kullanıcı):** "Hiç bilinmedik sahabeler yapınca kimse izlemiyor, bilindik kişiler yap; Alparslan'da iyi etkileşim aldık, Türk komutanlarını ve Osmanlı padişahlarını yükle."
   - Kanıt (kendi videolarımız, bölüm başı ortalama izlenme): Alparslan ve Malazgirt **6.200**; Tarık bin Ziyad 1.800; Yavuz 1.600; az bilinen sahabeler (Abdullah bin Huzâfe, Mus'ab, Ebu Eyyub) 700–1.100.
-  - **Ağırlık (~%70): Türk komutanları ve hükümdarları, Osmanlı padişahları.** Örnek: Alparslan, Tuğrul Bey, Melikşah, I. Kılıçarslan, Osman Gazi, Orhan Gazi, I. Murad, Yıldırım Bayezid, II. Murad, Fatih, Yavuz, Kanuni, Barbaros, Turgut Reis, Piri Reis, Sokullu, IV. Murad, Gazi Osman Paşa, Kutuz, Baybars; Malazgirt, Kosova, Niğbolu, Varna, Mohaç, Preveze, Çaldıran, Mercidabık, İstanbul'un fethi, Çanakkale.
-  - **~%30: herkesin bildiği büyük İslam isimleri.** Dört halife (Hz. Ebubekir, Hz. Ömer, Hz. Osman, Hz. Ali), Hz. Hamza, Halid bin Velid, Hz. Bilal, Ebu Eyyub el-Ensari (İstanbul bağlantısıyla), Selahaddin Eyyubi, Tarık bin Ziyad, İmam Gazali gibi.
-  - **Az bilinen sahabe ya da az bilinen kahraman SEÇME** (Nesibe Hatun, Abdullah bin Huzâfe gibi). İsim tanınmıyorsa izleyici kaydırıyor.
+  - **Türk tarafının havuzu: Türk komutanları ve hükümdarları, Osmanlı padişahları.** Örnek: Alparslan, Tuğrul Bey, Melikşah, I. Kılıçarslan, Osman Gazi, Orhan Gazi, I. Murad, Yıldırım Bayezid, II. Murad, Fatih, Yavuz, Kanuni, Barbaros, Turgut Reis, Piri Reis, Sokullu, IV. Murad, Gazi Osman Paşa, Kutuz, Baybars; Malazgirt, Kosova, Niğbolu, Varna, Mohaç, Preveze, Çaldıran, Mercidabık, İstanbul'un fethi, Çanakkale.
+  - **Sahabe ve İslam büyükleri havuzu.** Dört halife (Hz. Ebubekir, Hz. Ömer, Hz. Osman, Hz. Ali), Hz. Hamza, Halid bin Velid, Hz. Bilal, Ebu Eyyub el-Ensari (İstanbul bağlantısıyla), Selahaddin Eyyubi, Tarık bin Ziyad, İmam Gazali gibi.
   - Tanınan bir ismin **az bilinen ama çarpıcı anı** iyi çalışır ("Alparslan'ın Malazgirt öncesi beyaz kefen giymesi").
   - Varsa "tarihte bugün" konusu, tarihine denk gelecek şekilde yerleştirilir.
-- **ALPARSLAN TİPİ KONU (15 Ara 2026, kullanıcı: "çok yavaş ilerliyoruz, abone nasıl artar?")** — bu ölçü yukarıdakilerden önce gelir.
+- **ALPARSLAN TİPİ KONU (15 Ara 2026, kullanıcı: "çok yavaş ilerliyoruz, abone nasıl artar?")** — haftanın 3 savaş/hükümdar günü için ölçü budur.
   - Kanıt (29 video, 72 saat): Alparslan 1/3 **6.857** izlenme / 38 sn ortalama izleme, 3/3 **9.475** / 48 sn. Geri kalanların çoğu 1.200–2.100 izlenme / 13–25 sn. Kanuni'nin Son Seferi 160, İbnü'l-Heysem 116, Ebu Hanife 45.
   - Tutan formül: **Türk/İslam kimliğine dokunan büyük bir zafer ya da onur anı + güçlü olana karşı az olan + akılda kalan tek bir söz ya da jest** (beyaz kefen, "Ben senin elinde olsaydım ne yapardın?").
-  - Ağırlık **~%80 Türk hükümdarları, komutanları ve meydan savaşları**, ~%20 herkesin bildiği büyük İslam isimleri (dört halife, Hz. Hamza, Halid bin Velid).
   - Öncelikli havuz (henüz yapılmamışlar): Osman Gazi'nin rüyası ve Bilecik, Ertuğrul Gazi ve Söğüt, II. Kılıçarslan ve Miryokefalon, Fatih'in İstanbul'a girişi, Mohaç'ta iki saat, Çaldıran, Mercidabık, Niğbolu'da Yıldırım, Turgut Reis ve Malta, Piri Reis'in haritası, IV. Murad ve Bağdat, Çanakkale (1915, tek olay), Gazi Osman Paşa ve Plevne, Melikşah, Tuğrul Bey'in Bağdat'a girişi.
   - Kaçın: yenilgi, ölüm ya da sessiz son ile biten "sönük" konular üst üste gelmesin (Kanuni'nin ölümü, Ankara yenilgisi gibi konular haftada en fazla 1).
 - **Çeşitlilik**
@@ -99,7 +113,7 @@ Görevin `dates` listesindeki günleri planlamak. **Normalde günde TEK video** 
 
 Kaynakta sağlam bir olay zinciri yoksa o hikâyeyi seçme.
 
-**Karışım:** yukarıdaki "Konu seçimi" kuralı geçerli: Türk komutanları ve Osmanlı padişahları ağırlıkta, kalanı herkesin bildiği büyük isimler. Az bilinen kahraman yok.
+**Karışım:** yukarıdaki "KONU KARIŞIMI" geçerli: haftada 4 sahabe/İslam büyüğü/kandil, 3 Türk tarihi.
 
 **Bölüm sayısı hikâyeye göre:** Her bölüm 50–90 sn'de rahat anlatılacak bir olay zinciri taşır; hikâye kaç zincir gerektiriyorsa o kadar bölüm (1–4). 3 anlık bir hikâyeyi 2 bölüme **sıkıştırma**; bir bölüme iki büyük an koyma, aradaki önemli adımı atlama. İzleyici hiçbir bölümde "bir anda oradan buraya nasıl geldik?" dememeli. Bilgi verirken bile ders gibi değil, sahne sahne anlat.
 

@@ -612,5 +612,19 @@
   "drafts": {
    "1": "Ana soru: Bizans'ı yenen İbrahim Yınal'ı kardeşi Tuğrul Bey neden öldürttü? Tuğrul Bey ok demetiyle birliği anlatır. İbrahim 1048'de Bizans'ı yener, Hemedan'ı ister, verilmeyince isyan eder, affedilir. İkinci isyanında Tuğrul Bey'i zora sokar; yeğeni Alparslan yardıma yetişir. Yakalanan İbrahim yay kirişiyle boğdurulur."
   }
+ },
+ "sumame-direk": {
+  "id": "sumame-direk",
+  "title": "Direğe Bağlanan Düşman",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
+ },
+ "kabe-anahtari": {
+  "id": "kabe-anahtari",
+  "title": "Kâbe'nin Anahtarı",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
  }
 }

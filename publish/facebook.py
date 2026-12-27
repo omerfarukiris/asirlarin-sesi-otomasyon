@@ -25,7 +25,8 @@ def publish_reel(video_path, description):
         _check(requests.post(f"https://rupload.facebook.com/video-upload/{GV}/{vid}", data=f, timeout=600,
                              headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)}))
     _check(requests.post(url, timeout=60, data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-                                                 "description": description, "access_token": tok}))
+                                                 "description": description, "is_ai_generated": "true",
+                                                 "access_token": tok}))
     return vid
 
 

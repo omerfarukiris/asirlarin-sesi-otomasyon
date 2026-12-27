@@ -1,6 +1,9 @@
-"""Instagram Graph API: upload Reel (resumable) with library music attached, then publish. Never prints secrets."""
+"""Instagram Graph API: upload Reel (resumable) with library music attached, then publish. Never prints secrets.
+Every post carries Meta's AI label (is_ai_generated, 27 Dec 2026): since 2 Dec 2026 realistic AI content without
+it (our narrator's voice) is not recommended to non-followers. It can only be set when the container is made."""
 import json
 import os
+import subprocess
 from pathlib import Path
 import time
 
@@ -31,8 +34,9 @@ def _ig_copy(video_path, tier=0):
     ('ProcessingFailedError', 0 bytes received, container stuck IN_PROGRESS forever). Tested 6 Dec 2026:
     1080p failed even at 10 MB; 720p ~1.2 Mbps (9.6 MB for 88 s) passed in 22 s. So upload a 720p copy;
     tier 1 is a lighter fallback."""
-    import subprocess
     src = Path(video_path)
+    if tier == "hd":
+        return hd_kopya(src)
     if tier == 0 and src.name.endswith(("_ig0.mp4", "__yayin.mp4")) and src.stat().st_size <= 6_300_000:
         return str(src)  # already a small upload copy (cloud: downloaded from storage)
     # Meta's upload server drops files it cannot process in ~30 s: keep the copy near 10 MB however long the
@@ -65,6 +69,37 @@ def _ig_copy(video_path, tier=0):
     return str(out)
 
 
+HD_MB = 22          # 27 Dec 2026: 28 MB was refused from the Mac's slow line; the cloud run tests this size first
+SON_KADEME = None   # which copy the last start_container sent: "hd" or 0-2
+
+
+def genislik(p):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                        "-of", "csv=p=0", str(p)], capture_output=True, text=True)
+    return int(r.stdout.strip().strip(",") or 0)
+
+
+def hd_kopya(video_path):
+    """1080p copy for storage, YouTube and Facebook, and for Instagram when its test upload passed (27 Dec 2026:
+    Instagram shows low-resolution Reels to fewer people). A smaller picture is returned as it is."""
+    src = Path(video_path)
+    if genislik(src) < 1080 or (src.stat().st_size <= HD_MB * 1e6 and src.name.endswith(("_ig0.mp4", "__yayin.mp4"))):
+        return str(src)
+    out = src.with_name(f"{src.stem}_hd.mp4")
+    if out.exists() and out.stat().st_mtime >= src.stat().st_mtime:
+        return str(out)
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(src)], capture_output=True, text=True).stdout.strip())
+    kbps = min(3500, int(HD_MB * 0.93 * 8000 / dur) - 160)
+    tmp = out.with_name(out.stem + ".part.mp4")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=1080:1920", "-c:v", "libx264",
+                    "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow", "-crf", "21",
+                    "-maxrate", f"{kbps}k", "-bufsize", f"{kbps * 2}k", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+                    "-ac", "2", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(out)
+    return str(out)
+
+
 def status(cid):
     tok, _ = _env()
     st = _check(requests.get(f"https://graph.facebook.com/{GV}/{cid}",
@@ -74,24 +109,29 @@ def status(cid):
     return st.get("status_code"), st.get("status", "")
 
 
-def start_container(video_path, caption, audio_id=None, audio_volume=25, thumb_offset=None):
+def start_container(video_path, caption, audio_id=None, audio_volume=25, thumb_offset=None, hd=False):
     """Create the Reel container and upload a 720p copy in one request. Verifies that Meta really
-    received the bytes (video_status); if not, retries once with a lighter copy in a new container."""
+    received the bytes (video_status); if not, retries once with a lighter copy in a new container.
+    hd=True tries the 1080p copy first."""
+    global SON_KADEME
     tok, ig = _env()
     params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-              "share_to_feed": "true", "access_token": tok}
+              "share_to_feed": "true", "is_ai_generated": "true", "access_token": tok}
     if audio_id:
         params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": audio_volume,
                                                     "video_volume": 100})
     if thumb_offset is not None:  # the cover is stamped on the opening frames (media/cover.py)
         params["thumb_offset"] = str(int(thumb_offset))
     last = None
-    for tier in (0, 1, 2):
+    if hd and genislik(video_path) < 1080:
+        hd = False
+    for tier in (("hd",) if hd else ()) + (0, 1, 2):
         path = _ig_copy(video_path, tier)
         size = os.path.getsize(path)
         c = _check(requests.post(f"https://graph.facebook.com/{GV}/{ig}/media", data=params, timeout=60))
         uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GV}/{c['id']}"
-        _ilog(f"container {c['id']}: uploading {size // 1_000_000} MB (720p tier {tier})")
+        SON_KADEME = tier
+        _ilog(f"container {c['id']}: uploading {size // 1_000_000} MB ({'1080p' if tier == 'hd' else f'720p tier {tier}'})")
         with open(path, "rb") as f:
             r = requests.post(uri, data=f.read(), timeout=300, headers={
                 "Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size)})
@@ -110,7 +150,7 @@ def start_container(video_path, caption, audio_id=None, audio_volume=25, thumb_o
 def start_story(video_path):
     """Upload a story video (3-60 s, 9:16) the same way as a Reel; returns the container id (10 Dec 2026)."""
     tok, ig = _env()
-    params = {"media_type": "STORIES", "upload_type": "resumable", "access_token": tok}
+    params = {"media_type": "STORIES", "upload_type": "resumable", "is_ai_generated": "true", "access_token": tok}
     last = None
     for tier in (0, 1, 2):
         path = _ig_copy(video_path, tier)
@@ -135,7 +175,7 @@ def create_container(video_path, caption, audio_id=None, audio_volume=25, cover_
     tok, ig = _env()
     video_path = _ig_copy(video_path)
     params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
-              "share_to_feed": "true", "access_token": tok}
+              "share_to_feed": "true", "is_ai_generated": "true", "access_token": tok}
     if audio_id:
         params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": audio_volume,
                                                     "video_volume": 100})
