@@ -1,6 +1,6 @@
 {
  "title": "AVDAN DÖNEN ASLAN",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "celiski",
  "structure": "kronolojik",
  "palette": "altin_safak",
@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Bir avcı, Ebu Cehil'e yayıyla vuruyor. Oysa ava çıkarken Müslüman bile değil. Neden?",
-   "image_prompt": "Hand-painted 2D storybook illustration, close low angle from behind: the strong arm of a 7th century Arabian hunter raising a large curved wooden bow high against a glowing golden sunset sky, wide sleeve of a plain sand-colored robe, leather quiver with arrows on his back, dark turban, seen from behind, face not visible, warm dust in the air, blurred stone houses of old Mecca below, palette of warm gold, amber and deep brown",
+   "image_prompt": "A wide quiet desert valley at golden sunset, one large smooth sandstone boulder in the foreground, a single line of footprints in the soft sand leading past the boulder toward distant bare rocky hills, fine golden dust drifting in the air, long warm shadows, glowing amber sky, gold, amber and deep brown colors, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.55,
@@ -20,7 +20,14 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in toward the raised wooden bow, sleeve and turban cloth moving softly in the wind, golden dust drifting through the sunset light, the figure stays seen from behind, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle push-in toward the raised wooden bow, sleeve and turban cloth moving softly in the wind, golden dust drifting through the sunset light, the figure stays seen from behind, no new people, no text, no dialogue, no music",
+   "insansiz": true,
+   "image": "s1.png",
+   "vurgu": [
+    "yayıyla"
+   ],
+   "headline": "EBU CEHİL'E | VURAN AVCI",
+   "accent": "gold"
   },
   {
    "narration": "Mekke'de Müslümanlar daha bir avuç insan. Ebu Cehil gibi Kureyş büyükleri onlara eziyet ediyor.",
@@ -35,7 +42,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "eziyet"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O avcı, Hz. Hamza. Peygamber Efendimiz'in amcası, Mekke'nin en yiğidi. Ama yeğeninin çağrısına henüz katılmamış.",
@@ -50,11 +63,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Hamza"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bir gün o avdayken, Ebu Cehil Safa Tepesi'nin yanında Peygamber Efendimiz'e ağır sözler söylüyor.",
-   "image_prompt": "Hand-painted 2D storybook landscape, empty scene without people: a small rocky hill at the edge of old 7th century Mecca, a stony footpath winding past it, rough boulders in the foreground, one long dark cloud shadow falling across the path, simple mud-brick houses in the distance, tense amber light, palette of deep gold, ochre and dark brown",
+   "image_prompt": "Close view of a rough rocky hillside in a dry desert valley, large weathered ochre boulders and scattered small stones on bare sand, one wide dark cloud shadow covering half of the slope, the other half in tense amber light, heavy brown storm clouds gathering above bare rugged mountains, still and silent mood, deep gold, ochre and dark brown colors, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -65,12 +84,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s4.png",
+   "vurgu": [
+    "ağır sözler"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz karşılık vermiyor. Ama yakındaki evden bir kadın her şeyi duyuyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, exterior of a simple 7th century Arabian mud-brick house: a small open wooden window with a woven curtain, behind it the dim silhouette of a fully covered woman in a long dark veil, seen from behind, face not visible, clay jar on the window ledge, warm sunlight on the rough wall, palette of gold, terracotta and brown",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.55,
     0.4
@@ -78,11 +104,16 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Hz. Hamza avdan dönerken, o kadın yolunu kesiyor:",
-   "image_prompt": "Hand-painted 2D storybook illustration, wide shot of a narrow lane in 7th century Mecca at golden late afternoon: a broad-shouldered hunter with a dark turban, sand-colored robe, wooden bow and quiver on his shoulder, seen from behind, face not visible, stopped in the lane; ahead of him in the distance a small fully covered woman in a long dark veil stands by a doorway in deep shadow, clay jars, mud-brick walls, long shadows, palette of gold, amber and brown",
+   "image_prompt": "Wide view of a narrow lane in 7th century Mecca at golden late afternoon, a broad-shouldered man in a dark turban and long plain sand-colored robe standing still in the middle of the lane, seen from behind, far away and small, arms resting under his cloak, a warm beam of light falling across the dusty ground from an open wooden doorway beside him, two clay jars, plain mud-brick walls, long shadows, gold, amber and brown colors, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -93,13 +124,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[alarmed] “Yeğeninin başına geleni bir görseydin! Ebu Cehil ona ağır sözler söyledi. O ise sustu.”",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Hand-painted 2D storybook illustration, close-up from directly behind the shoulders of a 7th century Arabian hunter: the back of his dark turban, head slightly bowed as he listens, broad tense shoulders in a long sand-colored robe, leather quiver full of feathered arrows and the curve of a large wooden bow across his back, a softly blurred mud-brick lane and an open lamplit doorway ahead, fine dust floating in low golden late afternoon light, palette of gold, amber and dark brown",
+   "motion": "pan_left",
    "focus": [
     0.5,
     0.35
@@ -109,11 +144,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "sustu"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Hz. Hamza öfkeleniyor. Yolda kimseye uğramadan, doğruca Kâbe'nin yanına yürüyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, low ground-level close-up: leather sandals and the hem of a sand-colored robe of a man striding fast along a dusty stone lane, dust rising around his steps, one strong hand gripping a large curved wooden bow at his side, seen from behind, face not visible, golden light at the end of the lane, palette of gold, amber and dark brown",
+   "image_prompt": "A single small distant figure of a man in a long sand-colored robe and turban, seen from behind, walking alone down the middle of a wide empty desert valley path, a long trail of footprints in the sand behind him, light dust glowing around him, tall rocky brown hills on both sides, strong golden light ahead, gold, amber and dark brown colors, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -124,11 +165,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s8.png",
+   "vurgu": [
+    "öfkeleniyor"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Ebu Cehil orada, Kureyş'in büyükleriyle oturuyor. Hz. Hamza gelip başında duruyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, wide shot from behind a tall broad-shouldered standing man in a dark turban and sand-colored robe holding a large wooden bow lowered in his hand, seen from behind, face not visible; before him a circle of 7th century Arabian tribal elders in rich striped robes sitting on woven rugs on sandy ground, their faces hidden in shadow, plain stone walls and mountains behind, golden evening light, palette of gold, rust red and brown",
+   "image_prompt": "Close-up still life of three simple clay cups on a red and brown striped woven rug spread over desert sand, one cup tipped over with water spilling into the sand, a leather water skin beside it, long dark evening shadows stretching across the rug, low golden sunset light, bare rocky hills far behind, tense silent mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -139,11 +187,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s9.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Yay, Ebu Cehil'in başına iniyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, dramatic shadow scene: on a sunlit rough stone wall, the large dark shadow of a standing man with a turban holding a curved bow raised high above his head, dust swirling in the golden light, an overturned clay cup and a crumpled woven rug on the sandy ground below, palette of bright gold, burnt orange and dark brown",
+   "image_prompt": "Close view of a simple wooden hunting bow lying on sandy ground beside an overturned clay cup and a crumpled woven red rug, golden dust swirling in a strong slanting beam of sunlight, rough sunlit stone wall behind, tense dramatic mood, bright gold, burnt orange and dark brown colors, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -154,13 +207,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s10.png",
+   "vurgu": [
+    "Yay"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[firm] “Ben de onun dinindeyim! Gücün yetiyorsa bana karşılık ver.”",
-   "reuse": 9,
    "image_prompt": "",
-   "motion": "close_rise",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.3
@@ -170,11 +229,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [
+    "dinindeyim"
+   ],
+   "headline": "BEN DE | ONUN DİNİNDEYİM",
+   "accent": "gold"
   },
   {
    "narration": "Akrabaları ayağa fırlıyor. Ama Ebu Cehil onları durduruyor: “Bırakın onu. Yeğenine gerçekten ağır konuştum.”",
-   "image_prompt": "Hand-painted 2D storybook illustration, close shot at hand height: an older man's open hand with a wide striped sleeve held out to the side in a stopping gesture, behind it several robed 7th century Arabian tribesmen half risen from woven rugs, seen from behind, faces not visible, dust in golden evening light, stone wall in the background, palette of gold, rust red and brown",
+   "image_prompt": "Seen from behind, one older man in a wide striped brown cloak and a cream cloth turban stands with both arms spread wide, long loose sleeves covering his hands. Far beyond him, three small dark silhouettes of standing men in cloth headscarves and long robes, mid-stride, backlit by low golden evening sun, swirling dust, an overturned clay cup on the sand, plain rough stone wall, gold, rust red and brown colors, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.45,
@@ -185,7 +251,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s12.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O gece Hz. Hamza'nın içi rahat etmiyor, dua ediyor. Sabah Peygamber Efendimiz'in yanında kalbi huzur buluyor.",
@@ -205,7 +276,13 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "huzur"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kureyş artık eskisi kadar rahat davranamıyor. Ebu Cehil'in ağır sözleri, Müslümanlara Mekke'nin en yiğidini kazandırıyor. Hz. Hamza'yı tek kelimeyle nasıl anlatırsın? Yorumlara yaz.",
@@ -220,7 +297,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s14.png",
+   "vurgu": [
+    "yiğidini"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Ava çıkarken Müslüman değildi; o gün Kureyş'in ortasında Müslüman olduğunu ilan etti.\n\nHz. Hamza (r.a.), Peygamber Efendimiz'in (s.a.v.) amcası ve Mekke'nin tanınmış avcılarındandı. Ebu Cehil'in yeğenine ettiği ağır sözleri avdan dönerken öğrendi ve doğruca Kâbe'nin yanına gitti. İbn İshak'ın aktardığına göre Kureyş, onun Müslüman olmasından sonra bazı eziyetlerinden geri durdu. Olayın ayrıntıları, o geceki huzursuzluğu ve duası siyer kitaplarındaki rivayetlerde geçer.\n\n💬 Hz. Hamza'yı tek kelimeyle nasıl anlatırsın? Yorumlara yaz.\n\nSeri: Hz. Hamza'nın Müslüman Oluşu — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzhamza #islamtarihi #sahabe #siyer #mekke #asrısaadet #asırlarınsesi",

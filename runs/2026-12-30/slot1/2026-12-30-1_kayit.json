@@ -1,0 +1,417 @@
+{
+ "id": "2026-12-30-1",
+ "date": "2026-12-30",
+ "slot": "1",
+ "publish_at": "2026-12-30 18:30",
+ "slot_label": "30.12 18:30",
+ "title": "Hz. Hamza'nın Müslüman Oluşu 1/1",
+ "series_id": "hamza-musluman-olusu",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2026-12-30/slot1/reel.mp4",
+ "caption": "Ava çıkarken Müslüman değildi; o gün Kureyş'in ortasında Müslüman olduğunu ilan etti.\n\nHz. Hamza (r.a.), Peygamber Efendimiz'in (s.a.v.) amcası ve Mekke'nin tanınmış avcılarındandı. Ebu Cehil'in yeğenine ettiği ağır sözleri avdan dönerken öğrendi ve doğruca Kâbe'nin yanına gitti. İbn İshak'ın aktardığına göre Kureyş, onun Müslüman olmasından sonra bazı eziyetlerinden geri durdu. Olayın ayrıntıları, o geceki huzursuzluğu ve duası siyer kitaplarındaki rivayetlerde geçer.\n\n💬 Hz. Hamza'yı tek kelimeyle nasıl anlatırsın? Yorumlara yaz.\n\nSeri: Hz. Hamza'nın Müslüman Oluşu — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzhamza #islamtarihi #sahabe #siyer #mekke #asrısaadet #asırlarınsesi",
+ "music": {
+  "audio_id": "420496875230273",
+  "title": "Cencen Kizi – Mike Block",
+  "mood": "destan",
+  "heard": "ud, kudüm, def, ritim sazlar, ambient pad",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "kanun",
+    "ney",
+    "bendir"
+   ],
+   "neden": "Geleneksel Türk/Arap makam ve tasavvuf müziği yapısında; ud, ney, kanun ve ritim çalgıları hâkimdir."
+  },
+  "start": 0.0,
+  "sus": [
+   [
+    57.1,
+    60.17
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 60.84
+   }
+  ],
+  "amb": "ates.mp3",
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 7.29,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 13.89,
+    "d": 8.87,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "yay.mp3",
+    "t": 14.14,
+    "v": 0.22
+   },
+   {
+    "f": "yay.mp3",
+    "t": 14.23,
+    "v": 0.19
+   },
+   {
+    "f": "yay.mp3",
+    "t": 14.35,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 14.47,
+    "v": 0.13
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 14.69,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 14.84,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 15.0,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 15.16,
+    "v": 0.2
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 15.49,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 15.62,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 15.8,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 16.04,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 16.19,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 16.34,
+    "v": 0.22
+   },
+   {
+    "f": "yay.mp3",
+    "t": 16.43,
+    "v": 0.19
+   },
+   {
+    "f": "yay.mp3",
+    "t": 16.55,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 16.67,
+    "v": 0.13
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 16.89,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 17.04,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 17.2,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 17.36,
+    "v": 0.2
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 17.69,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 17.82,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 18.0,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 18.24,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 18.39,
+    "v": 0.16
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 22.76,
+    "d": 6.68,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 29.44,
+    "d": 5.52,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "yay.mp3",
+    "t": 39.35,
+    "v": 0.22
+   },
+   {
+    "f": "yay.mp3",
+    "t": 39.44,
+    "v": 0.19
+   },
+   {
+    "f": "yay.mp3",
+    "t": 39.56,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 39.68,
+    "v": 0.13
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 39.9,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 40.05,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 40.21,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 40.37,
+    "v": 0.2
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 40.7,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 40.83,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 41.01,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 41.25,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 41.4,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 41.55,
+    "v": 0.22
+   },
+   {
+    "f": "yay.mp3",
+    "t": 41.64,
+    "v": 0.19
+   },
+   {
+    "f": "yay.mp3",
+    "t": 41.76,
+    "v": 0.16
+   },
+   {
+    "f": "yay.mp3",
+    "t": 41.88,
+    "v": 0.13
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 42.1,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 42.25,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 42.41,
+    "v": 0.2
+   },
+   {
+    "f": "ok_vizilti.mp3",
+    "t": 42.57,
+    "v": 0.2
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 42.9,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 43.03,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 43.21,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 43.45,
+    "v": 0.16
+   },
+   {
+    "f": "ok_saplanma.mp3",
+    "t": 43.6,
+    "v": 0.16
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 45.41,
+    "d": 6.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 51.82,
+    "d": 5.83,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 64.72,
+    "d": 7.34,
+    "v": 0.16,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 93.8,
+  "lufs": -13.9,
+  "problems": []
+ },
+ "plan": {
+  "date": "2026-12-30",
+  "slot": "1",
+  "series_id": "hamza-musluman-olusu",
+  "series_title": "Hz. Hamza'nın Müslüman Oluşu",
+  "part": 1,
+  "parts": 1,
+  "topic": "Mekke: Ebu Cehil'in Peygamber Efendimiz'e eziyet ettiğini avdan dönerken duyan Hz. Hamza, Kâbe'de Kureyş'in ortasında Ebu Cehil'e meydan okur ve Müslüman olduğunu ilan eder.",
+  "ana_soru": "Mekke'nin en güçlü avcısı, bir hakaret haberi yüzünden nasıl Müslüman oldu?",
+  "baglam": "Mekke'de Müslümanlar az ve güçsüz; Kureyş ileri gelenleri onlara açıkça eziyet ediyor. Hz. Hamza, Peygamber Efendimiz'in amcası, Mekke'nin en yiğit avcısıdır ve henüz Müslüman değildir.",
+  "beats": "1) Ebu Cehil, Safa yakınında Peygamber Efendimiz'e ağır sözler söylüyor ve eziyet ediyor; Efendimiz cevap vermiyor (yalnız sembolle anlatılır: uzaktan Safa, taş yol). 2) Olanı gören bir cariye, akşam avdan dönen Hamza'nın yolunu kesip anlatıyor; Hamza evine gitmeden Kâbe'ye yürüyor. 3) Kureyş büyüklerinin arasında Ebu Cehil'in başına yayıyla vuruyor: 'Ben de onun dinindeyim, gücün yetiyorsa karşılık ver.' Ebu Cehil ayağa kalkan kabilesini durduruyor ve haksız olduğunu kabul ediyor. 4) Rivayete göre Hamza o gece Kâbe'de dua ediyor, sabah Peygamber Efendimiz'in yanına gidiyor ve kalbi huzur buluyor. Sonuç: Kureyş Müslümanlara artık eskisi kadar rahat dokunamıyor.",
+  "quote": "'Ben de onun dinindeyim; gücün yetiyorsa bana karşılık ver.' (İbn İshak / İbn Hişam'da geçen sözün özü)",
+  "kesin_rivayet": "Kesin (siyer kaynakları, İbn İshak / İbn Hişam): Ebu Cehil'in eziyeti, cariyenin haber vermesi, Hamza'nın Kâbe'de yayıyla vurması ve Müslüman olduğunu ilan etmesi, Ebu Cehil'in kabilesini durdurması. Rivayet: o geceki iç sıkıntısı ve dua; 'rivayete göre' diye verilir. Müslüman olduğu yıl (bi'setin 2. ya da 6. yılı) tartışmalı olduğu için yıl söylenmez.",
+  "question": "Tek bir hakaret haberi, Mekke'nin dengesini nasıl değiştirdi?",
+  "baslangic_ani": "Akşam üstü, elinde yayıyla avdan dönen Hamza.",
+  "bitis_ani": "Hamza'nın Müslüman safına geçmesi ve Kureyş'in geri çekilmesi.",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "duygusal_an",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "title": "AVDAN DÖNEN ASLAN",
+  "summary": "Ana soru: Mekke'nin en yiğit avcısı, yeğenine edilen hakaretin haberi üzerine nasıl Müslüman oldu? Hz. Hamza avdayken Ebu Cehil, Peygamber Efendimiz'e ağır sözler söyler; olanı duyan bir kadın, avdan dönen Hz. Hamza'ya haber verir. Hz. Hamza yolda kimseye uğramadan Kâbe'nin yanına yürür, Kureyş büyüklerinin arasında Ebu Cehil'e yayıyla vurur ve Müslüman olduğunu ilan eder. Ebu Cehil akrabalarını durdurur ve ağır konuştuğunu kabul eder. Hz. Hamza huzursuz bir gecenin ve duanın ardından Peygamber Efendimiz'in yanında huzur bulur; Kureyş artık eskisi kadar rahat davranamaz."
+ },
+ "video_asset": "2026-12-30-1.mp4",
+ "images_asset": "2026-12-30-1_gorseller.tar",
+ "tg_message_id": 388,
+ "oto_onay": "2026-12-28T01:48:10.149461+03:00"
+}
