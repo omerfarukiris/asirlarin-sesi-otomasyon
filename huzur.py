@@ -1940,7 +1940,7 @@ def ig_prova():
         try:
             if sure > IG_MAX_SN or item.get("ig_bol"):
                 raise RuntimeError("uzun")
-            cid = instagram.start_container(src, "prova (yayınlanmayacak)", hd=True)
+            cid = instagram.start_container(src, "prova (yayınlanmayacak)", hd=instagram.IG_HD)
             if instagram.SON_KADEME == "hd":   # 1080p arrived: is it also processed to the end?
                 for _ in range(12):
                     time.sleep(15)

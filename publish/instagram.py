@@ -70,7 +70,9 @@ def _ig_copy(video_path, tier=0):
 
 
 HD_MB = 22          # stored 1080p copy (YouTube and Facebook take it as it is)
-IG_HD_MB = 12       # Instagram: 20 MB was refused even from the cloud's fast line (27 Dec 2026), so a lighter 1080p
+IG_HD_MB = 12       # size limit of a 1080p Instagram copy
+IG_HD = False       # 27 Dec 2026: 1080p was refused at 28, 20 and 14 MB (even from the cloud's fast line), and in the
+                    # evening even 6 MB 720p files often are: Instagram keeps 720p. True = the test uploads try again
 SON_KADEME = None   # which copy the last start_container sent: "hd" or 0-2
 
 
