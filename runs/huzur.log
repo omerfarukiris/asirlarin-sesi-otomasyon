@@ -1998,4 +1998,16 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-27 06:26:56 bekçi devretti: 2026-12-27 19:00
 2026-12-27 06:28:29 bekçi başladı: 2026-12-27 19:00
 2026-12-27 11:38:31 bekçi devretti: 2026-12-27 19:00
-2026-12-27 11:40:09 bekçi başladı: 2026-12-27 19:00
+2026-12-27 14:48:47 ig: container 18092424098557701: uploading 6 MB (720p tier 0)
+2026-12-27 14:49:25 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-27 14:49:50 ig: container 18092424128557701: uploading 4 MB (720p tier 1)
+2026-12-27 14:50:17 ig: upload complete, Instagram is processing
+2026-12-27 14:50:17 ig prova: 2026-12-29-1 (92 sn) Instagram kabul etti
+2026-12-27 14:52:37 flow edit: 6. sahne: 'Oradan göklere yükseliyor' cümlesinin öznesi belirsizdi; önceki cümlenin öznesi 'Allah' olduğu için yanlış anlaşılabilirdi. Özne açıkça yazıldı: 'Peygamber Efendimiz'.; 2. sahne: 'Hicretten önce, Mekke'de zor yıllar' kopuk bir zaman cümlesiydi. 'O gece' ile açılıştaki soruya bağlandı.; 5.
+2026-12-27 14:54:28 bank: voiced 2027-01-04 slot1 (Miraç Kandili 1/1)
+2026-12-27 14:56:33 flow edit: Kelime: metin yaklaşık 178 kelimeydi, üst sınır 170. Yan sözler kısaltılarak yaklaşık 168'e indirildi, hiçbir halka atılmadı.; Ana sorunun cevabı eksikti: 'Neden o?' sorusu açıkça cevaplanmıyordu. 12. sahneye 'Sözdeki kişi, Hz. Ali'dir' eklendi.; Tanıtım: Kamus'un ne olduğu söylenmeden adı geçiyordu
+2026-12-27 14:58:22 bank: voiced 2027-01-05 slot1 (Hz. Ali ve Hayber 1/2)
+2026-12-27 14:59:57 flow edit: Giriş testi: açılışta yer var ama zaman yoktu; 2. sahneye 'Hicretin yedinci yılı' eklendi (açıklama metninde zaten vardı).; Merak testi: bölümün ana sorusu girişte sorulmuyordu; 3. sahneye 'Günlerdir alamadıkları bu kale, bugün düşecek. Peki nasıl?' eklendi.; Tekrar: 'Önceki hücumlar sonuç vermemiş'
+2026-12-27 15:01:36 bank: voiced 2027-01-05 slot1p2 (Hz. Ali ve Hayber 2/2)
+2026-12-27 15:03:11 flow edit: Uzunluk: anlatım yaklaşık 200 kelimeydi, sınır 170. Hiçbir olay halkası atılmadan yaklaşık 167 kelimeye indirildi.; Sahne 1: Osman Gazi'nin tuzağı bilmesi ve geleceğini söylemesi dört ayrı cümleye bölünmüştü; çelişki sıkılaştırıldı, 'Neden?' sorusu korundu.; Sahne 5-6: düğün, kimin düğünü olduğu bil
+2026-12-27 15:04:42 bank: voiced 2027-01-06 slot1 (Osman Gazi ve Bilecik Düğünü 1/2)

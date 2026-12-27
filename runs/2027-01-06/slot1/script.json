@@ -5,29 +5,69 @@
  "structure": "karar_ani",
  "palette": "altin_safak",
  "mood": "destan",
+ "donus": "Osman Gazi daveti kabul ediyor.",
  "scenes": [
   {
-   "narration": "[calm] Bu düğün, Osman Gazi için kurulan bir tuzak. On üçüncü yüzyılın sonu, Söğüt yakınları. Aşağıda çadırlar, uzakta Bilecik Kalesi.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Late 13th century northwestern Anatolia at golden dawn. In the foreground a Turkoman frontier leader in a long dark red wool kaftan and simple white turban, seen from behind, face not visible, holding a small rolled parchment tied with a red ribbon. Below him a camp of round felt tents with thin smoke. Far away on a rocky hill a small Byzantine stone castle glows in the first light. Golden, amber and soft brown palette, light mist in the valley, low camera angle, no writing, no flags.",
+   "narration": "[calm] Bu düğün bir tuzak. Davetlisi Osman Gazi, tuzağı biliyor. Yine de “geleceğim” diyor. Neden?",
+   "image_prompt": "A long wooden wedding table set outdoors in a meadow at golden sunset, copper plates, bread, fruit and lit candles, one empty carved chair in the foreground, a dagger half hidden under the edge of the white tablecloth, a medieval stone hilltop castle in the soft distance, warm amber and honey light, ominous calm, low camera angle close to the table, no people, late 13th century Anatolia",
    "motion": "push_in",
    "focus": [
-    0.55,
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.5
+    ],
+    [
+     0.65,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "On üçüncü yüzyılın sonu, Söğüt. Osman Gazi, sınırda küçük bir beyliğin başında.",
+   "image_prompt": "Wide view of a small late 13th century Turkish nomad settlement in a green Anatolian valley at sunrise, round cream felt tents, thin smoke from cooking fires, grazing horses and sheep, a nobleman in a long dark red kaftan and white turban standing on a grassy rise in the foreground, seen from behind, face not visible, golden light, soft forested hills",
+   "motion": "drift",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çevresi Bizans'a bağlı kalelerle dolu. Her kalede bir tekfur, yani kale beyi oturuyor.",
+   "image_prompt": "High wide view over layered Anatolian hills at golden morning, three small medieval Byzantine stone castles standing on separate rocky hilltops, brick and stone towers, winding dirt paths between them, valley mist below, warm golden sky, no people, no flags",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
     0.4
    ],
    "fx": [
     "mist"
    ],
    "lights": [],
-   "veo": true,
-   "veo_prompt": "Very slow camera push forward. Thin smoke rises from the tents, mist drifts through the valley, the edge of the kaftan moves gently in the breeze. The man stays seen from behind and does not turn. No new people, no text, no dialogue, no music."
+   "veo": false,
+   "veo_prompt": ""
   },
   {
-   "narration": "Osman Gazi küçük bir beyliğin başında. Çevresindeki kaleleri Bizans'a bağlı beyler, yani tekfurlar yönetiyor. Her yaz yaylaya çıkarken eşyasını Bilecik'e emanet ediyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Late 13th century Anatolian summer migration, a line of oxen and horses carrying rolled carpets, wooden chests and felt bundles along a green hillside path, a few Turkoman herders in wool cloaks and felt caps seen from behind, faces not visible, sheep around them. A small stone castle on a rocky hill in the middle distance, blue-green mountains behind. Golden morning light, amber and olive palette, wide high-angle view, no writing, no flags.",
-   "motion": "pan_right",
+   "narration": "Bilecik tekfuruyla arası iyi. Her yaz yaylaya çıkarken, eşyasını onun kalesine emanet ediyor.",
+   "image_prompt": "Close view of wooden chests, rolled woven carpets and cloth bundles stacked inside a vaulted medieval stone storeroom, a warm shaft of sunlight falling through an arched doorway, a hand in a dark red sleeve resting on the largest chest, golden dust in the light, late 13th century",
+   "motion": "pull_out",
    "focus": [
     0.5,
-    0.55
+    0.6
    ],
    "fx": [
     "dust"
@@ -37,12 +77,27 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Ama o güçlendikçe tekfurlar korkuyor. Açık savaşta onu yenmek zor. Eski Osmanlı tarihlerine göre başka bir yol buluyorlar.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Interior of a small Byzantine castle hall in the late 13th century, three provincial lords in long embroidered Byzantine robes and fur-trimmed cloaks lean over a heavy wooden table, seen from behind and in deep shadow, faces not visible. A single oil lamp on the table, long shadows on the rough stone wall, a narrow arched window with orange dusk light. Amber and dark brown palette, conspiratorial mood, low angle, no writing, no flags, no religious symbols.",
-   "motion": "drift",
+   "narration": "Ama Osman Gazi güçleniyor, toprakları genişliyor. Tekfurlar, sıranın kendilerine gelmesinden korkuyor.",
+   "image_prompt": "View from a high castle battlement, a Byzantine lord in a dark green cloak seen from behind, face not visible, gripping the stone parapet and looking down at a long line of distant Turkish horsemen crossing the golden plain, dust glowing in low sunlight, late 13th century Anatolia, no flags",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Onu savaşta yenmek zor. Bu yüzden, bir düğünde yakalamaya karar veriyorlar.",
+   "image_prompt": "Dark medieval stone chamber at night, four Byzantine lords in heavy cloaks leaning together around a small round wooden table, seen from behind and in deep shadow, faces not visible, a single candle in the middle, long shadows on the stone wall, deep brown and amber colors, conspiratorial mood, late 13th century",
+   "motion": "handheld",
    "focus": [
     0.5,
-    0.5
+    0.55
    ],
    "fx": [
     "candle"
@@ -57,12 +112,12 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Bilecik tekfuru, komşu tekfurun kızıyla evlenecek. Osman Gazi'yi bu düğüne çağırıyorlar. Niyetleri onu orada yakalamak.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Close view of a long wooden wedding table being prepared in a meadow at sunset, copper trays of bread and fruit, clay jugs, garlands of wild flowers. In the shadow under the table edge a hidden dagger lies beside a folded cloth. Blurred servants in simple medieval tunics far in the background, seen from behind, faces not visible. Golden light with deep red accents, shallow depth, no writing, no flags.",
-   "motion": "push_in",
+   "narration": "Fırsat da hazır. Bilecik tekfuru, komşu tekfurun kızıyla evleniyor. Osman Gazi'yi de çağırıyor.",
+   "image_prompt": "Medieval Byzantine castle courtyard being prepared for a wedding, servants seen from behind carrying baskets of fruit and garlands of flowers, long tables, copper cauldrons over small fires, stone towers above, warm late afternoon golden light, faces not visible, late 13th century",
+   "motion": "pan_left",
    "focus": [
-    0.45,
-    0.65
+    0.4,
+    0.55
    ],
    "fx": [],
    "lights": [],
@@ -70,32 +125,47 @@
    "veo_prompt": ""
   },
   {
-   "narration": "[tense] Bu beylerden Köse Mihal, Osman Gazi'nin dostu. Tuzağı öğrenip ona haber veriyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Night in the late 13th century Anatolian hills, two men stand close together beside a small campfire near a felt tent. One wears a Byzantine frontier lord's dark green cloak, the other a Turkoman dark red wool kaftan and white turban. Both seen from behind, faces not visible. A saddled horse waits at the side, a full moon over dark pine trees. Orange firelight against deep blue shadows, medium shot, secretive mood, no writing, no flags.",
-   "motion": "handheld",
+   "narration": "Daveti Köse Mihal getiriyor. O da bir kale beyi, ama Osman Gazi'nin dostu. Tuzağı ona anlatıyor.",
+   "image_prompt": "Inside a round felt tent lit by an oil lamp, two men sitting close together on a patterned carpet, one in a dark blue Byzantine cloak leaning forward to share a secret, the other in a long dark red kaftan and white turban listening, both seen from behind, faces not visible, warm amber light, deep shadows, late 13th century Anatolia",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Gitmezse, tuzağı bildiği anlaşılacak. Giderse, canı tehlikede. Canını mı korusun, sırrını mı?",
+   "image_prompt": "A lone nobleman in a long dark red kaftan and white turban standing at the open entrance of a felt tent at dusk, seen from behind, face not visible, looking toward a distant hilltop castle with small glowing windows, orange and violet sky, long shadow on the grass, quiet heavy mood",
+   "motion": "rise",
    "focus": [
     0.5,
     0.45
    ],
    "fx": [
-    "embers"
+    "mist"
    ],
-   "lights": [
-    [
-     0.5,
-     0.75
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": ""
   },
   {
-   "narration": "Gitmezse, tuzağı bildiği anlaşılacak. Giderse, düşmanlarının arasına girecek. [pause] Osman Gazi daveti kabul ediyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Inside a felt tent at first light, close-up of a man's strong weathered hands, one holding a small rolled parchment with a red ribbon, the other resting on the hilt of a sheathed curved sword laid across his knees. Dark red wool sleeve, patterned Anatolian kilim beneath, a beam of golden light entering through the tent opening with floating dust. Face not in frame. Amber and deep red palette, no writing on the parchment, no flags.",
-   "motion": "push_in",
+   "narration": "[pause] Osman Gazi daveti kabul ediyor. Çünkü bir planı var. Her yılki gibi, eşyasını kaleye bırakmak istiyor.",
+   "image_prompt": "Close view of two hands tying a thick rope around a large rolled felt bundle on the grass, dark red sleeves, a curved sword in a leather scabbard lying beside it, golden sunrise light, felt tents blurred behind, detailed textures of wool and rope, late 13th century",
+   "motion": "drift",
    "focus": [
     0.5,
-    0.55
+    0.6
    ],
    "fx": [
     "dust"
@@ -105,40 +175,12 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Tekfura teşekkür ediyor, bir de ricası var. Her yılki gibi eşyasını kaleye bırakmak istiyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. A lone Turkoman messenger on a brown horse rides up a winding stone path toward a small Byzantine hilltop castle, wool cloak flowing, seen from behind, face not visible, a neatly folded woven carpet tied behind the saddle as a gift. Late 13th century, golden morning, wild flowers along the path, stone towers and a wooden gate ahead. Amber, cream and olive palette, low wide angle, no writing, no flags.",
-   "motion": "rise",
-   "focus": [
-    0.5,
-    0.35
-   ],
-   "fx": [
-    "dust"
-   ],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Tekfur şüphelenmiyor, çünkü bu yıllardır süren bir âdet. Düğün için kaleden de ayrılacak. İsteği kabul ediyor.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. A Byzantine castle lord in a long embroidered burgundy robe stands on a stone rampart, seen from behind, face not visible, one hand raised in a relaxed gesture of consent. Below him in a distant meadow outside the walls, white wedding canopies and long tables are being set up. Late 13th century Anatolia, bright golden afternoon, rolling green hills. Amber and burgundy palette, over-the-shoulder view, no writing, no flags.",
+   "narration": "Tekfur şüphelenmiyor. Zaten düğün kırda, o gün kendisi de kalede olmayacak.",
+   "image_prompt": "A Byzantine lord in a rich green and gold cloak riding a white horse out of a medieval stone castle gate, seen from behind, face not visible, a few attendants riding ahead toward a sunny meadow with white wedding canopies in the distance, golden light, late 13th century, no flags",
    "motion": "pull_out",
    "focus": [
-    0.6,
-    0.6
-   ],
-   "fx": [],
-   "lights": [],
-   "veo": false,
-   "veo_prompt": ""
-  },
-  {
-   "narration": "Öküzler yükleniyor. Yanlarında örtülü bir kafile, kaleye tırmanıyor. Osman Gazi tuzağı bildiğini belli etmiyor. Artık onun da bir planı var.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. A slow caravan of heavily loaded oxen climbs a rocky path at sunset, large bulky bundles wrapped in thick grey felt and tied with rope on their backs. Beside them walks a line of figures fully covered in long dark cloaks and veils, seen from behind, faces not visible. A small Byzantine stone castle stands above on the hill. Late 13th century Anatolia, long shadows, golden dust in the air, amber and brown palette, wide side angle, no writing, no flags.",
-   "motion": "pan_left",
-   "focus": [
-    0.45,
-    0.55
+    0.5,
+    0.5
    ],
    "fx": [
     "dust"
@@ -148,53 +190,43 @@
    "veo_prompt": ""
   },
   {
-   "narration": "Kafile kapıya yaklaşıyor. [pause] Peki yüklerin içinde gerçekten eşya mı var? Tuzak olduğunu bilsen o düğüne gider miydin? Yorumlara yaz. Devamı profilde.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical composition. Dusk at the open wooden gate of a small Byzantine stone castle, close view from behind a loaded ox, a huge bundle wrapped in grey felt and tight ropes fills the foreground, a dark narrow fold in the felt catches the eye. Two torches burn on both sides of the gate, a lone guard with a spear stands in the shadow, face not visible. Late 13th century, last orange light in the sky, amber and dark blue palette, suspenseful mood, no writing, no flags.",
+   "narration": "Yüklü öküzler, örtülü bir kafileyle kale kapısına yaklaşıyor. Peki yüklerde gerçekten eşya mı var? [calm] Sen tuzağı bilsen, gider miydin? Yorumlara yaz. Devamı profilde.",
+   "image_prompt": "A slow caravan of oxen carrying large rolled felt bundles tied with rope, climbing a dirt road toward the open wooden gate of a medieval stone castle, figures fully covered in long plain cloaks and veils walking beside the animals, all seen from behind, faces not visible, low golden evening sun, long shadows, suspenseful mood, late 13th century Anatolia, no flags",
    "motion": "push_in",
    "focus": [
-    0.5,
-    0.6
+    0.55,
+    0.4
    ],
    "fx": [
-    "embers",
-    "candle"
+    "dust"
    ],
-   "lights": [
-    [
-     0.25,
-     0.4
-    ],
-    [
-     0.75,
-     0.4
-    ]
-   ],
+   "lights": [],
    "veo": false,
    "veo_prompt": ""
   }
  ],
- "caption": "Tuzak olduğunu bildiği düğüne neden gitmeyi kabul etti?\n\nRivayete göre Osman Gazi'nin büyüyen gücünden çekinen tekfurlar, onu Bilecik tekfurunun düğününde ele geçirmek istedi. Dostu Köse Mihal ise tuzağı ona haber verdi. Bu hikâye, olaydan yaklaşık iki yüzyıl sonra yazılan Âşıkpaşazâde tarihi gibi Osmanlı kroniklerinde anlatılır; Bilecik'in alınışı için geleneksel tarih 1299'dur.\n\n💬 Tuzak olduğunu bilsen o düğüne gider miydin? Yorumlara yaz.\n\nSeri: Osman Gazi ve Bilecik Düğünü — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#osmangazi #bilecik #söğüt #kösemihal #osmanlıtarihi #islamtarihi #tarih",
+ "caption": "Osman Gazi, kendisine tuzak kurulan bir düğüne bile bile \"geleceğim\" dedi.\n\nOn üçüncü yüzyılın sonunda Osman Gazi, Bizans'a bağlı kale beyleriyle çevrili küçük bir uç beyliğinin başındaydı. Bilecik'in fethi için geleneksel tarih 1299'dur. Düğün tuzağı, Köse Mihal'in uyarısı ve kaleye emanet edilen eşya, on beşinci yüzyılda yazılan Osmanlı tarihlerindeki rivayetlerde geçer.\n\n💬 Sen tuzağı bilsen, gider miydin? Yorumlara yaz.\n\nSeri: Osman Gazi ve Bilecik Düğünü — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#osmangazi #bilecik #osmanlı #osmanlıtarihi #kösemihal #söğüt #islamtarihi #tarih",
  "sources": [
-  "Âşıkpaşazâde, Tevârîh-i Âl-i Osmân (Bilecik düğünü rivayeti)",
+  "Âşıkpaşazâde, Tevârîh-i Âl-i Osmân (Bilecik'in fethi bahsi)",
+  "Neşrî, Kitâb-ı Cihânnümâ (Bilecik'in fethi bahsi)",
   "TDV İslâm Ansiklopedisi, \"Osman I\" maddesi",
-  "TDV İslâm Ansiklopedisi, \"Bilecik\" maddesi"
+  "TDV İslâm Ansiklopedisi, \"Bilecik\" maddesi",
+  "Karar, \"Bizans ucunda düğün ve entrika mevsimi\" (Âşıkpaşazâde ve Neşrî anlatımı): https://www.karar.com/bizans-ucunda-dugun-ve-entrika-mevsimi-991121"
  ],
- "summary": "Ana soru: Osman Gazi, kendisini ele geçirmek için kurulan düğüne neden gitmeyi kabul etti? Rivayete göre güçlenmesinden korkan tekfurlar onu Bilecik tekfurunun düğününde ele geçirmek ister; tekfurlarla aynı çevreden olan dostu Köse Mihal tuzağı haber verir. Osman Gazi, tuzağı bildiği anlaşılmasın diye daveti kabul eder ve her yılki gibi eşyasını kaleye bırakmak ister. Düğün için kaleden ayrılacak olan tekfur, eski bir âdet olduğu için şüphelenmeden kabul eder. Bölüm, Osman Gazi'nin de bir planı olduğu söylenip yüklü öküzler ve örtülü kafile kale kapısına yaklaşırken, yüklerin içinde ne olduğu sorusuyla biter.",
+ "summary": "Ana soru: Osman Gazi, kendisine tuzak kurulan düğüne neden gitmeyi kabul etti? Güçlenen Osman Gazi'den korkan tekfurlar, onu Bilecik tekfurunun komşu tekfurun kızıyla yapacağı düğünde yakalamayı planlar; daveti getiren dostu Köse Mihal tuzağı ona anlatır. Osman Gazi, tuzağı bildiği anlaşılmasın diye daveti kabul eder ve kendi planı için her yılki gibi eşyasını kaleye bırakmak ister. Tekfur şüphelenmez, düğün kırda olduğu için o gün kalede olmayacaktır. Yüklü öküzler ve örtülü kafile kale kapısına yaklaşırken bölüm, yüklerde gerçekten eşya olup olmadığı sorusuyla biter.",
  "_factcheck": {
   "changes": [
-   "1. sahne: 'Söğüt' → 'Söğüt yakınları' (Bilecik Kalesi Söğüt'ün içinden görünecek kadar yakın değil).",
-   "Açıklama: Âşıkpaşazâde tarihi olaydan 'yaklaşık yüz elli yıl' değil, 'yaklaşık iki yüzyıl' sonra yazıldı (eser 1480'lerde tamamlandı; bu tarih genel bilgiden, bu kontrolde ayrıca aranmadı).",
-   "Özet: 'öldürmek için kurulan düğün' → 'ele geçirmek için kurulan düğün' (anlatımla aynı olsun diye; kaynak özetlerinde niyet öldürmek olarak da geçiyor).",
-   "Not: Düğün daveti, Köse Mihal'in haber vermesi ve eşyanın Bilecik Kalesi'ne emanet edilmesi ikincil kaynaklarda doğrulandı. 1299 tarihi TDV arama özetinde geçiyor. TDV maddelerinin tam metni açılamadı (403), kroniklerin asıl metnine de bakılamadı."
+   "Sahne 5: 'atlıları her yıl çoğalıyor' ayrıntısı kaynaklarda doğrulanamadı; 'toprakları genişliyor' yapıldı.",
+   "Caption: rivayetlerin 'yaklaşık yüz elli yıl sonra' yazıldığı bilgisi kesin değildi; 'on beşinci yüzyılda yazılan' olarak düzeltildi.",
+   "Kaynaklara, Âşıkpaşazâde ve Neşrî'nin düğün anlatımını aktaran Karar yazısı eklendi.",
+   "Not: TDV'nin 'Osman I' ve 'Bilecik' maddeleri erişim engeli (403) nedeniyle açılamadı, içerikleri bu kontrolde doğrulanmadı.",
+   "Not: Canlı sahne üretimi kapalı olduğu için 'veo' alanları false bırakıldı."
   ],
   "sources": [
-   "https://www.karar.com/bizans-ucunda-dugun-ve-entrika-mevsimi-991121",
-   "https://en.wikipedia.org/wiki/Osman_I",
-   "https://islamansiklopedisi.org.tr/bilecik (yalnız arama özeti)",
-   "https://islamansiklopedisi.org.tr/mihalogullari (yalnız arama özeti)"
+   "https://www.karar.com/bizans-ucunda-dugun-ve-entrika-mevsimi-991121"
   ]
  },
  "_plan_key": "osman-gazi-bilecik-1",
- "_kural": "2026-12-09-tempo",
+ "_kural": "2026-12-24-yinal",
  "_kod_butce": true
 }
