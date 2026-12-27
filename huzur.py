@@ -1894,10 +1894,12 @@ def hd_dene(item_id):
     """One-off check from the cloud (27 Dec 2026): does Instagram take a 1080p file of a real length from here?
     The stored copy is enlarged just for the test; the container is never published."""
     from publish import instagram
+    item_id, _, mb = item_id.partition(":")   # "2026-12-28-1:12" = as a 12 MB file
+    instagram.IG_HD_MB = float(mb or instagram.IG_HD_MB)
     item = next(i for i in load_json(QUEUE, []) if i["id"] == item_id)
     src = Path(local_video(item))
     buyuk = src.with_name("hd_dene_ig0.mp4")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=1080:1920,noise=alls=6:allf=t",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=1080:1920",
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "fast", "-b:v", "1900k", "-maxrate", "2100k",
                     "-bufsize", "4200k", "-c:a", "copy", str(buyuk)], check=True)
     t0 = time.time()
@@ -1908,7 +1910,7 @@ def hd_dene(item_id):
         if code != "IN_PROGRESS":
             break
         time.sleep(15)
-    log(f"hd deneme: {buyuk.stat().st_size / 1e6:.1f} MB, giden kopya {kademe}, sonuç {code}, {time.time() - t0:.0f} sn")
+    log(f"hd deneme: sınır {instagram.IG_HD_MB} MB, giden kopya {kademe}, sonuç {code}, {time.time() - t0:.0f} sn")
     buyuk.unlink(missing_ok=True)
 
 
@@ -3347,7 +3349,7 @@ def main():
         "bot": run_bot,
         "analytics": analytics,
         "redo": lambda: redo(a.arg),
-        "hd-dene": lambda: hd_dene(a.arg),
+        "hd-dene": lambda: [hd_dene(x) for x in a.arg.split(",")],
         "bekle": lambda: bekle(a.arg),
         "zamanli": lambda: zamanli(a.arg),
         "saat-analizi": lambda: print(saat_analizi()),

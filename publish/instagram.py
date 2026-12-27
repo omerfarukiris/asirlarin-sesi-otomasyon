@@ -36,7 +36,7 @@ def _ig_copy(video_path, tier=0):
     tier 1 is a lighter fallback."""
     src = Path(video_path)
     if tier == "hd":
-        return hd_kopya(src)
+        return hd_kopya(src, IG_HD_MB)
     if tier == 0 and src.name.endswith(("_ig0.mp4", "__yayin.mp4")) and src.stat().st_size <= 6_300_000:
         return str(src)  # already a small upload copy (cloud: downloaded from storage)
     # Meta's upload server drops files it cannot process in ~30 s: keep the copy near 10 MB however long the
@@ -69,7 +69,8 @@ def _ig_copy(video_path, tier=0):
     return str(out)
 
 
-HD_MB = 22          # 27 Dec 2026: 28 MB was refused from the Mac's slow line; the cloud run tests this size first
+HD_MB = 22          # stored 1080p copy (YouTube and Facebook take it as it is)
+IG_HD_MB = 12       # Instagram: 20 MB was refused even from the cloud's fast line (27 Dec 2026), so a lighter 1080p
 SON_KADEME = None   # which copy the last start_container sent: "hd" or 0-2
 
 
@@ -79,18 +80,19 @@ def genislik(p):
     return int(r.stdout.strip().strip(",") or 0)
 
 
-def hd_kopya(video_path):
+def hd_kopya(video_path, mb=None):
     """1080p copy for storage, YouTube and Facebook, and for Instagram when its test upload passed (27 Dec 2026:
     Instagram shows low-resolution Reels to fewer people). A smaller picture is returned as it is."""
     src = Path(video_path)
-    if genislik(src) < 1080 or (src.stat().st_size <= HD_MB * 1e6 and src.name.endswith(("_ig0.mp4", "__yayin.mp4"))):
+    hedef = mb or HD_MB
+    if genislik(src) < 1080 or (src.stat().st_size <= hedef * 1e6 and src.name.endswith(("_ig0.mp4", "__yayin.mp4"))):
         return str(src)
-    out = src.with_name(f"{src.stem}_hd.mp4")
+    out = src.with_name(f"{src.stem}_hd{hedef}.mp4")
     if out.exists() and out.stat().st_mtime >= src.stat().st_mtime:
         return str(out)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(src)], capture_output=True, text=True).stdout.strip())
-    kbps = min(3500, int(HD_MB * 0.93 * 8000 / dur) - 160)
+    kbps = min(3500, int(hedef * 0.93 * 8000 / dur) - 160)
     tmp = out.with_name(out.stem + ".part.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vf", "scale=1080:1920", "-c:v", "libx264",
                     "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-preset", "slow", "-crf", "21",
