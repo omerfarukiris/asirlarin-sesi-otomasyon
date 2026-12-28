@@ -2565,6 +2565,17 @@
     "total_interactions": 37,
     "ig_reels_avg_watch_time": 28394,
     "ig_reels_video_view_total_time": 34329280
+   },
+   "72": {
+    "views": 1430,
+    "reach": 1180,
+    "likes": 36,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 37,
+    "ig_reels_avg_watch_time": 28342,
+    "ig_reels_video_view_total_time": 34719883
    }
   },
   "17960307573309611": {
@@ -2689,6 +2700,17 @@
     "mood": "destan",
     "title": "BIRAKILAN ŞEHİRLER",
     "summary": "Ana soru: Aldıkları şehirleri bırakmak Müslümanlar için neden bir yenilgi değil de bir hamleydi? 636'da Bizans İmparatoru Herakleios'un büyük ordusu yaklaşınca başkomutan Ebu Ubeyde ve komutanlar, şehir şehir dağılmış birliklerin tek tek ezileceğini görür. Şehirler bırakılır, Humus halkına vergisi geri verilir ve bütün birlikler Yermük'te tek ordu olur. Bizans saldırıları günlerce sürer; saflar geri kayar, toparlanır, dayanır ama yorulur. Halid bin Velid ise ordunun arkasında tuttuğu seçme atlılarla vuracağı doğru anı hâlâ beklemektedir."
+   },
+   "24": {
+    "views": 1288,
+    "reach": 1098,
+    "likes": 20,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 22,
+    "ig_reels_avg_watch_time": 28930,
+    "ig_reels_video_view_total_time": 32315924
    }
   },
   "18011696366824502": {
@@ -2723,28 +2745,53 @@
     "mood": "destan",
     "title": "DÜŞMANA AÇILAN YOL",
     "summary": "Ana soru: Sayıca az olan ordu, son gün Bizans'ı nasıl dağıttı? Doğru anı kollayan Halid bin Velid, beklettiği süvariyi Bizans atlıları ile piyadesinin arasına sürer. Kopan atlılara yol açılır ve meydandan çıkarlar. Yalnız kalan piyade önden ve yandan sıkıştırılıp vadinin dik kenarına geriler; ordu dağılır ve Suriye'nin kaderi değişir. Seri burada biter."
+   },
+   "24": {
+    "views": 1336,
+    "reach": 1145,
+    "likes": 30,
+    "comments": 0,
+    "shares": 1,
+    "saved": 3,
+    "total_interactions": 34,
+    "ig_reels_avg_watch_time": 26257,
+    "ig_reels_video_view_total_time": 31561157
+   }
+  },
+  "18440798056148251": {
+   "title": "Fatih'in İstanbul'a Girdiği Gün 1/1",
+   "plan": {
+    "date": "2026-12-28",
+    "slot": "1",
+    "series_id": "fatih-istanbula-giris",
+    "series_title": "Fatih'in İstanbul'a Girdiği Gün",
+    "part": 1,
+    "parts": 1,
+    "topic": "29 Mayıs 1453, İstanbul: surlar aşıldıktan sonra 21 yaşındaki II. Mehmed şehre girer ve doğruca Ayasofya'ya gider.",
+    "ana_soru": "Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı?",
+    "baglam": "29 Mayıs 1453 şafağında, elli üç günlük kuşatmanın sonunda Osmanlı askeri surları aşmıştır. Şehir karışıktır, halk kiliselere sığınmıştır. 21 yaşındaki Sultan II. Mehmed henüz şehre girmemiştir.",
+    "beats": "1) Öğleden sonra sultan vezirleri ve âlimlerle Topkapı'dan şehre girer. 2) Doğruca Ayasofya'ya gider; rivayete göre kapıda sarığına toprak serper. 3) İçeride mermeri kıran bir askeri durdurur; ganimetin askerin, binaların sultanın olduğunu söyler ve ezan okutur. 4) Şehirde kalan halka aman verir ve şehrin yeniden yerleşmesini emreder; üç gün sonra ilk cuma namazı kılınır. Şehri yıkmaya değil, başkent yapmaya gelmiştir.",
+    "kesin_rivayet": "Kesin: 29 Mayıs 1453, Topkapı'dan giriş, Ayasofya'ya gidiş, mermeri kıran askerin durdurulması (Kritovulos ve Dukas), halka aman verilmesi, ilk cuma namazı (1 Haziran). Rivayet: sarığa toprak serpmesi. 'Gemiler karadan yürüdü' serisi daha önce yapıldığı için surların düşüşü kısa tutulur.",
+    "quote": "Kaynaklara göre mermeri kıran askere: ganimet ve esirler sizin, binalar benimdir (dolaylı anlatım).",
+    "question": "Bir fatih, aldığı şehre nasıl davranır?",
+    "category": "fetih",
+    "era": "Osmanlı",
+    "hook_type": "duygusal_an",
+    "structure": "az_bilinen_detay",
+    "palette": "altin_safak",
+    "mood": "umut"
+   },
+   "meta": {
+    "hook_type": "duygusal_an",
+    "structure": "az_bilinen_detay",
+    "palette": "altin_safak",
+    "mood": "umut",
+    "title": "BİR MERMER İÇİN",
+    "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir."
    }
   }
  },
  "summary": [
-  {
-   "title": "İmam Ebu Hanife'nin Hayır'ı 2/2",
-   "category": "alim",
-   "hook": "alinti",
-   "views": 46,
-   "avg_watch_s": 23.9,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
-  {
-   "title": "Regaip Kandili 1/1",
-   "category": "kandil",
-   "hook": "tarih_yer",
-   "views": 1356,
-   "avg_watch_s": 13.5,
-   "shares_per_reach": 0.0061,
-   "saves_per_reach": 0.0035
-  },
   {
    "title": "Kanuni'nin Son Seferi 1/2",
    "category": "fetih",
@@ -2974,10 +3021,10 @@
    "title": "İbrahim Yınal 1/1",
    "category": "padisah",
    "hook": "celiski",
-   "views": 1407,
-   "avg_watch_s": 28.4,
+   "views": 1430,
+   "avg_watch_s": 28.3,
    "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0009
+   "saves_per_reach": 0.0008
   },
   {
    "title": "Yıldırım Bayezid ve Niğbolu 1/2",
@@ -2996,6 +3043,24 @@
    "avg_watch_s": 29.3,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
+  },
+  {
+   "title": "Halid bin Velid ve Yermük 1/2",
+   "category": "fetih",
+   "hook": "soru",
+   "views": 1288,
+   "avg_watch_s": 28.9,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0018
+  },
+  {
+   "title": "Halid bin Velid ve Yermük 2/2",
+   "category": "fetih",
+   "hook": "celiski",
+   "views": 1336,
+   "avg_watch_s": 26.3,
+   "shares_per_reach": 0.0009,
+   "saves_per_reach": 0.0026
   }
  ]
 }
