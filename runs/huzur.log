@@ -2084,3 +2084,12 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-28 11:59:53 ig: upload complete, Instagram is processing
 2026-12-28 11:59:53 ig prova: 2026-12-30-1 (94 sn) Instagram kabul etti
 2026-12-28 12:00:34 ig: story 18092571596557701: uploading 6 MB (tier 0)
+2026-12-28 12:01:26 hikaye 2026-12-20-1 -> 17921129502490135
+2026-12-28 12:03:20 flow edit: Sahne 2: "Cevabını bize, o gün onu geçmek isteyen kişi anlatıyor. Kim?" dolaşıktı ve merakı ana sorudan (ailesine ne bıraktı?) başka bir soruya kaydırıyordu. Merak yeniden Hz. Ebubekir'in cevabına bağlandı.; Sahne 3: "Medine'deyiz." kopuk bir geçişti ve yardımın neden istendiği söylenmiyordu. Planda
+2026-12-28 12:04:53 bank: voiced 2027-01-01 slot1 (Hz. Ebubekir Evinde Ne Bıraktı? 1/1)
+2026-12-28 12:06:49 flow edit: Uzunluk: metin yaklaşık 180 kelimeydi, sınır 170. Tekrar eden bilgiler çıkarılarak yaklaşık 168 kelimeye indirildi; 5 olay halkasının hepsi duruyor.; Tanıtım: Osman Gazi'nin kim olduğu 2. sahnede söylenmiyordu, 'komşu bey' ancak 5. sahnede geçiyordu. İlk geçtiği yerde tanıtıldı.; Ana soru geç geliyo
+2026-12-28 12:08:58 bank: voiced 2027-01-06 slot1p2 (Osman Gazi ve Bilecik Düğünü 2/2)
+2026-12-28 12:10:46 flow edit: Son sahne çok yüklüydü: Sümâme'nin sözü, baştaki sözün dönüşü ve yorum sorusu aynı sahnedeydi. Baştaki sözün dönüşü 13. sahneye alındı.; Paylaştıran son zayıftı: yorum sorusundan önce 'Öyle de oldu' geliyordu. Artık sorudan hemen önce Sümâme'nin 'yüzlerin en sevimlisi' sözü var.; Üç yer adı vardı (M
+2026-12-28 12:12:20 bank: voiced 2027-01-07 slot1 (Direğe Bağlanan Düşman 1/1)
+2026-12-28 12:14:14 flow edit: Uzunluk: anlatım yaklaşık 178 kelimeydi, sınır 160. Halka atlamadan yaklaşık 160 kelimeye indirildi.; Ses etiketi: 6 etiket vardı, en fazla 4 olmalı. 1. ve 12. sahnedeki [calm] çıkarıldı.; Kopuk geçiş (sahne 6-7): 'Sonra altı yüz otuz yılı gelir' yalnızca 'sonra' ile bağlanıyordu. 'Ve o gün gelir' i
+2026-12-28 12:16:21 bank: voiced 2027-01-09 slot1 (Kâbe'nin Anahtarı 1/1)

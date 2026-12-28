@@ -567,7 +567,7 @@
   "summaries": {},
   "drafts": {
    "1": "Ana soru: Osman Gazi, kendisine tuzak kurulan düğüne neden gitmeyi kabul etti? Güçlenen Osman Gazi'den korkan tekfurlar, onu Bilecik tekfurunun komşu tekfurun kızıyla yapacağı düğünde yakalamayı planlar; daveti getiren dostu Köse Mihal tuzağı ona anlatır. Osman Gazi, tuzağı bildiği anlaşılmasın diye daveti kabul eder ve kendi planı için her yılki gibi eşyasını kaleye bırakmak ister. Tekfur şüphelenmez, düğün kırda olduğu için o gün kalede olmayacaktır. Yüklü öküzler ve örtülü kafile kale kapısına yaklaşırken bölüm, yüklerde gerçekten eşya olup olmadığı sorusuyla biter.",
-   "2": "Ana soru: Osman Gazi, surları aşılması zor bir kaleyi kuşatmadan nasıl aldı? Bilecik'in Bizanslı beyi (tekfur) adamlarının çoğuyla düğündeyken az sayıdaki nöbetçi, her yılki emanet kafilesini içeri alır. Rivayete göre keçelerin içinden Osman Gazi'nin yiğitleri çıkar ve kale içeriden ele geçirilir; kadın kılığına giren yiğitler ise düğünde Osman Gazi'nin yanındadır. Osman Gazi kaçıyormuş gibi yaparak tekfuru pusuya çeker; tekfur yakalanıp öldürülür. Ardından Yarhisar da alınır, sınırdaki küçük beylik devlete dönüşmeye başlar. Seri, Osman Gazi'nin Bilecik surlarından ovaya bakışıyla kapanır."
+   "2": "Ana soru: Osman Gazi, surları aşılması zor bir kaleyi kuşatmadan nasıl aldı? Tekfur, Osman Gazi'yi yakalamak için kurduğu düğün tuzağındayken emanet kafilesi Bilecik'e girer; keçe denklerinden eli kılıçlı yiğitler çıkar, kapıyı tutar ve kale içeriden alınır. Osman Gazi kaçıyor gibi düğünden ayrılıp tekfuru peşine takar; tekfur bir dere yatağında yakalanıp öldürülür. Ardından Yarhisar da alınır, küçük beylik devlete dönüşmeye başlar ve seri Bilecik surlarında kapanır: tekfur kalesini kendi açtırdığı kapıdan kaybetmiştir."
   }
  },
  "birinci-kilicarslan-1101": {
@@ -588,7 +588,7 @@
   "done": 0,
   "summaries": {},
   "drafts": {
-   "1": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'de yardım istendiği gün Hz. Ömer, iyilikte hep önde olan Hz. Ebubekir'i geçmek ister ve malının yarısını getirir; ailesine bir bu kadarını bıraktığını söyler. Hz. Ebubekir ise elindekinin hepsini getirir ve ailesine Allah'ı ve Resulü'nü bıraktığını söyler. Hz. Ömer onu hiçbir zaman geçemeyeceğini anlar; yarış saygıyla biter."
+   "1": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'nin zor günlerinde Peygamber Efendimiz yardım ister. Hz. Ömer, dostu Hz. Ebubekir'i geçmek umuduyla malının yarısını getirir. Hz. Ebubekir ise tamamını getirir ve “Onlara Allah'ı ve Resulü'nü bıraktım” der. Hz. Ömer onu hiçbir zaman geçemeyeceğini söyler ve o günü kendi ağzıyla anlatır."
   }
  },
  "kanuni-rodos": {
@@ -618,13 +618,19 @@
   "title": "Direğe Bağlanan Düşman",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Serbest bırakılan bir düşman neden kendi isteğiyle geri döndü? Müslümanların düşmanı olan Yemâme reisi Sümâme yakalanıp Medine'ye getirilir ve mescidin direğine bağlanır. Üç gün aynı soruya aynı cevabı verir: 'İyilik edersen, iyilik bilen birine edersin.' Peygamber Efendimiz onu karşılıksız serbest bırakır. Sümâme yurduna gitmek yerine hurmalıkta yıkanıp mescide döner, Müslüman olur ve en sevmediği yüzün artık en sevdiği yüz olduğunu söyler. Hikâye burada kapanır."
+  }
  },
  "kabe-anahtari": {
   "id": "kabe-anahtari",
   "title": "Kâbe'nin Anahtarı",
   "parts": 1,
   "done": 0,
-  "summaries": {}
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Mekke fethedildiği gün Kâbe'nin anahtarı kime verildi ve neden? Osman bin Talha, hicretten önce Kâbe'ye girmek isteyen Peygamber Efendimiz'e kapıda sert davranır; Peygamber Efendimiz bir gün anahtarın kendi elinde olacağını ve onu dilediği yere koyacağını söyler. Osman sonra Müslüman olur ve hicret eder. 630'da Mekke fethedilir, Kâbe putlardan temizlenir. Hacılara su dağıtan yakınları bu görevi de istediği hâlde anahtar, “bugün iyilik ve vefa günüdür” sözüyle Osman'a geri verilir; görev bugün de aynı ailededir."
+  }
  }
 }

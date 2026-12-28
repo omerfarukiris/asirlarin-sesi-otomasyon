@@ -1,0 +1,250 @@
+{
+ "title": "DİREĞE BAĞLI DÜŞMAN",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "headline": "",
+ "accent": "",
+ "vurgu": [],
+ "donus": "Ama Sümâme yurduna dönmez.",
+ "scenes": [
+  {
+   "narration": "Mescidin direğine bir düşman bağlı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Interior of a very simple 7th-century Arabian mosque: rough palm-trunk pillars, low roof of palm fronds, mudbrick walls, clean sand floor. A strong broad-shouldered Arab chieftain in a rich dark red cloak and plain turban stands with his back against the central palm-trunk pillar, thick rope wrapped around his arms and the trunk. Seen from behind at three-quarter angle, face not visible, head turned away into deep shadow. Golden dawn light falls in shafts through the palm roof, honey, amber and soft cream colors. Strong single focal point, low camera angle.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Üç gün sonra ipleri çözülecek. Ama o, kendi ayağıyla geri dönecek. Neden?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Burası Medine. Hurmalıkların arasında küçük bir şehir. Hicretin üzerinden birkaç yıl geçmiş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Wide view of a small 7th-century Arabian oasis town at golden sunrise: low flat-roofed mudbrick houses, dense green date palm groves all around, dark volcanic rocky hills on the horizon, thin morning haze between the palms, a narrow sandy path leading toward the houses. Simple low buildings with flat roofs only. Honey, amber, soft green and cream colors, high camera angle, peaceful mood.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu adam Sümâme. Yemâme halkının reisi, Müslümanların düşmanı. Bir Müslüman birliği onu yakalayıp getirir.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A small group of 7th-century Arab horsemen in plain cream and brown cloaks and turbans crossing a wide golden desert plain, one captive chieftain in a rich dark red cloak riding a camel in the middle of the group. All figures seen from behind and far away, faces not visible. Long shadows on the sand, distant rocky hills, low morning sun, amber, ochre and cream colors, wide shot.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Onu mescidin direğine bağlarlar. Müslümanlar burada namaz kılar, konuşur. Sümâme hepsini görür.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. View from beside a palm-trunk pillar in a simple 7th-century Arabian mosque with a palm-frond roof and clean sand floor. In the near foreground, the shoulder and dark red cloak of a bound man seen from behind, face not visible. In the distance, neat rows of men in plain cream robes and turbans standing in prayer, all seen from behind, faces not visible. Soft golden light pours through the open courtyard, amber, cream and warm brown colors, calm respectful mood.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz yanına gelir ve sorar: [softly] “Ne düşünüyorsun ey Sümâme?”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Empty quiet interior of a simple 7th-century Arabian mosque: a row of rough palm-trunk pillars, palm-frond roof, clean smooth sand floor, an open doorway in a mudbrick wall with bright golden morning light streaming in and lying across the sand. The place is completely empty and peaceful. Honey, amber and cream colors, deep perspective, eye-level view toward the doorway.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[firm] “Beni öldürürsen, kanı aranan birini öldürürsün.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Close-up of two strong clenched fists of a man bound with thick rough rope against the bark of a palm-trunk pillar, dark red embroidered sleeves, the frame shows only the hands, sleeves and pillar. Strong golden side light, deep brown shadows, fine texture of rope fibers and bark, amber and crimson colors.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“İyilik edersen, iyilik bilen birine edersin. Mal istersen, dilediğini iste.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A proud broad-shouldered Arab chieftain in a rich dark red cloak and plain turban, bound with rope to a palm-trunk pillar, standing upright with dignity. Seen from behind, face not visible, facing an empty sunlit courtyard with mudbrick walls. Long shadow of the pillar and the man stretches over the clean sand. Late afternoon golden light, amber, honey and deep red colors, medium shot, low camera angle.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ertesi gün aynı soru sorulur. Üçüncü gün, bir daha. Sümâme'nin cevabı değişmez.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Quiet night in the open sandy courtyard of a simple 7th-century Arabian mosque with palm-trunk pillars and a palm-frond roof. A distant small silhouette of a man in a cloak bound to one pillar, seen from behind, face not visible. A single small clay oil lamp glows on the sand near the pillar, deep blue starry sky above low mudbrick walls, first golden line of dawn on the horizon. Deep blue and amber colors, wide shot.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.6,
+     0.72
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz buyurur: “Sümâme'yi serbest bırakın.” Karşılığında hiçbir şey istemez.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Close-up of a thick rope falling loose from a rough palm-trunk pillar onto clean golden sand, the last coil still sliding down the bark, small grains of dust shining in the air. The frame shows only the rope, the pillar and the sand. Bright golden morning light from the side, honey, amber and cream colors, low camera angle near the ground.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Artık özgürdür. Yol açıktır. [pause] Ama Sümâme yurduna dönmez.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A broad-shouldered man in a rich dark red cloak and plain turban stands alone in the open doorway of a simple mudbrick courtyard, seen from behind, face not visible, arms free at his sides. Before him a sandy path divides in two: one way leads to the wide open desert, the other to a green date palm grove close by. Bright golden sunrise, long shadow behind him, amber, cream and soft green colors, wide shot.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mescidin yakınındaki bir hurmalığa gider. Orada yıkanır.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A peaceful date palm grove in an Arabian oasis at golden morning, a small clear stone-edged pool of water in the center reflecting the palms and the sky, a folded dark red cloak resting on a flat stone at the edge of the pool, gentle ripples on the water. The grove is quiet and empty. Sun rays between the palm trunks, honey, emerald and cream colors, eye-level view.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle camera push toward the pool in the palm grove. Soft ripples spread on the water, palm fronds sway lightly in the breeze, sun rays shimmer through thin morning mist. The grove stays empty and quiet. Hand-painted 2D storybook look, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Sonra kendi isteğiyle mescide döner, Müslüman olur. “İyilik bilen birine edersin” demişti. Sözü doğru çıkar.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A broad-shouldered man in a clean cream robe with a dark red cloak over his shoulders and a plain turban walks through the doorway of a simple 7th-century mudbrick mosque with palm-trunk pillars and a palm-frond roof. Seen from behind, face not visible. Warm golden light fills the empty interior ahead of him, his footprints are visible in the clean sand behind him. Honey, amber and cream colors, hopeful mood, medium wide shot.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz'e şöyle der: [softly] “Yeryüzünde bana senin yüzün kadar sevimsiz gelen bir yüz yoktu. Şimdi yüzün, bana yüzlerin en sevimlisi oldu.” Sen, sana kötülük eden birini hiç karşılıksız affettin mi? Yorumlara yaz.",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Serbest bırakılan bir düşman, neden kendi isteğiyle geri döndü?\n\nYemâme halkının reisi Sümâme bin Üsâl (r.a.) esir alınıp Medine'ye getirildi ve Mescid-i Nebevî'nin bir direğine bağlandı. Peygamber Efendimiz (s.a.v.) üç gün boyunca ona aynı soruyu sordu, sonra karşılıksız serbest bırakılmasını buyurdu. Sümâme yakındaki bir hurmalıkta yıkandı, mescide döndü ve Müslüman oldu. Olay, Buhârî ve Müslim'in sahih hadislerinde geçer.\n\n💬 Sana kötülük eden birini hiç karşılıksız affettin mi? Yorumlara yaz.\n\nSeri: Direğe Bağlanan Düşman — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #sümâmebinüsâl #asrısaadet #medine #mescidinebevi #affetmek",
+ "sources": [
+  "Buhârî, Megâzî, hadis no 4372 (Benî Hanîfe heyeti ve Sümâme bin Üsâl hadisi; tırnak içindeki sözlerin kaynağı)",
+  "Müslim, Cihâd (esirin bağlanması ve karşılıksız serbest bırakılması)"
+ ],
+ "summary": "Ana soru: Serbest bırakılan bir düşman neden kendi isteğiyle geri döndü? Müslümanların düşmanı olan Yemâme reisi Sümâme yakalanıp Medine'ye getirilir ve mescidin direğine bağlanır. Üç gün aynı soruya aynı cevabı verir: 'İyilik edersen, iyilik bilen birine edersin.' Peygamber Efendimiz onu karşılıksız serbest bırakır. Sümâme yurduna gitmek yerine hurmalıkta yıkanıp mescide döner, Müslüman olur ve en sevmediği yüzün artık en sevdiği yüz olduğunu söyler. Hikâye burada kapanır.",
+ "_factcheck": {
+  "changes": [
+   "14. sahne: 'senin yüzünden daha sevimsiz' ifadesi seste 'senin sebebinle' gibi anlaşılabiliyordu; anlam aynı kalarak 'senin yüzün kadar sevimsiz gelen bir yüz yoktu' yapıldı.",
+   "Kaynaklara Buhârî hadis numarası (4372) eklendi."
+  ],
+  "sources": [
+   "https://sunnah.com/bukhari/64/398",
+   "https://islamansiklopedisi.org.tr/sumame-b-usal",
+   "https://www.islamveihsan.com/yemame-halkinin-reisi-sumame-bin-usalin-musluman-olusu.html",
+   "https://kureansiklopedi.com/tr/detay/sumame-b-usal"
+  ]
+ },
+ "_plan_key": "sumame-direk-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

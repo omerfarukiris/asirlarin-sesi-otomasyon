@@ -1,0 +1,252 @@
+{
+ "title": "ANAHTAR KİME VERİLDİ?",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "soru",
+ "structure": "nesnenin_gozunden",
+ "palette": "altin_safak",
+ "mood": "huzur",
+ "donus": "Anahtar, Osman'ın avucuna geri konur.",
+ "headline": "",
+ "accent": "",
+ "vurgu": "",
+ "scenes": [
+  {
+   "narration": "Bir adam, Kâbe'nin kapısında Peygamber Efendimiz'e sert davrandı.",
+   "image_prompt": "Close view from behind of a dignified Arabian man in a plain cream robe and wrapped turban, seen from behind, face not visible, holding a large old iron key at his side in his closed hand, standing before a tall closed plain wooden door set in a clean straight stone wall, 7th century Mecca, warm golden dawn light, soft amber and honey tones, long shadow on the ground, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle push in toward the old iron key in the man's hand, his robe moves lightly in the breeze, fine golden dust drifts through the dawn light, he stays still and keeps facing the door, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Yıllar sonra Mekke fethedildi. Kâbe'nin anahtarı yine o adama verildi. Neden?",
+   "image_prompt": "Wide view of the valley of Mecca in the 7th century at sunrise, simple low stone and mudbrick houses between bare rocky hills, a long peaceful line of distant travellers in cream robes entering the valley, seen from behind, faces not visible, glowing golden sky with soft peach clouds, a few white doves in flight, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Adamın adı Osman bin Talha. Kâbe'nin kapısını nesillerdir onun ailesi açıp kapatır.",
+   "image_prompt": "Extreme close-up of a large ancient iron key with a simple ring handle resting on a folded cream linen cloth upon a carved wooden chest, worn smooth by generations of use, warm golden morning light from a small window, soft brown and amber tones, 7th century Arabian home interior, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hicretten önce, Peygamber Efendimiz Kâbe'ye girmek ister. Osman henüz Müslüman değildir. Ona sert konuşur.",
+   "image_prompt": "A tall closed plain wooden door with an old iron lock, set in a clean straight stone wall, seen from a low respectful angle, strong side light of early morning, deep warm shadow across the wood, empty quiet stone ground in front, 7th century Arabia, golden and brown tones, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz yumuşaklıkla cevap verir. [softly] “Ey Osman, belki bir gün bu anahtarı benim elimde görürsün. Onu dilediğim yere koyarım.”",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yıllar geçer. Osman Müslüman olur, Medine'ye hicret eder.",
+   "image_prompt": "A lone Arabian traveller in a cream robe and turban riding a camel across a wide golden desert, seen from behind at a distance, face not visible, camel tracks curving through the sand, far green palm groves on the horizon, soft sunrise sky in peach and gold, 7th century Arabia, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ve o gün gelir. Altı yüz otuz yılında Mekke fethedilir.",
+   "image_prompt": "High view from a rocky hillside over a peaceful procession of many Arabian men in cream and brown robes with camels and horses walking down a mountain pass into a valley of low stone houses, all seen from behind, faces not visible, calm orderly march, brilliant golden sunrise rays over the hills, 7th century Arabia, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz anahtarı ister. Kapı açılır, Kâbe putlardan temizlenir.",
+   "image_prompt": "View from inside a dim empty clean stone room toward a tall plain wooden door standing open, a broad beam of pure golden sunlight pouring through the doorway across the bare polished stone floor, floating dust sparkling in the light, serene and sacred stillness, warm amber tones, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Anahtar artık onun elindedir. Yıllar önce söylediği gibi.",
+   "image_prompt": "White doves rising into a radiant golden morning sky above quiet rocky hills of 7th century Mecca, broad soft sun rays breaking through peach coloured clouds, low simple stone rooftops at the very bottom of the frame, peaceful and majestic mood, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hacılara su dağıtan yakınları, bu şerefli görevi de ister.",
+   "image_prompt": "Close-up of a clay water jar pouring clear water into a simple wooden bowl held by the hands of an Arabian man in cream sleeves, only hands and sleeves in frame, leather waterskins and more clay jars beside a stone well, sparkling water drops in golden sunlight, 7th century Arabia, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Anahtar şimdi kime verilecek? Karar, Peygamber Efendimiz'indir.",
+   "image_prompt": "A large quiet crowd of Arabian men in cream, brown and ochre robes and turbans standing in an open stone courtyard, all seen from behind, faces not visible, waiting in respectful silence, long golden morning shadows, bare rocky hills beyond, 7th century Arabia, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz sorar: “Osman bin Talha nerede?” Osman çağrılır.",
+   "image_prompt": "A single Arabian man in a plain cream robe and turban walking forward along an open path between two rows of standing men in brown robes, everyone seen from behind, faces not visible, warm golden light ahead of him, long shadows on the stone ground, dignified calm mood, 7th century Arabia, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Anahtar, Osman'ın avucuna geri konur. [softly] “İşte anahtarın, ey Osman. Bugün iyilik ve vefa günüdür.”",
+   "image_prompt": "Close-up of the two open palms of one Arabian man in cream sleeves, a large ancient iron key lying across his palms, only his own hands and sleeves in frame, bright golden sunlight falling on the key, soft blurred warm background, tender and solemn mood, hand-painted 2D storybook illustration, vertical composition",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Görev bugün de aynı ailededir. Peygamber Efendimiz, o kapıda gördüğü sertliğe anahtarı geri vererek karşılık verdi. [calm] Sana sert davranan birine sen böyle iyilik yapabilir miydin? Yorumlara yaz.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Kâbe'nin kapısında Peygamber Efendimiz'e (s.a.v.) sert davranan adama, fetih günü anahtar neden geri verildi?\n\nMekke 630 yılında fethedildiğinde Kâbe'nin anahtarı, bu görevi nesillerdir taşıyan ailenin ferdi Osman bin Talha'ya (r.a.) geri verildi. Osman bin Talha fetihten önce Müslüman olmuştu. Görev ondan sonra amcasının oğlu Şeybe bin Osman'ın (r.a.) soyunda devam etti; anahtarı bugün de aynı aile taşıyor. Hicretten önceki kapı olayı ve anahtar sözü ile fetih günü söylenen “iyilik ve vefa günü” sözü siyer kaynaklarındaki rivayetlerde geçer.\n\n💬 Sana sert davranan birine sen böyle iyilik yapabilir miydin? Yorumlara yaz.\n\nSeri: Kâbe'nin Anahtarı — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#Kabe #MekkeninFethi #OsmanBinTalha #İslamTarihi #Sahabe #Siyer #AsırlarınSesi",
+ "sources": [
+  "İbn Hişâm, es-Sîretü'n-Nebeviyye, Mekke'nin fethi bölümü (“Osman bin Talha nerede?”, “İşte anahtarın ey Osman; bugün iyilik ve vefa günüdür”; hicâbe görevinin sikāye ile birlikte istenmesi)",
+  "İbn Sa'd, et-Tabakātü'l-Kübrâ (hicretten önceki kapı olayı ve anahtar sözü; fetih günü anahtarın geri verilmesi)",
+  "İbn Manzûr, Muhtasaru Târîhi Dımaşk, Osman b. Talha maddesi (hicretten önceki anahtar sözü: “belki bir gün bu anahtarı elimde görürsün, onu dilediğim yere koyarım”)",
+  "TDV İslâm Ansiklopedisi, “Osman b. Talha” ve “Şeybe b. Osman” maddeleri (anahtarın Osman'a verilmesi, görevin ailede devamı)"
+ ],
+ "summary": "Ana soru: Mekke fethedildiği gün Kâbe'nin anahtarı kime verildi ve neden? Osman bin Talha, hicretten önce Kâbe'ye girmek isteyen Peygamber Efendimiz'e kapıda sert davranır; Peygamber Efendimiz bir gün anahtarın kendi elinde olacağını ve onu dilediği yere koyacağını söyler. Osman sonra Müslüman olur ve hicret eder. 630'da Mekke fethedilir, Kâbe putlardan temizlenir. Hacılara su dağıtan yakınları bu görevi de istediği hâlde anahtar, “bugün iyilik ve vefa günüdür” sözüyle Osman'a geri verilir; görev bugün de aynı ailededir.",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: 'Kâbe'nin kapısını açmadı' yerine 'Kâbe'nin kapısında sert davrandı' yazıldı; ulaşılan rivayet metni Osman'ın sert ve alaycı karşılığını aktarıyor, kapıyı açmadığını açıkça söylemiyor.",
+   "4. sahne: aynı sebeple 'İzin vermez, sert konuşur' ifadesi 'Ona sert konuşur' yapıldı.",
+   "5. sahne: anahtar sözü Arapça metne (\"أضعه حيث شئت\") uyduruldu: 'Onu dilediğime veririm' yerine 'Onu dilediğim yere koyarım'.",
+   "14. sahne: kapanış cümlesi yeni açılışa uyduruldu; soru korundu.",
+   "Caption: ilk cümle düzeltildi, hicretten önceki olayın ve fetih günü sözünün rivayet olduğu açıkça yazıldı, görevin Osman'dan sonra amcasının oğlu Şeybe'nin soyunda sürdüğü eklendi.",
+   "Sources: rivayetin ulaşılan kaynağı (İbn Manzûr) ve TDV maddeleri eklendi.",
+   "NOT: Hicretten önceki kapı olayının senedinin sağlamlığı doğrulanamadı; İbn Hişâm ve İbn Sa'd'ın asıl metinleri ile TDV maddesinin tam metni açılamadı, bu kaynaklar ikincil aktarımlar ve arama özetleri üzerinden kontrol edildi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/osman-b-talha",
+   "https://islamansiklopedisi.org.tr/seybe-b-osman",
+   "https://www.islamveihsan.com/peygamberimiz-kabenin-anahtarini-kime-verdi.html",
+   "https://hadithtransmitters.hawramani.com/%d8%b9%d8%ab%d9%85%d8%a7%d9%86-%d8%a8%d9%86-%d8%b7%d9%84%d8%ad%d8%a9/?book=5517",
+   "https://dorar.net/h/uAQ6LPRy",
+   "https://dorar.net/h/WuKuTlad"
+  ]
+ },
+ "_plan_key": "kabe-anahtari-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}
