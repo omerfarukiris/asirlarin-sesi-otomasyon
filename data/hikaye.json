@@ -103,9 +103,11 @@
  },
  "2026-12-28-1": {
   "deneme": 2,
-  "yukleniyor_at": "2026-12-28T20:58:18.148882+03:00",
-  "guncel": "2026-12-28T20:58:18.148898+03:00",
-  "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "yukleniyor_at": null,
+  "guncel": "2026-12-28T21:00:02.845893+03:00",
+  "hata": null,
+  "media_id": "18082231613773700",
+  "at": "2026-12-28T21:00:02.845876+03:00"
  },
  "2026-12-26-1": {
   "deneme": 1,
