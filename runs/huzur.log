@@ -2094,19 +2094,5 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-28 18:30:17 published 2026-12-28-1 -> https://www.instagram.com/reel/Dhfv72hOEuE/
 2026-12-28 18:30:22 bekçi bitti: 2026-12-28 18:30 (yayınlandı)
 2026-12-28 18:30:25 bekçi kuruldu: 2026-12-29 18:30
-2026-12-28 19:43:03 publish slot1: nothing approved
-2026-12-28 19:43:44 ig: story 18092632898557701: uploading 5 MB (tier 0)
-2026-12-28 19:44:22 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2026-12-28 19:44:42 ig: story 18092633723557701: uploading 4 MB (tier 1)
-2026-12-28 19:45:19 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2026-12-28 19:45:36 ig: story 18092633744557701: uploading 3 MB (tier 2)
-2026-12-28 19:46:14 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2026-12-28 19:46:15 hikaye olmadı 2026-12-28-1: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-2026-12-28 19:46:32 facebook 2026-12-28-1 -> 1222244820371185
-2026-12-28 19:46:47 youtube 2026-12-23-1 -> https://youtube.com/shorts/i0QJ-I4zDdE
-2026-12-28 19:46:57 youtube 2026-12-23-1p2 -> https://youtube.com/shorts/4W8zdKeWUN0
-2026-12-28 19:47:07 youtube 2026-12-23-1p3 -> https://youtube.com/shorts/D9Q4ZYsJtZQ
-2026-12-28 20:58:17 publish slot2: nothing approved
-2026-12-28 20:59:10 ig: story 18092644601557701: uploading 5 MB (tier 0)
-2026-12-28 21:00:04 hikaye 2026-12-28-1 -> 18082231613773700
-2026-12-28 22:19:47 analytics: 51 videos
+2026-12-28 18:32:11 bekçi başladı: 2026-12-29 18:30
+2026-12-28 23:42:13 bekçi devretti: 2026-12-29 18:30
