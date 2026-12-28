@@ -81,8 +81,9 @@
  },
  "2026-12-28-1": {
   "deneme": 1,
-  "yukleniyor_at": "2026-12-28T19:43:03.893354+03:00",
-  "guncel": "2026-12-28T19:43:03.893369+03:00"
+  "yukleniyor_at": null,
+  "guncel": "2026-12-28T19:46:14.025058+03:00",
+  "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
  },
  "2026-12-11-1": {
   "deneme": 3,
