@@ -2101,3 +2101,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-28 19:45:19 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
 2026-12-28 19:45:36 ig: story 18092633744557701: uploading 3 MB (tier 2)
 2026-12-28 19:46:14 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
+2026-12-28 19:46:15 hikaye olmadı 2026-12-28-1: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
