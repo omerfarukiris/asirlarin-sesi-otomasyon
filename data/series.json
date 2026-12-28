@@ -471,8 +471,10 @@
   "id": "fatih-istanbula-giris",
   "title": "Fatih'in İstanbul'a Girdiği Gün",
   "parts": 1,
-  "done": 0,
-  "summaries": {},
+  "done": 1,
+  "summaries": {
+   "1": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir."
+  },
   "drafts": {
    "1": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir."
   }
