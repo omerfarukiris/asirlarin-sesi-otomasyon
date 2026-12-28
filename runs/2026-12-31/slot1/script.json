@@ -1,6 +1,6 @@
 {
  "title": "SULTANIN TUTTUĞU YULAR",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "az_bilinen",
  "structure": "az_bilinen_detay",
  "palette": "teal_gece",
@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Doğunun en güçlü sultanı yaya yürür. Elinde bir yular vardır. Bineğin üstünde, ondan güçsüz bir adam oturur. Neden?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, 11th century Baghdad at dusk. A powerful Seljuk sultan in a deep teal kaftan and fur-trimmed cap walks on foot along a wide street, seen from behind, face not visible, holding the leather bridle of a grey mule. On the mule sits a dignified robed man in black Abbasid robes and a turban, seen from behind, face not visible. Mudbrick houses, palm trees, glowing oil lanterns, deep teal evening sky with amber light. Low wide angle, strong clear silhouettes, no banners",
+   "image_prompt": "Close-up side view of a grey mule's head and neck in a simple leather bridle, one man's hand in a wide deep teal sleeve firmly holding the short leather rein just below the mule's chin, the hand at the left edge of the frame. Plain mudbrick wall behind, one glowing oil lantern, deep teal dusk sky, soft amber light, calm dignified mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,11 +20,18 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in from behind as the walking man leads the mule forward along the lantern-lit street, robes moving softly in the breeze, light evening mist drifting, lantern flames flickering. Faces stay turned away, no new people, no text, no dialogue, no music."
+   "veo_prompt": "Slow gentle push-in from behind as the walking man leads the mule forward along the lantern-lit street, robes moving softly in the breeze, light evening mist drifting, lantern flames flickering. Faces stay turned away, no new people, no text, no dialogue, no music.",
+   "insansiz": false,
+   "image": "s1.png",
+   "vurgu": [
+    "yular"
+   ],
+   "headline": "SULTAN | YAYA YÜRÜR",
+   "accent": "gold"
   },
   {
    "narration": "O sultan, Selçuklu hükümdarı Tuğrul Bey'dir. Bağdat'taki halifeyi korumayı üstlenmiştir.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, 11th century round-walled Baghdad beside the Tigris river at blue hour. In the foreground a Seljuk sultan on a dark horse, seen from behind, face not visible, looks over the city from a low rise, a curved bow case at his saddle. Mudbrick walls, palm groves, low domes, a palace with warm lit windows, reflections in the calm river. Teal and amber colours, high wide angle, no banners",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, 11th century round-walled Baghdad beside the Tigris river at blue hour. In the foreground a Seljuk sultan in a long deep teal kaftan and fur-trimmed cap sits on a dark horse, seen from behind, looking over the city from a low rise, a curved bow case at his saddle. Mudbrick walls, palm groves, low domes, a palace with warm lit windows, reflections in the calm river. Teal and amber colours, high wide angle",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -35,13 +42,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Tuğrul Bey'dir"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O adam, Halife Kaim'dir. Gücünü Tuğrul'un askerlerinden alır.",
-   "image_prompt": "",
-   "reuse": 2,
-   "motion": "close_in",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, grand reception hall of an 11th century Abbasid palace in Baghdad at night. A dignified man in long black robes and a black turban sits on a low cushioned throne, seen from behind in soft shadow. Before him two long rows of Seljuk guards in lamellar armour and pointed helmets stand along the walls as distant shadowed silhouettes, spears upright. Carved stucco arches, patterned carpets, hanging brass oil lamps, deep teal shadows, warm amber light. High symmetrical angle from behind the throne",
+   "motion": "pan_left",
    "focus": [
     0.6,
     0.35
@@ -51,11 +63,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Kaim'dir"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ama kardeşi İbrahim Yınal doğuda isyan eder. Tuğrul, ordusuyla gitmek zorunda kalır.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a long column of 11th century Seljuk horsemen in lamellar armour and pointed helmets riding away from the viewer toward dark eastern mountains at night, all seen from behind, faces not visible. Dust rising under the hooves, a cold teal sky with a thin amber line on the horizon. Wide angle, no banners",
+   "image_prompt": "A column of medieval Seljuk Turkic horsemen in pointed helmets and long coats riding away across a vast open steppe, seen from behind, small dark silhouettes. Soft dust rising around the hooves. Massive dark mountains fill the background under a deep teal night sky with soft clouds and gentle full moonlight. Warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.5,
@@ -66,12 +84,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s4.png",
+   "vurgu": [
+    "isyan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Bağdat korumasız kalır. Komutan Besasiri geri döner. Çünkü Tuğrul yüzünden gücünü kaybetmiştir.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, an 11th century military commander in dark chainmail and a wrapped turban on a black horse, seen from behind, face not visible, facing the closed wooden gate of a mudbrick city wall at night. A few riders with torches wait beside him as distant silhouettes. Teal darkness, orange torchlight on the wall. Medium low angle, no banners",
-   "motion": "handheld",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.4
@@ -90,11 +115,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "korumasız"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bin elli sekizde şehri alır. Artık hutbede, Mısır'daki rakip halifenin adı okunur.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of a clean, well-kept 11th century Abbasid mosque in Baghdad, tall brick columns and pointed arches. A carved wooden minbar stands at the side with a single robed preacher on it, tiny in the distance, face not visible. Rows of seated men in plain robes seen from behind, faces not visible. Quiet teal shadows, soft amber light from hanging oil lamps. Wide symmetrical angle, plain walls",
+   "image_prompt": "Inside a quiet 11th century Baghdad prayer hall at dusk, close view of a tall narrow wooden staircase with many steep steps and carved geometric side panels, rising along a bare sand-colored brick wall. A single small clay oil lamp glows on a ledge, soft amber light on the steps, deep teal shadows, reverent calm mood, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.6,
@@ -114,7 +146,14 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s6.png",
+   "vurgu": [
+    "rakip halifenin"
+   ],
+   "headline": "1058 | BAĞDAT ALINIR",
+   "accent": "red"
   },
   {
    "narration": "[sad] Kaim, uzak bir kaleye sürülür. Oradan Tuğrul'a haber gönderir, yardım ister.",
@@ -134,11 +173,17 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s7.png",
+   "vurgu": [
+    "sürülür"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Tuğrul iki ateş arasındadır. Kendi tahtı mı, halifenin tahtı mı?",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up inside an 11th century Seljuk command tent at night: the strong hand of a sultan in a teal embroidered sleeve holds a small rolled parchment tied with cord, a sheathed curved sword and a composite bow lie on the low wooden table, one oil lamp burning beside them. Only the hand and sleeve are visible. Deep teal shadows, warm amber lamplight",
+   "image_prompt": "Interior of an 11th century Seljuk felt command tent at night, quiet and empty. On a low wooden table one rolled parchment tied with a red cord rests beside a single burning clay oil lamp. Behind the table stands an empty low wooden throne with teal cushions, half in shadow. Deep teal shadows, warm amber lamplight, tense still mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -154,11 +199,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s8.png",
+   "vurgu": [
+    "iki ateş"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Önce isyanı bastırır. Çünkü o yenilirse, halifeye yardım edecek kimse kalmaz.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a wide plain below mountains at cold dawn after a battle between two 11th century Seljuk horse armies. Riders in lamellar armour stand still in a long line, seen from behind, faces not visible. In the foreground an abandoned round shield and a broken bow lie on dusty ground. Teal shadows, pale amber sunrise, no blood, no banners",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a wide plain below mountains at cold dawn, quiet after a battle between two 11th century Seljuk horse armies. Riders in lamellar armour and pointed helmets stand still in a long line, seen from behind. In the foreground an abandoned plain round shield and a broken composite bow lie on clean dusty ground. Teal shadows, pale amber sunrise, drifting dust, solemn silent mood, low wide angle",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -169,11 +221,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "İsyan bitince Irak'a yürür. Besasiri savaşmadan çekilir.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a small group of 11th century riders with torches leaving a mudbrick city through an open gate at night, hurrying into the dark palm groves, seen from far behind, faces not visible. On the far horizon a long line of tiny amber lights shows a great army approaching. Deep teal night, high angle wide view, no banners",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a small group of 11th century riders in dark cloaks and turbans with torches leaving a mudbrick city through an open gate at night, hurrying into the dark palm groves, seen from far behind as small silhouettes. On the far horizon a long line of tiny amber lights shows a great army approaching across the plain. Deep teal night, bird's-eye wide view",
    "motion": "drift",
    "focus": [
     0.5,
@@ -185,12 +241,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "savaşmadan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yaklaşık bir yıl sonra halife döner. Tuğrul onu kapıda bekler.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a monumental brick gate of 11th century Baghdad with a pointed arch at early evening. A Seljuk sultan in a deep teal kaftan stands on foot and waits before the gate, seen from behind, face not visible. Far down the road a small calm procession approaches with one robed rider on a grey mule in front, tiny and distant. Glowing lanterns by the gate, palm trees, teal sky with soft golden light. Wide angle",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.5
@@ -209,7 +271,12 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Sultan, yuları kendi eline alır. Saraya kadar, önde yaya yürür.",
@@ -222,11 +289,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "kendi eline"
+   ],
+   "headline": "YULAR | SULTANIN ELİNDE",
+   "accent": "gold"
   },
   {
    "narration": "Besasiri, kısa süre sonra savaşta öldürülür. Kaim ise sarayındadır.",
-   "image_prompt": "Warm hand-painted 2D storybook illustration, a peaceful courtyard of an 11th century Abbasid palace in Baghdad at night, brick arches with carved stucco, a still rectangular pool reflecting lanterns, palm trees. A single dignified man in black robes and a turban walks slowly toward a lit doorway, seen from behind, face not visible. Calm teal moonlight and warm amber lamps, wide angle",
+   "image_prompt": "A quiet 11th century Abbasid palace hall in Baghdad at night, seen from inside. An empty low wooden throne seat with deep red cushions stands on a patterned carpet beneath a tall pointed brick arch with carved stucco. One glowing brass oil lamp beside it casts warm amber light, soft teal moonlight falls through a lattice window, calm dignified mood, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -246,12 +319,16 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s13.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Tuğrul, halifenin tahtını ordusuyla geri alır. Saygısını ise, elindeki yularla gösterir. [calm] Sen olsan, o yuları tutar mıydın? Yorumlara yaz.",
    "image_prompt": "",
-   "reuse": 1,
    "motion": "close_in",
    "focus": [
     0.45,
@@ -262,7 +339,15 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "reuse": 13,
+   "image": "s13.png",
+   "vurgu": [
+    "Saygısını"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Doğunun en güçlü sultanı, neden bir bineğin yularını tutup yaya yürüdü?\n\n1058'in sonunda Besasiri Bağdat'ı ele geçirdi ve hutbeyi Fâtımîler adına okuttu. Abbâsî Halifesi Kaim-Biemrillah sürgüne gönderildi. Kardeşi İbrahim Yınal'ın isyanını bastıran Tuğrul Bey Irak'a yürüdü ve halife 1060'ın başında Bağdat'a döndü. Tuğrul Bey'in halifenin bineğinin yularını tutarak yürümesi rivayetlerde geçer.\n\n💬 Sen olsan, o yuları tutar mıydın? Yorumlara yaz.\n\nSeri: Tuğrul Bey Halifenin Atını Çekti — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#tuğrulbey #selçuklu #bağdat #islamtarihi #türktarihi #abbasiler #tarih",

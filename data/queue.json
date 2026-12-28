@@ -9700,5 +9700,169 @@
    "sure": 93.8,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2026-12-31-1",
+  "date": "2026-12-31",
+  "slot": "1",
+  "publish_at": "2026-12-31 18:30",
+  "slot_label": "31.12 18:30",
+  "title": "Tuğrul Bey Halifenin Atını Çekti 1/1",
+  "series_id": "tugrul-halife-bagdat",
+  "part": 1,
+  "parts": 1,
+  "video": "runs/2026-12-31/slot1/reel.mp4",
+  "caption": "Doğunun en güçlü sultanı, neden bir bineğin yularını tutup yaya yürüdü?\n\n1058'in sonunda Besasiri Bağdat'ı ele geçirdi ve hutbeyi Fâtımîler adına okuttu. Abbâsî Halifesi Kaim-Biemrillah sürgüne gönderildi. Kardeşi İbrahim Yınal'ın isyanını bastıran Tuğrul Bey Irak'a yürüdü ve halife 1060'ın başında Bağdat'a döndü. Tuğrul Bey'in halifenin bineğinin yularını tutarak yürümesi rivayetlerde geçer.\n\n💬 Sen olsan, o yuları tutar mıydın? Yorumlara yaz.\n\nSeri: Tuğrul Bey Halifenin Atını Çekti — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#tuğrulbey #selçuklu #bağdat #islamtarihi #türktarihi #abbasiler #tarih",
+  "music": {
+   "audio_id": "2173805929555185",
+   "title": "Nikriz Longa – Mike Block (Producer)",
+   "mood": "huzur",
+   "heard": "ney, bendir, kanun, kudüm, vokaliz",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 11,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ud",
+     "kanun",
+     "ney",
+     "def"
+    ],
+    "neden": "Parça ud, kanun ve ney eşliğinde tamamen geleneksel Türk makam müziği tarzındadır."
+   },
+   "sus": [
+    [
+     68.52,
+     71.38
+    ]
+   ],
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 69.22
+    }
+   ],
+   "amb": null,
+   "sahne": [
+    {
+     "f": "ruzgar.mp3",
+     "t": 10.77,
+     "d": 6.94,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 22.54,
+     "d": 6.77,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 43.05,
+     "d": 5.42,
+     "v": 0.05,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 48.47,
+     "d": 4.93,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 53.4,
+     "d": 5.94,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 59.34,
+     "d": 4.31,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ates.mp3",
+     "t": 59.34,
+     "d": 4.31,
+     "v": 0.1,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 74.19,
+     "d": 5.0,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 91.8,
+   "lufs": -14.0,
+   "problems": []
+  },
+  "plan": {
+   "date": "2026-12-31",
+   "slot": "1",
+   "series_id": "tugrul-halife-bagdat",
+   "series_title": "Tuğrul Bey Halifenin Atını Çekti",
+   "part": 1,
+   "parts": 1,
+   "topic": "Bağdat, 1059–1060: Besasiri'nin sürgün ettiği halife Kaim Biemrillah'ı Tuğrul Bey geri getirir ve şehrin kapısından sarayına kadar bineğinin yularını yaya tutar.",
+   "ana_soru": "Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi?",
+   "baglam": "11. yüzyıl ortası. Selçuklular kısa sürede İran'dan Irak'a uzanan bir güç olmuş, Tuğrul Bey de Bağdat'a girip halifeyi korumayı üstlenmiştir. Fakat kardeşi İbrahim Yınal isyan edince Tuğrul doğuya dönmek zorunda kalır ve Bağdat korumasız kalır.",
+   "beats": "1) Tuğrul isyanla uğraşırken isyancı komutan Besasiri Bağdat'ı alıyor, hutbeyi Fâtımîler adına okutuyor; Halife Kaim Biemrillah sürgüne gönderiliyor ve Tuğrul'dan yardım istiyor. 2) Tuğrul önce kardeşinin isyanını bastırıyor, sonra Irak'a yürüyor; Besasiri savaşmadan şehirden çekiliyor. 3) Tuğrul halifeyi şehrin dışında karşılıyor, atından iniyor ve kaynaklara göre bineğin yularını tutarak onu sarayına kadar yaya götürüyor. 4) Halife yaklaşık bir yıllık sürgünden sonra yerine dönüyor; Besasiri kısa süre sonra savaşta öldürülüyor. Cevap: Tuğrul halifeyi ordusuyla geri getirdi, ama akıllarda kalan bu saygı yürüyüşü oldu.",
+   "quote": "Kesin bir söz yok. Akılda kalan jest bineğin yularını tutması; 'kaynaklara göre' diye verilir.",
+   "kesin_rivayet": "Kesin: Besasiri'nin Bağdat'ı alması (1058), halifenin sürgünü, Tuğrul'un İbrahim Yınal isyanını bastırması, halifenin Bağdat'a dönmesi (1059 sonu/1060 başı), Besasiri'nin öldürülmesi. Kaynaklara göre: yuları tutma ayrıntısı (İbnü'l-Esir vb.). Binek bazı kaynaklarda katır, bazılarında at diye geçtiği için anlatımda 'binek' denir.",
+   "question": "Halifeyi kurtaran en güçlü sultan, neden onun önünde yaya yürüdü?",
+   "baslangic_ani": "Doğuda kardeşinin isyanıyla uğraşan Tuğrul'a Bağdat'ın düştüğü haberi geliyor.",
+   "bitis_ani": "Tuğrul, halifenin bineğinin yularını tutarak Bağdat sokaklarında yürüyor; halife sarayında.",
+   "category": "padisah",
+   "era": "Selçuklu",
+   "hook_type": "az_bilinen",
+   "structure": "az_bilinen_detay",
+   "palette": "teal_gece",
+   "mood": "huzur"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "az_bilinen",
+   "structure": "az_bilinen_detay",
+   "palette": "teal_gece",
+   "mood": "huzur",
+   "title": "SULTANIN TUTTUĞU YULAR",
+   "summary": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Halife Kaim'i korumayı üstlenen Tuğrul, kardeşi İbrahim Yınal'ın isyanı yüzünden doğuya gider; Besasiri 1058'de Bağdat'ı alır ve Kaim uzak bir kaleye sürülür. Tuğrul önce isyanı bastırır, sonra Irak'a yürür; Besasiri savaşmadan çekilir. Halife yaklaşık bir yıl sonra döner; Tuğrul onu kapıda karşılar ve bineğinin yularını tutarak saraya kadar yaya yürür. Cevap: tahtı ordusuyla geri alır, saygısını yularla gösterir."
+  },
+  "video_asset": "2026-12-31-1.mp4",
+  "images_asset": "2026-12-31-1_gorseller.tar",
+  "tg_message_id": 394,
+  "oto_onay": "2026-12-29T01:33:45.182191+03:00"
  }
 ]
