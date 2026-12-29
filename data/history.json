@@ -841,5 +841,21 @@
   "music_id": "u-zahid-bizi-ta-n-eyleme-zikirli-enstruman",
   "music_start": 105.0,
   "media_id": "18440798056148251"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "1",
+  "series_id": "yavuz-caldiran",
+  "part": 1,
+  "title": "DÖNMEYEN SULTAN",
+  "category": "padisah",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "karar_ani",
+  "palette": "kizil_savas",
+  "mood": "destan",
+  "music_id": "2536578916631704",
+  "music_start": 0.0,
+  "media_id": "17883395871566135"
  }
 ]

@@ -503,8 +503,10 @@
   "id": "yavuz-caldiran",
   "title": "Yavuz ve Çaldıran Ovası",
   "parts": 1,
-  "done": 0,
-  "summaries": {},
+  "done": 1,
+  "summaries": {
+   "1": "Ana soru: Ordusu dönmek isterken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail savaşmadan çekilir ve ardında yanmış otlaklar bırakır; aç kalan yeniçeriler dönmek ister. Yavuz, dönerse doğudaki tehlikenin süreceğini bildiği için tek başına da kalsa gideceğini söyler ve ordu peşinden yürür. 23 Ağustos 1514'te Şah'ın atlılarının hücumu, zincirli arabaların ardındaki top ve tüfek ateşiyle kırılır. Yaralanan Şah çekilir, yaklaşık iki hafta sonra Yavuz Tebriz'e girer. Yavuz'u ateşle durdurmak isteyen Şah'ı yine ateş durdurmuştur."
+  },
   "drafts": {
    "1": "Ana soru: Ordusu dönmek isterken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail savaşmadan çekilir ve ardında yanmış otlaklar bırakır; aç kalan yeniçeriler dönmek ister. Yavuz, dönerse doğudaki tehlikenin süreceğini bildiği için tek başına da kalsa gideceğini söyler ve ordu peşinden yürür. 23 Ağustos 1514'te Şah'ın atlılarının hücumu, zincirli arabaların ardındaki top ve tüfek ateşiyle kırılır. Yaralanan Şah çekilir, yaklaşık iki hafta sonra Yavuz Tebriz'e girer. Yavuz'u ateşle durdurmak isteyen Şah'ı yine ateş durdurmuştur."
   }
