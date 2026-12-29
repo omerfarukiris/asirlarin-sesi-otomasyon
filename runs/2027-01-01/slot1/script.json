@@ -1,6 +1,6 @@
 {
  "title": "AİLENE NE BIRAKTIN?",
- "badge": "BÖLÜM 1/1",
+ "badge": "",
  "hook_type": "soru",
  "structure": "soru_kancasi",
  "palette": "altin_safak",
@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Hz. Ebubekir, elinde ne varsa getiriyor. Kendine hiçbir şey ayırmıyor.",
-   "image_prompt": "A dignified man in a plain cream wool cloak and white turban walks toward a simple mudbrick courtyard in 7th century Medina, carrying a large heavy sack on his shoulder and a bundle under his arm, seen from behind, face not visible, long golden dawn light, warm amber dust in the air, palm trees beyond the wall, low camera angle, warm hand-painted 2D storybook illustration",
+   "image_prompt": "A dignified man in a long plain cream wool cloak and white turban walks away from the viewer toward a simple mudbrick courtyard in 7th century Medina, carrying a large heavy sack on his shoulder and a bundle under his arm, full back view, head turned toward the courtyard, long golden dawn light, warm amber dust in the air, palm trees beyond the wall, low camera angle, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,11 +20,17 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle push-in from behind the walking man, his cloak moves softly in the morning breeze, fine golden dust drifts in the sunlight, palm leaves sway slightly, he keeps facing away from the camera, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle push-in from behind the walking man, his cloak moves softly in the morning breeze, fine golden dust drifts in the sunlight, palm leaves sway slightly, he keeps facing away from the camera, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "vurgu": [
+    "Hiçbir şey"
+   ],
+   "headline": "ELİNDE NE VARSA | GETİRDİ",
+   "accent": "gold"
   },
   {
    "narration": "Ona tek bir soru soruluyor: “Ailene ne bıraktın?” Evde bir şey kalmamış. Peki ne cevap veriyor?",
-   "image_prompt": "Close view of an open wooden door of a humble mudbrick house in 7th century Medina, the room inside is bare, an empty woven palm mat on the earthen floor, an empty clay shelf, a single beam of golden morning sun falling across the floor, quiet and peaceful mood, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Low close-up still life of a single worn palm-leaf mat lying on a bare earthen floor, beside a plain mud-brick wall with smooth empty surface, one soft beam of golden morning sunlight crossing the mat, fine dust floating in the light, wide empty space around, quiet humble peaceful mood, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.5,
@@ -35,11 +41,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s2.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Medine zor günlerden geçiyor. Peygamber Efendimiz, Müslümanlardan yardım istiyor. Herkes verebileceğini getirmeye başlıyor.",
-   "image_prompt": "Wide view of 7th century Medina at golden sunrise, a simple low mosque of mudbrick walls with palm trunk columns and a flat palm-frond roof, small distant groups of men in modest robes and turbans walking toward it with sacks, baskets and bundles, all seen from behind, faces not visible, date palm groves and dark volcanic hills on the horizon, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Golden sunrise over a low mud-brick courtyard with a flat shade of palm trunks and palm fronds, smooth clean sandy ground, woven baskets of dates, tied grain sacks and folded cloth bundles gathered neatly in the foreground, tall date palms behind, a few tiny distant robed men seen from behind walking toward the shade, soft warm light, calm generous mood, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -50,11 +61,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s3.png",
+   "vurgu": [
+    "yardım"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Çağrıyı duyanlardan biri de Hz. Ömer. O günlerde imkânı yerinde.",
-   "image_prompt": "A tall strong man in a simple brown patched cloak and white turban stands in the courtyard of his mudbrick house, seen from behind, face not visible, before him grain sacks, folded cloth, leather bags and baskets of dates along the wall, golden morning light and long shadows, medium wide shot, warm hand-painted 2D storybook illustration",
+   "image_prompt": "A tall strong man in a long plain brown wool cloak and white turban stands in the courtyard of his mudbrick house in 7th century Medina, full back view, looking toward grain sacks, folded cloth, leather bags and baskets of dates arranged along the wall, golden morning light and long shadows, medium wide shot, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -65,12 +83,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Aklında dostu Hz. Ebubekir var. Çünkü iyilikte hep o önde.",
-   "image_prompt": "Two men in modest 7th century Arabian robes and turbans walk along a narrow Medina lane between mudbrick walls at dawn, one in a cream cloak far ahead near the sunlit end of the lane, the other in a brown cloak behind him in the foreground, both seen from behind, faces not visible, golden backlight, warm hand-painted 2D storybook illustration",
-   "motion": "rise",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.5,
     0.35
@@ -80,13 +102,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "iyilikte"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "“Onu bir gün geçeceksem, bugün geçerim” diye düşünüyor.",
-   "reuse": 4,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Dark silhouette of a tall man in a long plain brown wool cloak and white turban standing upright in the arched doorway of a mudbrick house in 7th century Medina, full back view, one hand resting on the wooden door frame, looking out at a bright golden sunrise over palm trees and low flat roofs, view from inside the shadowed room, long shadow stretching across the earthen floor, thoughtful determined mood, warm hand-painted 2D storybook illustration",
+   "motion": "drift",
    "focus": [
     0.55,
     0.4
@@ -94,11 +122,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "geçerim"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Malını ikiye ayırıyor. Yarısı evde kalıyor. Öteki yarısını alıp getiriyor.",
-   "image_prompt": "Close-up of two strong hands in brown wool sleeves dividing goods on a woven mat into two equal groups, small leather pouches, silver coins, folded cloth and dates on each side with a clear gap between them, warm side light of early morning, only the hands and sleeves in frame, high angle, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Two identical closed brown leather sacks tied with cord, standing far apart on a plain woven palm mat, one on the left edge and one on the right edge, a wide empty strip of mat between them glowing in a single beam of warm early morning light, plain mud-brick wall behind, quiet still life, simple composition, high angle, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -109,11 +143,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s7.png",
+   "vurgu": [
+    "Yarısı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz ona soruyor: “Ailene ne bıraktın?” Hz. Ömer cevap veriyor: “Bir bu kadarını.”",
-   "image_prompt": "Still life of donated goods resting on a clean palm mat in a quiet earthen courtyard, full grain sacks, leather pouches, folded cloth and a basket of dates neatly arranged beside a palm trunk column, empty peaceful courtyard, soft golden sunlight through a palm-frond roof making patterns on the ground, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Close-up still life filling the whole frame: plump burlap grain sacks tied with rope, a small leather pouch and a woven basket of dates resting on a clean palm-leaf mat, plain smooth mud-brick wall directly behind, warm golden sunlight with soft palm-frond shadows falling across the wall, calm quiet mood, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -124,13 +165,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s8.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yani malının tam yarısını vermiş. Bunu kim geçebilir?",
-   "reuse": 8,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "High bird's-eye view looking straight down into a clean earthen courtyard in 7th century Medina, a large palm mat covered with neatly arranged grain sacks, leather pouches, folded cloth and baskets of dates, a tall man in a long plain brown cloak standing beside it, seen from above as a white turban and broad shoulders, a wide empty sunlit space on the other side of the mat, long golden morning shadows, warm hand-painted 2D storybook illustration",
+   "motion": "push_in",
    "focus": [
     0.4,
     0.5
@@ -138,11 +183,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [
+    "tam yarısını"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Cevap, Hz. Ebubekir'le geliyor. Onun getirdiği, malının yarısı değil. Hepsi.",
-   "image_prompt": "A slender dignified man in a cream wool cloak and white turban bends to lay down his last bundle beside sacks and pouches on a palm mat, seen from behind, face not visible, the open courtyard gate glowing with golden sunlight in front of him, long soft shadows on the earth, medium shot, warm hand-painted 2D storybook illustration",
+   "image_prompt": "A slender dignified man in a long cream wool cloak and white turban leans forward to lay down his last bundle beside sacks and pouches on a palm mat, full back view, head turned toward the open courtyard gate glowing with golden sunlight in front of him, long soft shadows on the earth, 7th century Medina, medium shot, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -153,12 +204,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "Hepsi"
+   ],
+   "headline": "YARISI DEĞİL | HEPSİ",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz aynı soruyu ona da soruyor: “Ailene ne bıraktın?”",
-   "image_prompt": "Extreme close-up of an empty leather pouch lying open and flat on a woven palm mat, its drawstring loose, a few grains of wheat beside it, a warm ray of golden light crossing the mat, deep soft shadows around, shallow depth, quiet mood, warm hand-painted 2D storybook illustration",
-   "motion": "drift",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.55
@@ -168,11 +225,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Hz. Ebubekir cevap veriyor: [pause] [softly] “Onlara Allah'ı ve Resulü'nü bıraktım.”",
-   "image_prompt": "Close-up of two open empty hands of an elderly man resting calmly at his waist, palms turned upward, cream wool sleeves, only the hands and sleeves in frame, golden morning sunlight on the palms, soft blurred earthen courtyard behind, serene and humble mood, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Still life close-up of an empty round wooden bowl and an empty folded cream wool sack resting on a simple woven palm-leaf mat, a plain sunlit mud-brick wall directly behind, a single soft beam of golden morning light falling across the empty bowl, humble serene mood, muted cream and warm ochre colors, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -181,11 +243,18 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s12.png",
+   "vurgu": [
+    "bıraktım"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Hz. Ömer o an anlıyor. “Onu hiçbir zaman geçemeyeceğim” diyor.",
-   "image_prompt": "A tall man in a brown patched cloak and white turban stands still beside a palm trunk column in deep warm shadow, seen from behind, face not visible, looking toward a sunlit courtyard where a distant man in a cream cloak stands turned away beside a mat of donated goods, golden light between them, respectful calm mood, warm hand-painted 2D storybook illustration",
+   "image_prompt": "A single small clay oil lamp glowing with a steady warm flame on a smooth flat stone, beside a simple wooden bowl filled with dates, plain rough mud-brick wall softly lit in amber behind, deep calm shadows around the edges, one quiet pool of golden light, humble reverent mood, simple uncluttered composition, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -196,11 +265,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s13.png",
+   "vurgu": [
+    "geçemeyeceğim"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Hz. Ömer, dostunun onu geçtiği günü saklamıyor. Bize kendi ağzıyla anlatıyor. Sen o gün ne getirirdin? Yorumlara yaz.",
-   "image_prompt": "Two men in modest 7th century Arabian robes, one in a brown cloak and one in a cream cloak, walk side by side along a path through date palms outside Medina, small distant figures seen from behind, faces not visible, vast golden sky with soft clouds, low mudbrick houses in the distance, wide peaceful composition, warm hand-painted 2D storybook illustration",
+   "image_prompt": "Two tiny distant silhouettes of men in long modest robes and white turbans, seen from behind, walking side by side with clear space between them on a sandy path through a grove of tall date palms, long soft shadows, smooth bare desert hills on the horizon, vast golden sunset sky with soft clouds filling most of the frame, peaceful wide composition, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -211,7 +287,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s14.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Hz. Ömer malının yarısını getirdi ve o gün Hz. Ebubekir'i (r.a.) geçeceğini düşündü. Sonra o geldi.\n\nBu olayı Hz. Ömer'in (r.a.) kendisi anlatır; Tirmizî ve Ebû Dâvûd'un hadis kitaplarında yer alır. Hadiste seferin adı geçmez; çoğu anlatıma göre yardım, Tebük Seferi hazırlığı için istenmişti.\n\n💬 Sen o gün ne getirirdin? Yorumlara yaz.\n\nSeri: Hz. Ebubekir Evinde Ne Bıraktı? — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzebubekir #hzömer #sahabe #islamtarihi #asrısaadet #medine #infak",

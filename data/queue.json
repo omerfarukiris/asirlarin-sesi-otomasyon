@@ -9882,5 +9882,120 @@
    "sure": 91.8,
    "sonuc": "ok"
   }
+ },
+ {
+  "id": "2027-01-01-1",
+  "date": "2027-01-01",
+  "slot": "1",
+  "publish_at": "2027-01-01 18:30",
+  "slot_label": "01.01 18:30",
+  "title": "Hz. Ebubekir Evinde Ne Bıraktı? 1/1",
+  "series_id": "ebubekir-butun-mali",
+  "part": 1,
+  "parts": 1,
+  "video": "runs/2027-01-01/slot1/reel.mp4",
+  "caption": "Hz. Ömer malının yarısını getirdi ve o gün Hz. Ebubekir'i (r.a.) geçeceğini düşündü. Sonra o geldi.\n\nBu olayı Hz. Ömer'in (r.a.) kendisi anlatır; Tirmizî ve Ebû Dâvûd'un hadis kitaplarında yer alır. Hadiste seferin adı geçmez; çoğu anlatıma göre yardım, Tebük Seferi hazırlığı için istenmişti.\n\n💬 Sen o gün ne getirirdin? Yorumlara yaz.\n\nSeri: Hz. Ebubekir Evinde Ne Bıraktı? — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzebubekir #hzömer #sahabe #islamtarihi #asrısaadet #medine #infak",
+  "music": {
+   "audio_id": "2173805929555185",
+   "title": "Nikriz Longa – Mike Block (Producer)",
+   "mood": "huzur",
+   "heard": "ney, bendir, kanun, kudüm, vokaliz",
+   "source": "ig_audio katalog (titiz seçim)",
+   "approved": true,
+   "n": 11,
+   "blocked": {
+    "by": "kullanıcı",
+    "reason": "yabancı katalog müziği istenmiyor"
+   },
+   "priority": true,
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "yok",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "turk_makam",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ud",
+     "kanun",
+     "ney",
+     "def"
+    ],
+    "neden": "Parça ud, kanun ve ney eşliğinde tamamen geleneksel Türk makam müziği tarzındadır."
+   },
+   "sus": [
+    [
+     63.08,
+     66.34
+    ]
+   ],
+   "embedded": true
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 55.87
+    }
+   ],
+   "amb": null,
+   "sahne": [
+    {
+     "f": "ruzgar.mp3",
+     "t": 70.89,
+     "d": 9.94,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 80.8,
+   "lufs": -14.0,
+   "problems": []
+  },
+  "plan": {
+   "date": "2027-01-01",
+   "slot": "1",
+   "series_id": "ebubekir-butun-mali",
+   "series_title": "Hz. Ebubekir Evinde Ne Bıraktı?",
+   "part": 1,
+   "parts": 1,
+   "topic": "Medine'de yardım istendiği gün Hz. Ömer malının yarısını, Hz. Ebubekir ise tamamını getirir",
+   "ana_soru": "Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi?",
+   "baglam": "Medine'de zor bir dönemdir. Peygamber Efendimiz (s.a.v.) Müslümanlardan yardım ister. Hz. Ömer'in o gün eli geniştir; iyilikte hep önde giden Hz. Ebubekir'i bu kez geçebileceğini düşünür.",
+   "beats": "1) Yardım çağrısı yapılır ve herkes evinden verebileceğini getirmeye başlar. 2) Hz. Ömer 'Ebubekir'i geçeceksem bugün geçerim' diye düşünür ve malının yarısını getirir. 3) Peygamber Efendimiz ailesine ne bıraktığını sorar; Hz. Ömer 'Bir bu kadarını' der. 4) Ardından Hz. Ebubekir gelir; elinde ne varsa hepsini getirmiştir. Aynı soru ona da sorulur; 'Onlara Allah'ı ve Resulü'nü bıraktım' der. 5) Hz. Ömer, onu hiçbir zaman geçemeyeceğini söyler; yarış iki dostun arasında saygıyla biter.",
+   "baslangic_ani": "Medine'de mescidin önü, insanlar ellerinde eşyalarla geliyor",
+   "bitis_ani": "Hz. Ömer'in, Hz. Ebubekir'i geçemeyeceğini anladığı an; hikâye tamamlanır",
+   "quote": "Onlara Allah'ı ve Resulü'nü bıraktım.",
+   "kesin_rivayet": "Olay ve konuşma Hz. Ömer'in kendi ağzından Tirmizî ve Ebû Dâvûd'da geçer; Tirmizî rivayeti hasen-sahih sayar. Hadis metninde seferin adı geçmez; Tebük Seferi hazırlığı olduğu yaygın bir kabuldür, söylenecekse 'çoğu anlatıma göre' denmeli. Getirilen malın miktarı için rakam verilmesin. Peygamber Efendimiz hiçbir şekilde çizilmez, ışık da konmaz; sahabenin yüzü görünmez.",
+   "question": "Sen o gün ne getirirdin?",
+   "category": "sahabe",
+   "era": "Asr-ı Saadet",
+   "hook_type": "soru",
+   "structure": "soru_kancasi",
+   "palette": "altin_safak",
+   "mood": "huzur"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "soru",
+   "structure": "soru_kancasi",
+   "palette": "altin_safak",
+   "mood": "huzur",
+   "title": "AİLENE NE BIRAKTIN?",
+   "summary": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'nin zor günlerinde Peygamber Efendimiz yardım ister. Hz. Ömer, dostu Hz. Ebubekir'i geçmek umuduyla malının yarısını getirir. Hz. Ebubekir ise tamamını getirir ve “Onlara Allah'ı ve Resulü'nü bıraktım” der. Hz. Ömer onu hiçbir zaman geçemeyeceğini söyler ve o günü kendi ağzıyla anlatır."
+  },
+  "video_asset": "2027-01-01-1.mp4",
+  "images_asset": "2027-01-01-1_gorseller.tar",
+  "tg_message_id": 399,
+  "oto_onay": "2026-12-30T00:54:15.073702+03:00"
  }
 ]
