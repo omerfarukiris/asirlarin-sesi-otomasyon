@@ -1,0 +1,281 @@
+{
+ "title": "YAŞLI ŞÖVALYENİN EVİ",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "alinti",
+ "structure": "az_bilinen_detay",
+ "palette": "karli_mavi",
+ "mood": "umut",
+ "donus": "Şimdi yenilen adam, sultanın huzuruna çıkıyor.",
+ "scenes": [
+  {
+   "narration": "[calm] Topların dövdüğü kaleye bir mektup geliyor. Gönderen, Kanuni. Aylardır direnen düşmanının canını bağışlamayı teklif ediyor. Neden?",
+   "image_prompt": "Rhodes, December 1522, cold rainy dawn. Close low-angle view of an Ottoman envoy seen from behind, face not visible, white turban and dark blue wool cloak, holding up a rolled sealed letter in one hand and a plain white cloth on a pole in the other. In front of him a huge medieval stone wall with a wide breach, broken stones and puddles. Icy blue and grey tones, a single warm torch glow inside the breach. No writing.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "rain",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bin beş yüz yirmi iki yılının aralık ayı. Rodos'ta yağmur dinmiyor, iki ordu da tükeniyor.",
+   "image_prompt": "Wide high view of the walled medieval harbour city of Rhodes in winter 1522, thick damaged stone walls and round towers beside a grey stormy sea. Rows of white Ottoman tents on muddy ground outside the walls, silent bronze cannons, tiny distant soldiers wrapped in cloaks around small fires. Low heavy clouds, cold blue and slate light, small amber campfires. Church towers inside the city, no minarets, no mosques.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kanuni, binlerce askerini bu surların önünde kaybetti. Yeni bir hücum, yeni ölümler demek.",
+   "image_prompt": "Young Ottoman sultan seen from behind, face not visible, tall white turban and long deep blue fur-trimmed kaftan, standing alone at the opening of his tent. Before him a muddy empty field with abandoned round shields, helmets and lances stuck in the ground, leading to distant broken walls. Cold blue winter evening, soft golden lantern light from the tent. No bodies.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kalede şövalyelerin yaşlı reisi var. Rodos, iki yüz yıldır onların evi. Reis, teslim olmak istemiyor.",
+   "image_prompt": "Old European knight commander with a long white beard, seen in side profile in soft shadow, black mantle with a simple white cross over worn steel armour, resting one gloved hand on the stone wall of a vaulted medieval hall. Beside him a wooden table with a sword and an unrolled letter without visible writing, a tall narrow window showing grey sea. Cold blue light from the window, warm candle light on the table.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama barut tükeniyor. Avrupa'dan beklenen yardım da gelmiyor.",
+   "image_prompt": "Close view inside a dark stone storeroom of a fortress, a gloved hand tilting an almost empty wooden gunpowder barrel, only a little black powder at the bottom, other empty barrels lying around. Through a small arched opening an empty grey winter sea with no ships. Cold blue shadows, faint pale daylight.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şehir halkı reisten barış istiyor. Çünkü kale zorla alınırsa, ailelerini koruyamayacaklar.",
+   "image_prompt": "Narrow cobbled street of a medieval Mediterranean town in the rain, a crowd of townspeople in simple long wool cloaks and head coverings seen from behind, faces not visible, gathered before a tall stone palace gate. A father holds a small child's hand in the foreground. Damaged roofs, cold blue rain light, warm lamp above the gate.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Evi mi, içindeki insanlar mı? Reis, görüşmeyi kabul ediyor.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Fakat görüşmeler yarıda kalıyor. Toplar yeniden ateşleniyor.",
+   "image_prompt": "Dramatic low view of large Ottoman bronze cannons firing at a massive stone bastion, orange flashes and thick smoke, the corner of the bastion collapsing in a cascade of stones and dust. Gunners in turbans and dark coats seen from behind, faces not visible. Dark blue stormy winter sky, strong contrast between cold blue air and orange fire.",
+   "motion": "handheld",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Reis, kalenin dayanamayacağını görüyor. Teslim oluyor.",
+   "image_prompt": "Close view of the wrinkled hands of an old knight in worn steel cuffs and black mantle, laying a ring of heavy old iron keys on a rough stone ledge. Behind, out of focus, a ruined bastion with thin smoke under a pale blue winter sky. Quiet solemn mood, soft cold light, a small warm reflection on the iron.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Şimdi yenilen adam, sultanın huzuruna çıkıyor.",
+   "image_prompt": "Wide symmetrical view inside a grand Ottoman imperial tent of deep blue and gold fabric with plain geometric patterns. A white-bearded old knight in a black mantle, seen from behind, walks slowly alone along a long red carpet. At the far end a young sultan with a tall white turban sits on a low throne, distant, face in soft shadow. Guards stand still at both sides, seen from behind. Golden lamps, cold blue daylight entering from the entrance.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.3
+    ],
+    [
+     0.75,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kanuni onu aşağılamıyor. Kaleyi nasıl savunduğunu övüyor. Onu teselli ediyor.",
+   "image_prompt": "Close view inside an Ottoman imperial tent, an old white-bearded knight in a black mantle seen from behind in the foreground, face not visible, head slightly bowed. Facing him a young sultan with a tall white turban and deep blue kaftan, face in soft shadow, standing respectfully with one open hand extended in a calm, consoling gesture. Blue and gold tent fabric with plain geometric patterns. Warm golden lamp light against cool blue shadows.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mektuptaki sözünü de tutuyor. Şövalyeler, silahlarını ve eşyalarını alıp gemilere biniyor.",
+   "image_prompt": "Stone harbour of Rhodes at a cold winter dusk, a line of knights in black mantles with a simple white cross, seen from behind, faces not visible, carrying swords and wooden chests up a gangplank onto a large sixteenth-century sailing carrack. Ottoman soldiers stand calmly aside with lowered spears. Pale blue sea, soft pink and gold light on the horizon, lanterns on the ship.",
+   "motion": "pan_left",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kanuni, yanındakilere şöyle diyor: [softly] “Bu yaşlı adamı evinden çıkardığım için üzülüyorum.”",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gemiler uzaklaşıyor. Kanuni kaleyi aldı… ama yendiği adamın onurunu almadı. Sence hangisi daha büyük zafer: kale mi, saygı mı? Yorumlara yaz.",
+   "image_prompt": "Wide evening view from the top of a battered stone tower in Rhodes, a young Ottoman sultan seen from behind, face not visible, tall white turban and long blue kaftan moving in the wind, looking at several small sailing ships leaving on a calm pale blue sea. Beside him a plain solid crimson Ottoman war banner without any symbol on a tall pole. Clearing winter clouds, a band of warm golden light on the horizon.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Kanuni, kendisine aylarca direnen düşmanına zafer günü nasıl davrandı?\n\nRodos, 1522 yılının aralık ayında teslim oldu. Şövalyelere silahları ve eşyalarıyla serbestçe ayrılma hakkı verildi; 1 Ocak 1523'te adadan çıktılar. Başlarında reisleri Philippe Villiers de L'Isle-Adam vardı. Kanuni'nin onunla konuşması ve onun için söylediği üzüntü sözü, Batı kaynaklarında farklı biçimlerde aktarılır ve rivayetlerde geçer.\n\n💬 Sence hangisi daha büyük zafer: kale mi, saygı mı? Yorumlara yaz.\n\nSeri: Kanuni ve Rodos Şövalyeleri — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#KanuniSultanSüleyman #Rodos #OsmanlıTarihi #Osmanlı #İslamTarihi #Tarih #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Rodos\" maddesi (fetih tarihi, reisin 1 Ocak 1523'te ayrılışı)",
+  "A History of the Knights of Malta, 14. bölüm, Wikisource (Kanuni'nin teslim teklifi mektubu, halkın barış isteği, cephane sıkıntısı, yardımın gelmemesi, görüşmenin bozulması)",
+  "A History of the Knights of Malta, 15. bölüm, Wikisource (reisin huzura kabulü, teselli ve övgü, Kanuni'nin vezirine söylediği üzüntü sözü, ayrılış)",
+  "Wikipedia, \"Siege of Rhodes (1522)\" (ateşkes, bombardımanın yeniden başlaması, teslim şartları)"
+ ],
+ "summary": "Ana soru: Kanuni, kendisine aylarca direnen düşmanına zafer günü nasıl davrandı? Aralık 1522'de binlerce askerini kaybetmiş olan Kanuni, Rodos'a bir mektupla can güvenliği karşılığında teslim teklif eder. Barutu tükenen ve yardım alamayan şövalyelerin yaşlı reisi, halkın isteğiyle görüşmeyi kabul eder; görüşme yarıda kalır, toplar yeniden ateşlenir, sonunda kale teslim olur. Kanuni reisi saygıyla karşılar, savunmasını över, teselli eder ve mektuptaki sözünü tutar; şövalyeler 1 Ocak 1523'te silahları ve eşyalarıyla adadan ayrılır. Seri, kaleyi alan Kanuni'nin yendiği adamın onurunu almadığı sözüyle kapanır. Doğrulama notu: kaftan giydirme doğrulanamadığı için, görüşmenin bozulma sebebi de kaynaklarda çeliştiği için çıkarıldı. Üzüntü sözünün rivayet olduğu seste değil, açıklamada belirtildi. Reisin adı okunuşu zor olduğu için yalnız açıklamada geçiyor.",
+ "_factcheck": {
+  "changes": [
+   "8. sahne: Görüşmenin bozulma sebebi kaynaklarda çelişiyor (halkın ek güvence istemesi / takviye gemisi gelince çıkan çatışma). Sebep seslendirmeden çıkarıldı.",
+   "11. sahne: Kaftan giydirme açılan kaynaklarda doğrulanamadı, çıkarıldı. Yerine kaynakta geçen teselli ve savunmayı övme yazıldı, image_prompt buna göre değiştirildi.",
+   "caption: Üzüntü sözünün ve huzurdaki konuşmanın rivayet olduğu notu sadeleştirildi.",
+   "sources: Açılıp kontrol edilen kaynaklar eklendi. Setton ve Crowley açılıp kontrol edilemediği için çıkarıldı.",
+   "summary: Kaftan ve bozulma sebebi çıkarıldı, doğrulama notu güncellendi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/rodos",
+   "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+   "https://en.wikisource.org/wiki/A_History_of_the_Knights_of_Malta/Chapter_14",
+   "https://en.wikisource.org/wiki/A_History_of_the_Knights_of_Malta/Chapter_15",
+   "https://www.osmanlitarihi.net/yukselme-donemi/onemli-olaylar/rodosun-fethi"
+  ]
+ },
+ "_plan_key": "kanuni-rodos-2",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

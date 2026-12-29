@@ -2132,3 +2132,18 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-29 01:08:06 canlı resim: 2 sahne, 0 kervan/gemi
 2026-12-29 01:33:45 otomatik onay: 2026-12-31-1
 2026-12-29 01:33:47 sent for approval: 2026-12-31-1
+2026-12-29 02:52:59 ig: container 18092683904557701: uploading 6 MB (720p tier 0)
+2026-12-29 02:53:36 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-29 02:54:14 ig: container 18092683988557701: uploading 4 MB (720p tier 1)
+2026-12-29 02:54:52 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-29 02:55:26 ig: container 18092684135557701: uploading 3 MB (720p tier 2)
+2026-12-29 02:55:54 ig: upload complete, Instagram is processing
+2026-12-29 02:55:54 ig prova: 2026-12-31-1 (92 sn) Instagram kabul etti
+2026-12-29 02:58:13 flow edit: Uzunluk: metin yaklaşık 178 kelimeydi, sınır 170. Hiçbir halka atılmadan yaklaşık 160 kelimeye indirildi.; Açılış: ilk cümle ('Tepedeki sultan, yaklaşan orduyu tanıyor') çelişkiyi ikinci cümleye bırakıyordu. Artık başkentini alan düşmanın geri dönüşüyle açılıyor.; Kahraman: Kılıçarslan'ın kim olduğu
+2026-12-29 03:00:03 bank: voiced 2027-01-10 slot1 (I. Kılıçarslan ve Üç Haçlı Ordusu 1/2)
+2026-12-29 03:02:08 flow edit: Kahraman geç tanıtılıyor: Kılıçarslan'ın İznik'i kaybettiği ancak 13. sahnede söyleniyordu. Bilgi 2. sahneye alındı; Konya'nın yeni merkez olması artık bunun karşılığı.; Yer adı fazlaydı (Merzifon, Ankara, Konya, Ereğli, İznik). Merzifon ve Ankara seslendirmeden çıkarıldı; Ankara haritada, Merzifon 
+2026-12-29 03:03:35 bank: voiced 2027-01-10 slot1p2 (I. Kılıçarslan ve Üç Haçlı Ordusu 2/2)
+2026-12-29 03:05:36 flow edit: Açılış: ilk cümlede yer adı yoktu, dinleyici 'bu surlar'ın neresi olduğunu üçüncü sahneye kadar bilmiyordu. Rodos ilk cümleye alındı.; Kopuk cümle: 'Yirmi yedi yaşındaki Kanuni.' önceki sahneye bağlanmıyordu. 'Bu, yirmi yedi yaşındaki Kanuni.' yapıldı. Kaldığı bilgisi ayrı cümle oldu, soru tek kelim
+2026-12-29 03:07:56 bank: voiced 2027-01-11 slot1 (Kanuni ve Rodos Şövalyeleri 1/2)
+2026-12-29 03:10:14 flow edit: Bağlantı: 1. sahnedeki "Neden?" sorusunun cevabı zayıftı. 3. sahnede sebep somutlaştırıldı: binlerce kayıp var, yeni hücum yeni ölümler demek.; Tanıtım: 1. sahnede mektubu kimin gönderdiği tek kısa cümleyle söylendi, uzun cümle bölündü.; Bütünlük: baştaki mektup sonda geri dönmüyordu. 12. sahnede "M
+2026-12-29 03:12:22 bank: voiced 2027-01-11 slot1p2 (Kanuni ve Rodos Şövalyeleri 2/2)
