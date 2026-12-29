@@ -2621,6 +2621,17 @@
     "total_interactions": 30,
     "ig_reels_avg_watch_time": 35145,
     "ig_reels_video_view_total_time": 39573782
+   },
+   "72": {
+    "views": 1348,
+    "reach": 1150,
+    "likes": 29,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 30,
+    "ig_reels_avg_watch_time": 35042,
+    "ig_reels_video_view_total_time": 39738295
    }
   },
   "17922779502495705": {
@@ -2666,6 +2677,17 @@
     "total_interactions": 23,
     "ig_reels_avg_watch_time": 29347,
     "ig_reels_video_view_total_time": 32898035
+   },
+   "72": {
+    "views": 1260,
+    "reach": 1114,
+    "likes": 23,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 29271,
+    "ig_reels_video_view_total_time": 33135311
    }
   },
   "17976167505196138": {
@@ -2788,19 +2810,55 @@
     "mood": "umut",
     "title": "BİR MERMER İÇİN",
     "summary": "Ana soru: Elli üç gün kuşattığı şehre giren genç sultan ilk iş olarak ne yaptı ve neden kendi askerini durdurdu? II. Mehmed 29 Mayıs 1453'te öğleden sonra şehre girip doğruca Ayasofya'ya gider, kapıda sarığına toprak serper. İçeride \"din için\" diyerek mermeri kıran askeri durdurur; orduya ganimet sözü verilmiştir, binalar ise sultanındır. Ardından ezan okutur. Saklanan halka aman verir; üç gün sonra ilk cuma namazı kılınır, zamanla boşalan evlere yeni aileler yerleştirilir. Çünkü şehri yıkmaya değil, başkent yapmaya gelmiştir."
+   },
+   "24": {
+    "views": 1443,
+    "reach": 1236,
+    "likes": 25,
+    "comments": 0,
+    "shares": 1,
+    "saved": 4,
+    "total_interactions": 30,
+    "ig_reels_avg_watch_time": 40886,
+    "ig_reels_video_view_total_time": 50903312
+   }
+  },
+  "17883395871566135": {
+   "title": "Yavuz ve Çaldıran Ovası 1/1",
+   "plan": {
+    "date": "2026-12-29",
+    "slot": "1",
+    "series_id": "yavuz-caldiran",
+    "series_title": "Yavuz ve Çaldıran Ovası",
+    "part": 1,
+    "parts": 1,
+    "topic": "Doğu Anadolu, 1514: erzakı biten ve 'dönelim' diye söylenen ordusuna rağmen Yavuz Sultan Selim yürümeye devam eder ve Çaldıran'da Şah İsmail'le karşılaşır.",
+    "ana_soru": "Ordusu 'dönelim' derken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu?",
+    "baglam": "1514 yazı. Şah İsmail'in etkisi Anadolu'yu karıştırıyor, doğu sınırı güvende değil. Yavuz büyük bir orduyla doğuya yürüyor ama Şah savaşa girmeden çekiliyor ve arkasında yanmış otlaklar bırakıyor.",
+    "beats": "1) Şah geri çekilirken otlakları yakıyor; erzak bitiyor, yeniçeriler söyleniyor, dönmek istiyorlar. 2) Yavuz ordunun önüne çıkıyor; rivayete göre dönmek isteyenin dönebileceğini, kendisinin devam edeceğini söylüyor (dolaylı anlatım). Dönerse doğudaki tehlike olduğu gibi kalacak. Ordu peşinden gidiyor. 3) 23 Ağustos 1514, Çaldıran: Safevi süvarisi kanatlara hücum ediyor, sol kanat zorlanıyor; zincirli arabaların arkasındaki top ve tüfek ateşi hücumu kırıyor. 4) Yaralanan Şah İsmail çekiliyor, meydan Yavuz'da kalıyor; Yavuz birkaç hafta sonra Tebriz'e giriyor.",
+    "quote": "Kesin bir söz verilmez. Yavuz'un ordusuna seslenmesi rivayete göre ve dolaylı anlatılır.",
+    "kesin_rivayet": "Kesin: savaşın tarihi (23 Ağustos 1514), yeri (Çaldıran), Osmanlı'nın top ve tüfek üstünlüğü, Şah İsmail'in yaralanıp çekilmesi, Tebriz'e giriş. Kesin olmayan: ordunun söylenmesi sırasında Yavuz'un söylediği sözlerin aslı (rivayet). Asker ve kayıp sayıları tartışmalı olduğu için kullanılmaz. Çadıra ok atılması gibi rivayetler eklenmez.",
+    "question": "Erzakı bitmiş, isyan eden bir orduyla bir sultan nasıl zafere yürür?",
+    "baslangic_ani": "Yanmış otlaklar arasında aç kalan ordu, yeniçerilerin homurtusu.",
+    "bitis_ani": "Meydan Yavuz'da kalıyor, Tebriz'in kapıları açılıyor.",
+    "category": "padisah",
+    "era": "Osmanlı",
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "karar_ani",
+    "palette": "kizil_savas",
+    "mood": "destan",
+    "title": "DÖNMEYEN SULTAN",
+    "summary": "Ana soru: Ordusu dönmek isterken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail savaşmadan çekilir ve ardında yanmış otlaklar bırakır; aç kalan yeniçeriler dönmek ister. Yavuz, dönerse doğudaki tehlikenin süreceğini bildiği için tek başına da kalsa gideceğini söyler ve ordu peşinden yürür. 23 Ağustos 1514'te Şah'ın atlılarının hücumu, zincirli arabaların ardındaki top ve tüfek ateşiyle kırılır. Yaralanan Şah çekilir, yaklaşık iki hafta sonra Yavuz Tebriz'e girer. Yavuz'u ateşle durdurmak isteyen Şah'ı yine ateş durdurmuştur."
    }
   }
  },
  "summary": [
-  {
-   "title": "Kanuni'nin Son Seferi 1/2",
-   "category": "fetih",
-   "hook": "tarih_yer",
-   "views": 187,
-   "avg_watch_s": 20.8,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "Kanuni'nin Son Seferi 2/2",
    "category": "fetih",
@@ -3030,8 +3088,8 @@
    "title": "Yıldırım Bayezid ve Niğbolu 1/2",
    "category": "fetih",
    "hook": "tarih_yer",
-   "views": 1337,
-   "avg_watch_s": 35.1,
+   "views": 1348,
+   "avg_watch_s": 35.0,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0009
   },
@@ -3039,7 +3097,7 @@
    "title": "Yıldırım Bayezid ve Niğbolu 2/2",
    "category": "fetih",
    "hook": "celiski",
-   "views": 1246,
+   "views": 1260,
    "avg_watch_s": 29.3,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0
@@ -3061,6 +3119,15 @@
    "avg_watch_s": 26.3,
    "shares_per_reach": 0.0009,
    "saves_per_reach": 0.0026
+  },
+  {
+   "title": "Fatih'in İstanbul'a Girdiği Gün 1/1",
+   "category": "fetih",
+   "hook": "duygusal_an",
+   "views": 1443,
+   "avg_watch_s": 40.9,
+   "shares_per_reach": 0.0008,
+   "saves_per_reach": 0.0032
   }
  ]
 }
