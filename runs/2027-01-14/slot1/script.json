@@ -1,0 +1,247 @@
+{
+ "title": "KİMSE KONUŞMADI",
+ "badge": "",
+ "hook_type": "soru",
+ "structure": "soru_kancasi",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "donus": "Dağdan bir ses yükseliyor.",
+ "scenes": [
+  {
+   "narration": "Kâ'b çarşıda dolaşıyor, kimse onunla konuşmuyor. Medine'nin bu sessizliği elli gün sürecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, 7th century Medina market street at harsh midday. A lone man in a plain sand-colored robe and white turban walks slowly down the center, seen from behind, face not visible, his arms at his sides. On both sides merchants in simple robes turn their backs to him, faces not visible. Low mudbrick houses, palm-frond awnings, baskets of dates, clay jars, long empty space around the man, golden ochre and pale blue light, vertical composition.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Oysa tek bir yalanla kurtulabilirdi. Neden söylemedi?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.52,
+    0.42
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hicretin dokuzuncu yılı. Ordu, kavurucu sıcakta uzak Tebük'e hazırlanıyor. Şair sahabi Kâ'b da gidecek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, wide view of a 7th century Arabian oasis town edge under a blazing white-gold sun. A long line of camels and horses is being loaded with waterskins and saddlebags, many small distant men in simple robes and turbans seen from behind, faces not visible. Date palm groves on the left, low mudbrick houses, dry rocky hills on the horizon, shimmering heat, ochre, sand and pale turquoise colors, vertical composition.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sağlığı da bineği de yerinde. Ama hazırlığı hep yarına bırakıyor. Ordu onsuz gidiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, shaded courtyard of a mudbrick house in 7th century Medina. In the foreground two healthy camels rest beside an empty wooden saddle and an unpacked leather bag. A man in a sand-colored robe and white turban stands in the open gateway, seen from behind, face not visible, looking at a faint dust trail of a caravan far away on the desert horizon. Cool shade inside, blazing golden light outside, vertical composition.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordu dönünce geride kalanlar bir bir mazeret uyduruyor. Mazeretleri kabul ediliyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, distant exterior view of the simple early mosque of 7th century Medina: a clean, low, flat-roofed mudbrick building with palm trunk columns and a palm-frond roof, dignified and well kept. A long queue of men in simple robes and turbans waits outside the entrance, small in the frame, seen from behind, faces not visible. Date palms, late afternoon golden light, long shadows on the sand, vertical composition.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kâ'b da güzel konuşmayı bilir. Ama Allah'tan gerçeği saklayamayacağını da bilir. [firm] “Hiçbir mazeretim yoktu” diyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of a man's two open empty hands resting on the knees of his plain sand-colored robe as he sits on a woven palm mat, only the hands and robe in frame. A strong beam of warm sunlight falls between palm trunk columns onto the hands, soft dust in the light, dark amber shadows around, quiet honest mood, vertical composition.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hükmü Allah verecek. O güne kadar kimse onunla konuşmayacak.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, high angle view of a narrow mudbrick alley in 7th century Medina at dusk. A single man in a sand-colored robe and white turban walks alone, small in the frame, seen from behind, face not visible, casting a very long shadow. Closed wooden doors along both sides, warm window glow far away, dusty orange and muted blue colors, deep loneliness, vertical composition.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] En sevdiği akrabası Ebu Katâde'nin bahçesine giriyor. O bile selamını almıyor. Kâ'b gözyaşlarıyla dönüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a walled date palm garden in 7th century Medina. In the foreground a man in a sand-colored robe and white turban stands near a low mudbrick wall, seen from behind, face not visible, shoulders lowered. Farther away among the palms another man in a brown robe stands turned away, seen from behind, face not visible. A narrow water channel runs between them, dappled green and gold light, vertical composition.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O yalnızlıkta, uzak bir kraldan mektup geliyor: “Bize gel, sana değer verelim.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of a man's hands holding a rolled parchment letter wrapped in shining crimson silk with a plain wax seal. Sand-colored sleeves, only the hands in frame. Behind them, softly blurred, a sunlit 7th century Medina market street with a resting camel of a traveling merchant. Rich red silk against ochre and gold tones, vertical composition.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kâ'b bunun da bir sınav olduğunu anlıyor. Mektubu tandırda yakıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a round clay tandoor oven glowing with strong orange flames in a dark mudbrick courtyard at night. A rolled parchment letter and a strip of crimson silk burn at the edge of the fire, curling and blackening. A man's hand in a sand-colored sleeve is just drawing back from the oven, only the hand in frame. Sparks rising, deep brown shadows, vertical composition.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.62
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ellinci sabah, evinin damında oturuyor. [pause] Dağdan bir ses yükseliyor. [excited] “Ey Kâ'b, müjde!”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, dawn over 7th century Medina. In the foreground a man in a sand-colored robe and white turban sits alone on the flat roof of a mudbrick house, seen from behind, face not visible. Across the low rooftops and palm trees rises a rocky hill, and on its top stands a tiny distant silhouette of a man with raised arms against the first golden sunlight. Pink, gold and pale blue sky, wide hopeful space, vertical composition.",
+   "motion": "push_in",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow push-in toward the distant hill at dawn. Light morning mist drifts between the mudbrick rooftops, palm leaves sway gently, the sunlight slowly grows brighter, the seated man's robe moves softly in the breeze. He stays seen from behind, his face never turns. No new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Affı ayetle gelmiş. Secdeye kapanıyor, elbisesini müjdeciye veriyor. Onu yalan değil, doğruluk kurtarıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a man in a sand-colored robe and white turban in prostration on a clean woven palm mat on a flat mudbrick rooftop, viewed from behind and slightly above at a respectful distance, face not visible. Bright golden sunrise light floods the roof, white doves flying over palm trees, soft pink and gold sky, peaceful and grateful mood, vertical composition.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mescitte sahabi Talha yerinden fırlıyor, koşup elini sıkıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of two men's hands clasped in a warm heartfelt handshake, one sleeve sand-colored, the other sleeve deep green, only the hands and forearms in frame. Behind them, softly blurred, the clean simple interior of an early 7th century mosque with palm trunk columns and bright morning sunbeams on woven mats. Golden joyful light, vertical composition.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Selamı alınmayan Kâ'b, kendisine koşan o adamı hiç unutmuyor. Zor gününden çıkan birine ilk sen koşar mısın? Yorumlara yaz.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir yalan onu o gün kurtarabilirdi, o elli günlük yalnızlığı seçti.\n\nKâ'b bin Mâlik (r.a.), Tebük seferine mazeretsiz katılmadığını açıkça söyledi. Aynı durumdaki iki sahabiyle birlikte hakkındaki hükmü bekledi; bu sırada Gassân kralından gelen daveti de ateşe attı. Afları Tevbe suresinin 118. ayetiyle bildirildi. Olayı kendi ağzından Buhârî ve Müslim nakleder.\n\n💬 Zor gününden çıkan birine ilk sen koşar mısın? Yorumlara yaz.\n\nSeri: Kimsenin Konuşmadığı Sahabi — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #kabbinmalik #tebük #medine #tevbe #doğruluk",
+ "sources": [
+  "Buhârî, Megâzî 79 (no. 4418) — Kâ'b bin Mâlik hadisi (mazeret itirafı, Ebu Katâde, mektup, müjde ve Talha)",
+  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/4418.json",
+  "Müslim, Tevbe — Kâ'b bin Mâlik ve iki arkadaşının tövbesi",
+  "Kur'an-ı Kerim, Tevbe suresi 9/118"
+ ],
+ "summary": "Ana soru: Kâ'b, bir yalanla kurtulabilecekken neden elli gün yalnız kalmayı göze aldı? Tebük seferinden geri kalan Kâ'b bin Mâlik, Allah'tan gerçeği saklayamayacağını bildiği için doğruyu söyler. Elli gün kimse onunla konuşmaz, Ebu Katâde bile selamını almaz. Uzak bir kralın davet mektubunu tandırda yakar. Ellinci sabah müjde gelir, affı ayetle bildirilir; secdeye kapanır ve elbisesini müjdeciye verir. Mescitte ona Talha koşar, Kâ'b bunu hiç unutmaz. Bu bölüme sığmayan: aynı durumdaki iki sahabi (açıklamada anılıyor).",
+ "_factcheck": {
+  "changes": [
+   "1. sahne: Buhârî 4418'de Kâ'b çarşıda dolaşır, kimse onunla konuşmaz; çarşıda selam verdiği geçmez. Anlatım buna göre düzeltildi.",
+   "1. sahne image_prompt: selam veren el kaldırıldı, Kâ'b çarşıda tek başına yürüyor (yüz görünmüyor).",
+   "Başlık: 'KİMSE SELAM ALMADI' yerine 'KİMSE KONUŞMADI'. Hadiste selamın alınmaması Ebu Katâde için geçer, konuşmama ise herkes için.",
+   "4. sahne: 'yarın hazırlanırım' birebir hadis sözü olmadığı için tırnaktan çıkarıldı, eyleme çevrildi.",
+   "sources: kontrol edilen hadis metninin bağlantısı eklendi."
+  ],
+  "sources": [
+   "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/4418.json"
+  ]
+ },
+ "_plan_key": "kab-bin-malik-elli-gun-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

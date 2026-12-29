@@ -1,0 +1,312 @@
+{
+ "title": "TAHTI BIRAKAN SULTAN",
+ "badge": "BÖLÜM 1/2",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "destan",
+ "donus": "Murad kılıcını yeniden kuşanıyor.",
+ "scenes": [
+  {
+   "narration": "[calm] Bir sultan tahtını on iki yaşındaki oğluna bırakıyor. Kimse onu zorlamıyor. Ama aylar sonra yeniden ordunun başında. Neden?",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, 15th century Ottoman throne hall in Edirne at sunrise. A tall sultan in a dark red kaftan and large white turban, seen from behind, walks away from a low cushioned wooden throne. On the throne sits a small twelve-year-old boy in a golden kaftan and white turban, small in the distance, face in soft shadow. Long golden light beams from arched windows, amber and deep brown colors, carpets on the floor, low camera angle, vertical composition, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yıl bin dört yüz kırk dört. Sultan İkinci Murad'ın ömrü savaşta geçmiş. Oğlu Alâeddin'i de kaybetmiş. Yorgun.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a 15th century Ottoman palace room in Edirne at golden dawn. A weary sultan in a dark red kaftan and large white turban sits by an arched window, seen from behind, face not visible, looking at a misty river plain with simple stone domes. Beside him a low wooden table with a rolled parchment tied with a red cord and a wax seal, a sheathed curved sword leaning on the wall, a burning candle. Soft golden and amber light, vertical composition, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.6
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonunda Macar kralıyla on yıllık barış yapılıyor. Sınırlar güvende görünüyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.65,
+    0.68
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.6
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Murad da tahtı oğlu Mehmed'e, geleceğin Fatih'ine bırakıyor. Kendisi Anadolu'ya çekiliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, wide view of a green Anatolian valley at golden sunrise, 15th century. A sultan in a plain brown travelling cloak and white turban rides a calm horse along a dirt road, seen from behind, face not visible, followed by only a few riders. Cypress trees, distant blue mountains, a small stone village, warm golden sky, peaceful mood, vertical composition, no flags, no text.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karşı taraf Osmanlı tahtında bir çocuk görüyor: bir fırsat.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, a 15th century Hungarian royal hall with gothic stone arches at dusk. A young king in a blue cloak with fur collar and a simple gold crown, seen from behind, leans over a large table covered by an unlabelled painted map with rivers and mountains. Next to him an older adviser in a long dark red robe points at the map, face in shadow. An unrolled parchment with a wax seal lies at the table edge, candles, amber light and dark blue shadows, vertical composition, no text, no letters.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Genç krala, Müslümanlara verilen sözün onu bağlamadığı söyleniyor. Kral barışı bozuyor.",
+   "reuse": 5,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.6,
+    0.68
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Haçlı ordusu Tuna'yı geçiyor. Haber gelince Osmanlı başkentini korku sarıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, high wide view of a very broad river at dawn, 15th century. Many flat wooden boats and rafts carry armored European knights, horses and covered wagons across the water, all seen from afar and from behind. A few plain white banners with a simple red cross. Columns of soldiers already climbing the near bank, golden mist over the river, orange sky, vertical composition, no text.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çocuk padişahın vezirleri tek çare görüyor: Murad'ı geri çağırmak.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, night courtyard of a 15th century Ottoman palace in Edirne. A messenger in a short brown kaftan and small turban, seen from behind, mounts a restless dark horse while an elderly vizier in a long green robe and large white turban hands him a rolled sealed letter, face turned away. Torches on stone walls, an open wooden gate leading to a dark road, amber torchlight and deep blue shadows, vertical composition, no text.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Dinlenmek mi, devleti kurtarmak mı? [pause] Murad kılıcını yeniden kuşanıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, dramatic close-up of a man's strong hands fastening a leather belt with a sheathed curved Ottoman sword over a dark red kaftan, only torso and hands visible, head out of frame. The gilded sword hilt catches a beam of golden morning light, dark wooden room behind, floating dust, deep amber and brown colors, vertical composition, no text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ordusu Anadolu'da, düşman ise karşı yakada. Haçlı gemileri Çanakkale Boğazı'nı kapatmış.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, view from a rocky hill over a long narrow sea strait at golden hour, 15th century. A line of large wooden war galleys with oars and plain cream sails blocks the water from shore to shore. In the foreground two Ottoman scouts in turbans and brown cloaks crouch behind rocks, seen from behind, faces not visible. Teal water with golden reflections, hazy hills on the far shore, vertical composition, no text.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Murad bu yüzden İstanbul Boğazı'na yöneliyor. Düşman gemilerine karşı kıyıya toplar diziliyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, the wooded shore of the Bosphorus strait at sunrise in 1444. Ottoman soldiers in white caps and red and brown kaftans, seen from behind, push heavy 15th century bronze cannons on wooden beds into position at the water's edge. Behind them a small medieval stone fortress with one square keep and low walls. Green hills on the opposite shore without any castle, golden light on the water, vertical composition, no mosques, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ceneviz gemileri, askerleri bölük bölük karşıya taşıyor.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, 15th century wooden merchant ships with plain cream sails crossing the narrow Bosphorus at golden dawn, decks crowded with Ottoman soldiers in white caps and turbans, seen from behind. One plain solid red banner on the leading ship. On the near shore more soldiers and horses wait in line, wooded green hills on the far shore, glittering golden water, light mist, wide epic view, vertical composition, no castle on the far shore, no text.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle forward camera drift over the water. The ships glide slowly toward the far shore, sails and the plain red banner move softly in the wind, light mist drifts, golden reflections shimmer on small waves. Soldiers stay seen from behind, no faces turn, no new people appear. No text, no dialogue, no music."
+  },
+  {
+   "narration": "Haçlı ordusu Karadeniz kıyısına, Varna'ya iniyor. Murad oraya yürüyor.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "harita",
+    "baslik": "HAÇLI ORDUSUNUN YOLU",
+    "alt": "1444",
+    "noktalar": [
+     {
+      "ad": "Orşova",
+      "yil": "",
+      "lon": 22.4,
+      "lat": 44.72
+     },
+     {
+      "ad": "Vidin",
+      "yil": "",
+      "lon": 22.87,
+      "lat": 43.99
+     },
+     {
+      "ad": "Niğbolu",
+      "yil": "",
+      "lon": 24.89,
+      "lat": 43.7
+     },
+     {
+      "ad": "Varna",
+      "yil": "1444",
+      "lon": 27.91,
+      "lat": 43.21
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Sözünden dönenler, karşılarında bir çocuk bekliyordu. [pause] Babası geliyor. Sen Murad'ın yerinde olsan geri döner miydin? Yorumlara yaz. Peki iki ordu karşılaşınca ne olacak? Devamı profilde.",
+   "image_prompt": "Hand-painted warm 2D storybook illustration, epic low angle view at golden sunrise. A sultan in a dark red kaftan, chain mail and large white turban sits on a powerful dark horse on a hilltop, seen from behind, face not visible, a sheathed curved sword at his side. Below him a long column of Ottoman cavalry and infantry marches across a wide plain toward a distant hazy sea, a few plain solid red banners. Glowing orange and gold sky, long shadows, dust in the air, vertical composition, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Tahtını kendi isteğiyle on iki yaşındaki oğluna bırakan bir sultan, neden aylar sonra yeniden ordunun başına geçti?\n\n1444'te Macar Krallığı ile on yıllık barış yapan II. Murad, tahtı geleceğin Fatih'i olan oğlu Mehmed'e bıraktı. Barış bozulup Haçlı ordusu Tuna'yı geçince geri çağrıldı. Çanakkale Boğazı kapalı olduğu için ordusunu Ceneviz gemileriyle İstanbul Boğazı'ndan Rumeli'ye geçirdi. Genç krala söylenen söz ve Boğaz kıyısına dizilen toplar rivayetlerde geçer.\n\n💬 Sen Murad'ın yerinde olsan geri döner miydin? Yorumlara yaz.\n\nSeri: II. Murad ve Varna — Bölüm 1/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#ikincimurad #varna #osmanlı #fatihsultanmehmed #osmanlıtarihi #islamtarihi #tarih",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, 'Murad II' maddesi",
+  "TDV İslâm Ansiklopedisi, 'Varna Muharebesi' maddesi",
+  "KÜRE Ansiklopedi, 'Varna Muharebesi' maddesi",
+  "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar I",
+  "Gazavât-ı Sultân Murâd b. Mehemmed Hân (haz. H. İnalcık – M. Oğuz)"
+ ],
+ "summary": "Ana soru: Tahtı kendi isteğiyle bırakan bir sultan, neden aylar sonra yeniden ordunun başına geçti? Savaştan yorulmuş ve oğlu Alâeddin'i kaybetmiş II. Murad, Macar kralıyla barış yapılınca tahtı oğlu Mehmed'e bırakıp Anadolu'ya çekilir. Tahtta bir çocuk görülmesi fırsat sayılır; genç kral, verilen sözün onu bağlamadığı söylenince barışı bozar ve Haçlı ordusu Tuna'yı geçer. Vezirler Murad'ı geri çağırır. Çanakkale kapalı olduğu için Murad, kıyıya toplar dizdirip ordusunu Ceneviz gemileriyle İstanbul Boğazı'ndan geçirir ve Varna'ya yürür. Açık soru: İki ordu karşılaşınca ne olacak? Kontrol notu: Alâeddin 1443'te, tahttan çekilmeden önce öldü; haritadaki yol Orşova–Vidin–Niğbolu–Varna olarak düzeltildi.",
+ "_factcheck": {
+  "changes": [
+   "Harita: 'Segedin' başlangıç noktası çıkarıldı, ordunun oradan yola çıktığı doğrulanamadı. Yerine kaynaklarda geçen Orşova (Tuna geçişi) ve Vidin eklendi; yol artık Orşova–Vidin–Niğbolu–Varna.",
+   "Caption: genç krala söylenen sözün ve Boğaz kıyısındaki topların rivayetlerde geçtiği notu eklendi.",
+   "Caption: Ceneviz gemileri bilgisi eklendi.",
+   "Summary: doğrulayıcı notu kontrol sonucuna göre güncellendi.",
+   "Sources: kontrolde kullanılan KÜRE Ansiklopedisi maddesi eklendi.",
+   "Anlatım değiştirilmedi. Alâeddin'in 1443'teki ölümü, on yıllık barış, Mehmed'in on iki yaşı, Gelibolu'nun Haçlı donanmasınca tutulması ve Ceneviz gemileriyle geçiş kaynaklarla uyumlu.",
+   "Not: TDV maddeleri doğrudan açılamadı (403), arama sonucundaki alıntılardan kontrol edildi. Topçu desteği yalnızca bir arama özetinde geçti; krala söylenen sözün metni bu kontrolde ayrıca bulunamadı, Cesarini'nin barışı geçersiz kıldığı doğrulandı."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/varna-muharebesi",
+   "https://kureansiklopedi.com/tr/detay/varna-muharebesi-2",
+   "https://en.wikipedia.org/wiki/Crusade_of_Varna",
+   "https://en.wikipedia.org/wiki/Peace_of_Szeged",
+   "https://en.wikipedia.org/wiki/Murad_II",
+   "https://acikders.ankara.edu.tr/mod/resource/view.php?id=131135"
+  ]
+ },
+ "_plan_key": "ikinci-murad-varna-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

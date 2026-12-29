@@ -1,0 +1,271 @@
+{
+ "title": "SIRTTAKİ UN ÇUVALI",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "teal_gece",
+ "mood": "huzun",
+ "headline": "",
+ "accent": "",
+ "vurgu": [],
+ "donus": "Kıyamet günü benim yükümü de sen mi taşıyacaksın?",
+ "scenes": [
+  {
+   "narration": "[calm] Bir halife, karanlıkta sırtında un çuvalı taşır. Yardımcısı yanındadır, ama çuvalı ona vermez. Neden?",
+   "image_prompt": "Night in the 7th century Arabian desert, a tall broad-shouldered man in a simple patched wool cloak and plain turban strides away from the camera, bent under a heavy flour sack on his back, seen from behind, face not visible. White flour dust drifts from the sack. A second man in a plain robe walks a few steps behind him, also seen from behind, face not visible. Deep teal night sky with stars, a tiny warm orange fire glowing far on the horizon, low camera angle, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push forward behind the walking man carrying the sack, seen from behind the whole time. His cloak moves softly in the night wind, fine flour dust drifts in the air, the distant fire flickers on the horizon, stars shimmer faintly. Calm, natural motion."
+  },
+  {
+   "narration": "Bu, Hz. Ömer'dir. Orduları uzaklarda ilerlerken, geceleri Medine'yi kendisi dolaşır.",
+   "image_prompt": "High wide view over 7th century Medina at night, low flat-roofed mudbrick houses, palm groves and narrow empty lanes under a deep teal starry sky, a few small warm oil lamps in windows. In one lane a small lone figure in a plain cloak and turban walks away from the viewer, seen from behind, face not visible, casting a long soft shadow. Quiet, protective mood, warm hand-painted 2D storybook style",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O gece yardımcısı Eslem'le şehrin dışındadır. Uzakta bir ateş görürler.",
+   "image_prompt": "Two men in plain wool cloaks and turbans stand on a dark rocky rise outside Medina, seen from behind, faces not visible, looking across a wide cold desert plain. Far away one small orange campfire glows in the darkness. Dark volcanic stones in the foreground, thin cold mist in the hollow, huge deep teal sky with stars, very wide shot, warm hand-painted 2D storybook style",
+   "motion": "drift",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ateşin başında bir anne ve ağlayan çocuklar vardır. Hz. Ömer selam verip yaklaşır.",
+   "image_prompt": "A humble desert campfire at night with a dark clay cooking pot set on three stones. A mother fully covered in a long loose dark robe and wide veil sits by the fire, seen from behind, face not visible. Three small children in simple worn long tunics huddle close to her under a rough blanket, heads bowed, faces hidden. A simple patched cloth shelter stands behind them, orange firelight against deep teal darkness, medium wide shot, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.65
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Neden ağladıklarını sorar. [sad] “Açlıktan” der anne. Tencerede yalnızca su kaynar.",
+   "image_prompt": "Close-up from above of a dark round clay pot over a small wood fire at night, filled only with clear boiling water, bubbles and white steam rising, firelight reflected on the water surface. An empty wooden bowl and a wooden spoon lie on the sand beside the stones. Orange glow against deep teal shadows, warm hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.75
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çocuklar yemek pişiyor sansın, uyusun diye.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_left",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kadın karşısındakini tanımaz, halifeden yakınır: “Başımıza geçti, sonra bizi unuttu.”",
+   "image_prompt": "Over-the-shoulder view from behind a tall man in a plain patched cloak and turban standing still at the edge of the firelight, his head slightly bowed, seen from behind, face not visible, his back large and dark in the foreground. Beyond him, small in the distance, a glowing campfire with a steaming clay pot and a fully covered woman in a long dark robe turned away, face not visible. Deep teal night, heavy silent mood, warm hand-painted 2D storybook style",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer kendini tanıtmaz. Koşarak Medine'deki depoya döner. Bir çuval un, biraz yağ alır.",
+   "image_prompt": "Inside a 7th century mudbrick storehouse at night, rows of full flour sacks, clay jars and palm-fiber baskets stacked against the wall, one small oil lamp glowing on a ledge. Close view of two strong hands of a man in a plain wool sleeve gripping and pulling out a heavy flour sack, only hands and forearms in frame, flour dust floating in the golden lamplight, teal moonlight through the open wooden door, warm hand-painted 2D storybook style",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle",
+    "dust"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Çuvalı sırtlar. Eslem atılır: “Ben taşıyayım.”",
+   "image_prompt": "Night outside a mudbrick storehouse in 7th century Medina, two men in plain cloaks and turbans, both seen from behind, faces not visible. The taller man bends forward with a heavy flour sack already resting on his back, one hand firmly holding its tied neck. The other man reaches out with open hands toward the sack to take it. Warm lamplight spilling from the doorway, deep teal night around them, medium shot, warm hand-painted 2D storybook style",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] [firm] “Kıyamet günü benim yükümü de sen mi taşıyacaksın?”",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ateşe kadar kendisi götürür. Yemeği kendi eliyle karıştırır, eğilip ateşi üfler.",
+   "image_prompt": "Close view of a man's strong hand stirring a thick pale porridge with a long wooden spoon in a steaming clay pot over a wood fire at night, the sleeve of a plain patched wool cloak dusted with flour, only the hand and forearm in frame. Thick smoke and sparks rising from the glowing wood, an open flour sack and a small jar of cooking fat beside the stones, bright orange glow against deep teal darkness, warm hand-painted 2D storybook style",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.75
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yemeği soğutur, çocukları doyurur. Kadın hâlâ habersizdir: “Bu işe sen, halifeden daha layıksın.”",
+   "image_prompt": "Close-up of a wide wooden bowl full of warm steaming porridge on the sand beside a campfire at night, three pairs of small children's hands reaching into the bowl with wooden spoons, only hands and simple sleeves in frame. Soft golden firelight, gentle steam, deep teal night in the background, tender hopeful mood, warm hand-painted 2D storybook style",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer gitmez, karanlıkta bekler. Eslem sebebini sorar. Ağladıklarını görmüştür, güldüklerini görmeden gitmez.",
+   "image_prompt": "A tall man in a plain patched cloak and turban sits quietly on a dark rock in the shadows, seen from behind, face not visible, traces of flour on his shoulders. He watches from a distance a small glowing campfire where tiny silhouettes of children play beside a cloth shelter. Vast deep teal starry sky, wide peaceful shot, warm hand-painted 2D storybook style",
+   "motion": "pull_out",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonunda çocuklar güler, uyur. “Bizi unuttu” denilen halife, o unu kendi sırtında taşımıştır. Kimse görmese de sırtlanacağın yük hangisi? Yorumlara yaz.",
+   "image_prompt": "Three small children sleeping peacefully side by side under a rough wool blanket beside a low glowing campfire, seen from behind, only their hair and the blanket visible. An empty wooden bowl and a clay pot rest near the embers, a half-empty flour sack stands beside them. The first pale golden light touches the horizon under a deep teal sky, calm tender mood, warm hand-painted 2D storybook style",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir halife, un çuvalını neden yardımcısına taşıtmadı?\n\nHz. Ömer (r.a.) bir gece Medine'nin dışında, aç çocuklarını yalnız su kaynayan bir tencereyle avutan bir anneye rastladı. Erzak deposundan aldığı un çuvalını kendi sırtında taşıdı, yemeği kendi eliyle pişirdi ve çocuklar gülüp uyuyana kadar oradan ayrılmadı. Bu olay, yardımcısı Eslem'in anlatımıyla gelen rivayetlerde geçer.\n\n💬 Kimse görmese de sırtlanacağın yük hangisi? Yorumlara yaz.\n\nSeri: Hz. Ömer ve Boş Tencere — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#hzömer #islamtarihi #sahabe #adalet #medine #asırlarınsesi",
+ "sources": [
+  "Ahmed b. Hanbel, Fedâilü's-sahâbe, no. 382 (Eslem'in anlatımı; olay ve alıntılar; numara ve isnad hükmü çevrimiçi teyit edilemedi)",
+  "Taberî, Târîhu'r-rusül ve'l-mülûk, Hz. Ömer'in halifeliği bölümü (sayfa doğrudan açılamadı)",
+  "https://shamela.ws/book/9783/2097 (olayın Arapça metni; yalnız arama özeti görüldü)"
+ ],
+ "summary": "Ana soru: Koca bir devletin halifesi, un çuvalını neden yardımcısına taşıtmadı? Hz. Ömer, Medine dışında aç çocuklarını su kaynayan tencereyle avutan bir anneye rastlar ve kendini tanıtmadan un çuvalını sırtında getirir. Kıyamet günü kendi yükünü kendisi taşıyacağı için çuvalı Eslem'e bırakmaz. Yemeği kendi eliyle pişirir, çocuklar gülüp uyuyana kadar karanlıkta bekler.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 11: 'Unu kendi eliyle katar' yerine 'Yemeği kendi eliyle karıştırır' yazıldı; rivayetin bilinen metninde unu serpen kadın, karıştıran Hz. Ömer'dir.",
+   "Sahne 11: image_prompt yeni anlatıma uyduruldu (un döken el yerine tencereyi karıştıran el).",
+   "sources: 'doğrulayıcı teyit etmeli' notu kaldırıldı; hadis numarasının ve Taberî metninin doğrudan açılamadığı belirtildi."
+  ],
+  "sources": [
+   "https://shamela.ws/book/9783/2097",
+   "https://shamela.ws/book/9783/2098",
+   "https://learn-islam.org/class-2-abu-bakr-umar-radhiallahu-anhuma"
+  ]
+ },
+ "_plan_key": "omer-kaynayan-tencere-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

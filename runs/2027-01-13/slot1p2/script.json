@@ -1,0 +1,253 @@
+{
+ "title": "KIPIRDAMAYAN SULTAN",
+ "badge": "BÖLÜM 2/2",
+ "hook_type": "tarih_yer",
+ "structure": "karar_ani",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "donus": "Kralın atı yere kapaklanıyor.",
+ "scenes": [
+  {
+   "narration": "[tense] Varna'da Osmanlı ordusunun iki kanadı dağılıyor. Sultan Murad ise yerinden kıpırdamıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. An Ottoman sultan of 1444 sits perfectly still on a dark horse in the center of a battlefield, seen from behind, face not visible, large white turban and deep crimson kaftan over mail. On the far left and far right, small distant riders scatter in clouds of dust. Plain deep red banner without any symbol on a tall pole beside the sultan. Crimson and amber sky, low autumn sun, smoke, low camera angle.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama günün sonunda savaşı o kazanacak. Nasıl?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] O gün, Karadeniz kıyısında iki ordu karşı karşıya. Yıl, bin dört yüz kırk dört.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, high aerial view. A wide coastal plain in November between a dark grey sea and a long lake, wooded hills on one side. A medieval European army with steel armor and supply wagons stands with its back to the sea; a large Ottoman army in red and white faces it across the empty field. Tiny figures, faces not visible. Red dawn light, long shadows, thin mist over the water.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haçlıların başında yirmi yaşındaki Macar kralı var. Sultana barış sözü vermişti. Sözün onu bağlamadığı söylenince, barışı bozdu.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A young slender European king of 1444 on a white horse, seen from behind at three quarters, face not visible, polished steel plate armor, simple gold crown over his helmet, long crimson cloak. To his right an older armored commander on a brown horse, seen from behind, gauntlet resting on his sword hilt. A banner with plain red and white horizontal stripes. Grey sea behind the camp, crimson morning light.",
+   "motion": "rise",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yanında usta komutan Hunyadi ve ağır zırhlı süvarileri var.",
+   "reuse": 4,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karşılarında, yeniçerilerin ortasında Sultan Murad. Barış yapılınca tahtı oğluna bırakmıştı. Tehlike büyüyünce geri çağrıldı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. Rows of Ottoman janissaries of 1444 in tall white felt caps and red coats, seen from behind, faces not visible, holding bows and long spears behind a low line of wooden stakes and large shields. In the middle of them, higher on horseback, a sultan with a large white turban and crimson kaftan, seen from behind. Plain deep red banner without symbols. Warm amber light, distant enemy line on the horizon.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Hunyadi, süvarileriyle hücuma kalkıyor. Osmanlı kanatları sarsılıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, low ground-level camera. A line of heavy armored European knights of the 1440s charging on armored horses, lances lowered, closed helmets hiding their faces, hooves throwing up earth and dust. Deep crimson and orange sky, dark silhouettes, strong sense of speed, dry autumn grass in the foreground.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Anadolu askerinin komutanı Karaca Bey şehit düşüyor. Başsız kalan birlikleri çözülüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, quiet close view. A curved Ottoman sword and a round engraved shield lying on trampled dry grass, a riderless brown horse with a red saddle cloth standing beside them with lowered head. Far behind, tiny riders retreat into red dust. No people nearby, no blood. Somber crimson dusk light, drifting smoke.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Artık sultanın iki yanı açık. Çekilmek mi, durmak mı? Murad yerinden ayrılmıyor. O durunca, yeniçeriler de duruyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, close-up. The hand of an Ottoman sultan in a crimson embroidered sleeve holding the leather reins of a dark horse firmly and calmly, face out of frame. Behind the hand, softly blurred, a steady row of janissaries in tall white felt caps, seen from behind. Smoke and warm red light, detailed leather and metal texture.",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Genç kral zaferi bir adım ötede görüyor. Hunyadi'nin dönmesini beklemiyor. Şövalyeleriyle doğrudan sultanın üstüne at sürüyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, view from behind the charge. A young king in shining steel armor, gold crown over his helmet and a flying crimson cloak, gallops on a white horse ahead of a small group of knights, all seen from behind, faces not visible. Far ahead waits a dense line of soldiers in tall white felt caps around a plain deep red banner. Dust, blazing crimson sky, dramatic perspective.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yeniçeriler safları kapatıyor. [pause] Kralın atı yere kapaklanıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical. A tight wall of Ottoman janissaries of 1444 in tall white felt caps and red coats closing shoulder to shoulder, seen from behind, faces not visible, long spears pointing forward. Beyond the spears a white armored horse stumbles in thick dust, its rider only a dark silhouette. Crimson backlight, smoke, tense composition, no blood.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kral da yerde, bir daha kalkamıyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, quiet close-up at ground level. A simple gold crown lying alone on dusty trampled grass, the edge of a torn crimson cloak beside it. No people, no blood. Behind it, blurred, dust settling in low red sunlight. Melancholic mood, fine painted detail on the gold.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kralın öldüğü duyulunca Haçlı ordusu dağılıyor, Hunyadi çekiliyor. Osmanlı, Balkanlar'a daha sağlam yerleşiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, wide view from a hill. Small scattered groups of armored European riders and foot soldiers leave the field toward dark forested hills, seen from behind, faces not visible. Abandoned wooden wagons and a fallen plain red and white striped banner in the foreground. The grey sea on one side, heavy clouds opening with golden light.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sözünde durmayan kral kaybediyor. Yerinde duran sultan kazanıyor. Herkes dağılırken sen yerinde durabilir miydin? Yorumlara yaz.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical, wide calm composition. After the battle, an Ottoman sultan on a dark horse stands alone on the same spot of the plain, distant silhouette seen from behind, large white turban and crimson kaftan, a plain deep red banner planted beside him. Quiet empty field, the sea shining in the distance, golden and crimson sunset, dust settling.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Ordusunun iki kanadı dağılırken bir sultan neden yerinden ayrılmadı?\n\n10 Kasım 1444'te II. Murad, Varna'da Macaristan ve Polonya Kralı Ladislas ile Hunyadi'nin yönettiği Haçlı ordusunu yendi. Anadolu Beylerbeyi Karaca Bey savaşta şehit düştü. Barışı bozan genç kral, yeniçerilerin tuttuğu merkeze hücum ederken atı düştü ve öldü. Kralın son anları kaynaklarda farklı rivayetlerle geçer.\n\n💬 Herkes dağılırken sen yerinde durabilir miydin? Yorumlara yaz.\n\nSeri: II. Murad ve Varna — Bölüm 2/2\n\nYapay zekâ ile görselleştirilmiştir.\n\n#asırlarınsesi #ikincimurad #varna #osmanlı #osmanlıtarihi #islamtarihi #tarih",
+ "sources": [
+  "Küre Ansiklopedi, \"Varna Muharebesi\" (Feridun Emecen'in maddesine dayanıyor): https://kureansiklopedi.com/tr/detay/varna-muharebesi-2",
+  "TDV İslâm Ansiklopedisi, \"Varna Muharebesi\" (sayfa açılamadı, arama özetinden görüldü): https://islamansiklopedisi.org.tr/varna-muharebesi",
+  "Wikipedia, \"Battle of Varna\" (kralın Hunyadi'yi beklemeden hücumu): https://en.wikipedia.org/wiki/Battle_of_Varna",
+  "Wikipedia, \"Peace of Szeged\" (barış yemini ve bozulması; arama özetinden görüldü): https://en.wikipedia.org/wiki/Peace_of_Szeged"
+ ],
+ "summary": "Ana soru: Kanatları dağılan Osmanlı ordusu Varna'yı nasıl kazandı? Barış sözünü bozan yirmi yaşındaki Macar kralı ile komutanı Hunyadi, Varna'da II. Murad'ın karşısına çıkar. Hunyadi'nin süvarileri kanatları sarsar, Karaca Bey şehit düşer; Murad merkezde yerinden ayrılmaz, yeniçeriler de onunla durur. Hunyadi'yi beklemeden sultana hücum eden kral, atı yere kapaklanınca düşüp ölür, Haçlı ordusu dağılır ve Osmanlı Balkanlar'a daha sağlam yerleşir. Kapanış: sözünde durmayan kral kaybeder, yerinde duran sultan kazanır. Kontrol notu: antlaşma metninin mızrak ucunda taşınması teyit edilemediği için kullanılmadı; atın düşme sebebi (hendek ya da yara) kaynaklarda çeliştiği için söylenmedi.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 11: 'Kralın atı vuruluyor' → 'Kralın atı yere kapaklanıyor'. Kaynaklar çelişiyor (Emecen'in maddesinde at hendeğe düşüyor, başka anlatımda yaralanıyor); ortak nokta atın düşmesi.",
+   "'donus' alanı yeni cümleyle aynı yapıldı.",
+   "Sahne 12: tekrar olmasın diye 'Kral düşüyor' → 'Kral da yerde'.",
+   "Sahne 6: 'Savaştan yorulmuş' gerekçesi doğrulanamadı, 'Barış yapılınca' ile değiştirildi.",
+   "Açıklama: atın vurulduğu notu çıkarıldı, kralın son anlarının kaynaklarda farklı anlatıldığı yazıldı.",
+   "Kaynaklar ve özet, yapılan kontrole göre güncellendi."
+  ],
+  "sources": [
+   "https://kureansiklopedi.com/tr/detay/varna-muharebesi-2",
+   "https://islamansiklopedisi.org.tr/varna-muharebesi (sayfa 403 verdi; yalnız arama özetinden görüldü)",
+   "https://en.wikipedia.org/wiki/Battle_of_Varna",
+   "https://en.wikipedia.org/wiki/Peace_of_Szeged (yalnız arama özetinden görüldü)"
+  ]
+ },
+ "_plan_key": "ikinci-murad-varna-2",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

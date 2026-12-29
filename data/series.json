@@ -637,5 +637,43 @@
   "drafts": {
    "1": "Ana soru: Mekke fethedildiği gün Kâbe'nin anahtarı kime verildi ve neden? Osman bin Talha, hicretten önce Kâbe'ye girmek isteyen Peygamber Efendimiz'e kapıda sert davranır; Peygamber Efendimiz bir gün anahtarın kendi elinde olacağını ve onu dilediği yere koyacağını söyler. Osman sonra Müslüman olur ve hicret eder. 630'da Mekke fethedilir, Kâbe putlardan temizlenir. Hacılara su dağıtan yakınları bu görevi de istediği hâlde anahtar, “bugün iyilik ve vefa günüdür” sözüyle Osman'a geri verilir; görev bugün de aynı ailededir."
   }
+ },
+ "omer-kaynayan-tencere": {
+  "id": "omer-kaynayan-tencere",
+  "title": "Hz. Ömer ve Boş Tencere",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Koca bir devletin halifesi, un çuvalını neden yardımcısına taşıtmadı? Hz. Ömer, Medine dışında aç çocuklarını su kaynayan tencereyle avutan bir anneye rastlar ve kendini tanıtmadan un çuvalını sırtında getirir. Kıyamet günü kendi yükünü kendisi taşıyacağı için çuvalı Eslem'e bırakmaz. Yemeği kendi eliyle pişirir, çocuklar gülüp uyuyana kadar karanlıkta bekler."
+  }
+ },
+ "ikinci-murad-varna": {
+  "id": "ikinci-murad-varna",
+  "title": "II. Murad ve Varna",
+  "parts": 2,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Tahtı kendi isteğiyle bırakan bir sultan, neden aylar sonra yeniden ordunun başına geçti? Savaştan yorulmuş ve oğlu Alâeddin'i kaybetmiş II. Murad, Macar kralıyla barış yapılınca tahtı oğlu Mehmed'e bırakıp Anadolu'ya çekilir. Tahtta bir çocuk görülmesi fırsat sayılır; genç kral, verilen sözün onu bağlamadığı söylenince barışı bozar ve Haçlı ordusu Tuna'yı geçer. Vezirler Murad'ı geri çağırır. Çanakkale kapalı olduğu için Murad, kıyıya toplar dizdirip ordusunu Ceneviz gemileriyle İstanbul Boğazı'ndan geçirir ve Varna'ya yürür. Açık soru: İki ordu karşılaşınca ne olacak? Kontrol notu: Alâeddin 1443'te, tahttan çekilmeden önce öldü; haritadaki yol Orşova–Vidin–Niğbolu–Varna olarak düzeltildi.",
+   "2": "Ana soru: Kanatları dağılan Osmanlı ordusu Varna'yı nasıl kazandı? Barış sözünü bozan yirmi yaşındaki Macar kralı ile komutanı Hunyadi, Varna'da II. Murad'ın karşısına çıkar. Hunyadi'nin süvarileri kanatları sarsar, Karaca Bey şehit düşer; Murad merkezde yerinden ayrılmaz, yeniçeriler de onunla durur. Hunyadi'yi beklemeden sultana hücum eden kral, atı yere kapaklanınca düşüp ölür, Haçlı ordusu dağılır ve Osmanlı Balkanlar'a daha sağlam yerleşir. Kapanış: sözünde durmayan kral kaybeder, yerinde duran sultan kazanır. Kontrol notu: antlaşma metninin mızrak ucunda taşınması teyit edilemediği için kullanılmadı; atın düşme sebebi (hendek ya da yara) kaynaklarda çeliştiği için söylenmedi."
+  }
+ },
+ "kab-bin-malik-elli-gun": {
+  "id": "kab-bin-malik-elli-gun",
+  "title": "Kimsenin Konuşmadığı Sahabi",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Kâ'b, bir yalanla kurtulabilecekken neden elli gün yalnız kalmayı göze aldı? Tebük seferinden geri kalan Kâ'b bin Mâlik, Allah'tan gerçeği saklayamayacağını bildiği için doğruyu söyler. Elli gün kimse onunla konuşmaz, Ebu Katâde bile selamını almaz. Uzak bir kralın davet mektubunu tandırda yakar. Ellinci sabah müjde gelir, affı ayetle bildirilir; secdeye kapanır ve elbisesini müjdeciye verir. Mescitte ona Talha koşar, Kâ'b bunu hiç unutmaz. Bu bölüme sığmayan: aynı durumdaki iki sahabi (açıklamada anılıyor)."
+  }
+ },
+ "gazali-calinan-defterler": {
+  "id": "gazali-calinan-defterler",
+  "title": "Gazâlî'nin Çalınan Defteri",
+  "parts": 1,
+  "done": 0,
+  "summaries": {}
  }
 }
