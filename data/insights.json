@@ -2733,6 +2733,17 @@
     "total_interactions": 22,
     "ig_reels_avg_watch_time": 28930,
     "ig_reels_video_view_total_time": 32315924
+   },
+   "72": {
+    "views": 1304,
+    "reach": 1110,
+    "likes": 22,
+    "comments": 0,
+    "shares": 0,
+    "saved": 3,
+    "total_interactions": 25,
+    "ig_reels_avg_watch_time": 29207,
+    "ig_reels_video_view_total_time": 32916808
    }
   },
   "18011696366824502": {
@@ -2778,6 +2789,17 @@
     "total_interactions": 34,
     "ig_reels_avg_watch_time": 26257,
     "ig_reels_video_view_total_time": 31561157
+   },
+   "72": {
+    "views": 1348,
+    "reach": 1148,
+    "likes": 30,
+    "comments": 0,
+    "shares": 1,
+    "saved": 4,
+    "total_interactions": 35,
+    "ig_reels_avg_watch_time": 26293,
+    "ig_reels_video_view_total_time": 31867609
    }
   },
   "18440798056148251": {
@@ -2855,19 +2877,55 @@
     "mood": "destan",
     "title": "DÖNMEYEN SULTAN",
     "summary": "Ana soru: Ordusu dönmek isterken Yavuz neden yürümeye devam etti ve Çaldıran'da ne oldu? Şah İsmail savaşmadan çekilir ve ardında yanmış otlaklar bırakır; aç kalan yeniçeriler dönmek ister. Yavuz, dönerse doğudaki tehlikenin süreceğini bildiği için tek başına da kalsa gideceğini söyler ve ordu peşinden yürür. 23 Ağustos 1514'te Şah'ın atlılarının hücumu, zincirli arabaların ardındaki top ve tüfek ateşiyle kırılır. Yaralanan Şah çekilir, yaklaşık iki hafta sonra Yavuz Tebriz'e girer. Yavuz'u ateşle durdurmak isteyen Şah'ı yine ateş durdurmuştur."
+   },
+   "24": {
+    "views": 1263,
+    "reach": 1076,
+    "likes": 26,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 28,
+    "ig_reels_avg_watch_time": 39639,
+    "ig_reels_video_view_total_time": 44356592
+   }
+  },
+  "17945981145402167": {
+   "title": "Hz. Hamza'nın Müslüman Oluşu 1/1",
+   "plan": {
+    "date": "2026-12-30",
+    "slot": "1",
+    "series_id": "hamza-musluman-olusu",
+    "series_title": "Hz. Hamza'nın Müslüman Oluşu",
+    "part": 1,
+    "parts": 1,
+    "topic": "Mekke: Ebu Cehil'in Peygamber Efendimiz'e eziyet ettiğini avdan dönerken duyan Hz. Hamza, Kâbe'de Kureyş'in ortasında Ebu Cehil'e meydan okur ve Müslüman olduğunu ilan eder.",
+    "ana_soru": "Mekke'nin en güçlü avcısı, bir hakaret haberi yüzünden nasıl Müslüman oldu?",
+    "baglam": "Mekke'de Müslümanlar az ve güçsüz; Kureyş ileri gelenleri onlara açıkça eziyet ediyor. Hz. Hamza, Peygamber Efendimiz'in amcası, Mekke'nin en yiğit avcısıdır ve henüz Müslüman değildir.",
+    "beats": "1) Ebu Cehil, Safa yakınında Peygamber Efendimiz'e ağır sözler söylüyor ve eziyet ediyor; Efendimiz cevap vermiyor (yalnız sembolle anlatılır: uzaktan Safa, taş yol). 2) Olanı gören bir cariye, akşam avdan dönen Hamza'nın yolunu kesip anlatıyor; Hamza evine gitmeden Kâbe'ye yürüyor. 3) Kureyş büyüklerinin arasında Ebu Cehil'in başına yayıyla vuruyor: 'Ben de onun dinindeyim, gücün yetiyorsa karşılık ver.' Ebu Cehil ayağa kalkan kabilesini durduruyor ve haksız olduğunu kabul ediyor. 4) Rivayete göre Hamza o gece Kâbe'de dua ediyor, sabah Peygamber Efendimiz'in yanına gidiyor ve kalbi huzur buluyor. Sonuç: Kureyş Müslümanlara artık eskisi kadar rahat dokunamıyor.",
+    "quote": "'Ben de onun dinindeyim; gücün yetiyorsa bana karşılık ver.' (İbn İshak / İbn Hişam'da geçen sözün özü)",
+    "kesin_rivayet": "Kesin (siyer kaynakları, İbn İshak / İbn Hişam): Ebu Cehil'in eziyeti, cariyenin haber vermesi, Hamza'nın Kâbe'de yayıyla vurması ve Müslüman olduğunu ilan etmesi, Ebu Cehil'in kabilesini durdurması. Rivayet: o geceki iç sıkıntısı ve dua; 'rivayete göre' diye verilir. Müslüman olduğu yıl (bi'setin 2. ya da 6. yılı) tartışmalı olduğu için yıl söylenmez.",
+    "question": "Tek bir hakaret haberi, Mekke'nin dengesini nasıl değiştirdi?",
+    "baslangic_ani": "Akşam üstü, elinde yayıyla avdan dönen Hamza.",
+    "bitis_ani": "Hamza'nın Müslüman safına geçmesi ve Kureyş'in geri çekilmesi.",
+    "category": "sahabe",
+    "era": "Asr-ı Saadet",
+    "hook_type": "duygusal_an",
+    "structure": "kronolojik",
+    "palette": "altin_safak",
+    "mood": "umut"
+   },
+   "meta": {
+    "hook_type": "celiski",
+    "structure": "kronolojik",
+    "palette": "altin_safak",
+    "mood": "umut",
+    "title": "AVDAN DÖNEN ASLAN",
+    "summary": "Ana soru: Mekke'nin en yiğit avcısı, yeğenine edilen hakaretin haberi üzerine nasıl Müslüman oldu? Hz. Hamza avdayken Ebu Cehil, Peygamber Efendimiz'e ağır sözler söyler; olanı duyan bir kadın, avdan dönen Hz. Hamza'ya haber verir. Hz. Hamza yolda kimseye uğramadan Kâbe'nin yanına yürür, Kureyş büyüklerinin arasında Ebu Cehil'e yayıyla vurur ve Müslüman olduğunu ilan eder. Ebu Cehil akrabalarını durdurur ve ağır konuştuğunu kabul eder. Hz. Hamza huzursuz bir gecenin ve duanın ardından Peygamber Efendimiz'in yanında huzur bulur; Kureyş artık eskisi kadar rahat davranamaz."
    }
   }
  },
  "summary": [
-  {
-   "title": "Kanuni'nin Son Seferi 2/2",
-   "category": "fetih",
-   "hook": "az_bilinen",
-   "views": 185,
-   "avg_watch_s": 23.1,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
    "category": "alim",
@@ -3106,19 +3164,19 @@
    "title": "Halid bin Velid ve Yermük 1/2",
    "category": "fetih",
    "hook": "soru",
-   "views": 1288,
-   "avg_watch_s": 28.9,
+   "views": 1304,
+   "avg_watch_s": 29.2,
    "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0018
+   "saves_per_reach": 0.0027
   },
   {
    "title": "Halid bin Velid ve Yermük 2/2",
    "category": "fetih",
    "hook": "celiski",
-   "views": 1336,
+   "views": 1348,
    "avg_watch_s": 26.3,
    "shares_per_reach": 0.0009,
-   "saves_per_reach": 0.0026
+   "saves_per_reach": 0.0035
   },
   {
    "title": "Fatih'in İstanbul'a Girdiği Gün 1/1",
@@ -3128,6 +3186,15 @@
    "avg_watch_s": 40.9,
    "shares_per_reach": 0.0008,
    "saves_per_reach": 0.0032
+  },
+  {
+   "title": "Yavuz ve Çaldıran Ovası 1/1",
+   "category": "padisah",
+   "hook": "celiski",
+   "views": 1263,
+   "avg_watch_s": 39.6,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0009
   }
  ]
 }
