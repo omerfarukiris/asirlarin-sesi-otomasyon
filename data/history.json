@@ -857,5 +857,21 @@
   "music_id": "2536578916631704",
   "music_start": 0.0,
   "media_id": "17883395871566135"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "1",
+  "series_id": "hamza-musluman-olusu",
+  "part": 1,
+  "title": "AVDAN DÖNEN ASLAN",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "altin_safak",
+  "mood": "umut",
+  "music_id": "420496875230273",
+  "music_start": 0.0,
+  "media_id": "17945981145402167"
  }
 ]
