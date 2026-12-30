@@ -2302,5 +2302,31 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-30 19:41:56 ig: story 18092984723557701: uploading 5 MB (tier 0)
 2026-12-30 19:42:46 hikaye 2026-12-24-1 -> 17935747170426274
 2026-12-30 19:42:53 bekçi kuruldu: 2026-12-31 18:30
-2026-12-30 19:44:56 bekçi başladı: 2026-12-31 18:30
-2026-12-31 00:54:58 bekçi devretti: 2026-12-31 18:30
+2026-12-30 19:46:02 publish slot1: nothing approved
+2026-12-30 19:49:19 published 2026-12-30-1 -> https://www.instagram.com/reel/DhlFEOhvkpQ/
+2026-12-30 19:49:23 bekçi bitti: 2026-12-30 18:30 (yayınlandı)
+2026-12-30 22:06:03 publish slot2: nothing approved
+2026-12-30 22:06:10 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-30 22:07:18 ig: story 18093009182557701: uploading 6 MB (tier 0)
+2026-12-30 22:08:11 hikaye 2026-12-30-1 -> 17925545682244529
+2026-12-30 22:08:33 facebook 2026-12-17-1 -> 1968566317849735
+2026-12-30 22:08:52 facebook 2026-12-30-1 -> 1730059778717802
+2026-12-30 22:09:00 analytics: 53 videos
+2026-12-30 23:15:43 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-31 00:47:50 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-31 00:48:02 produce 2027-01-02 slot1: Alaeddin Keykubad ve Alanya 1/1
+2026-12-31 00:48:02 reusing existing script
+2026-12-31 00:48:20 yakın çekim 1 sahneden 1 tanesi kendi resmini aldı
+2026-12-31 00:48:20 yeni resim 13 -> 12 (bütçe sınırı 12)
+2026-12-31 00:48:28 image 1 QA fail: ['Sol altta okunur harfler içeren imza/filigran benzeri bir yazı var.', 'Tarifte boş ve sakin deniz istenirken ön planda üç adam var; denizin içinde, dalgaların üstünde yürüyor gibi duruyorlar, bu mantıksız.', 'Soldaki figür kadraj kenarında yarım kesilmiş.', 'Kale tarifteki gibi kare kuleli değil, kulesiz düz bir kutu gibi; figürler ana öğe olan kale ve kayanın önüne geçiyor.']
+2026-12-31 00:48:35 image 1 QA fail: ['Tarifte deniz boş ve sakin olmalıydı; resimde açık denizin ortasında, dalgaların içinde ayakta duran üç figür var. Kayık ya da kıyı olmadığı için suyun üstünde duruyor gibi görünüyorlar, mantıksız.', 'Soldaki figür kadrajın kenarında kesilmiş, yalnızca bir parçası görünüyor.', 'Ortadaki figürün elindeki nesne belirsiz ve yarım kalmış.']
+2026-12-31 00:48:38 image 1: tarif sadeleştirildi
+2026-12-31 00:48:47 image 1 QA fail: ["Kale kayanın tepesinde değil: yüksek kayanın yanında, eteğe yakın alçak bir çıkıntıda duruyor ve surları neredeyse deniz seviyesine iniyor. Anlatım 'Tepesinde, alınmaz denen bir kale' diyor; asıl zirve boş kalmış.", 'Tarifte zirve boyunca uzanan sur ve üç kule isteniyor; resimde yalnızca iki kule var ve kale sarp, ulaşılmaz görünmüyor.']
+2026-12-31 00:49:09 image 3 QA fail: ["Kalenin tepesinde kırmızı bir bayrak dalgalanıyor. Çok küçük olduğu için üzerindeki açık renkli iz net seçilmiyor, ama modern Türk bayrağını andırıyor. Sahne 1221'de, fetihten önceki Kalonoros'u anlatıyor; bu bayrak dönemdeki taraflardan birinin sancağına bağlanamıyor.", 'Tarifte insan yok, ama ön planda sırtı dönük dört büyük figür var. Kadrajın alt yarısını kaplayıp yarımada ve kale manzarasını geri plana itiyorlar.']
+2026-12-31 00:49:31 image 5 QA fail: ['Ölçek bozuk: rıhtımın kenarındaki iki küçük adam, hemen sağlarında aynı hizada duran adamın yarısı boyunda. Yanlarındaki küpler de neredeyse onlar kadar büyük, bu yüzden cüce ya da oyuncak gibi görünüyorlar.']
+2026-12-31 00:49:46 image 6 QA fail: ["Arka plandaki kubbeli yapının üstünde kırmızı zeminli, beyaz işaretli küçük bir bayrak var. Modern bayrağı andırıyor ve 13. yüzyıl başındaki Kir Vart'ın kalesine uymuyor.", 'Pelerin bozuk: omuzdan ayrı, sağda havada asılı duran ikinci bir kütle gibi görünüyor. Altında beden yok, yanda başsız ikinci bir figür varmış izlenimi veriyor.', 'Denizdeki küçük tekne, motorlu tekne gibi uzun beyaz iz bırakıyor; döneme uymuyor.']
+2026-12-31 00:50:05 image 9 QA fail: ['El bozuk: anahtarın üstündeki parmaklar ve başparmağın dışında, bileğin sağından aşağı uzanan ayrı, kalın bir parmak/ikinci el parçası var (mumluğun önünde). Yakın planda açıkça görünüyor.', 'Kamp ateşleri kıyıda değil, deniz yüzeyinde yüzen alevler gibi duruyor; tarifteki kıyıdaki ordugâh anlaşılmıyor.']
+2026-12-31 00:51:42 sahne içi hareket: 12/12 resim
+2026-12-31 00:52:02 canlı resim: 11 sahne, 0 kervan/gemi
+2026-12-31 01:21:55 otomatik onay: 2027-01-02-1
+2026-12-31 01:21:57 sent for approval: 2027-01-02-1

@@ -1,0 +1,163 @@
+{
+ "id": "2027-01-02-1",
+ "date": "2027-01-02",
+ "slot": "1",
+ "publish_at": "2027-01-02 18:30",
+ "slot_label": "02.01 18:30",
+ "title": "Alaeddin Keykubad ve Alanya 1/1",
+ "series_id": "keykubad-alanya",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2027-01-02/slot1/reel.mp4",
+ "caption": "Kuşattığı kalenin beyini cezalandırmadı, onun damadı oldu.\n\nAnadolu Selçuklu Sultanı I. Alaeddin Keykubad, 1221 dolaylarında Akdeniz kıyısındaki Kalonoros kalesini yaklaşık iki aylık bir kuşatmayla aldı. Kale onun adıyla Alaiye diye anıldı; bugünkü Alanya. Limandaki Kızıl Kule 1226'da, tersane 1228 dolaylarında tamamlandı. Teslim anlaşmasıyla Kir Vart'a Akşehir'in verilmesi ve kızının sultanla evlenmesi, dönemin tarihçisi İbn Bibi'nin aktardığı rivayetlerde geçer.\n\n💬 Sen olsan, sana direnen beyi affeder miydin? Yorumlara yaz.\n\nSeri: Alaeddin Keykubad ve Alanya — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#AlaeddinKeykubad #Selçuklu #Alanya #KızılKule #İslamTarihi #TürkTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "633129632447362",
+  "title": "Inner Light – Loga Ramin Torkian",
+  "mood": "destan",
+  "heard": "ud, kemanlar, kanun, erbani, darbuka, synth bas",
+  "starts": [
+   0
+  ],
+  "length": 0,
+  "source": "ig_audio katalog (8 Ara seçim)",
+  "approved": true,
+  "priority": true,
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "bendir",
+    "darbuka",
+    "kemane"
+   ],
+   "neden": "Parça baştan sona ney, ud ve ritmik bendir/darbuka eşliğinde geleneksel tasavvuf ve Doğu makam müzikleri tınısına sahip olduğundan İslam tarihi videoları için tam uygundur."
+  },
+  "start": 0.0,
+  "sus": [
+   [
+    58.33,
+    60.59
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 59.37
+   }
+  ],
+  "amb": "deniz.mp3",
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 5.59,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 5.59,
+    "d": 8.44,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 14.03,
+    "d": 5.25,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 29.92,
+    "d": 5.03,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 39.62,
+    "d": 5.63,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 45.25,
+    "d": 5.28,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 45.25,
+    "d": 5.28,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 70.63,
+    "d": 12.0,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 85.7,
+  "lufs": -14.4,
+  "problems": []
+ },
+ "plan": {
+  "date": "2027-01-02",
+  "slot": "1",
+  "series_id": "keykubad-alanya",
+  "series_title": "Alaeddin Keykubad ve Alanya",
+  "part": 1,
+  "parts": 1,
+  "topic": "1221, Akdeniz kıyısı: Sultan I. Alaeddin Keykubad, denize bakan sarp kayalıktaki Kalonoros kalesini kuşatır. Kale teslim alınır, adı Alaiye olur. Selçuklu, Akdeniz'de kalıcı bir liman kazanır.",
+  "ana_soru": "Alınmaz denen deniz kalesini Keykubad nasıl aldı ve kalenin beyine ne yaptı?",
+  "baglam": "13. yüzyılın başında Anadolu Selçukluları güçlü bir devlettir ama güney kıyısında ellerinde sağlam bir liman yoktur. Genç Sultan Alaeddin Keykubad ticaret yollarını denize bağlamak istemektedir. Önünde, denizden yükselen kayalığın üstüne kurulmuş Kalonoros kalesi durur. Kaleyi Kir Vart adlı bir bey yönetmektedir.",
+  "beats": "1) Neden: Selçuklu'nun Akdeniz'e açılan sağlam bir limana ihtiyacı vardır. Kalonoros kıyıyı tutan tek güçlü noktadır. 2) Karar: Keykubad kaleyi karadan ve denizden kuşatır. Kayalık sarptır, kuşatma uzar. 3) Karşılık: Kir Vart sonunda direnmenin sonuç vermeyeceğini görür ve kaleyi teslim eder. 4) Sonuç ve jest: Keykubad beyi cezalandırmaz. Ona Akşehir yöresinde toprak verir, kızıyla evlenir. Kale Alaiye adını alır. 5) Sonuç: Sultan kaleyi yeniden imar ettirir. Birkaç yıl sonra limanı koruyan Kızıl Kule ve tersane yapılır. Selçuklu artık bir deniz devletidir.",
+  "quote": "",
+  "kesin_rivayet": "Kesin: Kalonoros'un 1221 civarında Keykubad'a geçmesi, adının Alaiye olması (bugünkü Alanya), Kızıl Kule'nin 1226'da, tersanenin 1228'de yapılması (kitabeler). Kaynaklarda geçer: Kir Vart'ın teslim olup Akşehir/Konya yöresinde dirlik alması, kızının Keykubad ile evlenmesi (İbn Bibi). Kuşatmanın ayrıntıları ve süresi kaynaklarda kesin değil; abartılmadan anlatılmalı.",
+  "question": "Bir sultan, kendisine kılıç çeken kale beyini neden ödüllendirir?",
+  "category": "fetih",
+  "era": "Selçuklu",
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "tarih_yer",
+  "structure": "karar_ani",
+  "palette": "altin_safak",
+  "mood": "destan",
+  "title": "GÜZEL DAĞIN SULTANI",
+  "summary": "Ana soru: Alınmaz denen deniz kalesini Keykubad nasıl aldı ve kalenin beyine ne yaptı? Ticaret yollarını denize bağlamak isteyen Keykubad, Kalonoros'u karadan ve denizden kuşatır; direnmenin sonuç vermeyeceğini gören Kir Vart anlaşma isteyerek kaleyi teslim eder. Sultan onu cezalandırmaz, Akşehir'i verir ve kızıyla evlenir; kale onarılır, Alaiye adını alır, limana Kızıl Kule ve tersane yapılır. Doğrulama notu: Akşehir ve evlilik teslim anlaşmasının parçasıdır. Fetih yılı bazı kaynaklarda 1220 geçer, 1221 tercih edildi. TDV maddeleri açılamadı; sultanın affetme gerekçesi kaynaklarda kesin olmadığı için yazılmadı."
+ },
+ "video_asset": "2027-01-02-1.mp4",
+ "images_asset": "2027-01-02-1_gorseller.tar",
+ "tg_message_id": 406,
+ "oto_onay": "2026-12-31T01:21:55.207702+03:00"
+}

@@ -1,6 +1,6 @@
 {
  "title": "GÜZEL DAĞIN SULTANI",
- "badge": "TEK BÖLÜM",
+ "badge": "",
  "hook_type": "tarih_yer",
  "structure": "karar_ani",
  "palette": "altin_safak",
@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Denizden yükselen bir kaya. Tepesinde, alınmaz denen bir kale.",
-   "image_prompt": "A huge steep rocky headland rising straight out of the Mediterranean Sea at golden dawn, an early 13th century stone fortress with plain walls and square towers crowning its summit, waves breaking at the foot of the cliffs, low dramatic view from the water, warm gold, amber and soft turquoise colors, hand-painted 2D storybook style, no people, no flags, no text",
+   "image_prompt": "Wide distant view of one towering steep rock mountain rising from the turquoise sea at golden dawn, a long plain stone fortress wall with three tall square towers along its summit, white waves breaking against the foot of the cliff, soft golden mist, seagulls high in the amber sky, calm open water filling the foreground, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,11 +20,18 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Slow gentle camera push toward the fortress on the sea cliff, waves breaking softly against the rocks, thin morning mist drifting, warm dawn light, no people, no text, no dialogue, no music"
+   "veo_prompt": "Slow gentle camera push toward the fortress on the sea cliff, waves breaking softly against the rocks, thin morning mist drifting, warm dawn light, no people, no text, no dialogue, no music",
+   "insansiz": true,
+   "image": "s1.png",
+   "vurgu": [
+    "alınmaz"
+   ],
+   "headline": "ALINMAZ DENEN | KALE",
+   "accent": "gold"
   },
   {
    "narration": "Selçuklu Sultanı Alaeddin Keykubad bu kaleyi kuşatıyor. Sonunda, savaştığı beyin damadı oluyor. Nasıl?",
-   "image_prompt": "A 13th century Seljuk sultan on a dark horse seen from behind, face not visible, wearing a deep blue and gold caftan and a wrapped turban, looking across a bay toward a distant fortress on a high sea cliff, golden dawn light, amber and turquoise colors, hand-painted 2D storybook style, no flags, no text",
+   "image_prompt": "A 13th century Seljuk sultan on a dark horse seen fully from behind, wearing a long deep blue and gold caftan and a wrapped turban, looking across a wide bay toward a distant stone fortress on a high sea cliff, golden dawn light, long soft shadows, amber and turquoise colors, hand-painted 2D storybook style",
    "motion": "drift",
    "focus": [
     0.45,
@@ -35,11 +42,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "damadı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bin iki yüz yirmi birde kalenin adı Kalonoros. Yani, güzel dağ.",
-   "image_prompt": "Wide high aerial view of a rocky peninsula reaching into a calm turquoise Mediterranean bay, medieval stone walls winding along the ridge, a small harbor with a few wooden sailing boats below, pine trees and sandy shores, distant mountains, soft golden morning light, hand-painted 2D storybook style, no modern buildings, no flags, no text",
+   "image_prompt": "Wide high aerial view of a rocky peninsula reaching into a calm turquoise Mediterranean bay, early 13th century stone walls winding along the ridge, a small harbor with a few wooden sailing boats below, pine trees and untouched sandy shores, distant blue mountains, soft golden morning light, hand-painted 2D storybook style",
    "motion": "pan_right",
    "focus": [
     0.55,
@@ -48,11 +61,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s3.png",
+   "vurgu": [
+    "Kalonoros"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "O günlerde Keykubad tahta yeni çıkmış. Anadolu'nun ticaret yollarını denize bağlamak istiyor.",
-   "image_prompt": "A long merchant caravan of loaded camels and mules walking down a mountain road toward a shining sea on the horizon, merchants in 13th century Anatolian robes and turbans seen from behind, faces not visible, warm gold and amber light, dust in the air, hand-painted 2D storybook style, no flags, no text",
+   "image_prompt": "A long merchant caravan of loaded camels and mules walking down a mountain road toward a shining sea on the horizon, merchants in long 13th century Anatolian robes and turbans seen from behind, warm gold and amber light, dust glowing in the air, pine slopes on both sides, hand-painted 2D storybook style",
    "motion": "rise",
    "focus": [
     0.5,
@@ -63,13 +82,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kıyıda bir limanı var. Bu koyu da istiyor. Ama kaya başkasının elinde.",
-   "reuse": 3,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "View from a 13th century Seljuk harbor on the Mediterranean, wooden ships with plain cream sails moored at a stone quay in the foreground, bales and clay jars stacked beside them, a few men in long robes and turbans seen from behind gazing along the coast, far across the water a lone steep rock crowned by a small stone fortress in golden haze, warm gold, amber and turquoise colors, hand-painted 2D storybook style",
+   "motion": "push_in",
    "focus": [
     0.55,
     0.35
@@ -77,11 +99,15 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s5.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kalenin beyi, Kir Vart. En büyük gücü, altındaki uçurum.",
-   "image_prompt": "A medieval fortress lord in a dark red cloak and simple mail armor standing on a high stone battlement, seen from behind, face not visible, a dizzying cliff dropping to the sea far below, strong golden side light, amber and deep teal colors, hand-painted 2D storybook style, no crosses, no flags, no text",
+   "image_prompt": "A medieval fortress lord in a long dark red cloak over Byzantine style lamellar armor standing on a high stone battlement, seen fully from behind, a dizzying cliff dropping to the sea far below him, steep high angle, strong golden side light, amber and deep teal colors, early 13th century, hand-painted 2D storybook style",
    "motion": "pull_out",
    "focus": [
     0.45,
@@ -92,12 +118,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "uçurum"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu yüzden sultan, kaleyi hem karadan sarıyor hem denizden.",
-   "image_prompt": "Wide view of a siege seen from a hill: rows of round felt army tents on the shore, small distant soldiers in 13th century Seljuk armor seen from behind, faces not visible, wooden medieval ships with plain sails forming a line on the sea around a rocky fortress headland, golden light, amber and turquoise colors, hand-painted 2D storybook style, no flags, no text",
-   "motion": "pan_left",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.5
@@ -107,11 +139,16 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 6,
+   "image": "s6.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[tense] Mancınıklar surları dövüyor. Kaya çok sarp. Kuşatma uzuyor, kale düşmüyor.",
-   "image_prompt": "Close view of a large wooden medieval trebuchet with thick ropes and beams in the foreground, its arm raised high, a stone flying toward a fortress on a steep cliff in the background, dust and smoke around the walls, crew as dark silhouettes seen from behind, faces not visible, orange and gold evening light, hand-painted 2D storybook style, no flags, no text",
+   "image_prompt": "Close view of a large wooden 13th century trebuchet with thick ropes and heavy beams in the foreground, its arm raised high, a stone flying toward a fortress on a steep cliff in the background, dust and smoke around the walls, Seljuk crew in long tunics and turbans as dark silhouettes seen from behind, orange and gold evening light, hand-painted 2D storybook style",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -123,11 +160,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s8.png",
+   "vurgu": [
+    "Mancınıklar"
+   ],
+   "headline": "KALE | DÜŞMÜYOR",
+   "accent": "red"
   },
   {
    "narration": "Sultan da çekilmiyor. Kir Vart ne yapmalı? Direnmek mi, kapıyı açmak mı?",
-   "image_prompt": "Inside a dim stone tower room at night, a man's hand resting on a heavy iron key on a wooden table beside a burning candle, through a narrow arched window many tiny campfires glow on the dark shore below, warm amber candlelight against deep blue night, close-up on the hand and key, hand-painted 2D storybook style, no face, no text",
+   "image_prompt": "Close-up of a man's hand in a dark red sleeve resting on a heavy iron key on a wooden table beside a burning candle, inside a dim stone tower room at night, through a narrow arched window many tiny campfires glow on the dark shore below, warm amber candlelight against deep blue night, hand-painted 2D storybook style",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -143,11 +186,15 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s9.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Direnmenin sonu yok. Sultana haber gönderiyor. Anlaşırlarsa kaleyi teslim edecek.",
-   "image_prompt": "Massive wooden fortress gates with iron bands slowly opening, bright golden morning light pouring through the gap onto worn stone paving, a lone messenger walking out, seen from behind, face not visible, tall medieval stone walls on both sides, amber and cream colors, hand-painted 2D storybook style, no flags, no text",
+   "image_prompt": "Massive wooden fortress gates with iron bands slowly opening, bright golden morning light pouring through the gap onto worn stone paving, a lone messenger in a long plain wool robe and cloak walking out, seen from behind, tall early 13th century stone walls on both sides, amber and cream colors, hand-painted 2D storybook style",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -158,11 +205,17 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s10.png",
+   "vurgu": [
+    "teslim"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Şimdi sultanın cevabını bekliyor. [pause] Sultan onu cezalandırmıyor. Ona Akşehir'i veriyor. Kir Vart'ın kızıyla da evleniyor.",
-   "image_prompt": "Inside a richly patterned 13th century Seljuk royal tent, a sultan in a blue and gold caftan seated on a low throne in shadow, face not visible, a fortress lord in a dark red cloak standing before him, seen from behind, face not visible, warm lantern light, geometric carpets, calm respectful mood, amber, gold and deep blue colors, hand-painted 2D storybook style, no weapons drawn, no text",
+   "image_prompt": "Inside a richly patterned 13th century Seljuk royal tent, a sultan in a long blue and gold caftan and turban seated on a low throne, his face in deep shadow, a fortress lord in a long dark red cloak standing respectfully before him, seen from behind, warm lantern light, geometric carpets, calm peaceful mood, amber, gold and deep blue colors, hand-painted 2D storybook style",
    "motion": "drift",
    "focus": [
     0.55,
@@ -178,11 +231,18 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s11.png",
+   "vurgu": [
+    "Akşehir'i",
+    "kızıyla"
+   ],
+   "headline": "SULTAN | CEZALANDIRMIYOR",
+   "accent": "gold"
   },
   {
    "narration": "[calm] Kaleyi onartıyor. Birkaç yıl sonra limanda Kızıl Kule yükseliyor, yanında da tersane.",
-   "image_prompt": "A massive octagonal red brick and stone harbor tower on a medieval waterfront, beside it a stone shipyard with five tall pointed arches open to the sea, a half-built wooden ship inside one arch, small distant workers seen from behind, faces not visible, fortress walls climbing the hill, bright golden sunlight on turquoise water, 13th century, hand-painted 2D storybook style, no modern buildings, no flags, no text",
+   "image_prompt": "A massive octagonal harbor tower of red brick above pale stone on a 13th century Seljuk waterfront, beside it a stone shipyard with five tall pointed arches open to the sea, a half-built wooden ship inside one arch, small distant workers in long tunics and turbans seen from behind, fortress walls climbing the hill, bright golden sunlight on turquoise water, hand-painted 2D storybook style",
    "motion": "rise",
    "focus": [
     0.45,
@@ -191,11 +251,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s12.png",
+   "vurgu": [
+    "Kızıl Kule"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Güzel dağ, sultanın adını alıyor: Alaiye. Bugünkü Alanya. Kalesini veren bey ise artık sultanın kayınpederi. Sen olsan, sana direnen beyi affeder miydin? Yorumlara yaz.",
-   "image_prompt": "Majestic wide view of a walled medieval city on a sea headland at sunset, an octagonal red tower by the harbor, wooden ships with plain sails entering the calm bay, a lone rider in a blue and gold caftan on a hill in the foreground, seen from behind, face not visible, glowing gold and amber sky, turquoise sea, 13th century, hand-painted 2D storybook style, no modern buildings, no flags, no text",
+   "image_prompt": "Majestic wide view of a walled 13th century Seljuk city on a sea headland at sunset, an octagonal red brick tower by the harbor, wooden ships with plain cream sails entering the calm bay, a lone rider in a long blue and gold caftan and turban on a hill in the foreground, seen from behind, glowing gold and amber sky, turquoise sea, hand-painted 2D storybook style",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -206,7 +272,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "Alaiye"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Kuşattığı kalenin beyini cezalandırmadı, onun damadı oldu.\n\nAnadolu Selçuklu Sultanı I. Alaeddin Keykubad, 1221 dolaylarında Akdeniz kıyısındaki Kalonoros kalesini yaklaşık iki aylık bir kuşatmayla aldı. Kale onun adıyla Alaiye diye anıldı; bugünkü Alanya. Limandaki Kızıl Kule 1226'da, tersane 1228 dolaylarında tamamlandı. Teslim anlaşmasıyla Kir Vart'a Akşehir'in verilmesi ve kızının sultanla evlenmesi, dönemin tarihçisi İbn Bibi'nin aktardığı rivayetlerde geçer.\n\n💬 Sen olsan, sana direnen beyi affeder miydin? Yorumlara yaz.\n\nSeri: Alaeddin Keykubad ve Alanya — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#AlaeddinKeykubad #Selçuklu #Alanya #KızılKule #İslamTarihi #TürkTarihi #AsırlarınSesi",
