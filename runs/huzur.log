@@ -2302,15 +2302,5 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-30 19:41:56 ig: story 18092984723557701: uploading 5 MB (tier 0)
 2026-12-30 19:42:46 hikaye 2026-12-24-1 -> 17935747170426274
 2026-12-30 19:42:53 bekçi kuruldu: 2026-12-31 18:30
-2026-12-30 19:46:02 publish slot1: nothing approved
-2026-12-30 19:49:19 published 2026-12-30-1 -> https://www.instagram.com/reel/DhlFEOhvkpQ/
-2026-12-30 19:49:23 bekçi bitti: 2026-12-30 18:30 (yayınlandı)
-2026-12-30 22:06:03 publish slot2: nothing approved
-2026-12-30 22:06:10 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-30 22:07:18 ig: story 18093009182557701: uploading 6 MB (tier 0)
-2026-12-30 22:08:11 hikaye 2026-12-30-1 -> 17925545682244529
-2026-12-30 22:08:33 facebook 2026-12-17-1 -> 1968566317849735
-2026-12-30 22:08:52 facebook 2026-12-30-1 -> 1730059778717802
-2026-12-30 22:09:00 analytics: 53 videos
-2026-12-30 23:15:43 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
-2026-12-31 00:47:50 hikaye olmadı 2026-12-11-1: Command '['gh', 'release', 'download', 'videolar', '-p', '2026-12-11-1.mp4', '-D', '/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/runs/2026-12-11/slot1', '--clobber']' returned non-zero exit status 1.
+2026-12-30 19:44:56 bekçi başladı: 2026-12-31 18:30
+2026-12-31 00:54:58 bekçi devretti: 2026-12-31 18:30
