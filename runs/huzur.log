@@ -2139,3 +2139,10 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-30 15:53:52 hikaye 2026-12-10-2 -> 18137246125889900
 2026-12-30 17:13:19 ig: story 18092958629557701: uploading 5 MB (tier 0)
 2026-12-30 17:14:11 hikaye 2026-12-28-1 -> 18225749044356754
+2026-12-30 17:45:03 ig: container 18092964551557701: uploading 6 MB (720p tier 0)
+2026-12-30 17:45:40 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-30 17:46:10 ig: container 18092964731557701: uploading 4 MB (720p tier 1)
+2026-12-30 17:46:47 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-30 17:47:13 ig: container 18092964791557701: uploading 3 MB (720p tier 2)
+2026-12-30 17:47:51 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2026-12-30 17:47:51 bekçi: 2026-12-30-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
