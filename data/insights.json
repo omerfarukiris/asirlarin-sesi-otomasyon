@@ -2843,6 +2843,17 @@
     "total_interactions": 30,
     "ig_reels_avg_watch_time": 40886,
     "ig_reels_video_view_total_time": 50903312
+   },
+   "72": {
+    "views": 1461,
+    "reach": 1245,
+    "likes": 25,
+    "comments": 0,
+    "shares": 1,
+    "saved": 4,
+    "total_interactions": 30,
+    "ig_reels_avg_watch_time": 42758,
+    "ig_reels_video_view_total_time": 53661339
    }
   },
   "17883395871566135": {
@@ -2922,19 +2933,21 @@
     "mood": "umut",
     "title": "AVDAN DÖNEN ASLAN",
     "summary": "Ana soru: Mekke'nin en yiğit avcısı, yeğenine edilen hakaretin haberi üzerine nasıl Müslüman oldu? Hz. Hamza avdayken Ebu Cehil, Peygamber Efendimiz'e ağır sözler söyler; olanı duyan bir kadın, avdan dönen Hz. Hamza'ya haber verir. Hz. Hamza yolda kimseye uğramadan Kâbe'nin yanına yürür, Kureyş büyüklerinin arasında Ebu Cehil'e yayıyla vurur ve Müslüman olduğunu ilan eder. Ebu Cehil akrabalarını durdurur ve ağır konuştuğunu kabul eder. Hz. Hamza huzursuz bir gecenin ve duanın ardından Peygamber Efendimiz'in yanında huzur bulur; Kureyş artık eskisi kadar rahat davranamaz."
+   },
+   "24": {
+    "views": 29,
+    "reach": 19,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 16646,
+    "ig_reels_video_view_total_time": 382868
    }
   }
  },
  "summary": [
-  {
-   "title": "İbnü'l-Heysem ve Nil'in Sırrı 1/2",
-   "category": "alim",
-   "hook": "celiski",
-   "views": 116,
-   "avg_watch_s": 11.2,
-   "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0
-  },
   {
    "title": "İbnü'l-Heysem ve Nil'in Sırrı 2/2",
    "category": "alim",
@@ -3182,8 +3195,8 @@
    "title": "Fatih'in İstanbul'a Girdiği Gün 1/1",
    "category": "fetih",
    "hook": "duygusal_an",
-   "views": 1443,
-   "avg_watch_s": 40.9,
+   "views": 1461,
+   "avg_watch_s": 42.8,
    "shares_per_reach": 0.0008,
    "saves_per_reach": 0.0032
   },
@@ -3195,6 +3208,15 @@
    "avg_watch_s": 39.6,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0009
+  },
+  {
+   "title": "Hz. Hamza'nın Müslüman Oluşu 1/1",
+   "category": "sahabe",
+   "hook": "celiski",
+   "views": 29,
+   "avg_watch_s": 16.6,
+   "shares_per_reach": 0.0,
+   "saves_per_reach": 0.0
   }
  ]
 }
