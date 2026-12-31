@@ -1,0 +1,260 @@
+{
+ "title": "EŞKIYANIN DERSİ",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "az_bilinen",
+ "structure": "az_bilinen_detay",
+ "palette": "altin_safak",
+ "mood": "huzur",
+ "donus": "Reis gülüyor.",
+ "scenes": [
+  {
+   "narration": "Bir eşkıya, genç bir öğrencinin defterlerini alıyor. O öğrenci, kitapları asırlarca okunacak İmam Gazâlî'dir.",
+   "image_prompt": "Close dramatic view on a dusty mountain road at golden dawn, 11th century Khorasan: a rough bandit's gloved hand pulls a worn leather satchel away from a young traveler, old hand-bound notebooks with plain blank covers sticking out of the open satchel, the young student in a simple beige robe and white turban seen from behind, face not visible, warm golden and amber light, dust in the air, blurred camels in the background, no writing anywhere",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow camera push in, dust drifting in golden dawn light, cloth and satchel strap moving gently in the wind, camels shifting softly in the blurred background, no faces turning, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Ama hayatını değiştiren sözü hocasından değil, bu eşkıyadan duyuyor. Hangi söz?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gazâlî, Selçuklu çağında, Tûs şehrinde büyüyor. Yetim ve yoksul.",
+   "image_prompt": "Wide view of an 11th century Khorasan town at sunrise, low mud-brick houses, a modest brick dome, poplar trees and distant pale mountains, a lone thin boy in a simple patched robe walking along an earthen street, seen from behind, face not visible, soft golden and peach light, long shadows, no writing, no flags",
+   "motion": "pan_right",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "İlim için yurdundan ayrılıp başka bir şehre gidiyor. Hocasından ne duyarsa defterlerine yazıyor.",
+   "image_prompt": "Interior of a simple 11th century Persian study room with brick arches, a young student in a beige robe and white turban sitting cross-legged on a woven rug, bent over a low wooden desk, writing with a reed pen in a hand-bound notebook, seen from behind over the shoulder, face not visible, page only softly suggested and unreadable, an inkpot and a stack of notebooks beside the student, warm oil lamp glow and golden window light",
+   "motion": "drift",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şimdi bir kervanla evine dönüyor. Bütün emeği, omzundaki torbada.",
+   "image_prompt": "A small camel caravan crossing a wide golden steppe toward distant mountains, 11th century Khorasan, in the foreground a young student in a beige robe and white turban walking with a worn leather satchel on the shoulder, one hand holding it firmly, seen from behind, face not visible, low sun, amber and soft blue sky, no writing, no flags",
+   "motion": "pan_left",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yolda eşkıyalar kervanın önünü kesiyor. Herkesin eşyasını alıyorlar. Torbayı da.",
+   "image_prompt": "A narrow rocky pass in Khorasan, 11th century, a line of mounted bandits in dark cloaks and wrapped head scarves blocking the road in front of a halted camel caravan, seen from a low distant angle, faces hidden in shadow and cloth, bundles and chests lying on the ground, golden backlight, rising dust, tense mood, no blood, no writing, no flags",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama Gazâlî peşlerine düşüyor. Reis dönüp bağırıyor: [firm] “Geri dön, yoksa ölürsün!”",
+   "image_prompt": "A bandit chief on a dark horse half turned on a rocky trail, face hidden by a wrapped scarf and deep shadow, one arm raised in warning, far behind on the trail a small lone student in a beige robe and white turban running after the riders on foot, tiny in the frame, face not visible, golden dust, long shadows, 11th century Khorasan, no writing",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gazâlî dönmüyor, yalvarıyor: [softly] “Yalnız defterlerimi verin, sizin işinize yaramaz. Onları yazmak ve öğrenmek için yurdumdan ayrıldım.”",
+   "image_prompt": "Low angle from behind a young student in a dusty beige robe and white turban standing on a rocky trail with both open hands held out in a plea, seen from behind, face not visible, before the student the tall silhouette of a mounted bandit chief against the bright golden sky, the leather satchel hanging from the saddle, warm amber light, no writing",
+   "motion": "rise",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Reis gülüyor. [defiant] “Defterlerini aldık diye ilimsiz kaldıysan, onları öğrendiğini nasıl söylersin?”",
+   "image_prompt": "Close view of a bandit chief's weathered hand holding up a single old hand-bound notebook with a plain blank leather cover, the chief's dark cloak and scarf-wrapped head in deep shadow, face not visible, golden sun glowing right behind the notebook, floating dust, quiet and intense mood, 11th century Khorasan, no writing",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yine de torbayı geri verdiriyor.",
+   "image_prompt": "Close view of two pairs of hands on a rocky trail, a bandit's rough hands in dark sleeves giving a worn leather satchel full of hand-bound notebooks back to a young student's hands in beige sleeves, faces outside the frame, soft golden light, dust settling, blurred horses in the background, no writing",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Defterleri yine kucağında. Gazâlî bu sözü kendisine bir uyarı sayıyor.",
+   "image_prompt": "A young student in a beige robe and white turban standing alone on an empty steppe road, holding a leather satchel against the chest, head slightly bowed in thought, seen from behind, face not visible, far away small riders disappearing into golden haze, vast sky, calm and thoughtful mood, 11th century Khorasan, no writing",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tûs'a dönünce tam üç yıl çalışıyor. Yazdıklarının hepsini ezberliyor.",
+   "image_prompt": "Night interior of a humble mud-brick room, a young scholar in a beige robe and white turban sitting on a rug with a closed notebook resting on the knees, reciting from memory, seen from behind, face not visible, stacks of hand-bound notebooks on a low wooden shelf, a small oil lamp glowing amber, first golden light of dawn entering through an arched window, no writing",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yolu yine kesilse, ilmi elinden alınamaz.",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.65,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yıllar sonra Bağdat'ın en ünlü medresesinde ders veriyor. Eşkıya defterlerini alabilmişti. Öğrendiklerini kimse alamadı. Elinden her şey alınsa, sende ne kalır? Yorumlara yaz.",
+   "image_prompt": "Grand courtyard of an 11th century Baghdad madrasa with tall pointed brick arches and carved geometric brickwork, a scholar in a dark robe and white turban seated on a low wooden teaching chair, seen from behind, face not visible, rows of seated students in turbans listening in the distance with indistinct faces, golden morning light streaming through the arches, peaceful and dignified mood, no writing, no flags",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir eşkıyanın alaylı sözü, İmam Gazâlî'nin ilme bakışını değiştirdi.\n\nTûslu Gazâlî, gençliğinde Cürcân'da okudu; sonraki yıllarda Bağdat Nizamiye Medresesi'nde müderrislik yaptı ve İhyâu Ulûmi'd-Dîn'i yazdı. Yolda defterlerinin alınması olayı, Sübkî'nin Tabakâtü'ş-Şâfiiyye eserinde kendi ağzından nakledilir ve rivayetlerde geçer.\n\n💬 Elinden her şey alınsa, sende ne kalır? Yorumlara yaz.\n\nSeri: Gazâlî'nin Çalınan Defteri — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#gazali #imamgazali #islamtarihi #selçuklu #ilim #alimler #tarih",
+ "sources": [
+  "Tâcüddîn es-Sübkî, Tabakâtü'ş-Şâfiiyyeti'l-Kübrâ, 6/195 (eşkıya olayı ve reisin sözü; Gazâlî'nin kendi anlatımı olarak nakledilir)",
+  "TDV İslâm Ansiklopedisi, \"Gazzâlî\" maddesi (Tûs, Cürcân, dönüş yolunda soyulması ve notlarını geri istemesi – Es'ad el-Meyhenî nakliyle; Bağdat Nizamiye Medresesi, İhyâ)"
+ ],
+ "summary": "Ana soru: Bir eşkıyanın sözü, İmam Gazâlî'nin hayatını nasıl değiştirdi? İlim yolculuğundan Tûs'a dönerken defterleri alınan genç Gazâlî, eşkıyanın peşine düşer ve defterlerini ister. Reis gülerek, defterleri alınınca ilimsiz kalan birinin onları öğrenmiş sayılamayacağını söyler, yine de torbayı geri verdirir. Gazâlî bu sözü uyarı sayar, üç yılda bütün notlarını ezberler ve yıllar sonra Bağdat'ın en ünlü medresesinde ders verir.",
+ "_factcheck": {
+  "changes": [
+   "7. sahne: 'Herkes canına şükrederken' çıkarıldı; kervandakilerin duygusu kaynaklarda geçmiyor. Yerine 'Ama Gazâlî peşlerine düşüyor.' yazıldı.",
+   "6. sahne: 'Yolda eşkıya … alıyorlar' özne-yüklem uyumu için 'Yolda eşkıyalar' yapıldı.",
+   "summary: aynı duygu ifadesi çıkarıldı.",
+   "sources: TDV maddesinin olayı Es'ad el-Meyhenî nakliyle verdiği eklendi.",
+   "Not: TDV ve safahat.org sayfaları doğrudan açılamadı (403), arama özetlerinden kontrol edildi. Yol kesilmesi, notların geri istenmesi, reisin 'geri dön' uyarısı ve üç yılda ezberleme doğrulandı. Reisin 'ilimsiz kaldıysan' sözü, yetimlik ve yoksulluk ile Bağdat müderrisliği aramada ayrıca doğrulanamadı; bilinen Sübkî rivayeti ve biyografiyle uyumlu olduğu için korundu. Sübkî cilt/sayfa numarası da kontrol edilemedi."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/gazzali",
+   "https://www.safahat.org/books/27427314/2/"
+  ]
+ },
+ "_plan_key": "gazali-calinan-defterler-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

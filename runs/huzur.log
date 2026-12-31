@@ -2330,3 +2330,15 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-31 00:52:02 canlı resim: 11 sahne, 0 kervan/gemi
 2026-12-31 01:21:55 otomatik onay: 2027-01-02-1
 2026-12-31 01:21:57 sent for approval: 2027-01-02-1
+2026-12-31 04:06:38 ig: container 18093045791557701: uploading 6 MB (720p tier 0)
+2026-12-31 04:07:05 ig: upload complete, Instagram is processing
+2026-12-31 04:07:05 ig prova: 2027-01-02-1 (86 sn) Instagram kabul etti
+2026-12-31 04:09:05 flow edit: Yer adı fazla: Horasan, Tûs, Cürcân ve Bağdat birlikte geçiyordu. Seste yalnız Tûs ve Bağdat kaldı, Cürcân açıklamada duruyor.; Zaman söylenmiyordu; girişe 'Selçuklu çağında' eklendi.; Eksik halka: herkes canına şükrederken Gazâlî'nin eşkıyanın peşine düşmesi yoktu, 7. sahneye eklendi.; Eksik sebep:
+2026-12-31 04:10:48 bank: voiced 2027-01-15 slot1 (Gazâlî'nin Çalınan Defteri 1/1)
+2026-12-31 04:12:56 planned 81 slots from 2027-01-16
+2026-12-31 04:14:54 flow edit: Uzunluk: metin yaklaşık 168 kelimeydi, tek video hedefi olan 130–160'ı aşıyordu; tekrarlar atılarak yaklaşık 160 kelimeye indirildi, hiçbir halka çıkarılmadı.; Geçiş (2→3): 'Yıl bin iki yüz yirmi bir.' kopuk bir tarih cümlesiydi; tarih, Cengiz Han'ın ordusunu anlatan cümlenin içine alındı.; Sebep ek
+2026-12-31 04:16:54 bank: voiced 2027-01-16 slot1 (Celaleddin ve Sind Nehri 1/1)
+2026-12-31 04:19:03 flow edit: Metin yaklaşık 179 kelimeydi (sınır 160). Halka atılmadan yaklaşık 160 kelimeye indirildi.; 10 ses etiketi vardı (sınır 4). [tense], [firm], [pause], [firm] kaldı.; Hile açık değildi: suyun dökülmesinin Hürmüzan'ı neden koruduğu anlaşılmıyordu. 9. sahneye 'O su artık içilemez. Yani ona dokunulamaz.'
+2026-12-31 04:21:30 bank: voiced 2027-01-17 slot1 (Hz. Ömer ve Bir Kâse Su 1/1)
+2026-12-31 04:23:43 flow edit: Açılışta denizcilerin kim olduğu ve olayın nerede geçtiği belli değildi; 'Türk denizciler' ve 'Japonya'da' eklendi.; 1. sahneden 2. sahneye geçişte Tahran adı geçmiyordu ve ana soru bulanıktı; soru tek cümlede somutlaştırıldı.; 2. sahneden 1890'a dönüş kopuk bir tarih cümlesiyleydi; 'Cevap, …' köprü
+2026-12-31 04:25:58 bank: voiced 2027-01-18 slot1 (Ertuğrul Fırkateyni 1/1)

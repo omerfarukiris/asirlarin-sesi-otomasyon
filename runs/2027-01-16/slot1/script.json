@@ -1,0 +1,260 @@
+{
+ "title": "NEHRE SÜRÜLEN AT",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "tarih_yer",
+ "structure": "kronolojik",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "donus": "Bu kez atını nehre sürüyor.",
+ "scenes": [
+  {
+   "narration": "[tense] Bir sultan, atını yüksek kıyıdan nehre sürüyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. A lone 13th century Khwarazmian sultan on a dark brown horse at the very edge of a high rocky riverbank, the horse rearing toward a wide, deep river below. Seen from behind, face not visible, wind-blown dark red cloak, pointed steel helmet, round shield on his back. Turbulent grey-green water, far shore in haze, deep crimson and orange sunset sky, warm rim light on the horse and armor. Low camera angle. No flags, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Düşmanı Cengiz Han arkasından bakıyor ve okçularını durduruyor. Neden?",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. An elderly 13th century Mongol ruler on a sturdy steppe horse, on a high riverbank, seen from behind, face not visible, fur-trimmed dark coat and fur hat, one hand raised to hold his soldiers back. Beside him three younger Mongol princes on horseback, also seen from behind. In front of them a wide river glowing red under a crimson sunset. Lamellar armor, leather quivers, calm and tense mood. No flags, no text.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Cengiz Han'ın ordusu, bin iki yüz yirmi birde Harzemşahların şehirlerini bir bir alıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame, wide high-angle view. A 13th century Central Asian city with mud-brick walls and round towers on a dry plain, thin columns of smoke rising in the distance, a long line of tiny Mongol horsemen approaching across the plain. Dusty red and burnt orange sky, long evening shadows. No people close up, no flags, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Genç sultan Celaleddin direniyor ve Pervan'da bir Moğol ordusunu yeniyor. Şimdi Cengiz Han bizzat onun peşinde.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. A young 13th century Khwarazmian sultan standing on a rocky hill in a mountain valley, seen from behind, face not visible, dark red cloak, steel helmet held under his arm, curved sword at his belt. Below him his cavalry fills the valley after a victory, tiny figures lifting spears, high brown mountains around. Golden light breaking through red clouds. No flags, no text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Zafer, Celaleddin'in ordusunu bölüyor. Komutanlar ganimet yüzünden tartışıyor, birliklerin bir kısmı çekip gidiyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. A 13th century army camp at dusk with round felt tents and a campfire. In the foreground an open wooden chest with silver bowls, folded fabrics and a jeweled saddle on the ground. Behind it a long column of horsemen riding away into the dusk, seen from behind, faces not visible. Dark red sky, warm firelight against cold shadows. No flags, no text.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.65
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Askeri azalan sultan, Sind Nehri'ni geçip Hindistan'a sığınmaya karar veriyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. A small, tired column of 13th century Khwarazmian horsemen descending a rocky path toward a very wide river, all seen from behind, faces not visible, led by a rider in a dark red cloak. The broad grey-green river stretches across the frame, low hills on the far shore, pale autumn mist, reddish morning light. No flags, no text.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Cengiz Han bunu anlıyor. Tekneler hazır olmadan kıyıya yetişiyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. River shore at dawn, one simple unfinished wooden boat lying on the pebbles in the foreground with ropes and planks beside it. On the ridge behind the shore, a long dark line of 13th century Mongol horsemen appears as silhouettes against a burning red sky, dust rising around them. Low camera angle near the boat. No flags, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "dust",
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Arkada derin su. Önde, yay gibi kapanan Moğol safları.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame, high aerial view. A small group of horsemen on a rocky riverbank with a wide deep river directly behind them, surrounded by a huge crescent-shaped formation of Mongol cavalry closing in from the land side. Behind the crescent, a separate dense block of horsemen waits on a hill. Tiny figures, long shadows, crimson and ochre dust, dark green water. No flags, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Teslim mi, hücum mu? Celaleddin kılıcını çekiyor. Doğruca Moğol merkezine sürüyor ve onu geriletiyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. A cavalry charge seen from behind the leader: a 13th century Khwarazmian sultan in a dark red cloak and steel helmet, face not visible, curved sword raised high, galloping at the head of his riders toward a line of Mongol horsemen that is breaking and pulling back in the dust. Dynamic diagonal composition, fiery red and orange light, flying dirt under the hooves. No blood, no flags, no text.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Cengiz Han, yedekte tuttuğu kuvveti savaşa sürüyor. Çember daralıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Celaleddin son bir hücumla kendine yer açıyor. Dinç bir ata biniyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame, close view. A gloved hand gripping the leather reins and dark mane of a strong fresh brown horse, a boot stepping into an iron stirrup, the edge of a dark red cloak and a curved sword at the belt. The rider's head is outside the frame. Blurred dust and red battlefield light behind, a glimpse of the river at the side. No flags, no text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Bu kez atını nehre sürüyor. Yüksek kıyıdan suya atlıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame, side view from a distance. A horse and its rider in mid-air, leaping from a high rocky riverbank toward a wide deep river, small silhouettes against a huge crimson and gold sky, dark red cloak streaming behind, face not visible. Water below with white foam and red reflections, loose stones falling from the edge. Dramatic open space around the figure. No flags, no text.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera drift to the side. The cloak and the horse's mane ripple in the wind, river water flows and foams below, light mist moves over the surface, a few small stones fall from the edge. The rider's face stays hidden, no new people appear. No text, no dialogue, no music."
+  },
+  {
+   "narration": "Moğol okçuları yaylarını geriyor. Cengiz Han onları durduruyor. Celaleddin karşı kıyıya çıkıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical frame. In the foreground the shoulders and hands of 13th century Mongol archers seen from behind, faces not visible, lowering their composite bows. Across a wide river, on the far shore, a tiny wet horse and its rider climb out of the water onto the bank, lit by a single warm beam of evening light. Deep red sky, dark green river, strong depth between foreground and far shore. No flags, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Savaşı kazanan Cengiz Han, oğullarına yendiği adamı gösteriyor: [firm] “Bir babanın böyle bir oğlu olmalı.” [calm] Böyle bir cesareti kime anlatırdın? Yorumlara yaz.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Arkasında nehir, önünde Cengiz Han'ın ordusu vardı; o atını suya sürdü.\n\nKasım 1221'de Celaleddin Harzemşah, Sind Nehri kıyısında Moğol ordusu tarafından sıkıştırıldı. Önce Moğol merkezine hücum etti, çember daralınca nehri geçerek kurtuldu. Teknelerin yetişmemesi, atıyla yüksek kıyıdan atlaması, Cengiz Han'ın okçularını durdurması ve oğullarına söylediği söz, Nesevî ve Cüveynî gibi tarihçilere dayanan rivayetlerde geçer.\n\n💬 Böyle bir cesareti kime anlatırdın? Yorumlara yaz.\n\nSeri: Celaleddin ve Sind Nehri — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#CelaleddinHarzemşah #Harzemşahlar #CengizHan #SindNehri #İslamTarihi #TürkTarihi #AsırlarınSesi",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, \"Celâleddin Hârizmşah\" maddesi",
+  "Cüveynî, Târîh-i Cihângüşâ (Boyle çevirisi, s. 133-135; kıyıdan atlama, okçuların durdurulması ve Cengiz Han'ın sözü; rivayet)",
+  "Nesevî, Sîretü's-Sultân Celâliddîn (Moğol merkezine hücum ve tekneler; rivayet)"
+ ],
+ "summary": "Ana soru: Arkası nehir, önü Moğol ordusu olan Celaleddin teslim olmaktan nasıl kurtuldu? Pervan'da bir Moğol ordusunu yenen Celaleddin'in peşine Cengiz Han bizzat düşer. Ordusu ganimet tartışmasıyla küçülen sultan, Hindistan'a geçmek isterken Sind kıyısında yakalanır, Moğol merkezine hücum eder, çember daralınca atını nehre sürüp karşı kıyıya geçer. Cengiz Han okçularını durdurur ve oğullarına onu örnek gösterir.",
+ "_factcheck": {
+  "changes": [
+   "6. sahne: 'yeniden güç toplamaya' gerekçesi kaynakta doğrulanamadı; yerine kaynakta geçen 'Hindistan'a sığınmaya' yazıldı.",
+   "caption: teknelerin yetişmemesi, Cüveynî ve Nesevî'ye dayanan rivayet notuna eklendi.",
+   "sources: hücum ve tekneler için Nesevî, okçular ve söz için Boyle çevirisi sayfası (s. 133-135) eklendi.",
+   "Not: Pervan zaferi, ganimet anlaşmazlığı, kuşatma, hilal düzeni, merkeze hücum, yedek kuvvet, nehre atlayış, okçuların durdurulması ve oğullarına söylenen söz ikincil kaynaklarda doğrulandı.",
+   "Not: TDV maddesi (403) ve Cüveynî'nin tam metni açılamadı. Teknelerin gecikmesi yalnızca 'tekne yokluğu' olarak ikincil bir kaynakta görüldü; dinç ata binmesi bu kontrolde ayrıca doğrulanamadı, metinde bırakıldı.",
+   "Not: Savaşın günü kaynaklarda 24 ya da 26 Kasım 1221 olarak geçiyor (Iranica daha erken bir tarihi de anıyor); metinde gün verilmediği için değişiklik gerekmedi."
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Battle_of_the_Indus",
+   "https://en.wikipedia.org/wiki/Jalal_al-Din_Mangburni",
+   "https://kureansiklopedi.com/en/detay/celaleddin-harizmsah",
+   "https://www.iranicaonline.org/articles/jalal-al-din-kvarazmsahi-mengbirni/",
+   "https://baike.baidu.com/en/item/Battle%20of%20the%20Indus/8086964"
+  ]
+ },
+ "_plan_key": "celaleddin-sind-nehri-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

@@ -1,0 +1,276 @@
+{
+ "title": "FENERE TIRMANANLAR",
+ "badge": "TEK BÖLÜM",
+ "hook_type": "duygusal_an",
+ "structure": "az_bilinen_detay",
+ "palette": "teal_gece",
+ "mood": "huzun",
+ "donus": "Ve Tahran'a, Türkiye'den uçak geliyor.",
+ "scenes": [
+  {
+   "narration": "Yaralı Türk denizciler, Japonya'da bir fenerin ışığına tırmanıyor. Fenerdeki adam dillerini bilmiyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, stormy night in 1890 on a rocky Japanese island cliff. Three exhausted Ottoman sailors in torn dark navy wool uniforms climb wet black rocks, seen from behind, faces not visible. Above them a short white stone lighthouse casts one warm golden beam through the rain. Deep teal and indigo night, foaming waves far below, low camera angle looking up toward the light.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "fx": [
+    "rain",
+    "mist"
+   ],
+   "lights": [
+    [
+     0.55,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Doksan beş yıl sonra, Tahran'da mahsur kalan Japonları Türk uçakları alıyor. Neden?",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1985, an airport hall at dusk. A group of Japanese travelers in modest 1980s coats with suitcases stand before a tall window, seen from behind, faces not visible. Outside, a plain white passenger jet with a simple red stripe waits on the runway under a deep teal evening sky with a thin amber horizon. Wide shot, quiet and tense mood.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Cevap, bin sekiz yüz doksan yılının eylülünde. Ertuğrul Fırkateyni, Sultan Abdülhamid'in hediyelerini Japon imparatoruna sunmuş, evine dönüyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, September 1890, a large old wooden Ottoman frigate with three tall masts, cream sails and one slender dark funnel leaving a Japanese bay. Green pine hills and small wooden fishing boats along the shore, calm teal sea, soft golden evening light, small sailors on deck seen from far away. Wide aerial view with weathered planks and rigging clearly visible.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama gemi ahşap ve yorgun, yolu uzun.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Gece tayfun bastırıyor. Dalgalar gemiyi, Oşima adasının kayalarına sürüklüyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, typhoon at night in 1890. A wooden three-masted frigate with furled sails tilts on a gigantic teal wave, sharp black rocks rising from white foam in the foreground. Heavy slanted rain, dark indigo clouds, a faint golden lighthouse glow on a distant cliff. Dramatic low angle from the water, wide shot.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push toward the wooden frigate as huge waves rise and fall, rain slants in the wind, foam breaks over the black rocks, mist drifts across the sea, the distant lighthouse glow flickers softly. Painted storybook style is preserved, no new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Ertuğrul parçalanıyor. [sad] Beş yüzden fazla denizci şehit oluyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, dark sea before dawn in 1890. Broken wooden planks, a snapped mast and loose rope float among black rocks, a single dark red sailor's fez rests on a wet plank in the foreground. Empty solemn seascape, deep teal water, faint silver light on the horizon, respectful mourning mood. Close view near the water surface.",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sağ kalanlar karanlıkta o fenerin ışığını görüyor, tırmanmaya başlıyor.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.25
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [
+    [
+     0.55,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Fener görevlisi sözlerini anlamıyor. Ama yaralarını görüyor, köye haber salıyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1890, the open wooden doorway of a small white stone lighthouse at night. A Japanese lighthouse keeper in a simple dark uniform coat raises an oil lantern, seen from behind, face not visible. In the rain outside, two weary sailors in torn navy uniforms stand with heads bowed in shadow, one with a cloth-wrapped arm. Warm amber lantern light against teal darkness, medium shot from inside the room.",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "fx": [
+    "candle",
+    "rain"
+   ],
+   "lights": [
+    [
+     0.45,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Köylüler yoksul balıkçılar. Yine de fırtınada kıyıya koşuyor, yaralıları köye taşıyorlar.",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1890, a rainy night path above a rocky Japanese shore. Poor fishermen in straw raincoats and wide straw hats carry a wounded sailor on a simple wooden stretcher toward a small village of thatched houses with glowing paper windows. Everyone seen from behind, faces not visible. Lanterns cast amber light on wet stones, deep teal night, wide shot.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "rain"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Az olan yiyeceklerini onlarla paylaşıyorlar. Altmış dokuz denizci yaşıyor, Japon gemileriyle İstanbul'a dönüyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1890, close-up inside a humble Japanese fishing house. The weathered hands of a villager in a plain indigo sleeve offer a small wooden bowl of steaming food to the bandaged hands of a sailor in a navy blue sleeve. A low hearth fire glows behind them on woven straw mats, warm amber light with teal shadows, only hands and sleeves in frame.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.7,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Doksan beş yıl geçiyor. Bu defa Japonlar zorda. Savaş Tahran'a ulaşıyor, iki yüzden fazlası şehirde mahsur.",
+   "image_prompt": "Hand-painted 2D storybook illustration, Tehran in 1985 at night, a wide view over darkened flat-roofed apartment blocks with the snowy Alborz mountains behind. A thin column of smoke rises far away and pale searchlight beams cross the deep teal sky. In the foreground a small family with suitcases stands on a balcony, seen from behind, faces not visible. Tense quiet mood.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ülkelerinden uçak gelemiyor, süre daralıyor. [pause] Ve Tahran'a, Türkiye'den uçak geliyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1985, a plain white passenger jet with a simple red stripe descends through heavy dark teal clouds toward a runway lined with small amber lights. A golden break in the clouds glows behind the aircraft, snowy mountains on the horizon. Dramatic low angle from the runway, wide shot, hopeful mood.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hepsi Türkiye'ye varıyor. Akıllara o fırtınalı gece geliyor.",
+   "image_prompt": "Hand-painted 2D storybook illustration, 1985, the open door of a white passenger jet glowing with warm golden cabin light at dawn. Japanese travelers in 1980s coats walk down the boarding stairs with small bags, a child holding a parent's hand, all seen from behind, faces not visible. Soft teal morning sky with an amber horizon, medium wide shot, peaceful relief.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Küçük bir köy, dilini bilmediği insanlara kapısını açmıştı. Şimdi, Japonlara bir uçağın kapısı açılıyor. [calm] Yıllar önce gördüğün bir iyiliği kime borçlusun? Yorumlara yaz.",
+   "image_prompt": "Hand-painted 2D storybook illustration, calm dawn over a green Japanese cape. A short white stone lighthouse stands on the cliff with its lamp still softly glowing, a small fishing village of thatched houses below, one wooden door open with warm light spilling out. Quiet teal sea, pale golden sky, a few distant seabirds. Wide serene landscape.",
+   "motion": "push_in",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.6,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Dillerini bilmedikleri yaralı denizcilere kapılarını açtılar. Doksan beş yıl sonra, Tahran'da mahsur kalan Japonlara Türkiye'den uçak geldi.\n\nErtuğrul Fırkateyni, Eylül 1890'da Japonya'nın Oşima adası önünde fırtınada kayalara çarparak battı. Beş yüzden fazla denizci şehit oldu, 69 kişi kurtuldu ve Japon gemileriyle İstanbul'a getirildi. 1985'te Tahran'da mahsur kalan 215 Japon'u ise Türkiye tahliye etti.\n\n💬 Yıllar önce gördüğün bir iyiliği kime borçlusun? Yorumlara yaz.\n\nSeri: Ertuğrul Fırkateyni — Bölüm 1/1\n\nYapay zekâ ile görselleştirilmiştir.\n\n#ErtuğrulFırkateyni #Osmanlı #Japonya #OsmanlıTarihi #TarihHikayeleri #Vefa #AsırlarınSesi",
+ "sources": [
+  "nippon.com, The Sinking of the Ertugrul (fenerin ışığı, 40 metrelik kayalık, köylülerin yardımı, hediyeler, 1985'te iki uçak): https://www.nippon.com/en/behind/l00127/the-sinking-of-the-ertugrul-japan-and-turkey-mark-the-125th-anniversary-of-the-tragedy.html",
+  "Japonya Kabine Ofisi, Kouhou Bousai sayı 76 (fener görevlisinin ilk yardımı ve haber vermesi, yiyecekler, 215 Japon'un tahliyesi): https://www.bousai.go.jp/kohou/kouhoubousai/h26/76/past.html",
+  "Wikipedia, Ottoman frigate Ertuğrul (69 kurtulan, 500'den fazla şehit, Kongō ve Hiei ile dönüş): https://en.wikipedia.org/wiki/Ottoman_frigate_Ertuğrul",
+  "Japanese Wiki Corpus (balıkçılıkla geçinen köy, sağ kalanların tapınak, okul ve fenere yerleştirilmesi): https://www.japanesewiki.com/history/The%20distress%20of%20Frigate%20Ertu%C4%9Frul%20F%C4%B1rkateyni.html"
+ ],
+ "summary": "Ana soru: Tahran'da mahsur kalan Japonları almaya neden Türk uçakları gitti? 1890'da Oşima önünde batan Ertuğrul'dan sağ kalan denizciler fenerin ışığına tırmanır, yoksul köylüler onları köye taşır ve yiyeceklerini paylaşır; 69 kişi kurtulur. 1985'te Tahran'da mahsur kalan 215 Japon'u Türkiye tahliye eder; hikâye köyün açılan kapısıyla uçağın açılan kapısını yan yana koyarak biter. Kararın yalnızca vefa borcuyla alındığı söylenmez. Fener görevlisinin köye haber vermesi doğrulandı. Uçak sayısı nippon.com'a göre ikidir, bazı kaynaklar tek uçaktan söz eder. Dil engeli için açık bir kaynak bulunamadı.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 2: 'bir Türk uçağı alıyor' → 'Türk uçakları alıyor'. nippon.com Türkiye'nin iki yolcu uçağı gönderdiğini yazıyor; bazı kaynaklar tek uçaktan söz ediyor.",
+   "Sahne 9: 'yaralıları evlerine taşıyorlar' → 'yaralıları köye taşıyorlar'. Sağ kalanlar tapınağa, okula ve fenere yerleştirildi, evlere değil.",
+   "Sahne 14: 'Doksan beş yıl sonra' → 'Şimdi'. Üçüncü tekrar kalktı, metin yaklaşık 165 kelimeye indi.",
+   "sources ve summary güncellendi. Dil engelini açıkça yazan bir kaynak bulunamadı; olayın doğal sonucu olduğu için korundu. TDV maddesi açılamadı (403)."
+  ],
+  "sources": [
+   "https://www.nippon.com/en/behind/l00127/the-sinking-of-the-ertugrul-japan-and-turkey-mark-the-125th-anniversary-of-the-tragedy.html",
+   "https://www.bousai.go.jp/kohou/kouhoubousai/h26/76/past.html",
+   "https://en.wikipedia.org/wiki/Ottoman_frigate_Ertuğrul",
+   "https://www.japanesewiki.com/history/The%20distress%20of%20Frigate%20Ertu%C4%9Frul%20F%C4%B1rkateyni.html"
+  ]
+ },
+ "_plan_key": "ertugrul-firkateyni-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

@@ -1,0 +1,243 @@
+{
+ "title": "DÖKÜLEN BİR KÂSE SU",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "donus": "Su toprağa dökülüyor.",
+ "scenes": [
+  {
+   "narration": "Bir kâse su, esir bir komutanı ölümden kurtarıyor. Üstelik o suyu hiç içmiyor. Nasıl?",
+   "image_prompt": "Extreme close-up of two hands of a captive Persian commander holding a simple clay bowl full of clear water, richly embroidered crimson and gold sleeves, a rope loosely tied around the wrists, bright sunlight sparkling on the water surface, blurred sand-coloured mudbrick courtyard behind, warm ochre and pale blue colours, hand-painted 2D storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Adı Hürmüzan. İran'ın en ünlü komutanlarından. Uzun bir kuşatmada Müslümanlara esir düşüyor.",
+   "image_prompt": "Wide shot of a 7th century Persian walled city beside a river after a long siege, tall mudbrick walls and round towers, thin smoke in the distance, a Persian commander in a crimson and gold robe walking out of the gate seen from behind, face not visible, small distant soldiers in plain robes on both sides, hot midday light, ochre and sand colours, hand-painted 2D storybook illustration",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Onu Medine'ye, Halife Hz. Ömer'e getiriyorlar. Görkemli elbiseler içinde, bir saray bekliyor.",
+   "image_prompt": "7th century Medina street with low mudbrick houses and date palms, a Persian commander in a long crimson silk robe with gold embroidery and a jewelled belt walking between two escorts in plain cream robes, all seen from behind, faces not visible, long robe trailing on the dusty ground, bright noon sun, ochre, cream and palm green colours, hand-painted 2D storybook illustration",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“Muhafızları nerede?” diye soruyor. Muhafız yok. Halife mescitte, sade bir elbiseyle, tek başına.",
+   "image_prompt": "Interior of a simple early 7th century mosque in Medina, columns made of palm trunks, roof of palm branches, clean sand floor, one tall dignified man in a plain patched cream robe and white turban sitting far away in deep shade, seen from behind, face not visible, soft shafts of sunlight through the palm roof, calm and empty space, ochre and warm brown colours, hand-painted 2D storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer ona hesap soruyor. Çünkü Hürmüzan, verdiği sözü defalarca bozmuş. O kuşatmada sahabeden Berâ'yı da şehit etmiş.",
+   "image_prompt": "Symbolic still life, a plain early Arab straight sword and a round leather shield resting upright against an old mudbrick wall, a folded white cloth beside them, a distant siege wall on the hazy horizon, quiet respectful mood, low warm sunlight, ochre and dusty blue colours, hand-painted 2D storybook illustration",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Hürmüzan öleceğini anlıyor. Su istiyor. Kâseyi alıyor… ama içmiyor.",
+   "image_prompt": "Medium shot from behind the shoulder of a Persian commander in a crimson and gold robe, face not visible, holding a clay water bowl at chest height with both hands, a hand in a plain cream sleeve just withdrawing after giving the bowl, palm trunk columns and a sunlit sandy courtyard in the background, tense stillness, ochre and crimson colours, hand-painted 2D storybook illustration",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“Su içerken öldürülmekten korkuyorum.” Hz. Ömer söz veriyor: [firm] “Onu içene kadar sana bir zarar gelmeyecek.”",
+   "image_prompt": "Two figures facing each other across a sunlit sandy mosque courtyard, in the foreground a tall man in a plain patched cream robe and white turban seen from behind, face not visible, one open palm slightly raised in reassurance, farther away a small figure in a crimson robe holding a clay bowl with his head bowed in shadow, palm trunk columns on both sides, strong noon light and long shadows, ochre and cream colours, hand-painted 2D storybook illustration",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Hürmüzan kâseyi eğiyor. Su toprağa dökülüyor.",
+   "image_prompt": "Dramatic low angle close-up of a tilted clay bowl held by a hand in a crimson and gold embroidered sleeve, a shining stream of clear water pouring down onto dry sandy ground, splashing droplets glowing in the sunlight, dark wet stain spreading on the sand, blurred palm trunk columns behind, ochre and bright blue colours, hand-painted 2D storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle camera push in, water pours steadily from the tilted clay bowl onto dry sand, droplets sparkle in sunlight, the wet stain slowly spreads, sleeve fabric moves softly in a light breeze, hand-painted 2D storybook style, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "O su artık içilemez. Yani ona dokunulamaz. Hz. Ömer öfkeleniyor, güvence verdiğini kabul etmiyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O sırada Enes bin Mâlik öne çıkıyor. Berâ'nın kardeşi.",
+   "image_prompt": "A man in a simple sand-coloured robe and white turban stepping forward from a small group of seated men in a palm-trunk mosque courtyard, all seen from behind, faces not visible, a beam of sunlight falling on his shoulders, his long shadow stretching across the clean sand floor, ochre, cream and soft brown colours, hand-painted 2D storybook illustration",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Karşısında kardeşini öldüren adam var. Yine de doğruyu söylüyor: [firm] “Ona güvence verdin.”",
+   "reuse": 10,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hz. Ömer öfkesine değil, sözüne uyuyor. Hürmüzan'a dokunmuyor.",
+   "image_prompt": "Close-up of a cut rope lying loose on clean sand beside the hem of a crimson and gold embroidered robe, two freed hands in embroidered sleeves open above it, warm sunlight streaming from the side, peaceful hopeful mood, ochre and gold colours, hand-painted 2D storybook illustration",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama ona şunu diyor: “Ben ancak bir Müslümana aldanırım.” Hürmüzan Müslüman oluyor ve Medine'ye yerleşiyor.",
+   "image_prompt": "Wide peaceful view of 7th century Medina, low mudbrick houses and green date palm gardens, a man in a simple white robe walking along a quiet path toward the town, seen from behind, face not visible, wide clear sky with soft golden light, pale blue, green and warm ochre colours, hand-painted 2D storybook illustration",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Su yere döküldü. Ama verilen söz yere düşmedi. Aleyhine olsa bile verdiğin sözü tutar mıydın? Yorumlara yaz.",
+   "image_prompt": "An empty clay bowl resting on clean sand next to a drying dark water stain, one small green sprout beside it, long soft shadows of palm trunk columns, golden late afternoon light, calm and meaningful still life, ochre, gold and soft green colours, hand-painted 2D storybook illustration",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir kâse su, esir bir komutanın hayatını nasıl kurtardı?\n\nİranlı komutan Hürmüzan, Tüster kuşatmasından sonra esir alınıp Medine'ye, Hz. Ömer'in (r.a.) huzuruna getirildi. Müslüman oldu, Medine'de kaldı ve kendisine maaş bağlandı. Su kâsesi olayı, Enes bin Mâlik'in (r.a.) şahitliği ve Hz. Ömer'in son sözü tarih kaynaklarındaki rivayetlerde geçer; ayrıntılar kaynaktan kaynağa değişir.\n\n💬 Aleyhine olsa bile verdiğin sözü tutar mıydın? Yorumlara yaz.\n\nSeri: Hz. Ömer ve Bir Kâse Su — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#hzömer #islamtarihi #sahabe #hürmüzan #enesbinmalik #medine #asırlarınsesi",
+ "sources": [
+  "İbnü'l-Esîr, el-Kâmil fi't-târîh, 17. yıl, 'Râmhürmüz ve Tüster'in fethi, Hürmüzan'ın esir alınışı' (muhafız sorusu, mescit, anlaşmayı defalarca bozması, su kâsesi, 'Onu içene kadar sana bir zarar gelmeyecek', Enes'in 'Ona güvence verdin' sözü, Berâ bin Mâlik, Müslüman oluşu)",
+  "'Ben ancak bir Müslümana aldanırım' sözü: tareekhuna.com, 'Kıssatü Ömer ve'l-Hürmüzân' (ikincil kaynak); İbnü'l-Esîr'de yakın anlamda geçiyor",
+  "KÜRE Ansiklopedi, 'Hürmüzân-ı Fârisî' maddesi (uzun kuşatma, Medine'ye getirilişi, eman alması, Müslüman oluşu, maaşı)",
+  "Taberî, Târîhu'r-rusül ve'l-mülûk ve İbn Kesîr, el-Bidâye ve'n-nihâye (olayı aktardıkları islamweb.net 79490 numaralı fetvadan görüldü; metinlerine doğrudan bakılmadı)",
+  "TDV İslâm Ansiklopedisi, 'Hürmüzân-ı Fârisî' maddesi (bölüm planından; doğrulama sırasında sayfa açılamadı)"
+ ],
+ "summary": "Ana soru: Hz. Ömer, kendisini bir kâse suyla oyuna getiren düşman komutanına neden dokunmadı? Sözünü defalarca bozmuş esir komutan Hürmüzan, suyu içene kadar zarar görmeyeceği sözünü alıyor ve suyu yere döküyor. Hz. Ömer öfkeleniyor; ama kardeşi Berâ'yı bu kuşatmada kaybeden Enes bin Mâlik bile verilen güvenceyi hatırlatıyor. Hz. Ömer öfkesine değil sözüne uyuyor; Hürmüzan Müslüman olup Medine'ye yerleşiyor.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 5: Hesap sorulmasının sebebi düzeltildi. Kaynaklarda Hz. Ömer önce Hürmüzan'ın anlaşmayı defalarca bozmasını soruyor; Berâ'nın şehadeti sonra, Enes'le konuşurken geçiyor.",
+   "Sahne 9: 'Sana güvence vermedim!' sözü kaynaklarda bu lafızla bulunamadı; tırnaklı söz çıkarıldı, itiraz anlatımla verildi.",
+   "Sahne 12: 'Hürmüzan'ı bağışlıyor' yerine 'Hürmüzan'a dokunmuyor' yazıldı; kaynaklarda bağışlanma Müslüman oluşuyla birlikte kesinleşiyor.",
+   "Sahne 13: 'Artık canı güvende. Ve Müslüman oluyor' sırası kaynağa uymuyordu. Hz. Ömer'in 'Ancak bir Müslümana aldanırım' sözü eklendi, Müslüman oluşu buna bağlandı.",
+   "Caption: Hz. Ömer'in son sözünün de rivayetlerde geçtiği belirtildi.",
+   "Kaynaklar ve özet, yapılan kontrole ve düzeltmelere göre güncellendi."
+  ],
+  "sources": [
+   "https://www.islamweb.net/ar/library/content/126/425/%D8%B0%D9%83%D8%B1-%D9%81%D8%AA%D8%AD-%D8%B1%D8%A7%D9%85%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%AA%D8%B3%D8%AA%D8%B1-%D9%88%D8%A3%D8%B3%D8%B1-%D8%A7%D9%84%D9%87%D8%B1%D9%85%D8%B2%D8%A7%D9%86",
+   "https://kureansiklopedi.com/tr/detay/hurmuzan-i-farisi",
+   "https://www.islamweb.net/ar/fatwa/79490/%D9%82%D8%B5%D8%A9-%D8%B9%D9%85%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85%D8%B2%D8%A7%D9%86",
+   "https://tareekhuna.com/article/%D9%82%D8%B5%D8%A9-%D8%B9%D9%85%D8%B1-%D9%88%D8%A7%D9%84%D9%87%D8%B1%D9%85%D8%B2%D8%A7%D9%86",
+   "https://ar.wikipedia.org/wiki/الهرمزان",
+   "https://en.wikipedia.org/wiki/Hormuzan"
+  ]
+ },
+ "_plan_key": "omer-hurmuzan-su-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}
