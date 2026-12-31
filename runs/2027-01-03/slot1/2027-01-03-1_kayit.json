@@ -1,0 +1,157 @@
+{
+ "id": "2027-01-03-1",
+ "date": "2027-01-03",
+ "slot": "1",
+ "publish_at": "2027-01-03 19:00",
+ "slot_label": "03.01 19:00",
+ "title": "Turgut Reis ve Cerbe Tuzağı 1/2",
+ "series_id": "turgut-cerbe-kacis",
+ "part": 1,
+ "parts": 2,
+ "video": "runs/2027-01-03/slot1/reel.mp4",
+ "caption": "▶ 2. bölüm profilde 👆\n\nAkdeniz'in en korkulan denizcisi, tek çıkışı kapanmış bir gölde mahsur kaldı.\n\n1551 baharında Turgut Reis, gemilerini Tunus kıyısındaki Cerbe adasının arkasındaki sığ suda bakıma aldı. Andrea Doria yerini öğrenince büyük bir donanmayla gelip geçidi kapattı. Avrupa'ya “tilki kapana kısıldı” haberinin gönderilmesi rivayetlerde geçer; gemi sayıları kaynaklara göre değişir, bazı kaynaklar olayı 1550 sonbaharına koyar.\n\n💬 Tek kapı kapalıyken, bir donanma nereden çıkar? Yorumlara yaz.\n\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TurgutReis #Osmanlı #İslamTarihi #Cerbe #Akdeniz #DenizTarihi #AsırlarınSesi",
+ "music": {
+  "audio_id": "u-keskin-bcak-fon-muzigi",
+  "title": "Keskin bıçak fon müziği",
+  "mood": "destan",
+  "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+  "starts": [
+   0
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 25,
+    "tur": "enstrümantal",
+    "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+   },
+   {
+    "bas": 25,
+    "bit": 51,
+    "tur": "mırıltı/koro",
+    "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+   }
+  ],
+  "length": 51,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "islami",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ney",
+    "ud",
+    "kanun",
+    "bendir"
+   ],
+   "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 0.0,
+  "sus": [
+   [
+    56.1,
+    59.07
+   ]
+  ],
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 58.47
+   }
+  ],
+  "amb": "deniz.mp3",
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 10.95,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "bayrak_dongu.mp3",
+    "t": 19.39,
+    "d": 6.96,
+    "v": 0.09,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 59.2,
+    "d": 6.05,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ates.mp3",
+    "t": 59.2,
+    "d": 6.05,
+    "v": 0.1,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 69.2,
+    "d": 4.07,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 89.2,
+  "lufs": -14.2,
+  "problems": []
+ },
+ "plan": {
+  "date": "2027-01-03",
+  "slot": "1",
+  "series_id": "turgut-cerbe-kacis",
+  "series_title": "Turgut Reis ve Cerbe Tuzağı",
+  "part": 1,
+  "parts": 2,
+  "topic": "1551 baharı, Tunus kıyısında Cerbe adası: Turgut Reis'in gemileri adanın sığ iç gölünde kışlamaktadır. Andrea Doria'nın büyük donanması tek çıkış ağzını kapatır. Turgut kapana kısılmıştır.",
+  "ana_soru": "Akdeniz'in en korkulan denizcisi nasıl oldu da tek çıkışı kapanmış bir gölde mahsur kaldı?",
+  "baglam": "16. yüzyılın ortasında Akdeniz, Osmanlı ile İspanya-Ceneviz donanmaları arasında bölünmüştür. Turgut Reis, Barbaros'un yetiştirdiği en usta denizcidir. Avrupa kıyılarında adı korkuyla anılır. Gemilerini onarmak için Cerbe adasının arkasındaki sakin, sığ suya çekmiştir.",
+  "beats": "1) Neden: Gemiler bakım ister. Turgut onları Cerbe'nin korunaklı iç gölüne sokar, burada denizden görünmezler. 2) Karşılık: Andrea Doria, Turgut'un yerini öğrenir ve büyük donanmasıyla gelir. 3) Karar: Doria gölün tek dar ağzını gemileriyle kapatır. Dışarıdan topçu hazırlar ve Turgut'un çıkmasını bekler. 4) Sonuç: Çıkış kapanmıştır. Avrupa'ya 'Turgut yakalandı' haberi gider. Bölüm, Turgut'un ağzı değil karayı izlediği anda biter.",
+  "baslangic_ani": "Cerbe'nin sakin iç gölü, gemiler onarımda.",
+  "bitis_ani": "Doria ağzı kapatmıştır. Turgut gözünü denizden çevirip adanın kumluk karasına bakar. Açık soru: Kapı kapalıyken bir donanma nereden çıkar?",
+  "quote": "",
+  "kesin_rivayet": "Kesin: 1551'de Andrea Doria'nın Turgut Reis'i Cerbe'de sıkıştırması ve Turgut'un kurtulması Osmanlı ve Avrupa kaynaklarında geçer. Avrupa'da 'yakalandı' haberinin yayılması bazı kaynaklarda geçer; rivayet diye verilmeli. Gemi sayıları kaynaklara göre değişir; kesin rakam verilmez.",
+  "question": "Tek çıkışı kapalı bir gölden bütün donanma nasıl kurtulur?",
+  "category": "fetih",
+  "era": "Osmanlı",
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "celiski",
+  "structure": "kronolojik",
+  "palette": "col_oglesi",
+  "mood": "destan",
+  "title": "KAPANA KISILAN REİS",
+  "summary": "Ana soru: Akdeniz'in en korkulan denizcisi nasıl oldu da tek çıkışı kapanmış bir gölde mahsur kaldı? Turgut Reis 1551 baharında gemilerini bakım için Cerbe'nin arkasındaki sığ göle sokar. Kıyılarını vurduğu Andrea Doria yerini öğrenir, büyük donanmasıyla gölün tek ağzını kapatır; su sığ, geçit dar ve kıyıda toplar olduğu için içeri girmez, Turgut'un çıkmasını bekler. Avrupa'ya “Tilki kapana kısıldı” haberi giderken Turgut gözünü denizden adanın kumluk karasına çevirir."
+ },
+ "video_asset": "2027-01-03-1.mp4",
+ "images_asset": "2027-01-03-1_gorseller.tar",
+ "tg_message_id": 411,
+ "oto_onay": "2027-01-01T01:12:11.814162+03:00"
+}

@@ -20,11 +20,17 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow push in from behind the standing captain, his kaftan moving gently in the warm wind, soft ripples on the turquoise lagoon, distant galleys rocking slightly on the horizon, the captain does not turn, no new people, no text, no dialogue, no music"
+   "veo_prompt": "Very slow push in from behind the standing captain, his kaftan moving gently in the warm wind, soft ripples on the turquoise lagoon, distant galleys rocking slightly on the horizon, the captain does not turn, no new people, no text, no dialogue, no music",
+   "image": "s1.png",
+   "vurgu": [
+    "kapana"
+   ],
+   "headline": "TURGUT REİS | KAPANA KISILDI",
+   "accent": "red"
   },
   {
    "narration": "[calm] Hikâye, Cerbe adasının arkasındaki bu sakin gölde başlıyor. Tunus kıyısındayız. Yıl bin beş yüz elli bir, bahar.",
-   "image_prompt": "High aerial view of a flat sandy Mediterranean island with scattered palm trees and a few low whitewashed mud-brick houses, behind it a wide calm shallow turquoise lagoon with pale sandbanks visible under the water, spring midday sun, ochre sand and turquoise water, 16th century, no modern buildings",
+   "image_prompt": "High aerial view of a flat sandy Mediterranean island in the 16th century, scattered palm trees and a few low whitewashed mud-brick houses with small domed roofs, behind it a wide calm shallow turquoise lagoon with pale sandbanks visible under the water, a few tiny wooden fishing boats near the shore, clear spring midday sun, ochre sand and turquoise water, peaceful open composition",
    "motion": "drift",
    "focus": [
     0.5,
@@ -33,11 +39,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s2.png",
+   "vurgu": [
+    "Cerbe"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Turgut, Barbaros'un yetiştirdiği en usta denizci. Avrupa kıyılarında adı korkuyla anılıyor.",
-   "image_prompt": "Several slender 16th century Ottoman galleys with long rows of oars and triangular lateen sails cutting fast through deep blue sea, plain solid red pennants on the masts, a distant rocky coast with a small stone watchtower on the horizon, bright sun, warm golden highlights, dynamic side view from water level",
+   "image_prompt": "One huge long wooden war galley seen from far away in full side profile, a low sleek hull with a single long row of many thin oars dipping into the water, two tall upright masts with large cream triangular sails, a plain solid red pennant on top, wide open deep blue sea, white foam along the hull, bright golden sunlight, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -46,7 +58,14 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s3.png",
+   "vurgu": [
+    "korkuyla"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Ama en usta denizcinin gemisi bile bakım ister. Yosun tutan tekne ağırlaşır, kaçamaz.",
@@ -59,12 +78,16 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu yüzden gemilerini bu göle sokuyor. Burada açık denizden görünmüyorlar.",
-   "image_prompt": "A row of 16th century Ottoman galleys resting at the sandy edge of a calm turquoise lagoon, sails taken down, small distant figures of sailors in simple tunics and turbans working on the hulls, seen from behind, faces not visible, ropes, oars and wooden planks laid on the sand, palm trees, bright desert noon, ochre and turquoise colors, wide view",
-   "motion": "pan_left",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.4,
     0.55
@@ -74,7 +97,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yalnız gölün bir kusuru var: Gemilerin geçebileceği tek bir dar ağız.",
@@ -87,11 +115,17 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s6.png",
+   "vurgu": [
+    "dar ağız"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Turgut'u arayan biri de var: Andrea Doria, imparatorun Cenevizli amirali. Çünkü Turgut, onun koruduğu kıyıları vuruyor.",
-   "image_prompt": "An elderly 16th century Genoese admiral in a dark velvet coat and black cap, seen from behind, face not visible, leaning over a wooden table with a hand-drawn sea chart without any writing and a brass compass, inside the stern cabin of a galley, sunlight entering through a small window showing the sea, warm brown and gold colors",
+   "image_prompt": "One solitary elderly 16th century admiral standing on the wooden stern deck of a galley, seen from far behind as a small dark silhouette in a long dark velvet cloak and flat black cap, facing a wide calm blue sea and a distant rocky coastline, large plain cream sail above, golden late afternoon light, warm brown and gold colors, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.5,
@@ -100,11 +134,18 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s7.png",
+   "vurgu": [
+    "Andrea Doria"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Doria sonunda onun yerini öğreniyor. Büyük bir donanmayla Cerbe'ye geliyor.",
-   "image_prompt": "A large 16th century Habsburg and Genoese war fleet of big galleys with many oars and tall lateen sails advancing toward the viewer on a bright blue sea, white banners with a red ragged Burgundy cross on the masts, sea spray at the bows, hot hazy sky, a low sandy coast far on the side, powerful low angle",
+   "image_prompt": "Close view from a rocky island shore at golden hour, a heavy old bronze cannon resting on weathered stone blocks in the foreground, coiled rope and stacked iron cannonballs beside it, calm deep blue sea beyond, far away on the hazy horizon a long line of many tiny cream triangular sails, vast glowing sky, tense quiet mood, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.5,
@@ -113,11 +154,18 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s8.png",
+   "vurgu": [
+    "donanmayla"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Gölün tek ağzı kapanıyor.",
-   "image_prompt": "A tight line of heavy 16th century war galleys anchored side by side across the mouth of a narrow sandy channel, blocking it completely, seen from inside the calm turquoise lagoon, dark ship silhouettes against a glaring white-gold sky, long shadows reaching over the water, tense and still mood",
+   "image_prompt": "High aerial view of a calm turquoise lagoon enclosed by two long pale sand spits that almost touch, leaving one narrow channel. Three long low wooden rowing galleys with bare masts and rows of oars lie side by side in the channel, hull against hull, filling it from sand to sand. Dark silhouettes, white-gold glaring light, long shadows on still water, tense quiet mood, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -126,11 +174,18 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s9.png",
+   "vurgu": [
+    "kapanıyor"
+   ],
+   "headline": "TEK AĞIZ | KAPANIYOR",
+   "accent": "red"
   },
   {
    "narration": "Doria içeri dalmıyor. Çünkü su sığ, geçit dar. Kıyıda Turgut'un topları bekliyor.",
-   "image_prompt": "Two bronze 16th century cannons behind a low earthwork of sand and woven baskets on a beach, aimed at a narrow channel where distant galleys wait, a stack of iron cannonballs beside them, a few turbaned gunners crouching, seen from behind, faces not visible, burning midday light, ochre, bronze and turquoise colors",
+   "image_prompt": "One large bronze cannon in side profile on a heavy wooden carriage, resting on a sandy beach, its single long barrel pointing left toward calm shallow turquoise water between two close rocky headlands, a neat pile of round iron cannonballs beside the wheel, burning midday light, ochre sand, bronze and turquoise colors, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.4,
@@ -141,13 +196,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s10.png",
+   "vurgu": [
+    "topları"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Acele de etmiyor. Turgut er ya da geç çıkmak zorunda.",
-   "reuse": 9,
    "image_prompt": "",
-   "motion": "close_in",
+   "motion": "close_right",
    "focus": [
     0.55,
     0.4
@@ -155,11 +216,16 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Avrupa'ya haber çoktan gidiyor: [excited] “Tilki kapana kısıldı!”",
-   "image_prompt": "A small fast 16th century sailing boat racing across the open sea toward a distant European harbor town with stone walls and terracotta roofs, in the foreground a hand in a dark sleeve holding a rolled letter closed with a plain red wax seal, bright afternoon sun, golden and blue colors",
+   "image_prompt": "A single small wooden sailing boat with one full, smooth cream triangular sail filled by the wind, speeding across the open deep blue sea, seen from the side and large in the center of the frame, white foam trailing behind the hull, clear blue waves all around, wide golden afternoon sky with soft clouds and a few seagulls, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.45,
@@ -168,13 +234,19 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s12.png",
+   "vurgu": [
+    "Tilki"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Gemilerini saklayan göl, şimdi Turgut'un kafesi.",
-   "reuse": 5,
    "image_prompt": "",
-   "motion": "close_right",
+   "motion": "close_in",
    "focus": [
     0.6,
     0.5
@@ -182,7 +254,15 @@
    "fx": [],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "reuse": 12,
+   "image": "s12.png",
+   "vurgu": [
+    "kafesi"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Turgut gözünü denizden ayırıyor, adanın kumluk karasına çeviriyor. Tek kapı kapalıyken, bir donanma nereden çıkar? Yorumlara yaz. Devamı profilde.",
@@ -197,7 +277,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s14.png",
+   "vurgu": [
+    "karasına"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Akdeniz'in en korkulan denizcisi, tek çıkışı kapanmış bir gölde mahsur kaldı.\n\n1551 baharında Turgut Reis, gemilerini Tunus kıyısındaki Cerbe adasının arkasındaki sığ suda bakıma aldı. Andrea Doria yerini öğrenince büyük bir donanmayla gelip geçidi kapattı. Avrupa'ya “tilki kapana kısıldı” haberinin gönderilmesi rivayetlerde geçer; gemi sayıları kaynaklara göre değişir, bazı kaynaklar olayı 1550 sonbaharına koyar.\n\n💬 Tek kapı kapalıyken, bir donanma nereden çıkar? Yorumlara yaz.\n\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 1/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TurgutReis #Osmanlı #İslamTarihi #Cerbe #Akdeniz #DenizTarihi #AsırlarınSesi",
