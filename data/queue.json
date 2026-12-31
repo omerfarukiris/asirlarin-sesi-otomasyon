@@ -10346,5 +10346,141 @@
   "images_asset": "2027-01-03-1_gorseller.tar",
   "tg_message_id": 411,
   "oto_onay": "2027-01-01T01:12:11.814162+03:00"
+ },
+ {
+  "id": "2027-01-03-1p2",
+  "date": "2027-01-03",
+  "slot": "1p2",
+  "publish_at": "2027-01-03 20:00",
+  "slot_label": "03.01 20:00",
+  "title": "Turgut Reis ve Cerbe Tuzağı 2/2",
+  "series_id": "turgut-cerbe-kacis",
+  "part": 2,
+  "parts": 2,
+  "video": "runs/2027-01-03/slot1p2/reel.mp4",
+  "caption": "◀ Önceki bölüm profilde 👆\n\nDenizin tek kapısı kapalıydı. Turgut Reis gemilerini karadan geçirdi.\n\n1551'de Andrea Doria'nın donanması, Cerbe adasının arkasındaki gölün ağzını kapattı. Turgut Reis adanın öbür yanındaki kumlukta bir geçit açtırdı, yağlı kalaslar döşetti ve gemilerini halatlarla açık denize çektirdi. Ayrıntılar ve yolda ele geçirilen gemi rivayetlerde geçer; işin ne kadar sürdüğü ve gemi sayısı kaynaklara göre değişir, bazı kaynaklar olayı 1550 sonbaharına koyar.\n\n💬 Sen olsan, gemileri karadan geçirir miydin? Yorumlara yaz.\n\nSeri: Turgut Reis ve Cerbe Tuzağı — Bölüm 2/2\nYapay zekâ ile görselleştirilmiştir.\n\n#TurgutReis #Osmanlı #İslamTarihi #Cerbe #Akdeniz #DenizTarihi #AsırlarınSesi",
+  "music": {
+   "audio_id": "u-keskin-bcak-fon-muzigi",
+   "title": "Keskin bıçak fon müziği",
+   "mood": "destan",
+   "heard": "Ud, keman, ritim sazlar ve hüzünlü vocalise/mırıltı içeren otantik ve destansı İslam tarihi / Doğu ezgileri.",
+   "starts": [
+    0
+   ],
+   "sections": [
+    {
+     "bas": 0,
+     "bit": 25,
+     "tur": "enstrümantal",
+     "not": "Hareketli, ritmik ud ve keman eşliğinde destansı giriş bölümü"
+    },
+    {
+     "bas": 25,
+     "bit": 51,
+     "tur": "mırıltı/koro",
+     "not": "Hüzünlü ve duygusal solo keman ile fon vokal mırıltısı"
+    }
+   ],
+   "length": 51,
+   "source": "kullanıcı",
+   "priority": true,
+   "approved": true,
+   "soz_tarama": {
+    "sozlu": false,
+    "diller": [],
+    "dini_icerik": "islami",
+    "kilise_havasi": false,
+    "anlasilan_sozler": ""
+   },
+   "tarz_tarama": {
+    "gelenek": "ilahi_tasavvuf",
+    "bati_havasi": false,
+    "noel_kilise_havasi": false,
+    "ana_calgilar": [
+     "ney",
+     "ud",
+     "kanun",
+     "bendir"
+    ],
+    "neden": "Eser baştan sona ney, ud, kanun ve geleneksel ritim çalgılarıyla icra edilen tamamen tasavvuf/doğu makam müziğidir."
+   },
+   "onay_at": "2026-12-09T23:45:41.446198+03:00",
+   "start": 25.0,
+   "embedded": true,
+   "sus": [
+    [
+     66.35,
+     69.17
+    ]
+   ]
+  },
+  "sfx": {
+   "ev": [
+    {
+     "f": "vurgu.mp3",
+     "t": 67.57
+    }
+   ],
+   "amb": "deniz.mp3",
+   "sahne": [
+    {
+     "f": "ordu_toynak.mp3",
+     "t": 33.0,
+     "d": 6.8,
+     "v": 0.16,
+     "yatak": true
+    },
+    {
+     "f": "ruzgar.mp3",
+     "t": 73.2,
+     "d": 5.92,
+     "v": 0.05,
+     "yatak": true
+    }
+   ]
+  },
+  "state": "approved",
+  "test": false,
+  "checks": {
+   "duration": 90.6,
+   "lufs": -14.5,
+   "problems": []
+  },
+  "plan": {
+   "date": "2027-01-03",
+   "slot": "1p2",
+   "series_id": "turgut-cerbe-kacis",
+   "series_title": "Turgut Reis ve Cerbe Tuzağı",
+   "part": 2,
+   "parts": 2,
+   "topic": "Cerbe, 1551: Turgut Reis, adanın karşı ucunda kumluk karayı kazdırır ve kalaslar döşetir. Gemilerini gece boyunca karadan açık denize çektirir. Sabah Doria ağzı beklerken göl boştur.",
+   "ana_soru": "Turgut Reis, kapatılmış bir gölden gemilerini nasıl çıkardı?",
+   "baglam": "Doria'nın donanması gölün tek ağzını tutmaktadır ve saldırı için sabahı beklemektedir. Turgut Reis'in elinde gemileri, denizcileri ve adanın ahalisi vardır. Gölün öbür yanında denizle arasında yalnızca dar bir kara şeridi bulunur.",
+   "beats": "1) Neden: Ağızdan çıkmak donanmayı yok etmek demektir. 2) Karar: Turgut adanın karşı yakasındaki dar, kumluk şeridi seçer. Adamlarına ve ada halkına kanal açtırır, yağlı kalaslar döşetir. 3) Karşılık: Gemiler gece boyunca halatlarla kalasların üstünden açık denize çekilir. Doria'nın gemileri hiçbir şey görmez. 4) Sonuç: Sabah Doria gölü boş bulur. Turgut açık denizdedir; dönüş yolunda bir düşman gemisini de ele geçirdiği anlatılır.",
+   "baslangic_ani": "Gece, Turgut'un kumluk şeride işaret ettiği an.",
+   "bitis_ani": "Şafakta Doria'nın gemileri boş göle bakar. Turgut'un yelkenleri ufuktadır.",
+   "quote": "",
+   "kesin_rivayet": "Kesin: Turgut'un gemilerini kara şeridinden/kazdırdığı geçitten çekerek Cerbe'den kurtulması (1551) Osmanlı ve Avrupa kaynaklarında geçer. Rivayet/tartışmalı: Tek gecede olması, kesin gemi sayısı ve dönüşte ele geçirilen gemi; 'anlatılır' diye verilmeli.",
+   "question": "Doria sabah gölü boş bulunca ne yaptı?",
+   "category": "fetih",
+   "era": "Osmanlı",
+   "hook_type": "karar_ani",
+   "structure": "karar_ani",
+   "palette": "teal_gece",
+   "mood": "destan"
+  },
+  "cover_ms": 150,
+  "script_meta": {
+   "hook_type": "karar_ani",
+   "structure": "karar_ani",
+   "palette": "teal_gece",
+   "mood": "destan",
+   "title": "KARADAN KAÇAN DONANMA",
+   "summary": "Ana soru: Turgut Reis, kapatılmış bir gölden gemilerini nasıl çıkardı? Kıyılarını vurduğu Andrea Doria gölün tek kapısını tutarken Turgut onu top ateşiyle oyalar. Denizcileri ve ada halkıyla kumlukta yol açtırır, yağlı kalaslar döşetir ve gemileri karanlıkta halatlarla açık denize çektirir. Sabah Doria boş bir gölün kapısını tutmaktadır; Turgut açık denizdedir ve yolda Doria'ya yardıma gelen bir gemiyi de ele geçirir."
+  },
+  "video_asset": "2027-01-03-1p2.mp4",
+  "images_asset": "2027-01-03-1p2_gorseller.tar",
+  "tg_message_id": 412,
+  "oto_onay": "2027-01-01T01:44:53.119756+03:00"
  }
 ]
