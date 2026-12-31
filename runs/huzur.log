@@ -2521,3 +2521,4 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2026-12-31 20:00:02 bekçi: 2026-12-31-1 önceden yüklenemedi: upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused
 2026-12-31 20:00:04 publish slot1: nothing approved
 2026-12-31 20:03:09 bekçi bitti: 2026-12-31 18:30 (yayınlanacak onaylı video yoktu ya da olmadı)
+2026-12-31 20:03:13 bekçi kuruldu: 2027-01-01 18:30
