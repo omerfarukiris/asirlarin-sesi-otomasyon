@@ -873,5 +873,21 @@
   "music_id": "420496875230273",
   "music_start": 0.0,
   "media_id": "17945981145402167"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "1",
+  "series_id": "tugrul-halife-bagdat",
+  "part": 1,
+  "title": "SULTANIN TUTTUĞU YULAR",
+  "category": "padisah",
+  "era": "Selçuklu",
+  "hook_type": "az_bilinen",
+  "structure": "az_bilinen_detay",
+  "palette": "teal_gece",
+  "mood": "huzur",
+  "music_id": "2173805929555185",
+  "music_start": null,
+  "media_id": "18464386429121067"
  }
 ]

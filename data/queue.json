@@ -9850,7 +9850,7 @@
     }
    ]
   },
-  "state": "approved",
+  "state": "published",
   "test": false,
   "checks": {
    "duration": 91.8,
@@ -9900,7 +9900,20 @@
   },
   "publish_tries": 5,
   "retry_after": "2026-12-31T23:07:55.912931+03:00",
-  "gec_alarm": "2026-12-31T22:33:56.202948+03:00"
+  "gec_alarm": "2026-12-31T22:33:56.202948+03:00",
+  "pending_container": {
+   "id": "18093364535557701",
+   "at": "2027-01-01T14:23:04.639932+03:00",
+   "hd": false
+  },
+  "media_id": "18464386429121067",
+  "permalink": "https://www.instagram.com/reel/Dhpr1AKMMyb/",
+  "published_at": "2027-01-01T14:23:44.914883+03:00",
+  "copyright": {
+   "status": "complete",
+   "matches": [],
+   "checked": "2027-01-01T14:30:11.080365+03:00"
+  }
  },
  {
   "id": "2027-01-01-1",
@@ -10345,7 +10358,14 @@
   "video_asset": "2027-01-03-1.mp4",
   "images_asset": "2027-01-03-1_gorseller.tar",
   "tg_message_id": 411,
-  "oto_onay": "2027-01-01T01:12:11.814162+03:00"
+  "oto_onay": "2027-01-01T01:12:11.814162+03:00",
+  "ig_prova": {
+   "at": "2027-01-01T14:23:45.437359+03:00",
+   "sure": 89.2,
+   "sonuc": "hata",
+   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
+   "uyarildi": true
+  }
  },
  {
   "id": "2027-01-03-1p2",
@@ -10481,6 +10501,11 @@
   "video_asset": "2027-01-03-1p2.mp4",
   "images_asset": "2027-01-03-1p2_gorseller.tar",
   "tg_message_id": 412,
-  "oto_onay": "2027-01-01T01:44:53.119756+03:00"
+  "oto_onay": "2027-01-01T01:44:53.119756+03:00",
+  "ig_prova": {
+   "at": "2027-01-01T14:23:45.437359+03:00",
+   "sure": 90.6,
+   "sonuc": "ok"
+  }
  }
 ]
