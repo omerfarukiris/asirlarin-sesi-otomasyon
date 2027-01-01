@@ -2595,21 +2595,5 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-01 18:30:19 published 2027-01-01-1 -> https://www.instagram.com/reel/DhqCu_JNW9T/
 2027-01-01 18:30:23 bekçi bitti: 2027-01-01 18:30 (yayınlandı)
 2027-01-01 18:30:26 bekçi kuruldu: 2027-01-02 18:30
-2027-01-01 19:51:19 publish slot1: nothing approved
-2027-01-01 19:52:52 ig: story 18093416504557701: uploading 6 MB (tier 0)
-2027-01-01 19:53:30 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2027-01-01 19:54:02 ig: story 18093416621557701: uploading 4 MB (tier 1)
-2027-01-01 19:54:40 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
-2027-01-01 19:55:08 ig: story 18093419708557701: uploading 3 MB (tier 2)
-2027-01-01 19:56:01 hikaye 2027-01-01-1 -> 17963440668324208
-2027-01-01 19:56:20 facebook 2026-12-31-1 -> 1865698538002800
-2027-01-01 19:56:39 facebook 2027-01-01-1 -> 1183814824521230
-2027-01-01 21:06:07 publish slot2: nothing approved
-2027-01-01 21:06:36 ig: container 18093431492557701: uploading 6 MB (720p tier 0)
-2027-01-01 21:07:14 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2027-01-01 21:07:39 ig: container 18093431540557701: uploading 4 MB (720p tier 1)
-2027-01-01 21:08:15 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2027-01-01 21:08:38 ig: container 18093431579557701: uploading 3 MB (720p tier 2)
-2027-01-01 21:09:15 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
-2027-01-01 21:09:21 yorum cevaplandı (2026-12-31-1): Tuğrul, Büyük Selçuklu'nun kurucusunun adı, ne güzel bir isim. Belki bu hikâyeyi dinleyince fikri değişir 😊
-2027-01-01 22:21:32 analytics: 54 videos
+2027-01-01 18:31:49 bekçi başladı: 2027-01-02 18:30
+2027-01-01 23:41:51 bekçi devretti: 2027-01-02 18:30
