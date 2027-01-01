@@ -10373,11 +10373,10 @@
   "tg_message_id": 411,
   "oto_onay": "2027-01-01T01:12:11.814162+03:00",
   "ig_prova": {
-   "at": "2027-01-01T14:23:45.437359+03:00",
+   "at": "2027-01-01T21:06:07.331579+03:00",
    "sure": 89.2,
    "sonuc": "hata",
-   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused",
-   "uyarildi": true
+   "hata": "upload 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused"
   }
  },
  {
