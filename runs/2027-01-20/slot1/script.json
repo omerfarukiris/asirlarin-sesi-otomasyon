@@ -1,0 +1,277 @@
+{
+ "title": "ZOR GÜNDE GELEN MEKTUP",
+ "badge": "",
+ "hook_type": "alinti",
+ "structure": "vasiyet_mektup",
+ "palette": "kizil_savas",
+ "mood": "destan",
+ "donus": "Sultan Mehmed dönmez.",
+ "scenes": [
+  {
+   "narration": "[tense] Dört gemi, koca bir donanmayı yarıp geçer. Genç sultan kıyıdan bakakalır.",
+   "image_prompt": "Hand-painted 2D storybook illustration, spring 1453, late afternoon. Four tall round-hulled medieval sailing ships with full cream sails push through a crowd of many low Ottoman oared galleys on a choppy strait. In the foreground on the shore, a young Ottoman sultan on a white horse, white turban and deep red kaftan, seen from behind, face not visible, watching. Crimson and burnt orange sky, dark smoke, golden light on the waves. Low wide angle, no flags, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push-in from behind the rider on the shore. Sails billow in the wind, waves roll, oars move slowly, smoke drifts. The rider stays still facing the sea and does not turn. No new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "O gün ordugâhta umut kırılır. Ama bir âlim, sultana bir mektup yazar. Ne der?",
+   "image_prompt": "Hand-painted 2D storybook illustration, close view of an elderly scholar's hand in a wide plain wool sleeve holding a reed pen above a blank sheet of paper on a low wooden desk, a brass inkwell and a burning candle beside it, inside a dark 15th century tent. Warm amber candlelight, deep red shadows. The paper is empty, no writing, no letters.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O sultan, yirmi bir yaşındaki Mehmed'dir. Bin dört yüz elli üç baharında, iki haftadır İstanbul surlarının önündedir.",
+   "image_prompt": "Hand-painted 2D storybook illustration, wide high view, spring 1453. The massive triple land walls of Constantinople with square towers stretch across the horizon, facing a vast Ottoman camp of white and red tents on green spring fields. Large bronze cannons in earthworks. Far behind the walls a large church with a plain dome, no minarets, no mosques. Red and gold dawn light, thin smoke. No flags, no text.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gemiler şehre erzak taşır. Gece, Haliç'i kapatan zincir onlara açılır.",
+   "image_prompt": "Hand-painted 2D storybook illustration, night, 1453. A huge iron harbor chain resting on floating wooden logs lies across the mouth of a narrow inlet, opened at one side. Tall round-hulled medieval sailing ships loaded with sacks and barrels glide through the gap. Stone sea walls and a round tower with torches, red torchlight reflected on black water. No flags, no text.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bunun üzerine kuşatmaya baştan karşı olanların sesi yükselir. Çünkü şehre büyük bir ordunun yardıma gelmesinden korkarlar.",
+   "image_prompt": "Hand-painted 2D storybook illustration, interior of a large 15th century Ottoman council tent at night. Several statesmen in large white turbans and long dark robes sit in a circle on red carpets, leaning toward each other in worried discussion, all seen from behind or in deep shadow, faces not visible. One raised hand catches the light of a hanging brass lamp. Crimson fabric walls, amber light. No text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultanın sözünün artık geçmediği konuşulur.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a lone young Ottoman sultan in a white turban and deep red kaftan stands at the edge of a dark camp, seen from behind, face not visible, hands clasped behind his back. Scattered dying campfires and quiet tents around him, distant city walls under a dark red night sky. Lonely wide composition, no flags, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultanın değer verdiği bir âlim susmaz: Akşemseddin. Kâğıdı kalemi alır.",
+   "image_prompt": "Hand-painted 2D storybook illustration, an elderly Muslim scholar with a long white beard, white turban and plain brown wool robe sits upright at a low wooden desk inside a simple tent, seen from the side in soft shadow. Blank paper and reed pen before him, one candle, a folded prayer rug in the corner. Through the tent opening, red night sky and campfires. Calm dignified mood, no text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.65,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Acıyı saklamaz. Olanların gönülleri kırdığını açıkça yazar.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sonra iki şey ister: İhmalin hesabı sorulsun, gevşeklik gösterilmesin.",
+   "image_prompt": "Hand-painted 2D storybook illustration, close view of two hands of a young ruler in deep red kaftan sleeves with gold embroidery, holding a single folded sheet of paper beside an oil lamp. The back of the paper is plain and empty, no writing. A sheathed curved sword rests on a red carpet below. Strong amber light, dark crimson background.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Artık karar sultanındır. Kalmak mı, dönmek mi? [pause] Sultan Mehmed dönmez.",
+   "image_prompt": "Hand-painted 2D storybook illustration, early morning. A young Ottoman sultan in a white turban and flowing deep red kaftan stands firmly on a small hill, seen from behind, face not visible, facing the great stone walls of a medieval city. Long rows of soldiers far below, seen from behind. A blazing red and gold sunrise breaks through dark clouds. Heroic low angle, no flags, no text.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Gemileri durduramayan donanma kaptanını görevden alır.",
+   "reuse": 9,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.8
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[excited] Zincir Osmanlı'ya kapalıdır. Çarpışmadan iki gün sonra gemiler karadan yürür, Haliç'e iner.",
+   "image_prompt": "Hand-painted 2D storybook illustration, dawn, 1453. Ottoman wooden galleys slide over a green hillside on greased log rollers, pulled with thick ropes by teams of oxen and many men seen from behind, faces not visible. The first galley tips down toward the calm water of a narrow inlet below. Stone city walls on the far shore. Red and golden light, dust in the air, no flags, no text.",
+   "motion": "pan_right",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mektuptan yaklaşık kırk gün sonra İstanbul fethedilir.",
+   "image_prompt": "Hand-painted 2D storybook illustration, bright morning, May 1453. A young Ottoman sultan on a white horse, white turban and deep red kaftan, seen from behind, face not visible, rides through a tall open stone gate in massive ancient city walls. Orderly soldiers follow, seen from behind. Beyond the gate a large church with a plain dome, no minarets, no mosques. Golden sunbeams through the archway, no flags, no text.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] O tek sayfa, bugün hâlâ Topkapı Sarayı'nın arşivindedir. Umudun kırıldığı gün biri sultana acı gerçeği söylemiş, yine de vazgeçme demiştir. Sana zor gününde kim vazgeçme dedi? Yorumlara yaz.",
+   "image_prompt": "Hand-painted 2D storybook illustration, a single old yellowed sheet of folded paper, its visible side plain and empty with no writing, resting on dark red velvet inside an open carved wooden chest. Quiet stone archive room with arched window, a soft golden sunbeam falls on the paper, dust floating in the light. Peaceful, respectful still life, no text.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Ordugâhta umudun kırıldığı günlerde, genç sultana tek sayfalık bir mektup geldi.\n\n20 Nisan 1453'te dört yardım gemisi Osmanlı donanmasını aşıp Haliç'e ulaştı. Akşemseddin bu çarpışmadan sonra Sultan II. Mehmed'e yazdığı mektupta yaşanan üzüntüyü saklamadı, ihmali olanların hesaba çekilmesini ve gevşeklik gösterilmemesini istedi. Gemiler 22 Nisan'da karadan Haliç'e indirildi, şehir 29 Mayıs'ta fethedildi. Mektup Topkapı Sarayı Arşivi'ndedir; kesin günü bilinmez, burada içeriği özetlenerek anlatılmıştır.\n\n💬 Sana zor gününde kim \"vazgeçme\" dedi? Yorumlara yaz.\n\nSeri: Fatih'e Gelen Mektup — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#fatihsultanmehmed #akşemseddin #istanbulunfethi #osmanlı #1453 #islamtarihi #tarih",
+ "sources": [
+  "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar I, s. 127, metin s. 217-218 (mektubun yayını; sayfa bilgisi ikincil kaynaktan, metin doğrudan görülemedi)",
+  "Topkapı Sarayı Müzesi Arşivi, E. 5584 (numara ikincil kaynaklardan)",
+  "Erhan Afyoncu, 'Bozgunculara merhamet etme', Sabah, 4 Eylül 2016 (mektubun içeriği): https://www.sabah.com.tr/yazarlar/erhan-afyoncu/2016/09/04/bozgunculara-merhamet-etme",
+  "Fall of Constantinople, Wikipedia (20 Nisan, 22 Nisan ve 29 Mayıs tarihleri): https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+ ],
+ "summary": "Ana soru: Ordugâhta umudun kırıldığı günlerde Akşemseddin, Fatih'e ne yazdı? Dört yardım gemisi donanmayı yarıp Haliç'e girince kuşatmaya karşı olanların sesi yükselir. Akşemseddin acıyı saklamadan yazar, ihmalin hesabının sorulmasını ve gevşeklik gösterilmemesini ister. Sultan dönmez; donanma kaptanını görevden alır, gemileri karadan Haliç'e indirir. Mektuptan yaklaşık kırk gün sonra İstanbul fethedilir.",
+ "_factcheck": {
+  "changes": [
+   "sources: Mektubun belge numarası düzeltildi. Gemi olayı üzerine yazılan mektup E. 5584'tür; E. 5846 fetihle ilgili ikinci mektup olarak geçiyor.",
+   "sources: İnalcık'ın eser adı 'Fatih Devri Üzerinde Tetkikler ve Vesikalar I' olarak yazıldı, sayfa bilgisi (s. 127, metin 217-218) ikincil kaynaktan eklendi; kullanılan web kaynakları eklendi.",
+   "caption: Mektubun kesin gününün bilinmediği, 20 Nisan'daki deniz çarpışmasından sonra yazıldığı belirtildi."
+  ],
+  "sources": [
+   "https://www.sabah.com.tr/yazarlar/erhan-afyoncu/2016/09/04/bozgunculara-merhamet-etme",
+   "https://www.istiklal.com.tr/islam/aksemseddinin-fatihe-yazdigi-tarihi-mektuplar-kusatmanin-kaderini-degistiren-iki-1106395h",
+   "https://www.milliyet.com.tr/gundem/aksemseddin-fatihin-hocasi-miydi-fetih-mektubunun-ic-yuzu-gerceklige-uymuyor-7379923",
+   "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  ]
+ },
+ "_plan_key": "fatih-aksemseddin-mektup-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

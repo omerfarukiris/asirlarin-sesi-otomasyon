@@ -1,0 +1,257 @@
+{
+ "title": "BEKLETİLEN İKİ KİŞİ",
+ "badge": "BERAT KANDİLİ",
+ "hook_type": "soru",
+ "structure": "soru_kancasi",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "donus": "Yalnız iki kişi bekletilir.",
+ "scenes": [
+  {
+   "narration": "[calm] İki insanın affı bekletiliyor. Aralarındaki tek bir şey yüzünden. Peki ne?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, night in an old Ottoman stone courtyard. Two men in long robes and white turbans stand far apart with their backs turned to each other, both seen from behind, faces not visible. A single glowing oil lantern rests on the stone floor in the empty space between them. Deep teal shadows, soft golden lantern light, full moon above the courtyard wall, medium wide shot at eye level",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.68
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu akşam minarelerde kandiller yanıyor. Şaban'ın on beşinci gecesi: Berat Kandili. Cevap, bu gecenin adında saklı.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a large Ottoman mosque at night with slender stone minarets, rings of small golden oil lamps glowing around the minaret balconies, full moon in a deep teal sky, thin mist over the domes, dark rooftops in the foreground, low angle wide shot",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow upward camera drift toward the glowing minaret balconies. The small oil lamps flicker gently, thin mist moves slowly over the domes, moonlight stays calm. No people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Berat; borçtan, yükten kurtulmak, temize çıkmak demek.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a traveler in a simple brown robe seen from behind, face not visible, lowering a heavy cloth sack from his shoulder onto the stone steps of an old city gate at night. Loosened rope on the sack, warm lantern hanging on the gate wall, open moonlit road ahead, deep teal and soft gold colors, medium shot",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu geceye de af umuduyla bu ad verilmiş.",
+   "reuse": 3,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu umudun zamanı da anlamlı. Çünkü Şaban, Ramazan'ın kapısıdır.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a tall carved wooden door standing half open in an old stone wall at night, warm golden light spilling through the opening onto a cobbled path, full moon and deep teal sky above, climbing jasmine on the wall, quiet empty street, symmetrical wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz, Ramazan dışında en çok bu ayda oruç tutardı.",
+   "image_prompt": "Warm hand-painted 2D storybook still life, a simple clay bowl of dates and a clay cup of water on a woven palm mat, near a small window in a mudbrick wall, palm trees and a quiet desert oasis at dusk beyond the window, last golden light fading into deep teal sky, empty peaceful room, close shot",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Müslümanlar da bu geceyi namazla, Kur'an'la, tövbeyle geçirmiş.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, interior of an old Ottoman mosque at night, a closed ornate leather-bound book resting respectfully on a carved wooden stand in the foreground, rows of men in robes and turbans kneeling in prayer far behind, seen from behind, faces not visible, hanging glass oil lamps, deep teal shadows and golden light, wide shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Osmanlı şehirlerinde minarelere kandiller asılmış, karanlık sokaklar aydınlanmış. Kandil adı da oradan kalmış.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close view of a stone minaret balcony at night, a mosque attendant in a robe and turban seen from behind, face not visible, hanging a small glowing glass oil lamp on the railing beside a row of lit lamps, old Ottoman city of wooden houses and narrow streets far below touched by golden light, deep teal sky, high angle",
+   "motion": "pan_left",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.55,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Eller açılır, herkes kendi affını ister. Ama affın bir de insana bakan yüzü var.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, close-up of two open hands of an old man raised in prayer, wide linen sleeves, palms lit by soft golden lamplight, blurred mosque arches and small hanging lamps in the deep teal background, only hands and sleeves in the frame",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz haber veriyor: Her pazartesi ve perşembe cennetin kapıları açılır. Allah'a ortak koşmayan her kul bağışlanır.",
+   "image_prompt": "Warm hand-painted 2D storybook landscape, vast night sky with great clouds parting, soft golden light pouring through the opening onto a quiet valley with a sleeping small town of stone houses, deep teal hills, a few white doves flying far away, empty peaceful land, very wide shot",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Yalnız iki kişi bekletilir. Birbirine dargın iki din kardeşi.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a narrow old stone street at night seen from above, two neighboring wooden houses facing each other with both doors closed, one man in a robe standing before each door, both seen from behind, faces not visible, a long dark shadow stretching across the cobblestones between them, one dim lantern on the wall, deep teal tones, high angle wide shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Onlar için şöyle denir: [firm] “Bu ikisini, barışıncaya kadar bekletin.”",
+   "reuse": 11,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Berat, yükten kurtulmaktı. Kin de kalpte taşınan bir yük.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, a man in a dark robe and white turban sitting alone on a stone bench by a courtyard fountain at night, seen from behind, face not visible, shoulders bowed, one large heavy stone resting beside him on the bench, moonlight on the water, deep teal shadows with a faint golden window glow, medium shot",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu gece Allah'tan af dilemeden önce, kırgın olduğun birini ara. [calm] Senin bu gece arayacağın biri var mı? Yorumlara yaz.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, two men in long robes and turbans embracing in an open doorway at night, seen from a distance, faces hidden against each other's shoulders, warm golden light streaming from the house around them, a lit lantern on the doorstep, glowing minaret lamps and full moon in the deep teal background, wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.35,
+     0.78
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Herkesin af dilediği bir gecede, iki kişinin affı neden bekletilir?\n\nBerat; borçtan ve yükten kurtulmak, temize çıkmak demektir. Peygamber Efendimiz (s.a.v.) Ramazan dışında en çok Şaban ayında oruç tutardı (Buhârî, Müslim). Videodaki dargınlar hadisi Berat gecesine özel değildir, her pazartesi ve perşembe için söylenmiştir (Müslim, Birr). Bu geceye özel fazilet rivayetlerinin sıhhati konusunda âlimler farklı görüştedir.\n\n💬 Senin bu gece arayacağın biri var mı? Yorumlara yaz.\n\nSeri: Berat Kandili — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#beratkandili #kandil #şaban #ramazan #dua #hadis #islamtarihi #asırlarınsesi",
+ "sources": [
+  "Müslim, Birr 35-36 (2565): pazartesi ve perşembe cennet kapılarının açılması, dargınların barışıncaya kadar bekletilmesi",
+  "Buhârî, Savm 52; Müslim, Sıyâm 175-176: Peygamber Efendimiz'in Ramazan dışında en çok Şaban'da oruç tutması",
+  "TDV İslâm Ansiklopedisi, 'Berat Gecesi' maddesi",
+  "TDV İslâm Ansiklopedisi, 'Kandil' maddesi"
+ ],
+ "summary": "Ana soru: Bu geceye neden 'berat', yani kurtuluş gecesi denmiş ve kalpteki kinin bununla ne ilgisi var? Video, affı bekletilen iki kişiyle açılır ve cevabın gecenin adında saklı olduğunu söyler. Berat'ın yükten kurtulmak anlamı, Şaban'ın Ramazan'ın kapısı oluşu ve kandil geleneği anlatılır; ardından Müslim'deki sahih hadisle birbirine dargın iki din kardeşinin affının barışıncaya kadar bekletildiği söylenir. Kin de kalpte taşınan bir yük olarak berat'ın anlamına bağlanır ve izleyici kırgın olduğu birini aramaya çağrılır. Geceye özel tartışmalı rivayet (İbn Mâce 1390) kullanılmadı; yerine Müslim hadisi kendi pazartesi-perşembe bağlamıyla verildi.",
+ "_factcheck": {
+  "changes": [
+   "Seslendirme, görsel tarifleri ve 'donus' cümlesi değiştirilmedi; düzeltilecek tarih ya da kural hatası bulunmadı.",
+   "Not: TDV, Müslim ve Buhârî sayfaları doğrudan açılamadı (403). Kontrol, arama sonuçlarındaki özet ve alıntılarla yapıldı. 'Berat' için 'temize çıkma' anlamı ve adın aftan geldiği görüldü; 'borçtan kurtulmak' ifadesi aramada birebir görülmedi, kelimenin bilinen sözlük anlamı olarak bırakıldı.",
+   "Not: 'yeni_resim_hakki' verilmediği için 12 yeni resim azaltılmadı; güncel proje kuralı her sahneye kendi resmini istiyor (hak 12)."
+  ],
+  "sources": [
+   "https://islamansiklopedisi.org.tr/kandil--gece",
+   "https://www.islamveihsan.com/pazartesi-ve-persembe-gunleri-cennet-kapilari-acilir-hadisi.html",
+   "https://hadeethenc.com/tr/browse/hadith/5908",
+   "https://sunnah.com/bukhari:1969",
+   "https://hadeethenc.com/tr/browse/hadith/6213",
+   "https://www.milligazete.com.tr/2027-saban-ayi-ne-zaman-hangi-gun-bitecek-berat-kandili-tarihi-ve-ramazanin-ilk-gunu-belli-oldu"
+  ]
+ },
+ "_plan_key": "berat-kandili-2027-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

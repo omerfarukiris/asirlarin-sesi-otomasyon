@@ -2528,4 +2528,31 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2027-01-01 06:26:30 bekçi devretti: 2027-01-01 18:30
 2027-01-01 06:27:46 bekçi başladı: 2027-01-01 18:30
 2027-01-01 11:37:47 bekçi devretti: 2027-01-01 18:30
-2027-01-01 11:39:35 bekçi başladı: 2027-01-01 18:30
+2027-01-01 14:21:13 ig: container 18093364376557701: uploading 6 MB (720p tier 0)
+2027-01-01 14:21:50 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2027-01-01 14:22:31 ig: container 18093364535557701: uploading 4 MB (720p tier 1)
+2027-01-01 14:23:04 ig: upload complete, Instagram is processing
+2027-01-01 14:23:45 published 2026-12-31-1 -> https://www.instagram.com/reel/Dhpr1AKMMyb/
+2027-01-01 14:24:30 ig: container 18093364712557701: uploading 6 MB (720p tier 0)
+2027-01-01 14:25:08 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2027-01-01 14:25:47 ig: container 18093364853557701: uploading 4 MB (720p tier 1)
+2027-01-01 14:26:24 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2027-01-01 14:27:00 ig: container 18093365039557701: uploading 3 MB (720p tier 2)
+2027-01-01 14:27:38 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2027-01-01 14:28:26 ig: container 18093365120557701: uploading 6 MB (720p tier 0)
+2027-01-01 14:29:04 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
+2027-01-01 14:29:43 ig: container 18093365156557701: uploading 4 MB (720p tier 1)
+2027-01-01 14:30:10 ig: upload complete, Instagram is processing
+2027-01-01 14:30:10 ig prova: 2027-01-03-1p2 (91 sn) Instagram kabul etti
+2027-01-01 14:31:35 ig: story 18093365417557701: uploading 6 MB (tier 0)
+2027-01-01 14:32:27 hikaye 2026-12-31-1 -> 18482250601140598
+2027-01-01 14:32:47 facebook 2026-12-31-1 -> 1703176468146016
+2027-01-01 14:35:18 flow edit: Uzunluk: anlatım yaklaşık 177 kelimeydi, sınırın (en fazla 170) üstünde. Hiçbir halka atılmadan yaklaşık 163 kelimeye indirildi.; Ses etiketi fazlaydı: 8 etiket vardı, sınır 4. Yalnız üç konuşmanın duygu etiketi ve dönüş cümlesinin [pause] etiketi kaldı.; [pause] iki yerde kullanılmıştı. Müziğin sus
+2027-01-01 14:37:24 bank: voiced 2027-01-19 slot1 (Vahşi'nin Mızrağı 1/1)
+2027-01-01 14:39:40 planned 85 slots from 2027-01-20
+2027-01-01 14:41:44 flow edit: Zaman karışıktı: ilk iki sahne geniş zamanda, ortası şimdiki zamandaydı. Bütün metin geniş zamana çevrildi.; 3. sahne tarihle kopuk açılıyordu ve 1. sahnedeki 'genç sultan'a bağlanmıyordu. 'O sultan…' ile bağlandı.; 'Haliç'in zinciri' açıklanmadan geçiyordu. Haliç'i kapatan zincir olduğu söylendi; 1
+2027-01-01 14:43:47 bank: voiced 2027-01-20 slot1 (Fatih'e Gelen Mektup 1/1)
+2027-01-01 14:45:59 flow edit: Uzunluk: anlatım yaklaşık 175 kelimeydi, tek video sınırı 160. Yan ayrıntılar kısaltıldı, planın dört halkası da duruyor.; Ses etiketi: 12 etiket vardı, en fazla 4 olmalı. Giriş, dönüş cümlesi, 'Bizi gizli tut' ve kapanış etiketleri kaldı.; Yan ayrıntı (sahne 10): azık teklifi ana soruya hizmet etmi
+2027-01-01 14:47:53 bank: voiced 2027-01-21 slot1 (Yüz Deve İçin Peşine Düştü 1/1)
+2027-01-01 14:49:31 flow edit: Geçiş kopuk (1→2): açılış sorusundan kandil gecesine bağ kurulmadan atlanıyordu. 2. sahneye 'Cevap, bu gecenin adında saklı.' eklendi; bu cümle 3. sahnedeki 'Berat' açıklamasına da bağlanıyor.; Yazı dili (4): 'Geceye bu adı, af umudu vermiş' devrikti ve tek dinleyişte anlaşılmıyordu; düz cümleye çev
+2027-01-01 14:50:59 bank: voiced 2027-01-22 slot1 (Berat Kandili 1/1)

@@ -1,0 +1,252 @@
+{
+ "title": "MIZRAĞIN SON HEDEFİ",
+ "badge": "TEK BÖLÜM",
+ "hook_type": "soru",
+ "structure": "nesnenin_gozunden",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "donus": "Aynı mızrak bir kez daha havalanıyor.",
+ "scenes": [
+  {
+   "narration": "Bir kayanın ardında bir mızrak bekliyor. Hedefi, Peygamber Efendimiz'in amcası Hz. Hamza.",
+   "image_prompt": "Dramatic low angle beside a huge reddish-brown boulder at the foot of a rocky Arabian mountain at golden dawn. A long wooden spear with a plain iron tip rises diagonally across the frame, its tip catching bright golden light. A man in a simple sand-colored robe and headcloth crouches behind the boulder, seen from behind, face not visible, one hand gripping the spear. Far beyond the rock a hazy plain with soft golden dust. Warm gold, amber and rose sky, deep brown shadows, hand-painted 2D storybook style.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu mızrak önce onu şehit edecek, yıllar sonra Müslümanları savunacak. Nasıl?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mızrak, Mekke'deki köle Vahşi'nin. Efendisi söz vermiş: [firm] “Hamza'yı öldürürsen, özgürsün.” Çünkü amcasını Bedir'de Hz. Hamza öldürmüş.",
+   "image_prompt": "Interior of a seventh-century Meccan mud-brick house at dusk. On the plastered wall fall two long plain shadows of robed men facing each other, no facial details, one shadow pointing with an outstretched arm. In the foreground a long wooden spear with an iron tip leans against the wall beside a clay oil lamp and a woven mat. Warm amber lamplight, deep brown shadows, a narrow window showing a rose-gold sky, hand-painted 2D storybook style.",
+   "motion": "pan_right",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.68
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Vahşi, Uhud Savaşı'nda yalnız onu bekliyor. Mızrak havalanıyor. Hz. Hamza şehit düşüyor.",
+   "image_prompt": "Wide view of the reddish rocky slopes of Mount Uhud near Medina in the seventh century, under a golden sky with heavy clouds. A single long wooden spear flies alone through the air high above the plain, sharp against the light, its long shadow crossing the stony ground below. A thick veil of golden dust covers the distant plain. Solemn and quiet mood, warm gold, amber and deep brown, hand-painted 2D storybook style.",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Vahşi artık özgür. Yıllar sonra Müslümanlar Mekke'yi fethedince, Taif'e kaçıyor.",
+   "image_prompt": "A lone traveler in a dusty brown cloak and headcloth walks away up a steep mountain path, seen from behind, face not visible, a long wooden spear resting on his shoulder. Behind and below him a wide desert valley fades into golden haze. Jagged granite mountains, thorny acacia shrubs, long shadows, late golden light with soft rose clouds, high camera angle, hand-painted 2D storybook style.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Taif de İslam'a yönelince, gidecek yeri kalmıyor. Derken duyuyor: Medine'de elçilere dokunulmuyor.",
+   "image_prompt": "The walled town of Taif in the seventh century, set among green vineyards and high rocky mountains at dawn. Simple mud-brick walls and a wooden gate standing open. A small group of envoys in cream and brown robes with a few saddled camels prepares to depart outside the gate, seen from behind at a distance, faces not visible. Golden light, soft morning mist, amber and rose sky, hand-painted 2D storybook style.",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Elçilerle Medine'ye gidiyor. Peygamber Efendimiz'in huzurunda Müslüman oluyor. Bağışlanıyor.",
+   "image_prompt": "Seventh-century Medina seen from a low hill at sunrise, a peaceful oasis of tall date palms and humble mud-brick houses with flat roofs. In the center a simple low mosque with plain mud-brick walls and a flat roof of palm fronds on palm trunk columns, clean and dignified. A short line of camels approaches on a sandy path in the far distance. Radiant golden light spreads over the town, white doves in a rose and gold sky, hopeful mood, hand-painted 2D storybook style.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama Peygamber Efendimiz, amcasını şehit edeni karşısında görüyor. Ona soruyor: [softly] “Yüzünü benden uzak tutabilir misin?”",
+   "image_prompt": "Quiet empty courtyard of a simple seventh-century mud-brick mosque in Medina, with palm trunk columns and a roof of palm fronds. Soft golden sunbeams fall through the fronds onto clean sand and a plain woven palm mat. An open doorway at the far side leads out to a sunlit sandy street with a date palm. No people. Still, tender and melancholic mood, gold, cream and soft brown, hand-painted 2D storybook style.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Vahşi çıkıyor. Bir daha ona görünmemeye çalışıyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz'in vefatından sonra, yalancı peygamber Müseylime ordu topluyor.",
+   "image_prompt": "Vast desert plain of Yamama in central Arabia, seventh century, at a dark amber sunset. A huge distant army stands as a long line of tiny silhouettes with many upright spears along the horizon, seen from very far away, faces not visible. Behind them a large walled palm garden with high mud-brick walls. Towering storm clouds lit from below in burnt orange and gold, ominous mood, hand-painted 2D storybook style.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Vahşi, [firm] “Belki Hamza'nın karşılığını öderim” diyor. Mızrağını yeniden eline alıyor.",
+   "image_prompt": "Close-up of a weathered man's hand closing firmly around the shaft of an old wooden spear that leans against a mud-brick wall. The wood is worn smooth, the plain iron tip gleams in a narrow beam of golden morning light. Only the hand and the sleeve of a simple brown robe are in the frame. Floating dust in the light, deep warm shadows, amber and gold, hand-painted 2D storybook style.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yemâme Savaşı'nda, bir duvarın gediğinde Müseylime'yi görüyor.",
+   "image_prompt": "A high broken mud-brick garden wall with a large jagged gap in the middle, seen from a distance over the shoulder of a robed man in the foreground, seen from behind, face not visible. In the gap stands a lone dark silhouette of a man, backlit by blazing golden light and swirling dust, face hidden in shadow. Palm trees behind the wall, tense mood, gold, burnt orange and dark brown, hand-painted 2D storybook style.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "fx": [
+    "dust",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Aynı mızrak bir kez daha havalanıyor. Hedefini buluyor. Medineli bir Müslüman da kılıcıyla yetişiyor.",
+   "image_prompt": "Dynamic side view of a long wooden spear with an iron tip flying through golden dust toward a bright gap in a broken mud-brick wall. In the lower corner a warrior in a cream robe and white turban runs forward with a straight early Arabian sword raised, seen from behind, face not visible. Streaks of golden sunlight, flying sand, strong sense of motion, amber, gold and deep brown, hand-painted 2D storybook style.",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O mızrak, bu kez Müslümanları savunuyor. Vahşi geçmişini silemiyor ama kalan ömrünü değiştiriyor. Sence insan, geçmişini onarabilir mi? Yorumlara yaz.",
+   "image_prompt": "Peaceful golden sunrise over a calm desert plain after a storm. An old wooden spear stands upright with its base planted in the sand, its iron tip glowing in the first light. Some distance away a solitary man in a simple robe sits on a low rock facing the rising sun, seen from behind, face not visible. Wide open sky in soft gold, rose and pale blue, a few birds far away, hopeful and quiet mood, hand-painted 2D storybook style.",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Hz. Hamza'yı şehit eden adam, bağışlandıktan sonra ne yaptı?\n\nVahşi, Uhud'da Hz. Hamza'yı (r.a.) şehit etti ve karşılığında özgürlüğünü aldı. Yıllar sonra Medine'ye gelip Müslüman oldu ve bağışlandı. Hz. Ebû Bekir (r.a.) döneminde, Yemâme'de mızrağıyla Müseylime'nin karşısına çıktı. Olayı Vahşi'nin kendi ağzından Buhârî nakleder; Peygamber Efendimiz'e (s.a.v.) görünmemeye çalıştığı ve iki olayda aynı mızrağı kullandığı siyer rivayetlerinde geçer.\n\n💬 Sence insan, geçmişini onarabilir mi? Yorumlara yaz.\n\nSeri: Vahşi'nin Mızrağı — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #hzhamza #uhud #sahabe #siyer #yemame #tövbe #asırlarınsesi",
+ "sources": [
+  "Buhârî, Megâzî 23 (no. 4072): Vahşi'nin kendi anlatımı; efendisi Cübeyr b. Mut'im'in Bedir'de öldürülen amcası Tuayme b. Adî için özgürlük vaadi, kaya ardında bekleyiş, Taif elçileri, “Yüzünü benden uzak tutabilir misin?” sözü, “Belki Hamza'nın karşılığını öderim” düşüncesi, duvar gediği, Müseylime ve ensardan birinin kılıcı",
+  "İbn Hişâm, es-Sîre (İbn İshak rivayeti): Vahşi'nin Peygamber Efendimiz'e görünmemeye çalışması ve Yemâme'de aynı mızrağı kullanması",
+  "Ahmed b. Hanbel, Müsned (no. 16077): Yemâme'de aynı mızrağın kullanılması"
+ ],
+ "summary": "Ana soru: Hz. Hamza'yı şehit eden adam bağışlandıktan sonra ne yaptı? Mekke'deki köle Vahşi, özgürlüğü için Uhud Savaşı'nda Hz. Hamza'yı şehit eder. Mekke fethedilince Taif'e kaçar, sonra elçilerle Medine'ye gidip Müslüman olur ve bağışlanır; Peygamber Efendimiz'in sözüne uyarak ona görünmemeye çalışır. Peygamber Efendimiz'in vefatından sonra aynı mızrakla Yemâme Savaşı'nda Müseylime'nin karşısına çıkar; geçmişini silemez ama kalan ömrünü değiştirir.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 3: Vahşi aslen Habeşli olduğu için “Mekkeli köle” ifadesi “Mekke'deki köle” yapıldı.",
+   "Sahne 8: Peygamber Efendimiz'e atfedilen, kaynakta açıkça geçmeyen duygu (“amca acısı hâlâ taze”) çıkarıldı. Yerine Buhârî 4072'deki bilgi kondu: Peygamber Efendimiz, Hz. Hamza'yı onun şehit ettiğini biliyor.",
+   "Sahne 8 görseli: Peygamber Efendimiz'e ait sanılabilecek sandalet çıkarıldı; avlu boş ve sade bırakıldı.",
+   "Sahne 3 görseli: gölgelerde yüz ayrıntısı olmaması için ifade eklendi.",
+   "Kaynak notu: efendinin adı (Cübeyr b. Mut'im), Bedir'de öldürülen amcası (Tuayme b. Adî) ve hadisin iki yerdeki numarası doğrulanan bilgiyle netleştirildi.",
+   "Not: Canlı sahne kapalı olduğu için hiçbir sahneye veo eklenmedi.",
+   "Not: “Aynı mızrak” bilgisi arama sonuçlarındaki Müsned ve İbn Kesîr özetlerinde görüldü. Vahşi'nin Peygamber Efendimiz'e görünmemeye çalıştığı ayrıntısının İbn Hişâm metni açılamadı; bu ayrıntı açıklamada siyer rivayeti olarak belirtiliyor.",
+   "Not: TDV maddesinin tam metni açılamadı; yalnızca arama özeti görüldü."
+  ],
+  "sources": [
+   "https://en.tohed.com/hadith/bukhari/4072/",
+   "https://islamansiklopedisi.org.tr/vahsi-b-harb",
+   "https://dergipark.org.tr/en/pub/marife/issue/55524/720591",
+   "https://en.tohed.com/hadith/musnad-ahmad/16077/",
+   "https://hadithunlocked.com/history:1104"
+  ]
+ },
+ "_plan_key": "vahsi-mizrak-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

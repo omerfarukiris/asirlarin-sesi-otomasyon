@@ -718,6 +718,46 @@
   "title": "Vahşi'nin Mızrağı",
   "parts": 1,
   "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Hz. Hamza'yı şehit eden adam bağışlandıktan sonra ne yaptı? Mekke'deki köle Vahşi, özgürlüğü için Uhud Savaşı'nda Hz. Hamza'yı şehit eder. Mekke fethedilince Taif'e kaçar, sonra elçilerle Medine'ye gidip Müslüman olur ve bağışlanır; Peygamber Efendimiz'in sözüne uyarak ona görünmemeye çalışır. Peygamber Efendimiz'in vefatından sonra aynı mızrakla Yemâme Savaşı'nda Müseylime'nin karşısına çıkar; geçmişini silemez ama kalan ömrünü değiştirir."
+  }
+ },
+ "fatih-aksemseddin-mektup": {
+  "id": "fatih-aksemseddin-mektup",
+  "title": "Fatih'e Gelen Mektup",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Ordugâhta umudun kırıldığı günlerde Akşemseddin, Fatih'e ne yazdı? Dört yardım gemisi donanmayı yarıp Haliç'e girince kuşatmaya karşı olanların sesi yükselir. Akşemseddin acıyı saklamadan yazar, ihmalin hesabının sorulmasını ve gevşeklik gösterilmemesini ister. Sultan dönmez; donanma kaptanını görevden alır, gemileri karadan Haliç'e indirir. Mektuptan yaklaşık kırk gün sonra İstanbul fethedilir."
+  }
+ },
+ "suraka-hicret-takip": {
+  "id": "suraka-hicret-takip",
+  "title": "Yüz Deve İçin Peşine Düştü",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Ödül için yola çıkan Süraka, yakaladığı yolcuları neden ele vermedi? Süraka yüz deve için gizlice yola çıkar ve hicret yolcularına yetişir. Atının ön ayakları yere gömülünce onların korunduğunu anlayıp aman diler; ondan yalnızca yolcuları gizli tutması istenir. Bir deri parçasına yazılan güvenceyle döner, ödülün peşindeki diğer takipçileri geri çevirir ve günün sonunda yolcuların koruyucusu olur."
+  }
+ },
+ "berat-kandili-2027": {
+  "id": "berat-kandili-2027",
+  "title": "Berat Kandili",
+  "parts": 1,
+  "done": 0,
+  "summaries": {},
+  "drafts": {
+   "1": "Ana soru: Bu geceye neden 'berat', yani kurtuluş gecesi denmiş ve kalpteki kinin bununla ne ilgisi var? Video, affı bekletilen iki kişiyle açılır ve cevabın gecenin adında saklı olduğunu söyler. Berat'ın yükten kurtulmak anlamı, Şaban'ın Ramazan'ın kapısı oluşu ve kandil geleneği anlatılır; ardından Müslim'deki sahih hadisle birbirine dargın iki din kardeşinin affının barışıncaya kadar bekletildiği söylenir. Kin de kalpte taşınan bir yük olarak berat'ın anlamına bağlanır ve izleyici kırgın olduğu birini aramaya çağrılır. Geceye özel tartışmalı rivayet (İbn Mâce 1390) kullanılmadı; yerine Müslim hadisi kendi pazartesi-perşembe bağlamıyla verildi."
+  }
+ },
+ "omer-abdulaziz-mum": {
+  "id": "omer-abdulaziz-mum",
+  "title": "Halifenin Söndürdüğü Mum",
+  "parts": 1,
+  "done": 0,
   "summaries": {}
  }
 }

@@ -1,0 +1,236 @@
+{
+ "title": "YÜZ DEVEDEN VAZGEÇTİ",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "celiski",
+ "structure": "karar_ani",
+ "palette": "col_oglesi",
+ "mood": "umut",
+ "donus": "Bu yolcular korunuyor.",
+ "scenes": [
+  {
+   "narration": "Bir atlı, yüz deve için iki yolcuyu kovalıyor. Onlara yetişiyor. Ama eli boş dönüyor. Neden?",
+   "image_prompt": "A lone 7th century Arabian rider on a dark brown horse galloping at full speed across golden desert sand, seen from directly behind, face not visible, long spear in his right hand, sand-colored cloak and turban cloth streaming in the wind, a line of camel tracks in the sand leading ahead to an empty horizon, big dust cloud, low dynamic camera angle, blazing noon light, warm ochre, amber and pale blue sky",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow forward camera push behind the galloping rider, cloak fluttering in the wind, dust rising from the hooves, the rider keeps facing away, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "[calm] Bu yolcular, Peygamber Efendimiz ile dostu Hz. Ebubekir. Yıl altı yüz yirmi iki. Mekke'den gizlice çıkmış, Medine'ye gidiyorlar.",
+   "image_prompt": "Vast empty Arabian desert valley between rugged dark mountains at early morning, two parallel lines of camel tracks winding through the sand toward a glowing horizon, completely uninhabited landscape, a few acacia shrubs, long soft shadows, high wide angle view, warm gold, sand beige and pale blue light",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kureyş, onları getirene kişi başına yüz deve vadediyor.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": "",
+   "kod": {
+    "tur": "sayi",
+    "ust": "KUREYŞ'İN ÖDÜLÜ",
+    "sayi": 100,
+    "birim": "DEVE",
+    "alt": "Kişi başına",
+    "alt2": "Hicret yolu, 622"
+   }
+  },
+  {
+   "narration": "Ödülü usta iz sürücü Süraka da duyuyor. Mecliste biri, “Sahilde yolcular gördüm” diyor.",
+   "image_prompt": "A 7th century Bedouin tribal gathering under a wide black goat-hair tent, several men in simple robes and turbans sitting in a circle on woven rugs, all seen from behind, faces not visible, one standing man seen from behind pointing out toward the distant sea coast, bright desert light beyond the tent opening, warm ochre and brown tones",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Süraka kim olduklarını anlıyor. Ama ödülü paylaşmak istemiyor. “Onlar değil” diyor.",
+   "image_prompt": "Close view from behind of a seated 7th century Arabian man in a sand-colored cloak and turban, face not visible, his hand resting on his knee gripping a fold of the cloak, blurred circle of seated men beyond him in the shade of a goat-hair tent, a shaft of sunlight crossing the woven rug, warm amber and deep brown tones",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mızrağını alıp gizlice yola çıkıyor. Atını dörtnala sürüyor.",
+   "image_prompt": "A 7th century Arabian man in a sand-colored cloak and turban leading a saddled dark brown horse behind a small mudbrick desert house, seen from behind, face not visible, holding a long spear low near the ground, a sandy hill ahead, hard noon shadows, warm ochre and terracotta colors",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yolculara iyice yaklaşıyor. Hz. Ebubekir sık sık arkasına bakıyor. Peygamber Efendimiz ise bakmıyor, Kur'an okuyor.",
+   "image_prompt": "Ground-level close view of fresh camel tracks pressed deep in golden sand, leading over the crest of an empty dune into calm radiant sunlight, completely uninhabited desert, fine grains of sand lifted by the breeze, peaceful and solemn mood, warm gold and pale blue sky",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Birden atın ön ayakları, dizlerine kadar yere gömülüyor.",
+   "image_prompt": "Dramatic low close-up of a dark brown horse with both front legs sunk to the knees in desert sand, its head lowered and mane flying, hind legs standing, sand bursting around it, leather reins swinging loose, a long spear lying on the sand nearby, a tall column of dust rising behind into the sky, strong noon light, ochre and amber colors",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Süraka düşüyor, atını güçlükle kaldırıyor. O an anlıyor: [pause] Bu yolcular korunuyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Seslenip aman diliyor. Ondan tek şey istiyorlar: [softly] “Bizi gizli tut.”",
+   "image_prompt": "A 7th century Arabian man in a dusty sand-colored cloak standing alone beside his dark brown horse, seen from behind at a distance, face not visible, one open hand raised in a gesture of peace, his spear laid flat on the sand, a leather provision bag at his feet, wide empty desert before him, settling dust, soft golden light",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Süraka bir güvence istiyor. Bir deri parçasına yazılıp veriliyor.",
+   "image_prompt": "Still life close-up of a small folded piece of tanned brown leather resting on a flat desert stone, a simple reed pen and a tiny clay ink pot beside it, plain blank leather surface, soft sand around, warm afternoon sunlight grazing the texture, shallow depth, amber, ochre and honey colors",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Dönüşte, ödülün peşindeki başkalarıyla karşılaşıyor. “Bu tarafa ben baktım” diyor. Onları geri çeviriyor.",
+   "image_prompt": "A lone rider in a sand-colored cloak on a dark brown horse seen from behind in the foreground, face not visible, his arm stretched out to block the desert path, in the distance a small group of armed 7th century Arabian horsemen turning their horses away, seen from behind and from afar, faces not visible, late afternoon light, long shadows, warm ochre and orange",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yüz deve için çıkmıştı, bir deri parçasıyla döndü. Günün başında onların peşindeydi. [pause] Günün sonunda onların koruyucusu oldu. Sen olsan yüz deveden vazgeçer miydin? Yorumlara yaz.",
+   "image_prompt": "Close view from behind of a 7th century Arabian man in a sand-colored cloak and turban at sunset, face not visible, holding a small folded piece of brown leather in his hand at his side, his dark brown horse standing calmly next to him, empty golden desert and distant mountains ahead, glowing orange sun near the horizon, warm gold and soft violet sky",
+   "motion": "pull_out",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Yüz deveye bu kadar yaklaşan bir adam neden eli boş döndü?\n\nHicret yolunda Süraka bin Malik, Kureyş'in ödülü için Peygamber Efendimiz'in (s.a.v.) ve Hz. Ebubekir'in (r.a.) peşine düştü. Atının ön ayakları yere gömülünce aman istedi; güvence yazısını, yolculara eşlik eden Âmir bin Füheyre (r.a.) bir deri parçasına yazdı. Süraka o gün değil, yıllar sonra Müslüman oldu. Olay, Buhârî'deki rivayetlerde geçer.\n\n💬 Sen olsan yüz deveden vazgeçer miydin? Yorumlara yaz.\n\nSeri: Yüz Deve İçin Peşine Düştü — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#hicret #süraka #hzebubekir #islamtarihi #siyer #asrısaadet #asırlarınsesi",
+ "sources": [
+  "Sahîh-i Buhârî 3906 (Süraka bin Malik'in kendi anlatımı: meclis, atın gömülmesi, aman, 'Bizi gizli tut', deri parçasına yazılan eman)",
+  "Sahîh-i Buhârî 3911 (Enes bin Malik: 'Günün başında Allah'ın Peygamberi'nin peşindeydi, günün sonunda onun koruyucusu oldu')",
+  "Sahîh-i Buhârî 3615 (Süraka'nın karşılaştığı takipçileri geri çevirmesi)",
+  "İbn Hacer, Fethu'l-Bârî, 3906 numaralı hadisin şerhi (ödülü paylaşmak istememesi)"
+ ],
+ "summary": "Ana soru: Ödül için yola çıkan Süraka, yakaladığı yolcuları neden ele vermedi? Süraka yüz deve için gizlice yola çıkar ve hicret yolcularına yetişir. Atının ön ayakları yere gömülünce onların korunduğunu anlayıp aman diler; ondan yalnızca yolcuları gizli tutması istenir. Bir deri parçasına yazılan güvenceyle döner, ödülün peşindeki diğer takipçileri geri çevirir ve günün sonunda yolcuların koruyucusu olur.",
+ "_factcheck": {
+  "changes": [
+   "12. sahne image_prompt: uzaktaki atlı grubu için 'seen from behind, faces not visible' eklendi (isimsiz kalabalıkta yüz görünmez).",
+   "Caption: Âmir bin Füheyre'nin yolculara eşlik ettiği belirtildi; hikâyede adı geçmediği için kopuk kalıyordu.",
+   "Anlatım değiştirilmedi. Ödül, meclis, mızrak, atın dizlerine kadar gömülmesi, 'Bizi gizli tut' sözü ve deriye yazılan eman Buhârî 3906 ile; takipçileri geri çevirmesi Buhârî 3615 ile uyumlu.",
+   "Not: Buhârî 3911'in 'günün başında / günün sonunda' ifadesi yalnızca arama özetinden görüldü; Fethu'l-Bârî'deki ödülü paylaşmama gerekçesinin ve TDV maddesinin tam metni açılamadı."
+  ],
+  "sources": [
+   "https://www.prophetmuhammad.com/bukhari/3906",
+   "https://www.thehouseofislam.com/hadiths/bukhari?n=3615",
+   "https://en.wikipedia.org/wiki/Suraqa_ibn_Malik"
+  ]
+ },
+ "_plan_key": "suraka-hicret-takip-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}
