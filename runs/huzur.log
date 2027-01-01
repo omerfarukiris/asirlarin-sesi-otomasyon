@@ -2556,3 +2556,29 @@ ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilem
 2027-01-01 14:47:53 bank: voiced 2027-01-21 slot1 (Yüz Deve İçin Peşine Düştü 1/1)
 2027-01-01 14:49:31 flow edit: Geçiş kopuk (1→2): açılış sorusundan kandil gecesine bağ kurulmadan atlanıyordu. 2. sahneye 'Cevap, bu gecenin adında saklı.' eklendi; bu cümle 3. sahnedeki 'Berat' açıklamasına da bağlanıyor.; Yazı dili (4): 'Geceye bu adı, af umudu vermiş' devrikti ve tek dinleyişte anlaşılmıyordu; düz cümleye çev
 2027-01-01 14:50:59 bank: voiced 2027-01-22 slot1 (Berat Kandili 1/1)
+2027-01-01 15:35:33 cloud FAILED: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+rin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 3265, in cloud_run
+    n = telegram.poll_once(*_bot_handlers())
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/publish/telegram.py", line 144, in poll_once
+    ups = _api("getUpdates", offset=off, timeout=0, allowed_updates=json.dumps(["callback_query", "message"]))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/publish/telegram.py", line 22, in _api
+    r = requests.post(f"https://api.telegram.org/bot{tok}/{method}", data=kw, files=files, timeout=wait)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
