@@ -2601,3 +2601,4 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-01 19:54:02 ig: story 18093416621557701: uploading 4 MB (tier 1)
 2027-01-01 19:54:40 ig: story upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}})
 2027-01-01 19:55:08 ig: story 18093419708557701: uploading 3 MB (tier 2)
+2027-01-01 19:56:01 hikaye 2027-01-01-1 -> 17963440668324208
