@@ -889,5 +889,21 @@
   "music_id": "2173805929555185",
   "music_start": null,
   "media_id": "18464386429121067"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "1",
+  "series_id": "ebubekir-butun-mali",
+  "part": 1,
+  "title": "AİLENE NE BIRAKTIN?",
+  "category": "sahabe",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "soru_kancasi",
+  "palette": "altin_safak",
+  "mood": "huzur",
+  "music_id": "2173805929555185",
+  "music_start": null,
+  "media_id": "17899246491621574"
  }
 ]

@@ -593,8 +593,10 @@
   "id": "ebubekir-butun-mali",
   "title": "Hz. Ebubekir Evinde Ne Bıraktı?",
   "parts": 1,
-  "done": 0,
-  "summaries": {},
+  "done": 1,
+  "summaries": {
+   "1": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'nin zor günlerinde Peygamber Efendimiz yardım ister. Hz. Ömer, dostu Hz. Ebubekir'i geçmek umuduyla malının yarısını getirir. Hz. Ebubekir ise tamamını getirir ve “Onlara Allah'ı ve Resulü'nü bıraktım” der. Hz. Ömer onu hiçbir zaman geçemeyeceğini söyler ve o günü kendi ağzıyla anlatır."
+  },
   "drafts": {
    "1": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'nin zor günlerinde Peygamber Efendimiz yardım ister. Hz. Ömer, dostu Hz. Ebubekir'i geçmek umuduyla malının yarısını getirir. Hz. Ebubekir ise tamamını getirir ve “Onlara Allah'ı ve Resulü'nü bıraktım” der. Hz. Ömer onu hiçbir zaman geçemeyeceğini söyler ve o günü kendi ağzıyla anlatır."
   }
