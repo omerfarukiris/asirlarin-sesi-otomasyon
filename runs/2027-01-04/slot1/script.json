@@ -1,6 +1,6 @@
 {
  "title": "ELLİ VAKİTTEN BEŞE",
- "badge": "MİRAÇ KANDİLİ",
+ "badge": "",
  "hook_type": "soru",
  "structure": "kronolojik",
  "palette": "karli_mavi",
@@ -9,7 +9,7 @@
  "scenes": [
   {
    "narration": "[calm] Mekke'den Kudüs'e yol, kervanla bir ay. Peygamber Efendimiz ise bir gecede gidip dönüyor. O geceden bize kalan hediye neydi?",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A very long winding desert road crossing vast moonlit dunes toward far mountains, a tiny distant camel caravan seen from behind and from high above, camel tracks in the sand in the foreground, an immense deep blue night sky full of bright stars filling the upper two thirds. Cold blue, silver and soft white tones with a faint warm glow on the horizon. Wide high-angle shot, calm and majestic mood.",
+   "image_prompt": "An immense deep blue night sky full of bright golden stars filling almost the whole frame, a soft glowing crescent moon high above, at the very bottom a low dark silhouette of layered rocky desert mountains, warm amber glow along the horizon, calm majestic serene mood, rich teal and gold colors, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.5,
@@ -20,7 +20,8 @@
    ],
    "lights": [],
    "veo": true,
-   "veo_prompt": "Very slow forward camera glide over moonlit dunes, thin mist drifting low over the sand, stars twinkling softly, the tiny distant caravan moving slowly away. No new people, no text, no dialogue, no music."
+   "veo_prompt": "Very slow forward camera glide over moonlit dunes, thin mist drifting low over the sand, stars twinkling softly, the tiny distant caravan moving slowly away. No new people, no text, no dialogue, no music.",
+   "insansiz": true
   },
   {
    "narration": "O gece, hicretten önceki zor yıllarda. Mekke'de Müslümanlar boykottan yeni çıkmış.",
@@ -54,7 +55,7 @@
   },
   {
    "narration": "Bu hüznün içinde bir gece, Mescid-i Haram'dan yolculuk başlıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Early seventh century Mecca seen from a distant hilltop on a silent night, small flat-roofed mud-brick houses asleep in a valley between dark mountains, in the far center the Kaaba as a small, dignified, perfectly straight-edged cube fully covered by a smooth dark cloth reaching down to the ground, clean open space around it, gentle moonlight resting on the valley. Deep blue and silver tones, a vast starry sky above. Very wide shot, reverent and peaceful mood.",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Early seventh century Mecca seen from a distant hilltop on a silent night, small flat-roofed mud-brick houses asleep in a valley between dark mountains. In the far center the Kaaba, a majestic perfect cube with straight sharp edges, fully covered from top to ground by a smooth taut black cloth, in a wide clean sandy courtyard. Gentle moonlight rests on the valley, vast starry sky above. Deep blue and silver tones. Very wide shot, reverent serene mood.",
    "motion": "rise",
    "focus": [
     0.5,
@@ -69,8 +70,8 @@
   },
   {
    "narration": "Kur'an haber veriyor: Allah, kulunu Kudüs'e, Mescid-i Aksa'ya götürüyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Early seventh century Jerusalem at night seen from the distant slope of the Mount of Olives, an old walled stone city on a hill with a broad, clean, open stone terrace on its near side, plain low flat-roofed stone houses, a few warm window lights, olive trees framing the foreground, luminous stars above. The skyline is simple and low, made only of stone walls and flat roofs. Icy blue and silver tones with small amber lights. Wide shot, serene and sacred mood.",
-   "motion": "push_in",
+   "image_prompt": "",
+   "motion": "close_in",
    "focus": [
     0.52,
     0.48
@@ -80,7 +81,8 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 4
   },
   {
    "narration": "Peygamber Efendimiz oradan göklere yükseliyor. Bu yükselişin adı, Miraç.",
@@ -99,9 +101,8 @@
   },
   {
    "narration": "Hediye orada veriliyor: Namaz farz kılınıyor. Günde elli vakit.",
-   "reuse": 6,
-   "image_prompt": "",
-   "motion": "close_rise",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. An immense deep blue night sky filled with dozens of large bright silver stars arranged in wide sweeping arcs, shining above a quiet desert horizon with low dark hills. In the foreground a single plain woven palm-fibre mat lies neatly on clean smooth sand, touched by soft moonlight. Deep blue, silver and pearl white tones. Empty landscape, low angle shot looking up toward the vast sky, solemn and awe-filled mood.",
+   "motion": "pan_left",
    "focus": [
     0.5,
     0.3
@@ -160,8 +161,8 @@
   },
   {
    "narration": "[pause] Hz. Ebubekir tereddüt etmiyor. [firm] “O söylediyse doğrudur.”",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A dignified slender man in a clean simple white robe and white turban standing upright and calm in the doorway of a mud-brick house, seen from behind, face not visible, facing a bright morning street where a few blurred distant men stand still. Clear soft morning light outlines his shoulders, cool blue shadow inside the house. Medium shot from inside the room, noble and steady mood.",
-   "motion": "drift",
+   "image_prompt": "",
+   "motion": "close_right",
    "focus": [
     0.5,
     0.42
@@ -171,13 +172,13 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "reuse": 10
   },
   {
    "narration": "O günden sonra adı Sıddık. Yani, gönülden doğrulayan.",
-   "reuse": 11,
-   "image_prompt": "",
-   "motion": "close_in",
+   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. High-angle view over a narrow mud-brick street of seventh century Mecca in early morning, a dignified slender man in a long clean white robe and white turban walking calmly away into the distance, a small figure seen from behind, his long shadow stretching across the pale sand. Soft golden sunlight opens at the end of the street, cool blue shadows along the walls, a few white doves on the flat rooftops. Wide shot, noble and hopeful mood.",
+   "motion": "pan_right",
    "focus": [
     0.5,
     0.35

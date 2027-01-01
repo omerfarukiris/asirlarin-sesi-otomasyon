@@ -2597,3 +2597,29 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-01 18:30:26 bekçi kuruldu: 2027-01-02 18:30
 2027-01-01 18:31:49 bekçi başladı: 2027-01-02 18:30
 2027-01-01 23:41:51 bekçi devretti: 2027-01-02 18:30
+2027-01-02 00:21:26 produce 2027-01-04 slot1: Miraç Kandili 1/1
+2027-01-02 00:21:27 reusing existing script
+2027-01-02 00:21:39 yakın çekim 2 sahneden 2 tanesi kendi resmini aldı
+2027-01-02 00:21:39 yeni resim 14 -> 12 (bütçe sınırı 12)
+2027-01-02 00:21:56 image 1 QA fail: ["Ön planda tarifte olmayan, arkadan görünen büyük bir erkek figürü var. Anlatım tam bu sahnede Peygamber Efendimiz'in (s.a.v.) gece yolculuğundan söz ettiği için izleyen bu figürü Peygamberimiz sanabilir. Kutsal kişi kuralına göre beden, siluet, gölge ve arkadan görünüş kesinlikle olamaz.", 'Solda elinde asa olan ikinci bir yalnız figür var; o da tarifte yok ve aynı yanlış anlamaya yol açar.', 'Tarifteki ana öğe olan, çok uzakta ve yüksekten görünen küçük deve kervanı geri planda kalmış; kadraja yakındaki insan figürleri hâkim.']
+2027-01-02 00:22:07 image 1 QA fail: ["Ön planda, yolun ortasında büyük, tek başına yürüyen pelerinli bir figür var. Anlatım tam bu sahnede Peygamber Efendimiz'in (s.a.v.) gece yolculuğundan söz ettiği için izleyen bu figürü O sanabilir; Peygamber Efendimiz arkadan, siluet ya da gölge olarak bile çizilemez.", 'Tarifte böyle bir ön plan figürü yok; yalnızca çok uzakta, yüksekten görülen küçük bir deve kervanı isteniyor. Resimde kervan yerine dağınık yayalar ve iki ayrı deve var.', 'Ön planda deve izi yerine biçimi bozuk, kopuk insan ayak izleri var.']
+2027-01-02 00:22:10 image 1: tarif sadeleştirildi
+2027-01-02 00:22:24 image 1 QA fail: ["Kumda yakın planda tek bir insana ait ayak izleri var. Anlatım Peygamber Efendimiz'in (s.a.v.) gece yolculuğundan söz ettiği için izler doğrudan onun ayak izi gibi okunuyor. Bu, kutsal kişi kuralına aykırı bir beden iması.", 'Tarifte el değmemiş kum ve uzakta soluk, kıvrılan bir kervan yolu isteniyor; resimde yol yerine ayak izleri var.', 'Ayak izleri bozuk: en öndeki iz aşırı büyük ve şekilsiz, izlerin aralığı ve yönü tutarsız.', 'Kum beyaz ve soğuk tonda, kar gibi görünüyor; sıcak çöl havası ve ufuktaki sıcak ışıltı yok.']
+2027-01-02 00:22:45 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-02 00:22:48 image 1: tarif sadeleştirildi
+2027-01-02 00:23:09 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-02 00:23:30 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-02 00:23:51 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-02 00:24:12 image 1 error: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens
+2027-01-02 00:24:12 produce slot1 FAILED: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
+Traceback (most recent call last):
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1295, in produce
+    item = produce_one(date, slot, test=test)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 1030, in produce_one
+    make_images(script, run)
+  File "/home/runner/work/asirlarin-sesi-otomasyon/asirlarin-sesi-otomasyon/huzur.py", line 572, in make_images
+    raise ResimYok(f"image {i + 1}: ücretsiz resim şu an çizilemiyor: {son_hata[:300]}")
+ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
+
+2027-01-02 00:24:12 üretim beklemede 2027-01-04-1: resim kotası boş, 02.01 03:10 sonrası yeniden denenecek
