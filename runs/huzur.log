@@ -2586,3 +2586,6 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-01 16:40:59 facebook 2026-12-26-1 -> 985788311134718
 2027-01-01 16:49:59 bekle devretti (2027-01-01-1)
 2027-01-01 16:51:54 bekçi başladı: 2027-01-01 18:30
+2027-01-01 17:42:40 ig: container 18093395510557701: uploading 6 MB (720p tier 0)
+2027-01-01 17:43:11 ig: upload complete, Instagram is processing
+2027-01-01 17:43:11 bekçi: 2027-01-01-1 önceden yüklendi (18093395510557701)
