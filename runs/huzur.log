@@ -2612,3 +2612,4 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-01 21:08:38 ig: container 18093431579557701: uploading 3 MB (720p tier 2)
 2027-01-01 21:09:15 ig: upload not received (upload 400: {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} / [{'code': 1363008, 'message': 'OIL Error[FILE_NOT_FOUND: 6]: File not found.Caused by exception: facebook_crude_OILException'}]); trying a lighter copy
 2027-01-01 21:09:21 yorum cevaplandı (2026-12-31-1): Tuğrul, Büyük Selçuklu'nun kurucusunun adı, ne güzel bir isim. Belki bu hikâyeyi dinleyince fikri değişir 😊
+2027-01-01 22:21:32 analytics: 54 videos

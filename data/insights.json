@@ -2899,6 +2899,17 @@
     "total_interactions": 28,
     "ig_reels_avg_watch_time": 39639,
     "ig_reels_video_view_total_time": 44356592
+   },
+   "72": {
+    "views": 1266,
+    "reach": 1078,
+    "likes": 26,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 28,
+    "ig_reels_avg_watch_time": 39470,
+    "ig_reels_video_view_total_time": 44364394
    }
   },
   "17945981145402167": {
@@ -2944,6 +2955,74 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 16646,
     "ig_reels_video_view_total_time": 382868
+   }
+  },
+  "18464386429121067": {
+   "title": "Tuğrul Bey Halifenin Atını Çekti 1/1",
+   "plan": {
+    "date": "2026-12-31",
+    "slot": "1",
+    "series_id": "tugrul-halife-bagdat",
+    "series_title": "Tuğrul Bey Halifenin Atını Çekti",
+    "part": 1,
+    "parts": 1,
+    "topic": "Bağdat, 1059–1060: Besasiri'nin sürgün ettiği halife Kaim Biemrillah'ı Tuğrul Bey geri getirir ve şehrin kapısından sarayına kadar bineğinin yularını yaya tutar.",
+    "ana_soru": "Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi?",
+    "baglam": "11. yüzyıl ortası. Selçuklular kısa sürede İran'dan Irak'a uzanan bir güç olmuş, Tuğrul Bey de Bağdat'a girip halifeyi korumayı üstlenmiştir. Fakat kardeşi İbrahim Yınal isyan edince Tuğrul doğuya dönmek zorunda kalır ve Bağdat korumasız kalır.",
+    "beats": "1) Tuğrul isyanla uğraşırken isyancı komutan Besasiri Bağdat'ı alıyor, hutbeyi Fâtımîler adına okutuyor; Halife Kaim Biemrillah sürgüne gönderiliyor ve Tuğrul'dan yardım istiyor. 2) Tuğrul önce kardeşinin isyanını bastırıyor, sonra Irak'a yürüyor; Besasiri savaşmadan şehirden çekiliyor. 3) Tuğrul halifeyi şehrin dışında karşılıyor, atından iniyor ve kaynaklara göre bineğin yularını tutarak onu sarayına kadar yaya götürüyor. 4) Halife yaklaşık bir yıllık sürgünden sonra yerine dönüyor; Besasiri kısa süre sonra savaşta öldürülüyor. Cevap: Tuğrul halifeyi ordusuyla geri getirdi, ama akıllarda kalan bu saygı yürüyüşü oldu.",
+    "quote": "Kesin bir söz yok. Akılda kalan jest bineğin yularını tutması; 'kaynaklara göre' diye verilir.",
+    "kesin_rivayet": "Kesin: Besasiri'nin Bağdat'ı alması (1058), halifenin sürgünü, Tuğrul'un İbrahim Yınal isyanını bastırması, halifenin Bağdat'a dönmesi (1059 sonu/1060 başı), Besasiri'nin öldürülmesi. Kaynaklara göre: yuları tutma ayrıntısı (İbnü'l-Esir vb.). Binek bazı kaynaklarda katır, bazılarında at diye geçtiği için anlatımda 'binek' denir.",
+    "question": "Halifeyi kurtaran en güçlü sultan, neden onun önünde yaya yürüdü?",
+    "baslangic_ani": "Doğuda kardeşinin isyanıyla uğraşan Tuğrul'a Bağdat'ın düştüğü haberi geliyor.",
+    "bitis_ani": "Tuğrul, halifenin bineğinin yularını tutarak Bağdat sokaklarında yürüyor; halife sarayında.",
+    "category": "padisah",
+    "era": "Selçuklu",
+    "hook_type": "az_bilinen",
+    "structure": "az_bilinen_detay",
+    "palette": "teal_gece",
+    "mood": "huzur"
+   },
+   "meta": {
+    "hook_type": "az_bilinen",
+    "structure": "az_bilinen_detay",
+    "palette": "teal_gece",
+    "mood": "huzur",
+    "title": "SULTANIN TUTTUĞU YULAR",
+    "summary": "Ana soru: Doğunun en güçlü hükümdarı Tuğrul Bey, sürgündeki halifeyi neden kendi eliyle Bağdat'a geri getirdi? Halife Kaim'i korumayı üstlenen Tuğrul, kardeşi İbrahim Yınal'ın isyanı yüzünden doğuya gider; Besasiri 1058'de Bağdat'ı alır ve Kaim uzak bir kaleye sürülür. Tuğrul önce isyanı bastırır, sonra Irak'a yürür; Besasiri savaşmadan çekilir. Halife yaklaşık bir yıl sonra döner; Tuğrul onu kapıda karşılar ve bineğinin yularını tutarak saraya kadar yaya yürür. Cevap: tahtı ordusuyla geri alır, saygısını yularla gösterir."
+   }
+  },
+  "17899246491621574": {
+   "title": "Hz. Ebubekir Evinde Ne Bıraktı? 1/1",
+   "plan": {
+    "date": "2027-01-01",
+    "slot": "1",
+    "series_id": "ebubekir-butun-mali",
+    "series_title": "Hz. Ebubekir Evinde Ne Bıraktı?",
+    "part": 1,
+    "parts": 1,
+    "topic": "Medine'de yardım istendiği gün Hz. Ömer malının yarısını, Hz. Ebubekir ise tamamını getirir",
+    "ana_soru": "Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi?",
+    "baglam": "Medine'de zor bir dönemdir. Peygamber Efendimiz (s.a.v.) Müslümanlardan yardım ister. Hz. Ömer'in o gün eli geniştir; iyilikte hep önde giden Hz. Ebubekir'i bu kez geçebileceğini düşünür.",
+    "beats": "1) Yardım çağrısı yapılır ve herkes evinden verebileceğini getirmeye başlar. 2) Hz. Ömer 'Ebubekir'i geçeceksem bugün geçerim' diye düşünür ve malının yarısını getirir. 3) Peygamber Efendimiz ailesine ne bıraktığını sorar; Hz. Ömer 'Bir bu kadarını' der. 4) Ardından Hz. Ebubekir gelir; elinde ne varsa hepsini getirmiştir. Aynı soru ona da sorulur; 'Onlara Allah'ı ve Resulü'nü bıraktım' der. 5) Hz. Ömer, onu hiçbir zaman geçemeyeceğini söyler; yarış iki dostun arasında saygıyla biter.",
+    "baslangic_ani": "Medine'de mescidin önü, insanlar ellerinde eşyalarla geliyor",
+    "bitis_ani": "Hz. Ömer'in, Hz. Ebubekir'i geçemeyeceğini anladığı an; hikâye tamamlanır",
+    "quote": "Onlara Allah'ı ve Resulü'nü bıraktım.",
+    "kesin_rivayet": "Olay ve konuşma Hz. Ömer'in kendi ağzından Tirmizî ve Ebû Dâvûd'da geçer; Tirmizî rivayeti hasen-sahih sayar. Hadis metninde seferin adı geçmez; Tebük Seferi hazırlığı olduğu yaygın bir kabuldür, söylenecekse 'çoğu anlatıma göre' denmeli. Getirilen malın miktarı için rakam verilmesin. Peygamber Efendimiz hiçbir şekilde çizilmez, ışık da konmaz; sahabenin yüzü görünmez.",
+    "question": "Sen o gün ne getirirdin?",
+    "category": "sahabe",
+    "era": "Asr-ı Saadet",
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "altin_safak",
+    "mood": "huzur"
+   },
+   "meta": {
+    "hook_type": "soru",
+    "structure": "soru_kancasi",
+    "palette": "altin_safak",
+    "mood": "huzur",
+    "title": "AİLENE NE BIRAKTIN?",
+    "summary": "Ana soru: Hz. Ebubekir bütün malını getirdiğinde ailesine ne bıraktığını söyledi? Medine'nin zor günlerinde Peygamber Efendimiz yardım ister. Hz. Ömer, dostu Hz. Ebubekir'i geçmek umuduyla malının yarısını getirir. Hz. Ebubekir ise tamamını getirir ve “Onlara Allah'ı ve Resulü'nü bıraktım” der. Hz. Ömer onu hiçbir zaman geçemeyeceğini söyler ve o günü kendi ağzıyla anlatır."
    }
   }
  },
@@ -3204,8 +3283,8 @@
    "title": "Yavuz ve Çaldıran Ovası 1/1",
    "category": "padisah",
    "hook": "celiski",
-   "views": 1263,
-   "avg_watch_s": 39.6,
+   "views": 1266,
+   "avg_watch_s": 39.5,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0009
   },
