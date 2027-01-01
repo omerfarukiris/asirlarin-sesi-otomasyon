@@ -1,0 +1,295 @@
+{
+ "title": "BEŞİKTEKİ BEBEK",
+ "badge": "",
+ "hook_type": "duygusal_an",
+ "structure": "karar_ani",
+ "palette": "karli_mavi",
+ "mood": "destan",
+ "donus": "Ve beşiğin başından kalkar.",
+ "scenes": [
+  {
+   "narration": "[calm] Bir anne, bebeğini beşikte bırakıp savaşa koştu. Bebek daha üç aylıktı. Neden?",
+   "image_prompt": "Interior of a humble 1870s Erzurum stone house at night, a carved wooden cradle with a white blanket in the warm foreground lit by a small oil lamp, in the background a young woman fully covered in a long dark coat and large headscarf stepping out through the open wooden door into blue snowy night, seen from behind, face not visible, cold blue moonlight against warm amber lamp light, low camera angle near the cradle, no text",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.45
+    ]
+   ],
+   "veo": true,
+   "veo_prompt": "Very slow camera push toward the wooden cradle, oil lamp flame flickers gently, light snow drifts in through the open door, the woman's long coat sways softly in the wind, she stays seen from behind, no face, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Bin sekiz yüz yetmiş yedinin kasım ayı, Erzurum. Rus ordusu şehrin önüne kadar gelmiştir.",
+   "image_prompt": "Wide high view of the old city of Erzurum in November 1877 at dusk, flat-roofed stone houses and slender Ottoman stone minarets dusted with snow, smoke rising from chimneys, on the distant snowy plain many tiny campfires of an army camp, icy blue and grey palette with small orange lights, no flags, no text",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Şehri tepelerdeki küçük kaleler, tabyalar korur. Biri de Aziziye'dir.",
+   "image_prompt": "A 19th century Ottoman military redoubt on a snowy hill above a city, long low thick grey stone walls with small arched windows and earth-covered roof, heavy arched gate, a few lanterns glowing, tiny distant sentries seen from behind, deep blue night sky, low angle from the slope, no flags, no text",
+   "motion": "rise",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Aşağıdaki şehirde genç bir anne uyanıktır: Nene Hatun. Bir yanında bebeğinin beşiği, bir yanında ağabeyi Hasan.",
+   "image_prompt": "Dim room of a 1870s Anatolian stone house at night, a young woman fully covered in a large headscarf and long dress sitting on a woven kilim, seen from behind, face not visible, a wooden cradle on her left, on her right a man lying under a thick quilt on a floor bed with his face turned away in shadow, a small oil lamp between them, frosty window with blue moonlight, no blood, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[sad] Hasan cepheden ağır yaralı dönmüştür. Sabahı göremez, kardeşinin kollarında can verir.",
+   "image_prompt": "Close view of a woman's hands gently holding the still hand of a man resting on a thick wool quilt, a folded dark blue Ottoman soldier's coat and a red fez beside them, a nearly extinguished oil lamp, soft amber light fading into cold blue shadow, no faces, no blood, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O daha yas tutamadan, Rus askerleri karanlıkta Aziziye'yi basar. Tabya düşer.",
+   "image_prompt": "Night raid on a snowy hilltop stone redoubt in 1877, distant silhouettes of soldiers in long grey greatcoats climbing the snowy slope toward a low stone fortress with an open arched gate, lanterns and orange flashes glowing behind the walls, heavy fog, dark blue night, wide shot from below, faces not visible, no flags, no blood, no text",
+   "motion": "handheld",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "fx": [
+    "mist",
+    "embers"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Artık şehrin yolu açıktır. O beşiğin yolu da.",
+   "reuse": 2,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.65
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Haber minarelerden duyurulur. Halk tüfeğini, baltasını, kazmasını kapıp sokağa dökülür.",
+   "image_prompt": "Narrow snowy street of old Erzurum before dawn in 1877, townspeople in thick wool coats and turbans rushing uphill carrying old rifles, axes and pickaxes, all seen from behind, faces not visible, a slender stone minaret rising above the flat roofs, lantern light on snow, cold blue palette with warm orange lanterns, no flags, no text",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "snow"
+   ],
+   "lights": [
+    [
+     0.3,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Nene Hatun ağabeyinin alnından öper, intikam yemini eder. Sonra bebeğine bakar.",
+   "image_prompt": "Over the shoulder view of a young woman fully covered in a large dark headscarf leaning over a carved wooden cradle, seen from behind, face not visible, a small baby wrapped in white cloth sleeping peacefully inside, warm oil lamp glow on the cradle, a window behind showing blue night and distant orange glow on a hill, tender quiet mood, no text",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.4
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Onu Allah'a emanet eder. [pause] Ve beşiğin başından kalkar.",
+   "image_prompt": "Extreme close view of a woman's hand in a long dark sleeve letting go of the carved wooden edge of a cradle, white blanket inside, warm lamp light on the wood grain, cold blue light from an open door in the blurred background, emotional quiet moment, no face, no text",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.3
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ağabeyinin tüfeğini alır, kalabalıkla tepeye koşar.",
+   "image_prompt": "A large crowd of townspeople running up a snowy hill at night toward a distant stone redoubt, in the foreground a young woman fully covered in a long coat and large headscarf running with them, seen from behind, face not visible, lanterns and old tools in the hands of the crowd, blue snow, first pale light on the horizon, wide dynamic low angle, no flags, no text",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "snow",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halk ve askerler tabyaya birlikte girer. Göğüs göğüse çarpışır, Aziziye'yi geri alırlar.",
+   "image_prompt": "Townspeople in wool coats and Ottoman soldiers in dark blue uniforms and red fezzes surging together through the big arched stone gate of a snowy redoubt at dawn, all seen from behind, faces not visible, smoke and golden first sunlight pouring through the gate, blue snow in the foreground, epic wide shot, no flags, no blood, no text",
+   "motion": "handheld",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Nene Hatun uzun yıllar yaşar. Bugün Aziziye'nin yanında yatar.",
+   "image_prompt": "Peaceful spring morning on a green hill beside an old low grey stone redoubt, a simple plain white marble grave without any writing among wild flowers, the city of Erzurum and snowy mountains far in the distance, soft golden and pale blue light, calm respectful mood, wide shot, no people, no flags, no text",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bebeğini beşikte bırakan o kadına, ömrünün son yılında bir ad verilmiştir: Yılın Annesi. [calm] Sen o gece beşiğin başında olsaydın ne yapardın? Yorumlara yaz.",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.25,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Üç aylık bebeğini beşikte bırakıp savaşa koşan bir anne: Nene Hatun.\n\nKasım 1877'de Aziziye Tabyası bir gece baskınıyla düştü; Erzurum halkı ve askerler tabyayı birlikte geri aldı. Nene Hatun 1955'te Yılın Annesi seçildi, aynı yılın 22 Mayıs'ında vefat etti ve Aziziye'ye defnedildi. Bebeğinin üç aylık oluşu, ağabeyinin kollarında vefatı, intikam yemini, bebeğini Allah'a emanet edişi ve haberin minarelerden duyurulması rivayetlerde geçer; ağabeyinin tabya savunmasında şehit düştüğü de aktarılır.\n\n💬 Sen o gece beşiğin başında olsaydın ne yapardın? Yorumlara yaz.\n\nSeri: Nene Hatun'un Gecesi — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#NeneHatun #Erzurum #AziziyeTabyası #Osmanlı #Tarih #93Harbi #AsırlarınSesi",
+ "sources": [
+  "https://dergipark.org.tr/en/download/article-file/404182 (gece baskını, tabyaların halk ve askerlerle geri alınması)",
+  "https://tr.wikipedia.org/wiki/Nene_Hatun (üç aylık bebek, minarelerden duyuru, Yılın Annesi, vefat ve defin)",
+  "https://en.wikipedia.org/wiki/Nene_Hatun (ağabeyi Hasan'ın evde vefatı, yemin, ağabeyinin tüfeği)",
+  "https://kureansiklopedi.com/detay/nene-hatun-59a09 (bebek anlatısının rivayet oluşu, Hasan'ın Aziziye'de şehit düştüğü bilgisi, Yılın Annesi)",
+  "http://erzurumansiklopedi.com/nene-hatun/ (Nene Hatun anlatısının yerel aktarımı; arama özetinden görüldü)",
+  "https://www.yuzaki.com/2009/05/vefatinin-54-yildonumunde-aziziye-kahramani-nene-hatun/ (Nene Hatun anlatısının aktarımı; arama özetinden görüldü)"
+ ],
+ "summary": "Ana soru: Genç bir anne, üç aylık bebeğini beşikte bırakıp neden savaşa koştu? Nene Hatun ağabeyi Hasan'ı kaybeder, ardından Aziziye Tabyası düşer; şehrin de beşiğin de yolu düşmana açılır. Nene Hatun ağabeyi için intikam yemini eder, bebeğini Allah'a emanet edip onun tüfeğiyle halkla birlikte tepeye koşar ve tabya geri alınır. Uzun yıllar yaşar, ömrünün son yılında Yılın Annesi seçilir ve Aziziye'nin yanına defnedilir.",
+ "_factcheck": {
+  "changes": [
+   "Sahne 9: 'Yanında kalmak mı, onu korumaya gitmek mi?' kaynaklarda geçmeyen bir iç düşünceydi. Yerine Nene Hatun'a atfedilen anlatımdaki eylem kondu (ağabeyinin alnını öpüp intikam yemini etmesi); savaşa koşmasının sebebi böylece netleşti.",
+   "Sahne 11: 'Eline geçen silahı' ifadesi, aktarımlarda geçen 'ağabeyinin tüfeği' ile değiştirildi.",
+   "Açıklama: bebeğin yaşı, ağabeyin ölümü, yemin, bebeği Allah'a emanet etmesi ve minarelerden duyuru rivayet olarak belirtildi. Ağabeyin ölüm yeri ve zamanında kaynakların ayrıldığı eklendi.",
+   "Kaynak listesi web'de bakılan adreslerle yenilendi, özet yeni sebebe göre düzeltildi.",
+   "Doğrulandı: 8-9 Kasım 1877 gece baskını, tabyanın halk ve askerlerle geri alınması, 1955 Yılın Annesi seçimi, 22 Mayıs 1955'te vefatı ve Aziziye'ye defni."
+  ],
+  "sources": [
+   "https://tr.wikipedia.org/wiki/Nene_Hatun",
+   "https://en.wikipedia.org/wiki/Nene_Hatun",
+   "https://kureansiklopedi.com/detay/nene-hatun-59a09",
+   "https://www.islamveihsan.com/nene-hatun-kimdir.html",
+   "https://dergipark.org.tr/en/download/article-file/404182",
+   "http://erzurumansiklopedi.com/nene-hatun/",
+   "https://www.yuzaki.com/2009/05/vefatinin-54-yildonumunde-aziziye-kahramani-nene-hatun/"
+  ]
+ },
+ "_plan_key": "nene-hatun-aziziye-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

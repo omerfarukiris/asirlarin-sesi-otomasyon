@@ -1,0 +1,257 @@
+{
+ "title": "ÇAMURLU KAFTAN",
+ "badge": "BÖLÜM 1/1",
+ "hook_type": "az_bilinen",
+ "structure": "nesnenin_gozunden",
+ "palette": "teal_gece",
+ "mood": "huzur",
+ "donus": "Yavuz kızmıyor.",
+ "scenes": [
+  {
+   "narration": "Yavuz Sultan Selim'in kaftanına çamur sıçrıyor. Kaftanı yıkatmıyor. Öldüğünde mezarının üstüne örtülmesini istiyor. Neden?",
+   "image_prompt": "Close view of a deep teal silk Ottoman kaftan with gold embroidery worn by a rider on horseback, fresh brown mud splashed across the lower hem and side, a few drops still in the air, a gloved hand holding leather reins, horse flank and ornate saddle visible, wet muddy road below, early 16th century, cool teal dusk light with a warm golden glow from the horizon, low side angle, framed from the chest down",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push in toward the mud-stained hem of the teal kaftan, silk fabric moving softly in the wind, thin mist drifting over the wet road, the horse breathing calmly, framing stays from the chest down"
+  },
+  {
+   "narration": "Yavuz, Mısır seferinden dönüyor. Ordusuyla İstanbul yolunda.",
+   "image_prompt": "Wide view of a long early 16th century Ottoman army column riding along a winding road through green hills after rain, plain solid red banners, at the front a rider in a deep teal kaftan and a large white turban on a dark horse, seen from behind, face not visible, puddles reflecting a teal evening sky with a golden strip of light at the horizon, high camera angle",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Koca Memlük Devleti'ne son vermiş. Mısır'ın hazineleri artık onun.",
+   "image_prompt": "Open wooden treasure chest with iron bands filled with gold coins, brass vessels and folded silk cloth, standing on a carpet inside an early 16th century Ottoman campaign tent, warm lantern light on the gold, deep teal shadows, tent entrance showing a blue evening sky, close low angle",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.75,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sertliğiyle tanınıyor. Öfkelenince vezirleri bile ondan çekiniyor.",
+   "image_prompt": "Inside a large Ottoman campaign tent in the early 16th century, a sultan in a deep teal kaftan and a large white turban stands tall in the foreground, seen from behind, face not visible, several viziers in long robes and turbans stand far away with heads bowed low, their faces in shadow, a single hanging lantern, strong teal shadows and amber light, low dramatic angle",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.2
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama yol boyunca sohbet ettiği biri var: İbn Kemal. Devrin büyük âlimlerinden.",
+   "image_prompt": "An early 16th century Ottoman scholar in a simple dark brown robe and a large white turban riding a grey horse, seen from behind at three quarters, face turned away, a leather-bound closed book tucked in a saddle bag, a quiet road between wet trees, soft teal evening light with golden rim light on his shoulders, medium shot",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yağmur yeni dinmiş. Yol balçık içinde. Sultan ile âlim, yan yana ilerliyor.",
+   "image_prompt": "Two riders side by side on a deep muddy road after rain, on the left a sultan in a deep teal kaftan on a dark horse, on the right a scholar in a dark brown robe on a grey horse, both with large white turbans, seen from behind, faces not visible, long puddles reflecting the clearing teal sky, wet trees, golden light breaking through clouds, wide shot",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[tense] Bir anda İbn Kemal'in atı çamura batıyor. Ayağını hızla çekince, çamur sultanın kaftanına sıçrıyor.",
+   "image_prompt": "Extreme low angle close-up of a grey horse's front leg pulling out of deep wet mud, a burst of brown mud splashing sideways through the air toward the hem of a deep teal silk kaftan at the edge of the frame, water drops catching golden light, teal evening background, dynamic frozen moment",
+   "motion": "handheld",
+   "focus": [
+    0.45,
+    0.65
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Âlim hem mahcup oluyor hem korkuyor. Çünkü karşısındaki, vezirlerin bile çekindiği Yavuz.",
+   "image_prompt": "Close-up of an elderly scholar's hands in dark brown sleeves pulling leather reins tightly back, the grey horse's neck and mane turning, in the blurred background a tall rider in a deep teal kaftan has stopped on the road, seen from behind, face not visible, cold teal evening light, tense mood",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Sultan, kaftanındaki lekeye bakıyor. Öfke mi gelecek, af mı?",
+   "reuse": 1,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Yavuz kızmıyor. [softly] “Âlimin atından sıçrayan çamur, bizim için süstür.”",
+   "image_prompt": "A sultan in a deep teal kaftan with mud stains on its hem sits calmly on his dark horse, one open hand resting gently over the stain, facing a scholar in a dark brown robe who bows his head on a grey horse, both seen from a distance as figures with faces in soft shadow, warm golden sunlight breaking through teal clouds and falling on them, peaceful mood, medium wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Başka bir kaftan istiyor. Çamurlu olan, yıkanmadan saklanacak. [firm] “Öldüğümde bunu sandukamın üstüne örtün.”",
+   "image_prompt": "Close-up of two hands of an Ottoman attendant carefully folding a deep teal silk kaftan with gold embroidery and dried brown mud stains, laying it into a carved walnut chest lined with white cloth, inside a campaign tent, warm lantern light, teal shadows, top-down angle",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.8,
+     0.25
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Birkaç yıl sonra, bin beş yüz yirmide, Yavuz vefat ediyor. Vasiyet ettiği kaftan, türbesinde, sandukasının üstüne örtülüyor.",
+   "image_prompt": "Interior of a quiet early 16th century Ottoman domed tomb, a large wooden sarcophagus cover in the center draped with a deep teal silk kaftan, a white turban placed at its head, plain stone walls, tall candles in brass holders, soft blue light falling from a high window, respectful and calm, wide symmetrical view",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.2,
+     0.55
+    ],
+    [
+     0.8,
+     0.55
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Mısır'ın hazinelerini alan sultan, mezarına altın istemiyor. Bir âlimin atından sıçrayan çamuru istiyor. Sende iz bırakan bir hocan var mı? Adını yorumlara yaz.",
+   "image_prompt": "Close-up of deep teal silk fabric with worn gold embroidery and old dried mud stains, draped over the edge of a wooden sarcophagus cover, a single ray of warm golden light falling exactly on the stain, dust floating in the light, dark teal tomb interior behind, one candle glowing softly out of focus, side angle",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.82,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Öfkesinden vezirlerin çekindiği sultan, kaftanına sıçrayan çamuru neden yıkatmadı?\n\nYavuz Sultan Selim, Memlük Devleti'ne son veren Mısır seferinden (1516-1517) dönerken yanında devrin büyük âlimlerinden, Anadolu kazaskeri İbn Kemal (Kemalpaşazâde) de vardı. Sultan 1520'de vefat etti, türbesi İstanbul'dadır. Çamurlu kaftan olayı, sultanın sözü ve vasiyeti rivayetlerde geçer.\n\n💬 Sende iz bırakan bir hocan var mı? Adını yorumlara yaz.\n\nSeri: Yavuz'un Çamurlu Kaftanı — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#yavuzsultanselim #ibnkemal #osmanlı #osmanlıtarihi #islamtarihi #tarih #asırlarınsesi",
+ "sources": [
+  "KÜRE Ansiklopedi, 'Kemalpaşazâde' maddesi (Anadolu kazaskeri olarak Mısır seferine katılması; dönüşte çamurun kaftana sıçraması, 'süs ve övünç' sözü ve sanduka vasiyeti, rivayet kaydıyla): https://kureansiklopedi.com/tr/detay/kemalpasazade-2",
+  "KÜRE Ansiklopedi, 'Selim I' maddesi (Mısır dönüşü, sert mizacı, 21-22 Eylül 1520'de vefatı, türbesi): https://kureansiklopedi.com/tr/detay/selim-i",
+  "Osman Nuri Topbaş, Abide Şahsiyetleri ve Müesseseleriyle Osmanlı (yağmur ve çamurlu yol, yeni kaftan istemesi, eskisini temizletmemesi, vasiyet; popüler anlatım): https://www.islamveihsan.com/yavuz-sultan-selimin-camurlu-kaftani.html",
+  "Mehmet Demirci, Yeni Asır, 'Yavuz Sultan Selim ve Türbesi 7' (İbn Kemal'in korkuya kapılması, kaftanın sandukaya örtülmesi): https://www.yeniasir.com.tr/yazarlar/mehmet.demirci/2025/11/26/yavuz-sultan-selim-ve-turbesi-7",
+  "Not: Olayın dönemin kroniğindeki kaynağı bulunamadı; alıntılar rivayetin anlamca kısaltılmış hâlidir. TDV İslâm Ansiklopedisi maddeleri doğrudan açılamadı."
+ ],
+ "summary": "Ana soru: Yavuz Sultan Selim, çamurlanan kaftanını neden temizletmeyip sakladı? Mısır seferi dönüşünde, yol boyunca sohbet ettiği âlim İbn Kemal'in atından sıçrayan çamur sultanın kaftanına gelir. Yavuz kızmaz, bunu süs sayar; kaftanın yıkanmadan saklanmasını ve öldüğünde sandukasının üstüne örtülmesini ister. 1520'de vefat edince kaftan sandukasının üstüne örtülür.",
+ "_factcheck": {
+  "changes": [
+   "8. sahne: kaynaklarda geçmeyen 'Hemen atını geri çekiyor' ve 'yüzü sararıyor' ayrıntıları çıkarıldı; yerine rivayette geçen korku ve mahcubiyet yazıldı.",
+   "12. sahne: türbe sonradan oğlu Süleyman tarafından yaptırıldığı için cümle 'türbesinde, sandukasının üstüne örtülüyor' olarak netleştirildi.",
+   "3. ve 11. sahne: close_* hareketleri yalnızca reuse sahnelerinde kullanılabildiği için push_in ve pan_right yapıldı.",
+   "caption: çamur olayı, sultanın sözü ve vasiyetin rivayet olduğu açıkça yazıldı; İbn Kemal'in o dönemki görevi (Anadolu kazaskeri) eklendi.",
+   "sources: kontrol edilen kaynaklarla güncellendi; TDV sayfaları doğrudan açılamadı (403), bu not düşüldü."
+  ],
+  "sources": [
+   "https://kureansiklopedi.com/tr/detay/kemalpasazade-2",
+   "https://kureansiklopedi.com/tr/detay/selim-i",
+   "https://www.islamveihsan.com/yavuz-sultan-selimin-camurlu-kaftani.html",
+   "https://www.yeniasir.com.tr/yazarlar/mehmet.demirci/2025/11/26/yavuz-sultan-selim-ve-turbesi-7"
+  ]
+ },
+ "_plan_key": "yavuz-camurlu-kaftan-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

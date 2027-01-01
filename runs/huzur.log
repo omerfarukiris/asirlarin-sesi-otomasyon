@@ -2623,3 +2623,12 @@ Traceback (most recent call last):
 ResimYok: image 1: ücretsiz resim şu an çizilemiyor: ücretsiz resim çizilemedi: cloudflare: cloudflare 429: [{'message': "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan  | hf: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quo
 
 2027-01-02 00:24:12 üretim beklemede 2027-01-04-1: resim kotası boş, 02.01 03:10 sonrası yeniden denenecek
+2027-01-02 00:58:44 flow edit: 3→4. sahne geçişi kopuktu: 'Bir gece…' yeni bir hikâye gibi açılıyordu. Halifenin sade yaşayışı 'o sade evin kapısı' ile elçinin gelişine bağlandı.; 6. sahnede 'Sonra soruyor' yalnızca sıra bildiriyordu; 'Hemen sormaya başlıyor' ile halifenin halkı merak ettiği hissettirildi.; 10. sahnede kandilin h
+2027-01-02 01:00:50 bank: voiced 2027-01-23 slot1 (Halifenin Söndürdüğü Mum 1/1)
+2027-01-02 01:02:46 planned 89 slots from 2027-01-24
+2027-01-02 01:04:49 flow edit: Ana sorunun cevabı açık değildi: tabyanın düşmesi ile beşik arasındaki bağ söylenmiyordu. 7. sahneye 'O beşiğin yolu da.' eklendi.; 3. sahneden 4. sahneye geçiş kopuktu ('O gece bir evde…' hangi gece, nerede?). Tabyadan aşağıdaki şehre inen bir köprü kuruldu.; 'Yaralı' bilgisi 4. ve 5. sahnede iki k
+2027-01-02 01:06:41 bank: voiced 2027-01-24 slot1 (Nene Hatun'un Gecesi 1/1)
+2027-01-02 01:08:28 flow edit: İlk cümle 10 kelimeydi; 8 kelimeye indirildi.; Açılıştaki 'bir adam' ile duvar ören 'bir adam' karışıyordu; açılıştaki kişi 'bir sahabe' oldu, adı 8. sahnede veriliyor.; Tek bir ağacın neden değerli olduğu söylenmiyordu; 3. sahneye plandaki 'bir ailenin ekmeği' bilgisi kondu.; 'Duvarı tamamlamak içi
+2027-01-02 01:09:59 bank: voiced 2027-01-25 slot1 (Bir Ağaca Bütün Bahçesi 1/1)
+2027-01-02 01:11:42 flow edit: Açılış: 'Bir sultan' belirsizdi, çelişki zayıf kalıyordu. İlk cümleye Yavuz Sultan Selim'in adı kondu, 2. sahnedeki 'Bu sultan…' tanıtımı gereksizleşti.; Hazırlık: sondaki 'Mısır'ın hazineleri' karşıtlığı 3. sahnede açıkça kurulmuyordu, 'Hazineleri' sözü 'Mısır'ın hazineleri' yapıldı.; Plan dışı bil
+2027-01-02 01:13:31 bank: voiced 2027-01-26 slot1 (Yavuz'un Çamurlu Kaftanı 1/1)

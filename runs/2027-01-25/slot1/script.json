@@ -1,0 +1,252 @@
+{
+ "title": "BİR AĞACA BİR BAHÇE",
+ "badge": "",
+ "hook_type": "celiski",
+ "structure": "kronolojik",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "donus": "Eşi sitem etmiyor.",
+ "scenes": [
+  {
+   "narration": "Bir sahabe, tek hurma ağacına bütün bahçesini veriyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Close foreground: a man's weathered hand resting on the rough trunk of a single tall date palm, only the hand and the sleeve of a plain cream linen robe visible. Behind it, a large lush date palm garden glowing in golden sunrise light, heavy clusters of amber dates, a low mud-brick wall and an open wooden garden gate in the distance. Warm gold, honey and soft peach colors, long morning shadows, low camera angle.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Very slow gentle camera push forward. Palm fronds sway softly in a light morning breeze, fine golden dust drifts through the sunbeams, the sleeve fabric moves slightly. The hand stays still on the trunk. No new people, no text, no dialogue, no music."
+  },
+  {
+   "narration": "Üstelik o ağacı kendine de saklamıyor. Neden?",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. One solitary tall date palm standing beside an unfinished mud-brick wall at sunrise, full of ripe date clusters, seen from a low angle against a wide golden and peach sky, its long shadow falling across pale sandy ground. Empty quiet scene, warm gold and soft rose light.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Burası Medine, Peygamber Efendimiz'in şehri. Burada tek ağaç bile bir ailenin ekmeği.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Wide elevated view of a small seventh-century Arabian oasis town at sunrise: low flat-roofed mud-brick houses, narrow sandy lanes, wide green date palm groves all around, dark volcanic rocky hills on the horizon. Clean, peaceful, golden morning haze, warm gold, ochre and deep green colors, simple flat rooftops only.",
+   "motion": "pan_right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bir adam bahçesine duvar örüyor. Duvarı doğrultmak için komşusunun hurma ağacı lazım.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A half-built mud-brick garden wall that reaches up to the sturdy trunk of a date palm standing in line with it, stacked sun-dried bricks and a clay water jar beside it. A man in a simple brown robe and cream turban stands before the wall and the palm, seen from behind, face not visible. Golden morning light, sandy ground, palm grove in the background, medium wide shot.",
+   "motion": "push_in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bunun için Peygamber Efendimiz'e gidiyor, o ağacı istiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A quiet sandy lane in a seventh-century Arabian oasis town, a single line of fresh footprints leading toward a distant clean simple mud-brick building with a flat palm-frond roof and palm trunk columns. Empty lane, no people, soft golden light pouring between the low walls, dignified and peaceful, warm ochre and cream colors.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz, ağacın sahibine şöyle diyor: “Onu, cennette bir hurma ağacı karşılığında ona ver.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Looking straight up into the crown of a date palm, sunbeams streaming between the green fronds, heavy clusters of glowing amber dates, bright golden and pale cream sky beyond, serene and radiant atmosphere, empty scene with only the tree and the light.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ağacın sahibi kabul etmiyor. Ağacını vermek istemiyor.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A man in a dark olive robe and plain turban walking away along a row of date palms, seen from behind at a distance, face not visible, his long shadow on the sandy ground. In the foreground a woven palm basket half filled with dates. Late morning golden light, muted ochre and green colors, calm mood.",
+   "motion": "pan_left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bu teklifi bir sahabe duyuyor: Ebü'd-Dahdâh. Onun da hurma bahçesi var.",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A dignified man in a clean cream robe and white turban standing at the entrance of his large flourishing date palm garden, seen fully from behind, face not visible. Rows of tall palms full of fruit, a narrow water channel shining in the sun, an open wooden gate in a low mud-brick wall. Golden sunrise backlight, rich green and honey colors, wide shot.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ağacın sahibine gidiyor. [firm] “Ağacını bana sat. Karşılığında bahçemi vereyim.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Close-up of two men's hands about to clasp over a bargain, one sleeve cream linen, the other dark olive wool, only hands and sleeves visible. Behind the hands, softly blurred, a single date palm trunk and a sunlit mud-brick wall. Warm golden side light, detailed fabric folds, honey and ochre colors.",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Tek ağaca karşılık, bütün bir bahçe. Adam bu kez kabul ediyor.",
+   "reuse": 8,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.7,
+    0.35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ebü'd-Dahdâh, Peygamber Efendimiz'e dönüyor. “Ağacı bahçemle satın aldım. Onu sana verdim, o adama ver.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. A man in a cream robe and white turban walking alone down a sunlit sandy lane between low mud-brick walls, far away and small in the frame, seen from behind, face not visible. Palm fronds lean over the walls, warm golden light fills the end of the lane. Calm, hopeful, ochre, cream and gold colors, high wide camera angle.",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Peygamber Efendimiz şu sözü defalarca söylüyor: [softly] “Cennette Ebü'd-Dahdâh'ın nice dolu salkımlı hurması var!”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. Extreme close view of huge heavy clusters of ripe golden dates hanging from a palm, each fruit glowing like amber in the sun, luminous pale gold sky with soft clouds behind, a few white doves flying far away. Radiant, serene, abundant, empty of people.",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Ama o bahçede eşi var. Yanına gidip diyor ki: “Bahçeden çık. Burayı cennette bir hurma ağacına sattım.”",
+   "image_prompt": "Warm hand-painted 2D storybook illustration, vertical frame. An open wooden garden gate in a low mud-brick wall, seen from outside. Inside, a shaded date palm garden with a woven basket of dates on the ground and a small soft amber glow of light floating among the trees. At the edge of the frame, only the long shadow of a man in a robe and turban falls across the sandy threshold. Late golden light, deep green shade, quiet expectant mood.",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Eşi sitem etmiyor. Tek cümle söylüyor: [softly] “Kârlı bir satış!” Eşin böyle bir haberle gelse, ilk sözün ne olurdu? Yorumlara yaz.",
+   "reuse": 13,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "amber_light"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Tek bir hurma ağacı için bütün bahçesini verdi, o ağacı da kendine saklamadı.\n\nEbü'd-Dahdâh (r.a.), Peygamber Efendimiz'in (s.a.v.) cennette bir hurma ağacı vaadini duyunca komşunun ağacını kendi bahçesi karşılığında satın aldı. Haberi alan eşinin cevabı ise \"Kârlı bir satış\" oldu. Olay, Enes bin Mâlik'ten (r.a.) nakledilen hadiste geçer (Ahmed bin Hanbel, Müsned; İbn Hibbân; Hâkim).\n\n💬 Eşin böyle bir haberle gelse ilk sözün ne olurdu? Yorumlara yaz.\n\nSeri: Bir Ağaca Bütün Bahçesi — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#islamtarihi #sahabe #ebuddahdah #medine #asrısaadet #hadis #infak",
+ "sources": [
+  "Ahmed bin Hanbel, Müsned, 12482 (Enes bin Mâlik rivayeti; diyaloglar ve eşinin sözü)",
+  "İbn Hibbân, Sahîh, 7159",
+  "Hâkim, el-Müstedrek, 2194",
+  "Elbânî, Silsiletü'l-Ehâdîsi's-Sahîha, 2964"
+ ],
+ "summary": "Ana soru: Bir adam tek bir hurma ağacı için neden bütün bahçesini verdi? Medine'de bahçesine duvar ören bir adamın, duvarını doğrultmak için komşusunun hurma ağacına ihtiyacı olur. Ağacın sahibi, cennette bir hurma ağacı karşılığında bile ağacını vermeyince Ebü'd-Dahdâh o ağacı kendi bahçesiyle satın alır ve duvarını ören adama verilmesi için Peygamber Efendimiz'e bırakır. Bahçeyi cennette bir hurma ağacına sattığını eşine söylediğinde eşi sitem etmez, \"Kârlı bir satış!\" der.",
+ "_factcheck": {
+  "changes": [
+   "4. sahne: Hadiste adam duvarını o ağaçla doğrultmak istiyor; ağaç engel değil. 'Tam duvarın yolunda' yerine 'Duvarı doğrultmak için komşusunun hurma ağacı lazım' yazıldı; 5. sahnedeki tekrar kaldırıldı, görsel tarifi ve özet buna uyduruldu.",
+   "13. sahne: 'Kapıdan sesleniyor' ayrıntısı doğrulanan hadiste yok (eşinin yanına geldiği geçiyor); 'Yanına gidip diyor ki' yapıldı.",
+   "14. sahne ve özet: Eşinin sözü aslına ('rabiha'l-bey') yaklaştırıldı: 'Ne kârlı bir satış!' yerine 'Kârlı bir satış!'."
+  ],
+  "sources": [
+   "https://en.tohed.com/hadith/musnad-ahmad/12482",
+   "https://en.tohed.com/hadith/silsilah-sahihah/3403",
+   "https://islamqa.info/ar/answers/209002"
+  ]
+ },
+ "_plan_key": "ebud-dahdah-hurma-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}

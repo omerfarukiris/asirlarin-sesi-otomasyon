@@ -1,0 +1,282 @@
+{
+ "title": "HALİFENİN MUMU",
+ "badge": "",
+ "hook_type": "az_bilinen",
+ "structure": "nesnenin_gozunden",
+ "palette": "altin_safak",
+ "mood": "umut",
+ "donus": "Halife eğiliyor ve mumu üflüyor.",
+ "scenes": [
+  {
+   "narration": "[calm] Bir halife, misafirinin önünde mumu üfleyip söndürüyor. Oda kararıyor. Neden?",
+   "image_prompt": "Close view of a thick tall beeswax candle on a brass stand, its flame just blown out, a curl of pale smoke rising, a bearded man in a plain cream wool robe and white turban leaning toward it, his face hidden in deep shadow, a seated traveler in a brown cloak seen from behind across the candle, simple mud-plaster room at night, last golden glow on the wall, warm amber and deep brown colors, low camera angle",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": true,
+   "veo_prompt": "Slow gentle push in toward the candle, thin smoke curling upward and drifting, faint warm glow fading on the wall, fabric barely moving, figures stay still, faces remain hidden, no new people, no text, no dialogue, no music"
+  },
+  {
+   "narration": "Bu halife, Ömer bin Abdülaziz. Sekizinci yüzyılın başında, Endülüs'ten Orta Asya'ya uzanan Emevi devletini yönetiyor.",
+   "image_prompt": "Wide elevated view of an early eighth century Syrian city at golden dusk, flat-roofed stone and mud-brick houses, palm trees and orchards, distant bare hills, a lone man in a plain cream robe and white turban standing on a rooftop terrace in the foreground, seen from behind, face not visible, warm gold, peach and soft brown colors, no domed Ottoman mosques, no pencil minarets",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Bolluk içinde büyümüş. Ama halife olunca, sade yaşamayı seçmiş.",
+   "image_prompt": "A folded luxurious embroidered silk robe resting on an open carved wooden chest, beside it a plain patched cream wool robe hanging on a simple wall peg, a man's hand reaching for the plain robe, early Islamic Syrian room, morning light through a small window, gold and cream colors, close eye-level view",
+   "motion": "pan_right",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "dust"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "O sade evin kapısını bir gece, uzak bir vilayetten gelen elçi çalıyor. Halife uyumak üzere. Yine de onu içeri alıyor.",
+   "image_prompt": "Night street in an early eighth century Syrian town, a dusty traveler in a brown cloak knocking on a plain wooden door of a modest mud-brick house, seen from behind, face not visible, his tired horse standing beside him, a thin line of golden light under the door, starry deep blue sky, blue and warm gold colors, wide shot",
+   "motion": "drift",
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Kalın bir mum yaktırıyor. Oda aydınlanıyor. Elçiyi karşısına oturtuyor.",
+   "image_prompt": "A hand lighting a thick tall beeswax candle on a brass stand with a small burning taper, bright golden flame, the light spreading over a simple mud-plaster room with a woven reed mat and two plain cushions, night, rich gold and brown colors, close view from the side",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.35
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Hemen sormaya başlıyor: “Halk nasıl? Çarşıda fiyatlar nasıl?”",
+   "image_prompt": "Two men sitting on a woven reed mat facing each other in a simple mud-plaster room at night, a thick tall candle burning brightly between them on a brass stand, one in a plain cream wool robe and white turban seen from behind, the other a traveler in a brown cloak with his face in shadow under his hood, a leather travel bag and rolled parchments beside him, golden light, long shadows on the wall, wide shot",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“Yoksul, hakkını alıyor mu? Haksızlığa uğrayan var mı?” Elçi, bildiği her şeyi tek tek anlatıyor.",
+   "reuse": 6,
+   "image_prompt": "",
+   "motion": "close_right",
+   "focus": [
+    0.68,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Halkın işi bitiyor. Bu kez elçi soruyor: [softly] “Peki sen nasılsın? Ailen nasıl?”",
+   "image_prompt": "View over the shoulder of a seated man in a plain cream wool robe and white turban, seen from behind, a traveler in a brown cloak across from him leaning slightly forward with an open hand in a kind gesture, his face dim under his hood, the thick candle burning lower on its brass stand with melted wax, simple room at night, warm gold and brown colors",
+   "motion": "pan_left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[pause] Halife eğiliyor ve mumu üflüyor.",
+   "image_prompt": "Extreme close-up of a thick beeswax candle with its flame bending sideways and almost going out, a man's hand cupped behind it, edge of a cream wool sleeve, darkness closing in all around, a single streak of orange light, black and deep amber colors",
+   "motion": "push_in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "fx": [],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Yerine kendi küçük kandilini getirtiyor. Fitili cılız. Odayı zor aydınlatıyor.",
+   "image_prompt": "A tiny simple clay oil lamp with a weak small flame held in two hands, a dark room around it, faint orange light touching only the fingers and the edge of a reed mat, the large unlit candle on its brass stand barely visible in the background, deep brown and soft amber colors, close view",
+   "motion": "drift",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Elçi şaşırıyor. “Mumu neden söndürdün?” diye soruyor.",
+   "image_prompt": "A traveler in a brown cloak sitting on a reed mat in a dim room, seen from behind, face not visible, one hand pointing toward a large unlit candle on a brass stand with a thin line of smoke, a small clay oil lamp glowing weakly on the floor, large soft shadow on the mud-plaster wall, dark brown and amber colors, medium shot",
+   "motion": "handheld",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.7
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "[calm] “O mum, Müslümanların malıydı” diyor halife. “Onların işini konuşurken yanıyordu.”",
+   "image_prompt": "A man in a plain cream wool robe and white turban sitting in a dim simple room, seen from behind at three quarters, face not visible, his open hand resting beside the large unlit candle on its brass stand, a small clay oil lamp glowing on the floor near his knee, a plain wooden chest and rolled parchments by the wall, warm amber light and deep brown shadows, medium wide shot",
+   "motion": "rise",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.72
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "“Söz bana ve aileme gelince, onların mumunu söndürdüm.”",
+   "reuse": 12,
+   "image_prompt": "",
+   "motion": "close_in",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "fx": [
+    "candle"
+   ],
+   "lights": [
+    [
+     0.4,
+     0.72
+    ]
+   ],
+   "veo": false,
+   "veo_prompt": ""
+  },
+  {
+   "narration": "Koca bir devlet onun elinde. Ama halkın tek bir mumunu bile kendisi için yakmıyor. Sen böyle bir inceliği kimde gördün? Yorumlara yaz.",
+   "image_prompt": "Exterior of a modest mud-brick house in an early eighth century Syrian town just before sunrise, one small window glowing with the faint light of an oil lamp, quiet empty street, flat rooftops and palm trees, first golden light of dawn spreading across a wide sky, gold, peach and soft blue colors, wide peaceful shot",
+   "motion": "pull_out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "fx": [
+    "mist"
+   ],
+   "lights": [],
+   "veo": false,
+   "veo_prompt": ""
+  }
+ ],
+ "caption": "Bir halife, misafirinin önünde mumu neden söndürdü?\n\nÖmer bin Abdülaziz, 717-720 yılları arasında Emevi halifesiydi; adaleti ve sade yaşayışıyla tanındı. Mum olayı, onun hayatını anlatan klasik eserlerdeki rivayetlerde geçer. Benzer bir hikâye halk arasında Hz. Ömer (r.a.) için de anlatılır; bu videodaki kişi Ömer bin Abdülaziz'dir.\n\n💬 Sen böyle bir inceliği kimde gördün? Yorumlara yaz.\n\nSeri: Halifenin Söndürdüğü Mum — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#ömerbinabdülaziz #islamtarihi #emevi #adalet #emanet #tarih #asırlarınsesi",
+ "sources": [
+  "İbn Abdülhakem, Sîretü Ömer b. Abdilazîz, 'Duhûlü'l-berîd alâ Ömer ve hikâyetü'ş-şem'a ve's-sirâc' bölümü (elçi, kalın mum, kandil ve halifenin sözü; gençliğindeki bolluk da aynı eserde)",
+  "'Ömer b. Abdülazîz' ansiklopedi maddesi, kureansiklopedi.com/tr/detay/omer-b-abdulaziz (halifeliği 717-720, sade hayatı, şahsî işinde devlete ait mumu kullanmaması)"
+ ],
+ "summary": "Ana soru: Koca bir devletin halifesi, misafirinin önünde mumu neden söndürdü? Ömer bin Abdülaziz, gece sade evine gelen elçiyle halkın hâlini kalın bir mumun ışığında konuşur. Elçi onun ve ailesinin hâlini sorunca mumu söndürüp kendi küçük kandilini getirtir. Mumun Müslümanların malı olduğunu, yalnız onların işi için yandığını söyler.",
+ "_factcheck": {
+  "changes": [
+   "sources: İbn Abdülhakem kaydı, eserin Arapça metninde ilgili bölüm bulunduğu için 'doğrulanamadı' notu kaldırılıp bölüm adıyla yazıldı.",
+   "sources: İbn Kesîr kaydı çıkarıldı; bakılan el-Bidâye bölümünde mum rivayeti bulunamadı.",
+   "sources: Halifelik tarihleri, sade hayat ve devlete ait mumu kullanmaması için 'Ömer b. Abdülazîz' ansiklopedi maddesi eklendi."
+  ],
+  "sources": [
+   "https://raw.githubusercontent.com/OpenITI/0225AH/master/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1.mARkdown",
+   "https://kureansiklopedi.com/tr/detay/omer-b-abdulaziz",
+   "https://e3arabi.com/%D8%AD%D9%83%D9%85-%D9%88%D8%A3%D9%82%D9%88%D8%A7%D9%84/%D8%A5%D9%86%D9%91-%D8%A7%D9%84%D8%B4%D9%91%D9%85%D8%B9%D8%A9-%D9%85%D9%86-%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86/"
+  ]
+ },
+ "_plan_key": "omer-abdulaziz-mum-1",
+ "_kural": "2026-12-24-yinal",
+ "_kod_butce": true
+}
