@@ -2604,3 +2604,4 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-02 13:41:58 ig: container 18093551828557701: uploading 6 MB (720p tier 0)
 2027-01-02 13:42:25 ig: upload complete, Instagram is processing
 2027-01-02 13:42:25 ig prova: 2027-01-03-1 (89 sn) Instagram kabul etti
+2027-01-02 13:43:09 ig: story 18093551951557701: uploading 6 MB (tier 0)
