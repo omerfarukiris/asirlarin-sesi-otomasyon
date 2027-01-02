@@ -2601,3 +2601,6 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2027-01-02 04:53:03 bekçi devretti: 2027-01-02 18:30
 2027-01-02 04:54:28 bekçi başladı: 2027-01-02 18:30
 2027-01-02 10:04:30 bekçi devretti: 2027-01-02 18:30
+2027-01-02 13:41:58 ig: container 18093551828557701: uploading 6 MB (720p tier 0)
+2027-01-02 13:42:25 ig: upload complete, Instagram is processing
+2027-01-02 13:42:25 ig prova: 2027-01-03-1 (89 sn) Instagram kabul etti
