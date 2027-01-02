@@ -21,11 +21,17 @@
    "lights": [],
    "veo": true,
    "veo_prompt": "Very slow forward camera glide over moonlit dunes, thin mist drifting low over the sand, stars twinkling softly, the tiny distant caravan moving slowly away. No new people, no text, no dialogue, no music.",
-   "insansiz": true
+   "insansiz": true,
+   "image": "s1.png",
+   "vurgu": [
+    "hediye"
+   ],
+   "headline": "BİR GECEDE | KUDÜS",
+   "accent": "gold"
   },
   {
    "narration": "O gece, hicretten önceki zor yıllarda. Mekke'de Müslümanlar boykottan yeni çıkmış.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A narrow rocky valley at the edge of early seventh century Mecca at dusk, a few worn goat-hair tents and low mud-brick houses between steep bare hills, an empty wooden bowl and a dry leather waterskin on a flat stone in the foreground, a thin line of smoke from a small dying fire. Pale blue, grey and muted sand tones, cold evening light. Low angle close to the stone, quiet and empty scene.",
+   "image_prompt": "An empty wooden bowl resting on a flat bare stone in a narrow desert valley at dusk, a few dying embers glowing among small grey stones beside it. Steep bare rocky hills rise on both sides under a wide pale blue evening sky with the first faint star. Muted sand, grey and cold blue tones, one soft last light on the bowl, still and quiet mood, close low view, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.45,
@@ -36,11 +42,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s2.png",
+   "vurgu": [
+    "boykottan"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[sad] Ardından Peygamber Efendimiz, eşi Hz. Hatice'yi ve amcası Ebu Talib'i kaybediyor. Bu, hüzün yılı.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. The empty interior of a simple seventh century Arabian mud-brick room at night, two small clay oil lamps standing side by side in a wall niche, both just gone out with thin threads of smoke rising, a neatly folded plain cloth on a woven mat below, pale blue moonlight falling through a small window. Cold blue and soft grey tones. Still life close shot, empty room, tender and sorrowful mood.",
+   "image_prompt": "Close-up still life of two dry fallen palm leaves resting side by side on smooth desert sand at night, soft wind-blown sand gently covering their edges. Behind them wide empty dunes fade into pale blue mist under a deep blue sky with a thin veil of cloud. Dim cold moonlight, muted blue and soft grey tones, quiet, tender, sorrowful mood, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "drift",
    "focus": [
     0.5,
@@ -51,11 +64,19 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s3.png",
+   "vurgu": [
+    "hüzün",
+    "yılı"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Bu hüznün içinde bir gece, Mescid-i Haram'dan yolculuk başlıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Early seventh century Mecca seen from a distant hilltop on a silent night, small flat-roofed mud-brick houses asleep in a valley between dark mountains. In the far center the Kaaba, a majestic perfect cube with straight sharp edges, fully covered from top to ground by a smooth taut black cloth, in a wide clean sandy courtyard. Gentle moonlight rests on the valley, vast starry sky above. Deep blue and silver tones. Very wide shot, reverent serene mood.",
+   "image_prompt": "A tall night sky filled with countless bright silver stars and a soft glowing Milky Way, covering almost the whole vertical frame. Along the bottom edge, close foreground of warm golden-brown desert sand with fine wind ripples and a few rough sunlit-brown rocks, softly touched by silver moonlight. Deep indigo sky, warm sandy ground, still, empty, reverent serene mood, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -66,7 +87,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s4.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Kur'an haber veriyor: Allah, kulunu Kudüs'e, Mescid-i Aksa'ya götürüyor.",
@@ -82,11 +108,18 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 4
+   "reuse": 4,
+   "image": "s4.png",
+   "vurgu": [
+    "Mescid-i",
+    "Aksa'ya"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Peygamber Efendimiz oradan göklere yükseliyor. Bu yükselişin adı, Miraç.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Only the sky: looking straight up through layer upon layer of luminous blue clouds opening into a boundless starry heaven, soft pearl-white light spreading gently between the cloud layers, countless fine stars. Deep blue, ice blue and pearl white tones. Pure empty skyscape, immense depth, peaceful and awe-inspiring mood.",
+   "image_prompt": "A vast night sky full of countless fine stars above low, smooth desert dunes, the wide band of the Milky Way glowing softly from the horizon up to the top of the frame. Thin wisps of pale blue cloud drift high among the stars. The dunes form a narrow dark strip at the very bottom, quiet and empty. Deep blue, ice blue and pearl white tones, serene and immense natural landscape, warm hand-painted 2D storybook illustration",
    "motion": "rise",
    "focus": [
     0.5,
@@ -97,11 +130,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s6.png",
+   "vurgu": [
+    "Miraç"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Hediye orada veriliyor: Namaz farz kılınıyor. Günde elli vakit.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. An immense deep blue night sky filled with dozens of large bright silver stars arranged in wide sweeping arcs, shining above a quiet desert horizon with low dark hills. In the foreground a single plain woven palm-fibre mat lies neatly on clean smooth sand, touched by soft moonlight. Deep blue, silver and pearl white tones. Empty landscape, low angle shot looking up toward the vast sky, solemn and awe-filled mood.",
+   "image_prompt": "Vertical close view of a plain woven palm-fibre mat lying neatly on smooth clean desert sand, its fine texture touched by soft silver moonlight. Beyond it, low dark dunes fade into a calm deep blue night sky with a soft pale band of the Milky Way and tiny faint distant stars. One single gentle moonlight glow, deep blue and pearl white tones, still, solemn, serene mood, uninhabited quiet landscape, warm hand-painted 2D storybook illustration",
    "motion": "pan_left",
    "focus": [
     0.5,
@@ -112,11 +152,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s7.png",
+   "vurgu": [
+    "Namaz"
+   ],
+   "headline": "HEDİYE | NAMAZ",
+   "accent": "gold"
   },
   {
    "narration": "Efendimiz, ümmeti için hafifletilmesini diliyor. Elli vakit, beşe iniyor. Sevabı ise elli vakit kalıyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. A calm night sky above a quiet desert horizon, five large bright stars shining clearly in a gentle arc, many tiny faint stars fading softly behind them, thin silver clouds below, a still pool of water in the foreground reflecting the five stars. Deep blue, silver and soft white tones. Empty landscape, wide shot, tranquil and hopeful mood.",
+   "image_prompt": "Wide view of smooth rippled desert dunes at the last hour of night, heavy deep blue clouds gently opening above the horizon, a broad band of soft golden-white light pouring through the opening and resting on the sand ridges, a single slender date palm standing small in the distance, calm hopeful mood of relief and mercy, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -127,11 +174,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s8.png",
+   "vurgu": [
+    "beşe"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Sabah, yaşadıklarını Mekkelilere anlatıyor. İnkârcılar alay ediyor. Çünkü onlar bu yolu bir ayda gidiyor.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Early morning in a narrow market street of seventh century Mecca, a loose group of merchants in long robes and turbans gathered in the middle distance, all seen from behind, faces not visible, one raising a hand in a dismissive gesture, resting camels with loaded saddlebags beside a mud-brick wall in the foreground. Pale cold blue morning light with a first touch of soft gold on the rooftops. Medium wide shot, tense mood.",
+   "image_prompt": "Two resting camels with loaded woven saddlebags kneeling on pale sand in the foreground, beside a plain low wall of rough mud brick. Behind them in the middle distance, three merchant men in long loose plain robes and simple cloth turbans stand close together, seen from behind, one raising a hand dismissively. Bare rocky desert hills and a wide open sky fill the background. Pale cold blue early morning light with a first touch of soft gold on the hilltops, tense quiet mood, vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "handheld",
    "focus": [
     0.55,
@@ -142,11 +196,18 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s9.png",
+   "vurgu": [
+    "alay"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Haberi en yakın dostuna, Hz. Ebubekir'e götürüyorlar.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Close view of a man's hand knocking on a simple old wooden door set in a mud-brick wall, only the hand and the wide robe sleeve in frame, long morning shadows of a few waiting men falling across the wall, dust in the slanting light. Pale blue shadows and soft golden morning light. Close-up detail shot, suspenseful mood.",
+   "image_prompt": "A simple old door of plain rough wooden planks set in a smooth tan mud-brick wall, seen straight on and close, slightly ajar with a thin line of warm lamplight inside. A small clay oil lamp rests on the earthen doorstep, a few fresh footprints in the sand lead to the threshold. Slanting golden early morning light, pale blue shadows, fine dust in the air, quiet suspenseful mood. Vertical composition, warm hand-painted 2D storybook illustration",
    "motion": "push_in",
    "focus": [
     0.55,
@@ -157,7 +218,12 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s10.png",
+   "vurgu": [],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "[pause] Hz. Ebubekir tereddüt etmiyor. [firm] “O söylediyse doğrudur.”",
@@ -173,11 +239,17 @@
    "lights": [],
    "veo": false,
    "veo_prompt": "",
-   "reuse": 10
+   "reuse": 10,
+   "image": "s10.png",
+   "vurgu": [
+    "doğrudur"
+   ],
+   "headline": "O SÖYLEDİYSE | DOĞRUDUR",
+   "accent": "gold"
   },
   {
    "narration": "O günden sonra adı Sıddık. Yani, gönülden doğrulayan.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. High-angle view over a narrow mud-brick street of seventh century Mecca in early morning, a dignified slender man in a long clean white robe and white turban walking calmly away into the distance, a small figure seen from behind, his long shadow stretching across the pale sand. Soft golden sunlight opens at the end of the street, cool blue shadows along the walls, a few white doves on the flat rooftops. Wide shot, noble and hopeful mood.",
+   "image_prompt": "A single dignified man in a long plain white robe and white turban, a small distant figure seen from behind, walking calmly along a narrow sandy lane between two low, plain, flat-roofed mud-brick cube houses. Rocky desert hills and a wide golden dawn sky fill the background. His long soft shadow stretches across the pale sand, warm sunlight ahead, cool blue shade along the smooth clay walls. Quiet, noble, hopeful mood, warm hand-painted 2D storybook illustration",
    "motion": "pan_right",
    "focus": [
     0.5,
@@ -188,7 +260,14 @@
    ],
    "lights": [],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": false,
+   "image": "s12.png",
+   "vurgu": [
+    "Sıddık"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Müslümanlar o geceyi asırlardır namazla, Kur'an'la, duayla geçiriyor. Osmanlı, minarelerde kandiller yakıyor. Kandil adı buradan geliyor.",
@@ -212,11 +291,17 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "image": "s13.png",
+   "vurgu": [
+    "kandiller"
+   ],
+   "headline": "",
+   "accent": "gold"
   },
   {
    "narration": "Yolculuk bir gece sürdü. Hediyesi, her gün beş vakit bizimle. [calm] Sen bu gece kimin için dua edeceksin? Yorumlara yaz.",
-   "image_prompt": "Hand-painted 2D storybook illustration, vertical composition. Inside a quiet old stone mosque at night, a single clean prayer rug laid on the carpet before a tall arched window, a wooden prayer bead string resting beside it, one glass oil lamp hanging above with a warm gentle flame, a starry blue sky visible through the window. Deep blue shadows and soft amber light. Empty interior, intimate medium shot, deeply peaceful mood.",
+   "image_prompt": "Quiet empty room at night, a tall arched stone window open to a deep blue sky filled with bright stars and a thin crescent moon. Soft silver moonlight pours through the window and falls in a long glowing shape across a smooth bare stone floor. Plain stone walls in deep blue shadow, one simple composition, still and deeply peaceful mood, warm hand-painted 2D storybook illustration",
    "motion": "pull_out",
    "focus": [
     0.5,
@@ -232,7 +317,15 @@
     ]
    ],
    "veo": false,
-   "veo_prompt": ""
+   "veo_prompt": "",
+   "insansiz": true,
+   "image": "s14.png",
+   "vurgu": [
+    "beş",
+    "vakit"
+   ],
+   "headline": "",
+   "accent": "gold"
   }
  ],
  "caption": "Kervanla bir ay süren yol, bir gecede aşıldı. O geceden ümmete kalan hediye ise namaz oldu.\n\nİsra yolculuğunu Kur'an-ı Kerim, İsra Suresi'nin ilk ayetinde haber verir. Namazın Miraç'ta elli vakit olarak farz kılınıp beşe indirildiği, sevabının elli vakit kaldığı Buhari ve Müslim'de geçer. Miraç gecesi geleneksel olarak Recep ayının 27. gecesinde anılır; kesin tarihi kaynaklarda farklıdır. Hz. Ebubekir'in (r.a.) sözü ve Sıddık adını bu olayla alması hadis ve siyer rivayetlerinde geçer. Kandil adı, Osmanlı'da II. Selim döneminde (1566-1574) bu gecelerde minarelerde kandiller yakılmasına dayandırılır.\n\n💬 Sen bu gece kimin için dua edeceksin? Yorumlara yaz.\n\nSeri: Miraç Kandili — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#miraçkandili #isravemiraç #namaz #hzebubekir #mescidiaksa #islamtarihi #kandil",

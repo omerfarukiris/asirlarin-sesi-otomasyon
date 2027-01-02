@@ -1,0 +1,225 @@
+{
+ "id": "2027-01-04-1",
+ "date": "2027-01-04",
+ "slot": "1",
+ "publish_at": "2027-01-04 18:30",
+ "slot_label": "04.01 18:30",
+ "title": "Miraç Kandili 1/1",
+ "series_id": "mirac-kandili-2027",
+ "part": 1,
+ "parts": 1,
+ "video": "runs/2027-01-04/slot1/reel.mp4",
+ "caption": "Kervanla bir ay süren yol, bir gecede aşıldı. O geceden ümmete kalan hediye ise namaz oldu.\n\nİsra yolculuğunu Kur'an-ı Kerim, İsra Suresi'nin ilk ayetinde haber verir. Namazın Miraç'ta elli vakit olarak farz kılınıp beşe indirildiği, sevabının elli vakit kaldığı Buhari ve Müslim'de geçer. Miraç gecesi geleneksel olarak Recep ayının 27. gecesinde anılır; kesin tarihi kaynaklarda farklıdır. Hz. Ebubekir'in (r.a.) sözü ve Sıddık adını bu olayla alması hadis ve siyer rivayetlerinde geçer. Kandil adı, Osmanlı'da II. Selim döneminde (1566-1574) bu gecelerde minarelerde kandiller yakılmasına dayandırılır.\n\n💬 Sen bu gece kimin için dua edeceksin? Yorumlara yaz.\n\nSeri: Miraç Kandili — Bölüm 1/1\nYapay zekâ ile görselleştirilmiştir.\n\n#miraçkandili #isravemiraç #namaz #hzebubekir #mescidiaksa #islamtarihi #kandil",
+ "music": {
+  "audio_id": "u-endulus-dirilis-ertugrul-dizi-muzikleri",
+  "title": "Endülüs 🎧 Diriliş Ertuğrul Dizi Müzikleri",
+  "mood": "destan",
+  "heard": "Epik Doğu enstrümantali, ud, ney, davul perküsyon ve yaylılar (sözsüz)",
+  "starts": [
+   0,
+   19,
+   57,
+   77
+  ],
+  "sections": [
+   {
+    "bas": 0,
+    "bit": 19,
+    "tur": "giriş",
+    "not": "Tempolu perküsyon ve ritim girişi"
+   },
+   {
+    "bas": 19,
+    "bit": 57,
+    "tur": "enstrümantal",
+    "not": "Ana ud ve ritm eşliğinde epik anlatım melodisi"
+   },
+   {
+    "bas": 57,
+    "bit": 77,
+    "tur": "enstrümantal",
+    "not": "Dramatik ve coşkulu yükseliş bölümü"
+   },
+   {
+    "bas": 77,
+    "bit": 96,
+    "tur": "enstrümantal",
+    "not": "Sakin ve duygusal ud solosu geçişi"
+   },
+   {
+    "bas": 96,
+    "bit": 115,
+    "tur": "enstrümantal",
+    "not": "Görkemli ve güçlü ana temanın tekrarı"
+   },
+   {
+    "bas": 115,
+    "bit": 148,
+    "tur": "çıkış",
+    "not": "Yavaşlayan ve sönümlenen akustik kapanış"
+   }
+  ],
+  "length": 149,
+  "source": "kullanıcı",
+  "priority": true,
+  "approved": true,
+  "soz_tarama": {
+   "sozlu": false,
+   "diller": [],
+   "dini_icerik": "yok",
+   "kilise_havasi": false,
+   "anlasilan_sozler": ""
+  },
+  "tarz_tarama": {
+   "gelenek": "ilahi_tasavvuf",
+   "bati_havasi": false,
+   "noel_kilise_havasi": false,
+   "ana_calgilar": [
+    "ud",
+    "bağlama",
+    "kudüm",
+    "bendir"
+   ],
+   "neden": "Geleneksel ud, saz ve tasavvuf ritimleriyle tamamen Doğu/İslam tarihine uygundur."
+  },
+  "onay_at": "2026-12-09T23:45:41.446198+03:00",
+  "start": 19.0,
+  "embedded": true
+ },
+ "sfx": {
+  "ev": [
+   {
+    "f": "vurgu.mp3",
+    "t": 64.71
+   }
+  ],
+  "amb": "ates.mp3",
+  "sahne": [
+   {
+    "f": "ruzgar.mp3",
+    "t": 0.0,
+    "d": 9.44,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 9.44,
+    "d": 6.41,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 15.85,
+    "d": 6.9,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 22.75,
+    "d": 4.15,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 31.98,
+    "d": 5.81,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 37.79,
+    "d": 4.79,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 42.58,
+    "d": 7.61,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 50.19,
+    "d": 6.69,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ordu_toynak.mp3",
+    "t": 56.88,
+    "d": 4.23,
+    "v": 0.16,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 65.38,
+    "d": 4.49,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 69.87,
+    "d": 9.76,
+    "v": 0.05,
+    "yatak": true
+   },
+   {
+    "f": "ruzgar.mp3",
+    "t": 79.63,
+    "d": 10.37,
+    "v": 0.05,
+    "yatak": true
+   }
+  ]
+ },
+ "state": "approved",
+ "test": false,
+ "checks": {
+  "duration": 90.0,
+  "lufs": -14.1,
+  "problems": []
+ },
+ "plan": {
+  "date": "2027-01-04",
+  "slot": "1",
+  "series_id": "mirac-kandili-2027",
+  "series_title": "Miraç Kandili",
+  "part": 1,
+  "parts": 1,
+  "topic": "Miraç Kandili: İsra ve Miraç gecesi ve beş vakit namazın farz kılınması; Müslümanların ve Osmanlı'nın bu geceyi nasıl karşıladığı.",
+  "ana_soru": "Miraç gecesinde ne oldu ve bu gece neden namazla birlikte anılır?",
+  "baglam": "Hicretten önce Mekke'de Müslümanlar için zor yıllardır: boykot yeni bitmiş, Hz. Hatice ve Ebu Talib vefat etmiştir. Bu hüzünlü dönemde bir gece, Mescid-i Haram'dan Mescid-i Aksa'ya bir yolculuk yaşanır. İsra Suresi'nin ilk ayeti bu yolculuğu anlatır.",
+  "beats": "1) Zemin: Hüzün yılından sonra Mekke'de bir gece. Mescid-i Haram uzaktan, gece. 2) İsra: Mescid-i Haram'dan Mescid-i Aksa'ya gece yolculuğu (İsra 1). Kudüs uzaktan, ışıklar. 3) Miraç ve hediye: Göklere yükseliş, namazın farz kılınması; elliden beşe inmesi (sahih hadis). Yalnızca gökyüzü ve ışık. 4) Karşılık: Sabah Mekke'de inkârcılar alay eder. Hz. Ebubekir 'O söylediyse doğrudur' der ve 'Sıddık' adını alır. 5) Bugün: Müslümanlar bu geceyi namaz, dua ve Kur'an ile geçirir. Osmanlı'da camilerde kandiller yakılır, minareler arasına mahya kurulur.",
+  "quote": "Kendisine ayetlerimizden bir kısmını gösterelim diye kulunu bir gece Mescid-i Haram'dan, çevresini mübarek kıldığımız Mescid-i Aksa'ya götüren Allah'ın şanı yücedir. (İsra 17:1)",
+  "kesin_rivayet": "Kesin: İsra (İsra 1), namazın Miraç'ta farz kılınması ve beşe inmesi (Buhari, Müslim). Rivayet/tartışmalı: Miraç'ın tam tarihi (Recep'in 27. gecesi yaygın kabul ama kaynaklarda kesin değil; 'geleneksel olarak' denmeli), Hz. Ebubekir'in sözü (Hakim, Müstedrek; rivayet diye verilmeli). Osmanlı'da kandil yakma geleneği II. Selim dönemine bağlanır, rivayet olarak verilmeli. Uydurma fazilet rivayetleri ve özel 'Miraç namazı' hadisleri kullanılmaz. Peygamber Efendimiz hiçbir şekilde çizilmez; Burak da çizilmez.",
+  "question": "Bir gecelik yolculuktan ümmete kalan hediye neydi?",
+  "category": "kandil",
+  "era": "Asr-ı Saadet",
+  "hook_type": "soru",
+  "structure": "kronolojik",
+  "palette": "karli_mavi",
+  "mood": "huzur"
+ },
+ "cover_ms": 150,
+ "script_meta": {
+  "hook_type": "soru",
+  "structure": "kronolojik",
+  "palette": "karli_mavi",
+  "mood": "huzur",
+  "title": "ELLİ VAKİTTEN BEŞE",
+  "summary": "Ana soru: Miraç gecesinde ne oldu ve bu gece neden namazla birlikte anılır? Boykotun ve hüzün yılının ardından Peygamber Efendimiz bir gecede Mescid-i Haram'dan Kudüs'e, Mescid-i Aksa'ya götürülür, oradan göklere yükselir. Gecenin hediyesi olan namaz elli vakit olarak farz kılınır, beşe iner, sevabı elli vakit kalır. Sabah inkârcılar alay ederken Hz. Ebubekir tereddütsüz doğrular ve Sıddık diye anılır. Müslümanlar bu geceyi asırlardır namaz, Kur'an ve duayla geçirir; Osmanlı minarelerde kandil yakar. Bu bölüme sığmayan: mahya geleneği (mahya daha çok Ramazan'la anıldığı için bilerek çıkarıldı). Doğrulama notu: bir aylık yol, Sıddık rivayeti ve kandil adının kökeni web'den kontrol edildi. TDV sayfaları doğrudan açılamadı, bilgileri arama sonuçlarındaki özetlerden alındı; temel hadis ve siyer kitaplarına da ikincil kaynaklar üzerinden bakıldı."
+ },
+ "video_asset": "2027-01-04-1.mp4",
+ "images_asset": "2027-01-04-1_gorseller.tar",
+ "tg_message_id": 424,
+ "oto_onay": "2027-01-02T14:15:52.159258+03:00"
+}
